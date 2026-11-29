@@ -132,6 +132,7 @@ p,li{text-wrap:pretty}
 .body .fig{margin:2em 0 2.2em}
 .body .fig svg{display:block;width:100%;height:auto}
 .body .fig svg text{font-family:var(--body);fill:var(--ink)}
+.body .fig.render .shots{display:grid;gap:8px}.body .fig.render .c2{grid-template-columns:repeat(2,1fr)}.body .fig.render .c3{grid-template-columns:repeat(3,1fr)}.body .fig.render .c1{grid-template-columns:1fr}.body .fig.render .shot img{display:block;width:100%;height:auto;background:var(--shade)}.body .fig.render .shot .lb{display:block;margin-top:4px;font-size:.8rem;color:var(--gray);line-height:1.5}@media (max-width:560px){.body .fig.render .wide.c2,.body .fig.render .wide.c3{grid-template-columns:1fr}}
 .body .fig figcaption,.body .ref figcaption{margin-top:10px;font-size:.9rem;color:var(--gray);line-height:1.7}
 .body .fig figcaption .no,.body .ref figcaption .no{color:var(--ink);margin-right:.8em}
 .body .ref{margin:2em 0 2.2em}
@@ -744,23 +745,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>光の向きと影の出方</h2>
   <p>被写体のどこが明るく、どこに影が落ちるかは、光の向きで決まる。正面からの光を順光、横からの光をサイド光、被写体の後ろからの光を逆光と呼ぶ。</p>
-  <figure class="fig" aria-label="同じ球に、正面、横、後ろから光を当てたときの明るさと影の違いを並べた図">
-    <svg viewBox="0 0 720 250" role="img">
-      <defs>
-        <radialGradient id="mq-l1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#F2F2B0"/><stop offset=".75" stop-color="#BFBF00"/><stop offset="1" stop-color="#8C8C00"/></radialGradient>
-        <radialGradient id="mq-l2" cx="12%" cy="45%" r="95%"><stop offset="0" stop-color="#F2F2B0"/><stop offset=".45" stop-color="#BFBF00"/><stop offset=".7" stop-color="#3A3A00"/><stop offset="1" stop-color="#1A1A00"/></radialGradient>
-        <radialGradient id="mq-l3" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#262600"/><stop offset=".86" stop-color="#3A3A00"/><stop offset=".95" stop-color="#BFBF00"/><stop offset="1" stop-color="#FFFFC0"/></radialGradient>
-      </defs>
-      <circle cx="120" cy="120" r="72" fill="url(#mq-l1)"/>
-      <circle cx="360" cy="120" r="72" fill="url(#mq-l2)"/>
-      <circle cx="600" cy="120" r="72" fill="url(#mq-l3)"/>
-      <ellipse cx="120" cy="204" rx="56" ry="7" fill="#D9D9D9"/>
-      <ellipse cx="400" cy="204" rx="70" ry="8" fill="#D9D9D9"/>
-      <ellipse cx="600" cy="210" rx="40" ry="6" fill="#D9D9D9"/>
-      <g font-size="17" text-anchor="middle"><text x="120" y="240">順光</text><text x="360" y="240">サイド光</text><text x="600" y="240">逆光</text></g>
-      <g font-size="13" text-anchor="middle" style="fill:#5C5C5C"><text x="120" y="28">光は見る人の側から</text><text x="360" y="28">光は左から</text><text x="600" y="28">光は球の後ろから</text></g>
-    </svg>
-    <figcaption><span class="no">図3</span>順光は影が少なく、形が平らに見える。サイド光は明るい面と暗い面に分かれ、丸みや凹凸が強く出る。逆光は手前が暗くなり、輪郭だけが光る。</figcaption>
+  <figure class="fig render" aria-label="同じ胸像に、正面、横、後ろから光を当てて3DCGでレンダリングした3枚">
+    <div class="shots c3"><div class="shot"><img src="img/blender/01_light_front.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">順光</span></div><div class="shot"><img src="img/blender/01_light_side.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">サイド光</span></div><div class="shot"><img src="img/blender/01_light_back.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">逆光</span></div></div>
+    <figcaption><span class="no">図3</span>同じ胸像に、正面、横、後ろから光を当てた。順光は影が少なく、形が平らに見える。サイド光は明るい面と暗い面に分かれ、丸みや凹凸が強く出る。逆光は手前が暗くなり、髪や肩の輪郭だけが光る。</figcaption>
   </figure>
   <p>どれが正解ということはない。順光は顔や商品をはっきり見せたいときに、サイド光は立体感や緊張感を出したいときに、逆光はシルエットや空気感を見せたいときによく使われる。</p>
   <p>合成や3DCGで素材が浮いて見えるとき、原因の一つは、素材ごとに光の向きがそろっていないことだ。左から光が当たっている背景に、右から光が当たった人物を重ねると、見る人は理由が分からなくても違和感を覚える。光の向きを意識するだけで、画面全体のまとまりは変わる。光の質や当て方は、画編の「光とライティング」で扱う。</p>
@@ -1273,22 +1260,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>硬い光と柔らかい光</h2>
   <p>光には向きのほかに、質がある。質を決めるのは、被写体から見た光源の大きさだ。晴れた日の太陽や裸の電球のように、小さな光源から届く光は、影の境目がくっきりした硬い光になる。曇り空や、カーテン越しの窓のように、大きな面から届く光は、影の境目がなだらかにぼける柔らかい光になる。</p>
-  <figure class="fig" aria-label="小さな光源で照らした球は影の境目がくっきりし、大きな光源で照らした球は影の境目がなだらかになることを比べた図">
-    <svg viewBox="0 0 720 240" role="img">
-      <defs>
-        <linearGradient id="mq-hard" x1="0" x2="1"><stop offset="0" stop-color="#9FE0E0"/><stop offset=".5" stop-color="#00BFBF"/><stop offset=".52" stop-color="#003838"/><stop offset="1" stop-color="#002424"/></linearGradient>
-        <linearGradient id="mq-soft" x1="0" x2="1"><stop offset="0" stop-color="#9FE0E0"/><stop offset=".3" stop-color="#00BFBF"/><stop offset=".75" stop-color="#005252"/><stop offset="1" stop-color="#002424"/></linearGradient>
-      </defs>
-      <circle cx="40" cy="60" r="8" fill="#BFBF00"/>
-      <circle cx="190" cy="120" r="66" fill="url(#mq-hard)"/>
-      <ellipse cx="250" cy="196" rx="84" ry="10" fill="#262626"/>
-      <rect x="380" y="20" width="24" height="110" fill="#BFBF00"/>
-      <circle cx="560" cy="120" r="66" fill="url(#mq-soft)"/>
-      <defs><filter id="mq-sb" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="8"/></filter></defs>
-      <ellipse cx="612" cy="196" rx="84" ry="10" fill="#5C5C5C" filter="url(#mq-sb)"/>
-      <g font-size="16" text-anchor="middle"><text x="190" y="234">小さな光源：硬い光</text><text x="560" y="234">大きな光源：柔らかい光</text></g>
-    </svg>
-    <figcaption><span class="no">図1</span>黄色が光源。左は明るい面と影の境目が線のようにくっきり分かれ、影も濃い。右は明るい所から暗い所へなだらかに移り、影もぼやける。</figcaption>
+  <figure class="fig render" aria-label="同じ胸像を、小さな光源と大きな光源で照らして比べたレンダー2枚">
+    <div class="shots c2"><div class="shot"><img src="img/blender/02_hard.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">硬い光（小さな光源）</span></div><div class="shot"><img src="img/blender/02_soft.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">柔らかい光（大きな光源）</span></div></div>
+    <figcaption><span class="no">図1</span>光源の位置と明るさは同じで、大きさだけを変えた。左は明るい面と影の境目がくっきり分かれ、床に落ちる影も濃い。右は明るい所から暗い所へなだらかに移り、影もぼやける。</figcaption>
   </figure>
   <p>同じライトでも、白い布や紙越しに当てれば光源が大きくなって柔らかくなる。被写体に近づけても、被写体から見た光源が大きくなるので柔らかくなる。硬い光は緊張感や強さ、真昼の暑さを出しやすく、柔らかい光は穏やかさや親しみを出しやすい。人の顔を撮るときに柔らかい光がよく選ばれるのは、肌の凹凸の影が目立ちにくいからだ。</p>
   <figure class="ref">
@@ -1310,21 +1284,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図2</span>真上から見た三点照明の配置。キーで形を作り、フィルで影の濃さを決め、リムで輪郭を背景から切り離す。</figcaption>
   </figure>
+  <figure class="fig render" aria-label="胸像にキーライトだけ、フィルを足した場合、リムも足した場合の3枚">
+    <div class="shots c3"><div class="shot"><img src="img/blender/03_key.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キーだけ</span></div><div class="shot"><img src="img/blender/03_key_fill.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル</span></div><div class="shot"><img src="img/blender/03_key_fill_rim.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル＋リム</span></div></div>
+    <figcaption><span class="no">図3</span>図2の配置で、ライトを1つずつ足した。キーだけだと影の側が暗く沈む。フィルを足すと影が和らぐ。リムを足すと頭や肩の輪郭が光り、背景から離れて見える。</figcaption>
+  </figure>
   <p>三点照明は、全部をそろえなければいけないものではない。ライトが1つしかなければ、キーライトの位置だけ決めればいい。どこから光が来ているかを決めることが、ライティングの最初の一歩になる。</p>
   <p>キーとフィルの明るさの比で、画の気分は大きく変わる。フィルを強くして影を薄くすると、画面全体が明るいハイキーになり、軽さや清潔さ、楽しさが出る。フィルを弱くするか無くして、暗い部分を多く残すと、ローキーになり、緊張感や秘密めいた空気が出る。</p>
-  <figure class="fig" aria-label="明るい背景で影の薄い球のハイキーと、暗い背景で半分が闇に沈んだ球のローキーを並べた図">
-    <svg viewBox="0 0 720 230" role="img">
-      <defs>
-        <radialGradient id="mq-hk" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#E6F7F7"/><stop offset=".7" stop-color="#9FE0E0"/><stop offset="1" stop-color="#6FC8C8"/></radialGradient>
-        <radialGradient id="mq-lk" cx="20%" cy="40%" r="75%"><stop offset="0" stop-color="#9FE0E0"/><stop offset=".35" stop-color="#00BFBF"/><stop offset=".6" stop-color="#002424"/><stop offset="1" stop-color="#000"/></radialGradient>
-      </defs>
-      <rect x="0" y="0" width="340" height="191" fill="#F2F2F2"/>
-      <circle cx="170" cy="96" r="64" fill="url(#mq-hk)"/>
-      <rect x="380" y="0" width="340" height="191" fill="#0D0D0D"/>
-      <circle cx="550" cy="96" r="64" fill="url(#mq-lk)"/>
-      <g font-size="16" text-anchor="middle"><text x="170" y="222">ハイキー：影が薄く、全体が明るい</text><text x="550" y="222">ローキー：暗い部分が多い</text></g>
-    </svg>
-    <figcaption><span class="no">図3</span>同じ球でも、フィルライトの強さと背景の明るさで、受け取る気分が変わる。</figcaption>
+  <figure class="fig render" aria-label="同じ胸像のハイキーとローキーを並べたレンダー2枚">
+    <div class="shots c2"><div class="shot"><img src="img/blender/04_highkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ハイキー</span></div><div class="shot"><img src="img/blender/04_lowkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ローキー</span></div></div>
+    <figcaption><span class="no">図4</span>同じ胸像でも、フィルライトの強さと背景の明るさで、受け取る気分が変わる。左はフィルを強くして背景も明るくしたハイキー、右はフィルをなくして背景を暗く落としたローキー。</figcaption>
   </figure>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/f8FIOEaeLLs?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="三点照明と光の角度についてプロ照明マンが解説" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -1571,6 +1539,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <g font-size="16" text-anchor="middle"><text x="180" y="226">遠くからズームで寄る：背景が迫る</text><text x="540" y="226">カメラが近づく：背景が遠のく</text></g>
     </svg>
     <figcaption><span class="no">図2</span>人物の大きさは同じ。カメラが人物から遠く、狭い範囲を写していると、背景の山は大きく迫って見える。カメラが人物に近く、広い範囲を写していると、山は小さく遠くに見える。</figcaption>
+  </figure>
+  <figure class="fig render" aria-label="像の大きさをそろえて、望遠で遠くから撮った画と広角で近くから撮った画を並べたレンダー">
+    <div class="shots c2 wide"><div class="shot"><img src="img/blender/06_tele_far.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mmで遠くから</span></div><div class="shot"><img src="img/blender/06_wide_near.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">24mmで近くから</span></div></div>
+    <figcaption><span class="no">図3</span>図2と同じことを3DCGで撮った。像の大きさはそろえてある。望遠で遠くから撮ると、奥の木と山が大きく、像のすぐ後ろに迫って見える。広角で近くから撮ると、同じ木と山が小さく、遠くに見える。</figcaption>
   </figure>
   <p>この違いを使った手法に、ドリーズームがある。カメラを被写体から遠ざけながら、同時にズームで寄って、被写体の大きさを変えずに背景だけを伸び縮みさせる。被写体は止まっているのに、周りの空間だけがゆがむので、めまいや衝撃、足元が崩れるような感覚を表せる。ヒッチコックの『めまい』（1958年）のために、パラマウントの撮影技師アーミン・ロバーツが考案したとされ、「めまいショット」とも呼ばれる。</p>
   <figure class="ref">
@@ -2679,20 +2651,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>1枚の画を、光の種類ごとに分ける</h2>
   <p>3DCGの物に当たった光は、いくつかの種類に分けて考えられる。物の表面の色として広く散る光（拡散）、つやのある所に光る反射、物そのものが光る発光、物に跳ね返って周りを照らす間接の光。レンダラーは、これを別々の画像として書き出せる。</p>
-  <figure class="fig" aria-label="拡散、反射、発光の3枚のパスを足すと完成の画になり、そこに影のパスを掛けると陰影が付く、という流れの図">
-    <svg viewBox="0 0 720 230" role="img">
-      <rect x="10" y="40" width="120" height="100" fill="#000"/><circle cx="70" cy="95" r="34" fill="#0000BF"/>
-      <rect x="160" y="40" width="120" height="100" fill="#000"/><ellipse cx="208" cy="80" rx="12" ry="8" fill="#fff"/>
-      <rect x="310" y="40" width="120" height="100" fill="#000"/><rect x="355" y="60" width="30" height="8" fill="#BFBF00"/>
-      <rect x="470" y="40" width="120" height="100" fill="#fff" stroke="#000"/><defs><radialGradient id="c4a" cx=".5" cy=".9" r=".6"><stop offset="0" stop-color="#5C5C5C"/><stop offset="1" stop-color="#fff"/></radialGradient></defs><rect x="471" y="41" width="118" height="98" fill="url(#c4a)"/>
-      <g font-size="22" text-anchor="middle"><text x="145" y="98">＋</text><text x="295" y="98">＋</text><text x="450" y="98">×</text></g>
-      <g font-size="14" text-anchor="middle"><text x="70" y="165">拡散</text><text x="220" y="165">反射</text><text x="370" y="165">発光</text><text x="530" y="165">影（遮蔽）</text></g>
-      <g font-size="12" style="fill:#5C5C5C" text-anchor="middle"><text x="220" y="185">光のパスは足す</text><text x="530" y="185">暗くするパスは掛ける</text></g>
-      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="600" y1="90" x2="618" y2="90"/><polygon points="618,83 630,90 618,97"/></g>
-      <rect x="635" y="50" width="80" height="80" fill="#000"/><circle cx="675" cy="92" r="26" fill="#0000BF"/><ellipse cx="667" cy="80" rx="8" ry="5" fill="#fff"/><rect x="660" y="64" width="20" height="5" fill="#BFBF00"/>
-      <text x="675" y="165" font-size="14" text-anchor="middle">完成</text>
-    </svg>
-    <figcaption><span class="no">図1</span>光のパスを足し合わせると完成の画に近づき、暗くするパスは掛け合わせる。どのパスをどう分けるか、何という名前で呼ぶかは、ソフトによって違う。</figcaption>
+  <figure class="fig render" aria-label="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図">
+    <div class="shots c3"><div class="shot"><img src="img/blender/13_diffuse.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">拡散</span></div><div class="shot"><img src="img/blender/13_glossy.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">反射</span></div><div class="shot"><img src="img/blender/13_emission.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">発光</span></div><div class="shot"><img src="img/blender/13_sum.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">3枚を足した結果</span></div><div class="shot"><img src="img/blender/13_ao.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">遮蔽（AO）</span></div></div>
+    <figcaption><span class="no">図1</span>同じ場面を光の種類ごとに書き出した。拡散、反射、発光の3枚を足すと、4枚目の完成の画になる。遮蔽（AO）は物の隅や接する所を暗くするパスで、足すのではなく掛けて使う。どのパスをどう分けるか、何という名前で呼ぶかは、ソフトによって違う。</figcaption>
   </figure>
   <p>多くのレンダラーでは、光のパスを全部足すと、完成の画にほぼ戻るように作られている。足して戻るなら、足す前にどれか1枚だけを強めたり、色を変えたりできる。反射だけを少し強めて、金属のつやを出す。発光だけを明るくして、看板のネオンを目立たせる。レンダリングをやり直すと何分も何時間もかかる調整が、合成の段階なら数秒で試せる。</p>
 
@@ -2703,19 +2664,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>色ではないパス：深度、法線、ID</h2>
   <p>パスには、光のかわりに情報を記録するものもある。</p>
-  <figure class="fig" aria-label="左は深度パス。手前が白く、奥ほど黒い。右はIDのパス。物ごとに別の色で塗り分けてある">
-    <svg viewBox="0 0 720 220" role="img">
-      <rect x="40" y="20" width="280" height="150" fill="#000"/>
-      <rect x="70" y="70" width="60" height="80" fill="#5C5C5C"/>
-      <circle cx="210" cy="115" r="40" fill="#fff"/>
-      <rect x="250" y="50" width="40" height="40" fill="#262626"/>
-      <rect x="400" y="20" width="280" height="150" fill="#000"/>
-      <rect x="430" y="70" width="60" height="80" fill="#BF0000"/>
-      <circle cx="570" cy="115" r="40" fill="#00BFBF"/>
-      <rect x="610" y="50" width="40" height="40" fill="#BFBF00"/>
-      <g font-size="14" text-anchor="middle"><text x="180" y="195">深度：手前ほど白い</text><text x="540" y="195">ID：物ごとに色分け</text></g>
-    </svg>
-    <figcaption><span class="no">図2</span>深度のパスは、カメラからの距離を明るさで記録する。IDのパスは、物や素材ごとに塗り分けて、合成で1つだけ選べるようにする。</figcaption>
+  <figure class="fig render" aria-label="同じ場面の深度、法線、IDのパスを並べた図">
+    <div class="shots c3"><div class="shot"><img src="img/blender/14_depth.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">深度</span></div><div class="shot"><img src="img/blender/14_normal.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">法線</span></div><div class="shot"><img src="img/blender/14_id.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ID</span></div></div>
+    <figcaption><span class="no">図2</span>図1と同じ場面の情報のパス。深度はカメラに近いほど白い。法線は面の向きを色で記録している。IDは物ごとに別の色で塗り分けて、合成で1つだけ選べるようにしたもの（この図の色は見やすく塗り直してある）。</figcaption>
   </figure>
   <p>深度のパスは、カメラからの距離を明るさで記録したものだ。これを使うと、奥ほど霧を濃くする、ピントの合う距離を後から決めてボケを付ける、といったことが合成でできる。法線のパスは、物の表面がどの方向を向いているかを色で記録したもので、合成の段階で光の当たり方を少し変えたいときに使える。</p>
   <p>IDのパスは、物ごとや素材ごとに色を塗り分けたものだ。合成の段階で「この車だけ」「この壁の材質だけ」を選んで、色や明るさを調整できる。クリプトマットという、物の名前から自動で選べる仕組みもある。選ぶ手間が減るので、IDのパスは最初から出しておくと便利だ。</p>
@@ -2727,6 +2678,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>実写に3DCGを置く</h2>
   <p>3DCGを実写の映像に置く場合も、<a href="#composite-1">6.1</a>の6つの項目がそのまま当てはまる。光の向き、明るさの幅、色味、ボケ、粒子、動き。動きはカメラトラッキング（<a href="#composite-3">6.3</a>）で実写のカメラに合わせる。光は、撮影場所で撮った全方向の写真（HDRI）を3DCGの照明に使うと、実写と同じ向きと色の光を当てやすい。</p>
   <p>見落としやすいのが、3DCGの物が実写の床や机に落とす影だ。影がないと、物が宙に浮いて見える。3DCGの側で、床の形だけを持った見えない板を置き、そこに落ちる影だけを別のパスとして書き出す。その影のパスを実写の床に掛け合わせると、物が床に乗って見える。</p>
+  <figure class="fig render" aria-label="実写の背景に置いた3DCGの胸像を、床の影なしとありで比べた図">
+    <div class="shots c2 wide"><div class="shot"><img src="img/blender/16_no_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">影なし</span></div><div class="shot"><img src="img/blender/16_with_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">影あり</span></div></div>
+    <figcaption><span class="no">図3</span>実写の駐車場の写真（HDRI）を背景と光に使い、3DCGの胸像を置いた。左は床に落ちる影がないので、像が宙に浮いて見える。右は見えない床に落ちた影だけを重ねたので、像が地面に乗って見える。</figcaption>
+  </figure>
 
   <h2>どこまで分けるか</h2>
   <p>パスは細かく分けるほど調整の自由が増えるが、ファイルが増えて管理が大変になり、重ね方を間違える所も増える。このサイトでは、最初は完成の画、物ごとのID、深度の3つから始めるのを勧める。調整したいのに手が届かない所が出てきたら、そのとき必要なパスを足せばいい。</p>
@@ -3478,6 +3433,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図2</span>四角ポリゴンを並べた面に、1か所だけNゴン（四角2つ分をつないだ面、頂点6）を置いた図。紫の線は上から下まで一続きのエッジループとして選べる。赤の線は、Nゴンにぶつかった所で途切れる。</figcaption>
   </figure>
+  <figure class="fig render" aria-label="四角ポリゴンだけの形と、Nゴンを含む形を、滑らかにした後の映り込みで比べた図">
+    <div class="shots c1"><div class="shot"><img src="img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">元の形。左は四角ポリゴンだけ、右は紫の所がNゴン</span></div><div class="shot"><img src="img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">滑らかにした後。縞模様を映り込ませている</span></div></div>
+    <figcaption><span class="no">図3</span>右の形は、正面の4枚の四角を1枚のNゴン（頂点8）にしてある。どちらも滑らかにする処理をかけ、縞模様を映り込ませた。右はNゴンのあった所で縞がうねり、面がゆがんでいるのが分かる。</figcaption>
+  </figure>
   <p>Nゴンを使ってはいけない、というわけでもない。曲げることも滑らかにすることもない平らな面なら、Nゴンのままでも問題が出にくいとされる。どこまで四角にそろえるかも、そのモデルで何を魅せたいか、どう動かすかで決めればいい。</p>
 
   <h2>詰まりやすい所</h2>
@@ -3487,6 +3446,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <template id="body-cg-3">
   <h2>色とつや</h2>
   <p>マテリアルは、物の表面がどう光を返すかの設定だ。基本になるのは、表面の色、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つである。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
+  <figure class="fig render" aria-label="ラフネスとメタリックを変えた10個の球を並べた図">
+    <div class="shots c1"><div class="shot"><img src="img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <figcaption><span class="no">図1</span>上の段は金属でない物、下の段は金属。左から右へ、ラフネスを0から1まで上げた。ラフネスが低いほど周りがくっきり映り込み、高いほど映り込みがぼやける。金属は、映り込みに自分の色が付く。</figcaption>
+  </figure>
   <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。少しのむらが、本物らしさにつながる。</p>
 
   <h2>テクスチャで情報を足す</h2>
@@ -3528,6 +3491,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>カメラの位置とレンズ</h2>
   <p>カメラの位置と高さで、被写体の見え方が変わる。低い位置から見上げると大きく強く見え、高い位置から見下ろすと小さく見える。レンズの焦点距離も大事で、広角は遠近感が強く、望遠は遠近感が弱くなる。現実のカメラに近い焦点距離を選ぶと、見慣れた自然な画になりやすい。</p>
+  <figure class="fig render" aria-label="像の大きさをそろえて、焦点距離18mm、50mm、135mmで撮ったレンダー3枚">
+    <div class="shots c3 wide"><div class="shot"><img src="img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
+    <figcaption><span class="no">図1</span>像の大きさがそろうように、カメラの距離を変えて撮った。18mmの広角では奥の木と山が小さく遠くに見え、135mmの望遠では大きく迫って見える。50mmは、その間の見慣れた見え方になる。</figcaption>
+  </figure>
 
   <h2>構図の型（三分割法など）</h2>
   <p>カメラの画面の中で、主役をどこに置くかを決める。三分割法は置き場所の目安になる。3DCGでは物の位置を自由に動かせるので、カメラだけでなく、物の配置を構図に合わせて動かすこともできる。構図の考え方は画編の「構図」で扱っている。</p>
@@ -3539,6 +3506,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <template id="body-cg-7">
   <h2>画質と時間の釣り合い</h2>
   <p>レンダリングは、3DCGの空間を画像として書き出す工程だ。画質を上げるほど、1枚にかかる時間は長くなる。映像では1秒に何十枚も書き出すので、1枚の時間の差が全体では大きな差になる。サンプル数、解像度、光の反射の回数などを、見た目が許せる範囲で下げて、時間との釣り合いを取る。</p>
+  <figure class="fig render" aria-label="同じ場面をサンプル数を変えて書き出した4枚の比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/32_samples_16_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル（0.7秒）</span></div><div class="shot"><img src="img/blender/32_samples_128_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">128サンプル（2.6秒）</span></div><div class="shot"><img src="img/blender/32_samples_1024_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">1024サンプル（18.2秒）</span></div><div class="shot"><img src="img/blender/32_samples_16_denoise_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル＋デノイズ（2.7秒）</span></div></div>
+    <figcaption><span class="no">図1</span>同じ場面を、サンプル数だけ変えて書き出した画の一部。秒数は、家庭用のパソコン（GPUはRTX 5070）で1600×900の1枚にかかった時間。サンプル数が少ないほど粒状のノイズが残り、多いほどきれいになるが、時間が延びる。ノイズを消す処理（デノイズ）を使うと、少ないサンプル数でもかなりきれいになる。</figcaption>
+  </figure>
   <p>Blenderでは、速く書き出せるEeveeと、光を正確に計算するCyclesを使い分けることができる。</p>
 
   <h2>パスに分けて書き出す</h2>
