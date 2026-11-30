@@ -199,6 +199,21 @@ p,li{text-wrap:pretty}
 @keyframes mv-ez{0%,15%{transform:translateX(0)}65%,100%{transform:translateX(480px)}}
 @media (prefers-reduced-motion:reduce){.body .fig .mv-in{animation:none;opacity:1}.body .fig .mv-ez{animation:none;transform:translateX(480px)}}
 .note{max-width:36em;margin:18px 0 0;color:var(--gray);font-size:.92rem}
+/* 章の目次：広い画面では本文の右の余白に固定。今読んでいる節に色の線が付く。狭い画面では出さない */
+.cols{position:relative}
+.body h2{scroll-margin-top:96px}
+.toc{display:none}
+@media (min-width:1040px){
+  .toc{display:block;position:absolute;top:40px;bottom:0;right:0;width:240px}
+  .toc nav{position:sticky;top:104px;max-height:calc(100vh - 128px);overflow-y:auto;overscroll-behavior:contain}
+}
+.toc .lab{font-size:.8rem;color:var(--gray);margin:0 0 8px;letter-spacing:.04em}
+.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.toc a{display:block;margin-left:-2px;padding:5px 0 5px 14px;border-left:4px solid transparent;color:var(--gray);
+  text-decoration:none;font-size:.86rem;line-height:1.55;transition:color .15s,border-color .15s}
+.toc a:hover{color:var(--ink);text-decoration:underline}
+.toc a.on{color:var(--ink);border-left-color:var(--c)}
+@media (prefers-reduced-motion:reduce){.toc a{transition:none}}
 .more{max-width:36em;margin-top:56px}
 .more h2{font-size:1rem;margin:0 0 6px}
 .prevnext{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:80px 0 0;padding:18px 0 0;border-top:2px solid var(--ink)}
@@ -5527,8 +5542,9 @@ function viewArticle(a){
    '<h1>'+esc(a.title)+'</h1><p class="sub">'+esc(a.sub)+'</p><p class="sum">'+esc(a.summary)+'</p>'+
    '<p class="meta">'+(a.pub?'<b>'+(a.tk?'叩き台':'本文あり')+'</b>　読むのに約'+a.mins+'分':'章立てのみ。本文は執筆中')+'</p></header>';
   if(a.pub){
-    h+='<article class="body" id="body"></article>';
+    h+='<div class="cols"><article class="body" id="body"></article><aside class="toc" id="toc"></aside>';
     if(a.further)h+='<section class="more"><h2>続けて読む</h2><ul class="chl">'+a.further.map(function(id){return chRow(BY[id])}).join("")+'</ul></section>';
+    h+='</div>';
   }else{
     h+='<ol class="outline">'+a.outline.map(function(o){return '<li>'+esc(o)+'</li>'}).join("")+'</ol><p class="note">章立てと概要から、読みたい内容の当たりを付けられる。</p>';
   }
@@ -5537,8 +5553,34 @@ function viewArticle(a){
   app.innerHTML=h;
   if(a.pub){var bd=document.getElementById("body"),fr=document.getElementById(a.body).content.cloneNode(true);
     if(a.tk&&!fr.querySelector(".tk")){var n=document.createElement("p");n.className="tk";n.textContent="この章は叩き台。要点と流れだけを先に書いた短い本文で、内容は今後見直す。";bd.appendChild(n)}
-    bd.appendChild(fr); linkTerms(bd,a); setupVideos(bd);}
+    bd.appendChild(fr); linkTerms(bd,a); setupVideos(bd); buildToc(a,bd);}
 }
+/* ---------- 章の目次（右の余白） ---------- */
+var TOC=null;
+function buildToc(a,bd){
+  var box=document.getElementById("toc"),hs=[].slice.call(bd.querySelectorAll("h2"));
+  if(!box||hs.length<2){TOC=null;return}
+  box.innerHTML='<nav aria-label="この章の目次"><p class="lab">この章の目次</p><ol>'+hs.map(function(h,i){
+    h.id="toc-s"+(i+1);return '<li><a href="#'+a.id+'" data-s="'+i+'">'+esc(h.textContent)+'</a></li>'}).join("")+'</ol></nav>';
+  var ls=[].slice.call(box.querySelectorAll("a"));
+  box.addEventListener("click",function(e){var l=e.target.closest("a[data-s]");if(!l)return;e.preventDefault();
+    var smooth=!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches);
+    hs[+l.dataset.s].scrollIntoView({behavior:smooth?"smooth":"auto",block:"start"})});
+  TOC={hs:hs,ls:ls,on:-1}; tocSpy();
+}
+function tocSpy(){
+  if(!TOC||!TOC.hs[0].isConnected)return;
+  var line=Math.min(160,innerHeight*.3),k=0;
+  TOC.hs.forEach(function(h,i){if(h.getBoundingClientRect().top<=line)k=i});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4&&TOC.hs[TOC.hs.length-1].getBoundingClientRect().top<innerHeight)k=TOC.hs.length-1;
+  if(k===TOC.on)return;
+  if(TOC.on>=0)TOC.ls[TOC.on].classList.remove("on"),TOC.ls[TOC.on].removeAttribute("aria-current");
+  TOC.on=k;var l=TOC.ls[k];l.classList.add("on");l.setAttribute("aria-current","true");
+  var nv=l.closest("nav"),r=l.getBoundingClientRect(),nr=nv.getBoundingClientRect();
+  if(r.top<nr.top||r.bottom>nr.bottom)nv.scrollTop+=r.top-nr.top-nr.height/3;
+}
+var tocRaf=0;addEventListener("scroll",function(){if(!tocRaf)tocRaf=requestAnimationFrame(function(){tocRaf=0;tocSpy()})},{passive:true});
+addEventListener("resize",tocSpy);
 /* ---------- 参考動画：同時に1本だけ再生し、画面外に出たら止める ---------- */
 function ytCmd(f,func){try{f.contentWindow.postMessage(JSON.stringify({event:"command",func:func,args:[]}),"*")}catch(e){}}
 function ytListen(f){var k=0;(function ping(){try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:f.dataset.yid}),"*")}catch(e){}if(++k<6&&!f.dataset.ready)setTimeout(ping,500)})()}
@@ -5683,7 +5725,7 @@ function viewGlossary(){
 }
 function route(){go((location.hash||"#top").slice(1))}
 function go(h){
-  hideTip();
+  hideTip(); TOC=null;
   var part=PARTS.filter(function(p){return p.id===h})[0];
   if(BY[h])viewArticle(BY[h]); else if(GBY[h])viewGroup(GBY[h]); else if(part)viewPart(part);
   else if(h==="troubles")viewTroubles(); else if(h==="glossary")viewGlossary(); else viewHome();
