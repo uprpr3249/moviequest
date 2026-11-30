@@ -3992,81 +3992,455 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-mg-1">
-  <h2>このジャンルで何を魅せるか</h2>
-  <p>モーショングラフィックスは、図形、文字、イラスト、色を動かして、情報や気分を伝えるジャンルだ。CM、MV、番組のタイトル、説明動画など、使われる場面は広い。形と色と動きだけで、見る人に何を伝えるかを設計することが中心になる。</p>
+  <p>モーショングラフィックスは図形、文字、イラスト、色を動かして、情報や気分を伝える映像だ。CM、番組や映画のタイトル、説明動画、ミュージックビデオ、イベントの会場で流れる映像など、使われる場所は広い。撮影した人や風景がなくても、形と色と動きだけで1本の映像になる。この章ではモーショングラフィックスの成り立ち、このジャンルで何を魅せるのか、本編のどの軸が特に大事か、作り方の流れ、向いているツール、仕事で作るときの進め方をまとめる。</p>
 
-  <h2>重要な軸：デザイン、色、イージング</h2>
-  <p>特に比重が大きいのは、デザイン（画編の「デザインとスタイルフレーム」）、色（画編の「色」）、イージング（動き編の「イージング」）だ。isshinが「グラフィックス8割、モーション2割」と語っているのは、このジャンルの制作での作業量と重要度の話である（出典URLは要確認）。</p>
+  <h2>モーショングラフィックスの成り立ち</h2>
+  <p>形と色を音楽に合わせて動かす映像は、映画の早い時期から作られていた。1920年代のドイツでは、オスカー・フィッシンガーらが、図形だけが動く抽象的なアニメーションを作っている。</p>
+  <p>この表現を映画の外へ広げたのが、映画のタイトルだ。グラフィックデザイナーのソール・バスは、オットー・プレミンジャー監督の『黄金の腕』（1955年）で、白い切り紙の腕が黒い画面に伸びていくタイトルを作った。アルフレッド・ヒッチコック監督の作品では、『めまい』（1958年）、『北北西に進路を取れ』（1959年）、『サイコ』（1960年）のタイトルを手がけ、文字そのものを動かす新しい見せ方を作ったとされる。それまで出演者の名前を並べるだけだったタイトルが、映画の気分を最初に伝える映像になった。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/SkLn8mamU78?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Vertigo (1958) title sequence" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>Vertigo (1958) title sequence（MovieTitles）。『めまい』のタイトル。渦巻きの図形はジョン・ホイットニーと作った。<a class="yt" href="https://www.youtube.com/watch?v=SkLn8mamU78" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/TtO9iTns2Xo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Saul Bass: Master of Movie Titles &amp; Design | A Deep Dive" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>Saul Bass: Master of Movie Titles &amp; Design | A Deep Dive（Zac Counts）。ソール・バスのタイトルとポスターを、作品ごとに振り返る。英語。<a class="yt" href="https://www.youtube.com/watch?v=TtO9iTns2Xo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <p>『めまい』の渦巻きを作ったジョン・ホイットニーは、第二次世界大戦で使われた対空砲の照準用の計算機を改造して、図形を正確に動かす装置を作った。1960年にはMotion Graphics Inc.という会社を作っている。モーショングラフィックスという言葉を早くに使った一人とされる。翌1961年にはこの装置で作った映像をまとめた『Catalog』を発表した。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/TbV7loKp69s?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="John Whitney &quot;Catalog&quot; 1961" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>John Whitney &quot;Catalog&quot; 1961（crystalsculpture2）。ホイットニーの『Catalog』。計算機で動かした図形が、規則的に形を変えていく。<a class="yt" href="https://www.youtube.com/watch?v=TbV7loKp69s" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <p>パソコンで作れるようになったのは1990年代だ。1993年1月、CoSAという会社がAfter Effectsを出し、同じ年のうちにAldus、翌1994年にAdobeの製品になった。デヴィッド・フィンチャー監督の『セブン』（1995年）では、カイル・クーパーのタイトルがタイトルデザインへの関心を呼び戻した。日本では、2011年4月にNHK Eテレで始まった『デザインあ』が、身の回りの物をデザインの目で見直す番組として、図形と文字と音を合わせた映像を毎週見せてきた。いまでは、個人がパソコンやスマホで作り、SNSで公開することも当たり前になっている。</p>
+
+  <h2>モーショングラフィックスで魅せるもの</h2>
+  <p>モーショングラフィックスで魅せたいものは、何を伝えるかによって大きく3つに分けられる（図1）。1つ目は情報で、数字の変化や仕組みの順番を、図形の動きで分かりやすく見せる。説明動画やインフォグラフィックがこれに当たる。2つ目は名前で、番組や会社や作品の名前とロゴを、短い時間で印象に残す。タイトルやロゴのアニメーションがこれに当たる。3つ目は気分で、曲や作品の空気を、形と色の動きで伝える。ミュージックビデオや作り手のリールがこれに当たる。</p>
+  <p>中心の定義（<a href="#intro-1">0.1</a>）に当てはめれば、見る人に何を受け取ってほしいかを決め、形と色と動きをそこへ向けるのがモーショングラフィックスの設計だ。情報を伝えたいのに動きが派手すぎると、どこを見ればいいか分からなくなる。気分を伝えたいのに説明の図ばかりだと、気分が伝わりにくい。最初に3つのうちどれに寄せるかを決めておくと、迷ったときに戻る場所ができる。</p>
+  <figure class="fig" aria-label="モーショングラフィックスの3つの使い方。情報を伝える、名前を残す、気分を作る">
+    <svg viewBox="0 0 720 220" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="2"><rect x="30" y="30" width="200" height="112"/><rect x="260" y="30" width="200" height="112"/><rect x="490" y="30" width="200" height="112"/></g>
+      <g fill="#32006A"><rect x="58" y="96" width="24" height="30"/><rect x="98" y="76" width="24" height="50"/><rect x="138" y="86" width="24" height="40"/><rect x="178" y="56" width="24" height="70"/></g>
+      <line x1="50" y1="126" x2="210" y2="126" stroke="#000" stroke-width="2"/>
+      <circle cx="360" cy="74" r="22" fill="#32006A"/><rect x="300" y="108" width="120" height="12" fill="#32006A"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="556.7" y1="30" x2="556.7" y2="142"/><line x1="623.3" y1="30" x2="623.3" y2="142"/><line x1="490" y1="67.3" x2="690" y2="67.3"/><line x1="490" y1="104.7" x2="690" y2="104.7"/></g>
+      <circle cx="556.7" cy="104.7" r="26" fill="#32006A" opacity=".85"/>
+      <rect x="605.3" y="49.3" width="36" height="36" fill="#32006A" opacity=".45" transform="rotate(45 623.3 67.3)"/>
+      <g font-size="14" text-anchor="middle"><text x="130" y="168">情報を伝える</text><text x="360" y="168">名前を残す</text><text x="590" y="168">気分を作る</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="190">説明動画、インフォグラフィック</text><text style="fill:#5C5C5C" x="360" y="190">タイトル、ロゴのアニメーション</text><text style="fill:#5C5C5C" x="590" y="190">ミュージックビデオ、リール</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>モーショングラフィックスの3つの使い方（このサイトの整理）。右は2つの形の中心を三分割の交点に置いている（<a href="#mg-2">8C.2</a>）。1本の中で3つを混ぜる作品も多い。</figcaption>
+  </figure>
+
+  <h2>重要な軸：デザイン、色、動き、音</h2>
+  <p>本編の6つの要素のうち、モーショングラフィックスで特に比重が大きいのは4つだ（図2）。1つ目はデザインで、形と書体と置き場所で1画面を作る（<a href="#visual-2">2.2</a>）。2つ目は色で、少ない色で画面と作品全体をまとめる（<a href="#visual-3">2.3</a>）。3つ目は動きで、イージングとタイミングで形に重さや勢いを与える（<a href="#motion-2">3.2</a>）。4つ目は音で、効果音と拍に動きを合わせる（<a href="#sound-2">4.2</a>）。</p>
+  <p>なかでもデザインと色の比重は大きい。isshinはインタビューで、モーショングラフィックスはモーションももちろん大事だが、グラフィックの面が大きい、と話し、話のまとめでは「いいグラフィックでなんぼ」と言っている（<a href="#visual-2">2.2</a>の動画1）。止めた1枚が弱いまま動かしても、動きでは補いきれない、ということだ。この編で、動かす前に1枚の絵を作る章（<a href="#mg-2">8C.2</a>）を最初に置いているのはそのためだ。</p>
+  <figure class="fig" aria-label="モーショングラフィックスでの6つの編の比重。画と動きが大きく、音と構成が中くらい、合成と編集が小さめ">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">画（デザイン・色）</text><text x="120" y="82">動き</text><text x="120" y="120">音（効果音・拍）</text><text x="120" y="158">編集</text><text x="120" y="196">合成</text><text x="120" y="234">構成</text></g>
+      <rect x="140" y="26" width="520" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="470" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="380" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="170" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="280" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="370" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="320" y="158">場面の切り替え</text><text style="fill:#5C5C5C" x="430" y="196">質感、仕上げ</text><text style="fill:#5C5C5C" x="520" y="234">伝える順番</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>モーショングラフィックスでの各編の比重（このサイトの見立てで、測った数字ではない）。実写の映像に図形を重ねる作品では、合成の比重が大きくなる。</figcaption>
+  </figure>
 
   <h2>作り方の流れ</h2>
-  <p>この編では、コンテとスタイルフレーム → アセットを作る → 動きを付ける → トランジション → 音と仕上げ、の順に章を立てている。</p>
+  <p>この編はコンテとスタイルフレーム（<a href="#mg-2">8C.2</a>）→ アセットを作る（<a href="#mg-3">8C.3</a>）→ 動きを付ける（<a href="#mg-4">8C.4</a>）→ トランジション（<a href="#mg-5">8C.5</a>）→ 音と仕上げ（<a href="#mg-6">8C.6</a>）の順に章を立てている（図3）。実際には、動かしてみてから、スタイルフレームの形や置き場所を直したくなることが多い。早い段階で、絵と仮の音を頭から終わりまで並べておき、通して見ては前の工程に戻る、を繰り返して仕上げていく。</p>
+  <figure class="fig" aria-label="モーショングラフィックスの作り方の流れ。コンテと絵、アセット、動き、トランジション、音と仕上げ。動きから絵へ戻る矢印がある">
+    <svg viewBox="0 0 720 170" role="img">
+      <g fill="#32006A"><rect x="20" y="50" width="120" height="50"/><rect x="160" y="50" width="120" height="50"/><rect x="300" y="50" width="120" height="50"/><rect x="440" y="50" width="120" height="50"/><rect x="580" y="50" width="120" height="50"/></g>
+      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="80" y="80">コンテと絵</text><text style="fill:#fff" x="220" y="80">アセット</text><text style="fill:#fff" x="360" y="80">動き</text><text style="fill:#fff" x="500" y="80">トランジション</text><text style="fill:#fff" x="640" y="80">音と仕上げ</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="80" y="38">8C.2</text><text style="fill:#5C5C5C" x="220" y="38">8C.3</text><text style="fill:#5C5C5C" x="360" y="38">8C.4</text><text style="fill:#5C5C5C" x="500" y="38">8C.5</text><text style="fill:#5C5C5C" x="640" y="38">8C.6</text></g>
+      <path d="M360,104 C360,150 80,150 80,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="74,114 80,102 86,114" fill="#5C5C5C"/>
+      <text x="220" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">動かして見て、絵を直す</text>
+    </svg>
+    <figcaption><span class="no">図3</span>モーショングラフィックスの作り方の流れ。動きとトランジションは実際には同時に作ることも多い。</figcaption>
+  </figure>
+
+  <h2>向いているツール</h2>
+  <p>ツールは作品の良し悪しを決めないが、ジャンルによって向き不向きはある。モーショングラフィックスは図形や文字の位置、大きさ、形を、キーフレームとイージングで細かく動かす作業が中心なので、そのためのソフトが向いている。</p>
+  <ul>
+    <li><b>After Effects</b>：月額制。図形を描いて動かす機能、エクスプレッション（式で動きを作る仕組み）、プラグインがそろっていて、仕事のモーショングラフィックスで広く使われている。IllustratorやPhotoshopで作った素材をレイヤーのまま読み込める。</li>
+    <li><b>AviUtl</b>：無料でWindows専用。拡張編集にスクリプトやプラグインを足していく形で、個人の作り手の間で長く使われてきた。8C.4の動画1もAviUtlでの作り方だ。</li>
+    <li><b>Alight Motion</b>：スマホ（iPhone・Android）で使えるモーショングラフィックス用のアプリ。図形を描き、キーフレームとイージングを付けられるので、パソコンがなくても始められる。</li>
+  </ul>
+  <p>この編で扱う構図、色、動き、つなぎ、音の考え方はどのツールでも同じように使える。</p>
+
+  <h2>仕事で作るモーショングラフィックス</h2>
+  <p>モーショングラフィックスは会社の紹介、商品の説明、番組やイベントのタイトルなど、仕事として頼まれることが多いジャンルだ。仕事ではいきなり本編を作らず、何段階かで確認を取りながら進める。参考の画像を集めたムードボードで方向を決め、スタイルフレームで見た目を決め、絵を仮の音と時間で並べた映像で尺と流れを確かめてから、本編を作り込む（<a href="#mg-2">8C.2</a>）。後の段階ほど直すのに時間がかかるので、見た目と流れは早いうちに決めておく。</p>
+  <p>会社や商品の仕事では、ロゴの扱い、使ってよい色、書体が、ブランドガイドラインとして決められていることが多い。ロゴの形を変えてよいか、どこまで動かしてよいかも、先に確かめる。同じ映像を、15秒と30秒、横型と縦型、のように何種類かの長さと形で納めることもよくある。最初から何種類作るかを聞いておけば、どの版でも収まる置き場所で設計できる。</p>
+  <p>モーショングラフィックスの仕事を探すときは、自分の作品の見せ場をつないだ短い映像、リール（デモリール）を見せることが多い。0.1で見たisshin『REEL 2022』もその一つだ。リールは数十秒から1〜2分ほどの短いものが多く、最初の数秒で一番いい場面を見せる、作品の数より質をそろえる、といった作り方は構成編（<a href="#structure-2">7.2</a>）の考え方がそのまま使える。</p>
 
   <h2>参考にするもの</h2>
-  <p>参考になるのは、他のモーショングラフィックス作品やリール、グラフィックデザインやポスターだ。0.1で例に出したisshin『REEL 2022』も、このジャンルの作品である（ほかの参考作品は今後、候補を挙げて選ぶ）。</p>
+  <p>好きなモーショングラフィックスを、どこで止めても1枚の絵になっているか、という目で見ると、形と色の使い方の型が見えてくる。映像の外では、ポスター、ピクトグラム（絵文字の案内表示）、雑誌や本の図解、ロゴが参考になる。少ない形と色で一目で伝える、という点では、モーショングラフィックスと同じ仕事をしているからだ。isshinも同じ人の映像ばかり見ると無意識に似てしまうので、いろいろなジャンルを満遍なく見るよう勧めている（<a href="#visual-2">2.2</a>）。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/jIctm1Zsasw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ラジオ】モーショングラフィックスを「工芸」として捉えてみる / 映像作家・菱川勢一のMotion Graphics探求【クリエイター夜のアトリエ】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【ラジオ】モーショングラフィックスを「工芸」として捉えてみる / 映像作家・菱川勢一のMotion Graphics探求【クリエイター夜のアトリエ】（Vook 公式チャンネル）。映像作家の菱川勢一が、モーショングラフィックスを手仕事の工芸として捉える見方を話している。<a class="yt" href="https://www.youtube.com/watch?v=jIctm1Zsasw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/o0as4o8aAxc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ラジオ】社会に実装されるモーショングラフィックス / 映像作家・菱川勢一のMotion Graphics探求 【クリエイター夜のアトリエ】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画5</span>【ラジオ】社会に実装されるモーショングラフィックス / 映像作家・菱川勢一のMotion Graphics探求 【クリエイター夜のアトリエ】（Vook 公式チャンネル）。同じく菱川勢一が、CMや街の中など、社会で使われるモーショングラフィックスについて話している。<a class="yt" href="https://www.youtube.com/watch?v=o0as4o8aAxc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>やってみよう：好きな作品を止めて形と色を数える</h2>
+  <p>好きなモーショングラフィックスを1本選び、10秒ごとに止めて、その画面で使われている形の種類（丸、四角、線など）と色の数を書き出す。図1の3つのうち、どれに寄せた作品かも書いておく。何本か比べると、少ない形と色で画面を作っている作品ほど、動いても何を見ればいいかが分かりやすいことに気づくはずだ。</p>
 </template>
 
 <template id="body-mg-2">
+  <p>モーショングラフィックスは動かす前の止まった絵で、仕上がりの大半が決まる。この章では1文で目的を決めること、参考を集めるムードボード、流れを決めるコンテ、見た目を決めるスタイルフレーム、三分割法とグリッドを使った置き場所、絵を時間に並べて確かめるアニマティックを見ていく。スタイルフレームそのものの考え方は画編の「デザインとスタイルフレーム」（<a href="#visual-2">2.2</a>）で扱った。</p>
+
+  <h2>1文で目的を決める</h2>
+  <p>作り始める前に、この映像を見た人に何を受け取ってほしいかを1文にする。決め方は構成編の「何を魅せるか決める」（<a href="#structure-1">7.1</a>）と同じだ。8C.1の図1でいえば、情報、名前、気分のどれに寄せるかもここで決める。説明動画なら、伝えたい内容を、ナレーションや画面の文字として先に書き出しておく。言葉が決まらないうちに絵を描き始めると、途中で伝える順番が変わり、描いた絵を作り直すことになる。</p>
+
+  <h2>参考を集める：ムードボード</h2>
+  <p>見た目の方向を決めるために、参考になる画像や映像の止めた1コマを1枚に集めたものを、ムードボードと呼ぶ。色、形、質感、書体の雰囲気が近いものを並べ、なぜそれを選んだかを短く書き添える。仕事では、本格的に作る前に依頼する側に見せ、方向が合っているかを確かめる道具にもなる。参考を集めるときは、モーショングラフィックスの作品だけでなく、ポスター、写真、建物、自然の色まで広く見る（<a href="#mg-1">8C.1</a>）。</p>
+
   <h2>コンテで流れを決める</h2>
-  <p>動かし始める前に、作品全体の流れを簡単な絵と文字で並べたコンテを作る。どの場面で何を見せ、どうつながっていくか。絵は簡単な四角や矢印でもよい。全体の流れが決まると、作る画面の数と順番が見えてくる。</p>
+  <p>次に、作品全体の流れを、簡単な絵と文字で並べたコンテを作る。どの場面で何を見せ、次の場面へどうつながるかを書く。絵は四角や丸と矢印だけでよい。モーショングラフィックスのコンテでは、場面と場面の間に、何が何に変わるか（丸が広がって背景になる、線が伸びて文字になる、など）を書いておくと、あとでトランジション（<a href="#mg-5">8C.5</a>）を作るときに迷わない。</p>
 
   <h2>スタイルフレームを作る</h2>
-  <p>コンテの中から要所の画面を選び、完成形の1枚絵として作り込む。これがスタイルフレームだ。色、形、書体、質感をここで決めておくと、残りの画面もそのルールに沿って作れる。考え方は画編の「デザインとスタイルフレーム」で扱っている。</p>
+  <p>コンテの中から要所の場面を選び、完成形の1枚として作り込む。これがスタイルフレームだ。最初の場面、一番見せたい場面、最後の場面など、性格の違う場面を数枚選ぶとよい。1枚目を作ったら、色の数、線の太さ、角の丸み、書体と大きさの段階、といったルールを書き出しておく。残りの場面をそのルールで作れば、作品全体の見た目がそろう。</p>
+  <p>スタイルフレームは止めて見て完成している必要がある。形の大きさに差はあるか、どこを最初に見るかははっきりしているか、余白は残っているか（<a href="#visual-1">2.1</a>）。この段階で弱い画面は動かしても強くならない。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/G1AK-mrDrnw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Motion graphics design process: How to create style frames" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>Motion graphics design process: How to create style frames（Milanote）。ムードボードからスタイルフレームを作るまでの進め方を説明している。英語。<a class="yt" href="https://www.youtube.com/watch?v=G1AK-mrDrnw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/VqXgiIEvo-U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ダサくならないモーショングラフィックスの作り方【聞けば差がつく！Q&amp;A講座】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>ダサくならないモーショングラフィックスの作り方【聞けば差がつく！Q&amp;A講座】（サンゼの After Effects 教室）。動かす前のデザインで仕上がりが決まる、という考え方を、質問に答える形で話している。<a class="yt" href="https://www.youtube.com/watch?v=VqXgiIEvo-U" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
-  <h2>構図の型（三分割法など）</h2>
-  <p>スタイルフレームの構図を決めるとき、三分割法は置き場所の目安になる。図形の大きさの差、余白の取り方、視線の流れも合わせて考える。止めてもいい絵になっているかを、ここで確かめておく。構図の考え方は画編の「構図」で扱っている。</p>
+  <h2>三分割法で置き場所を決める</h2>
+  <p>画面を縦横に3等分する線を引き、その線の上や交わる点の近くに主役を置く三分割法は、構図の型の一つだ（<a href="#visual-1">2.1</a>）。文字の置き方は文字PVの「書体とレイアウト」（<a href="#moji-3">8B.3</a>）で扱ったので、ここでは図形が動くモーショングラフィックスでの使い方を見る。</p>
+  <p>動く形を置くときは、動いていく先に余白を空ける（図1）。右へ進む丸なら、中心を左側の交点に置き、右側を空けておく。見る人の目は動きの先を追うので、先に空きがあると、形がどこかへ向かっていく感じが出る。逆に、右へ進む丸を右側の交点に置くと、すぐ画面の端にぶつかり、窮屈に見える。添える文字のまとまりはその対角の交点に中心を合わせると、丸と釣り合う。</p>
+  <figure class="fig" aria-label="16対9の画面に三分割の線を引き、右へ動く丸を左上の交点に置いて動く先を空けた例と、右上の交点に置いて動く先が詰まった例">
+    <svg viewBox="0 0 720 250" role="img">
+      <rect x="30" y="30" width="310" height="174" fill="#fff" stroke="#000" stroke-width="2"/><rect x="380" y="30" width="310" height="174" fill="#fff" stroke="#000" stroke-width="2"/>
+      <g stroke="#9A9A9A" stroke-width="1.2" stroke-dasharray="4 3"><line x1="133.3" y1="30" x2="133.3" y2="204"/><line x1="236.7" y1="30" x2="236.7" y2="204"/><line x1="30" y1="88" x2="340" y2="88"/><line x1="30" y1="146" x2="340" y2="146"/><line x1="483.3" y1="30" x2="483.3" y2="204"/><line x1="586.7" y1="30" x2="586.7" y2="204"/><line x1="380" y1="88" x2="690" y2="88"/><line x1="380" y1="146" x2="690" y2="146"/></g>
+      <g stroke="#32006A" stroke-width="3" stroke-linecap="round" opacity=".5"><line x1="56" y1="80" x2="95" y2="80"/><line x1="46" y1="88" x2="95" y2="88"/><line x1="56" y1="96" x2="95" y2="96"/><line x1="509.4" y1="80" x2="548.4" y2="80"/><line x1="499.4" y1="88" x2="548.4" y2="88"/><line x1="509.4" y1="96" x2="548.4" y2="96"/></g>
+      <circle cx="133.3" cy="88" r="28" fill="#32006A"/><circle cx="586.7" cy="88" r="28" fill="#32006A"/>
+      <g fill="#32006A" opacity=".55"><rect x="196.7" y="132" width="80" height="12"/><rect x="196.7" y="148" width="56" height="12"/><rect x="443.3" y="132" width="80" height="12"/><rect x="443.3" y="148" width="56" height="12"/></g>
+      <g fill="#9A9A9A"><circle cx="236.7" cy="146" r="3"/><circle cx="483.3" cy="146" r="3"/></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="172" y1="60" x2="226" y2="60"/><line x1="625" y1="60" x2="672" y2="60"/></g>
+      <polygon points="232,60 222,55 222,65" fill="#5C5C5C"/><polygon points="678,60 668,55 668,65" fill="#5C5C5C"/>
+      <g font-size="13" text-anchor="middle"><text style="fill:#5C5C5C" x="185" y="232">動く先を空ける</text><text style="fill:#5C5C5C" x="535" y="232">動く先が詰まる</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>どちらも丸は右へ動いている。左は丸の中心を左上の交点に、文字のまとまりの中心を右下の交点に合わせている。右は丸を右上の交点に置いたので、進む先がすぐ画面の端になる。点線は目安で、完成した画面には出さない。</figcaption>
+  </figure>
+  <p>0.3で書いた通り、型は決まりではない。ロゴを見せる場面のように、真ん中にまっすぐ置くほうが伝わる画面もある。三分割法は迷ったときの出発点として使い、止めた画面で最初に目が行く所が主役になっているかを確かめる。</p>
+
+  <h2>グリッドで場面をそろえる</h2>
+  <p>モーショングラフィックスは場面が次々に変わるので、場面ごとに置き場所がばらばらだと、画面が落ち着かない。画面の端からの余白と、何本かの縦の線を決めておき、見出しの左端や図形の端をその線にそろえると、場面が変わっても同じ作品に見える（図2）。この決まった線の組をグリッドと呼ぶ。グラフィックデザインの誌面で使われてきた考え方だ。</p>
+  <figure class="fig" aria-label="同じグリッドで作った2つの場面。見出しの左端と図形の端が同じ縦の線にそろっている">
+    <svg viewBox="0 0 720 250" role="img">
+      <rect x="30" y="30" width="310" height="174" fill="#fff" stroke="#000" stroke-width="2"/><rect x="380" y="30" width="310" height="174" fill="#fff" stroke="#000" stroke-width="2"/>
+      <g stroke="#00BFBF" stroke-width="1.2" stroke-dasharray="4 3"><line x1="61" y1="30" x2="61" y2="204"/><line x1="185" y1="30" x2="185" y2="204"/><line x1="309" y1="30" x2="309" y2="204"/><line x1="30" y1="61" x2="340" y2="61"/><line x1="30" y1="173" x2="340" y2="173"/><line x1="411" y1="30" x2="411" y2="204"/><line x1="535" y1="30" x2="535" y2="204"/><line x1="659" y1="30" x2="659" y2="204"/><line x1="380" y1="61" x2="690" y2="61"/><line x1="380" y1="173" x2="690" y2="173"/></g>
+      <rect x="61" y="61" width="100" height="16" fill="#32006A"/><rect x="61" y="85" width="70" height="10" fill="#32006A" opacity=".45"/>
+      <g fill="#32006A"><rect x="185" y="133" width="32" height="40"/><rect x="231" y="113" width="32" height="60"/><rect x="277" y="93" width="32" height="80"/></g>
+      <rect x="411" y="61" width="100" height="16" fill="#32006A"/><rect x="411" y="85" width="70" height="10" fill="#32006A" opacity=".45"/>
+      <circle cx="597" cy="117" r="50" fill="none" stroke="#32006A" stroke-width="12" opacity=".3"/>
+      <path d="M597,67 A50,50 0 1,1 547,117" fill="none" stroke="#32006A" stroke-width="12"/>
+      <g font-size="13" text-anchor="middle"><text style="fill:#5C5C5C" x="185" y="232">場面1：棒グラフ</text><text style="fill:#5C5C5C" x="535" y="232">場面2：円グラフ</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>同じグリッドで作った2つの場面。見出しの左上の角はどちらも左の縦の線と上の横の線の交わる所にある。グラフは真ん中の縦の線と右の縦の線の間に置き、棒グラフは左右の端と下端を、円グラフは上下の端を線にそろえている。</figcaption>
+  </figure>
+
+  <h2>絵を時間に並べる：アニマティック</h2>
+  <p>スタイルフレームとコンテの絵がそろったら、動きを付ける前に、絵を実際の尺で並べ、仮の音やナレーションを付けた映像を作る。これをアニマティックと呼ぶ。実写の作品でいうVコン（<a href="#structure-1">7.1</a>）と同じものだ。通して見ると、1つの場面が長すぎる所、情報が多すぎて読み切れない所、音の盛り上がりと場面の変わり目が合っていない所が見つかる。動きを付けたあとで直すより、ずっと少ない手間で済む。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>スタイルフレームを作らずに動かし始めると、動きは付いたのに画面が弱い、という状態になりやすい。動かす前に、止まった画面で完成させるのが先だ。</p>
+  <p>スタイルフレームを作らずに動かし始めると、動きは付いたのに画面が弱い、という状態になりやすい。動かす前に、止まった画面で完成させるのが先だ。もう1つは、スタイルフレームを1枚だけ作り込み、残りの場面をその場で考えることだ。一番見せたい場面だけが強く、ほかの場面と見た目がそろわなくなる。性格の違う場面を数枚作り、並べて見てから動かし始めるとよい。</p>
 </template>
 
 <template id="body-mg-3">
-  <h2>動かす単位で分ける</h2>
-  <p>デザインを作るときは、後でどう動かすかを考えて、動かす単位ごとに部品を分けておく。顔と腕を別々に動かしたいなら、別の部品として作る。1枚の絵として作ってしまうと、後から分けるのに手間がかかる。</p>
+  <p>スタイルフレームが決まったら、その絵を、動かせる部品の集まりとして作り直す。同じ見た目の絵でも、部品の分け方と、回る中心の位置と、部品同士のつながり方で、動かしやすさが大きく変わる。この章では動かす単位で分けること、アンカーポイント、親子関係、ベクターとラスター、レイヤーの整理を見ていく。</p>
 
-  <h2>レイヤーを整理する</h2>
-  <p>部品が増えるほど、レイヤーの数も増える。レイヤーに分かりやすい名前を付け、関係のあるものをまとめておくと、動かす作業や修正が速くなる。IllustratorやPhotoshopで作った素材をAfter Effectsに読み込む場合、元のファイルの時点で整理しておくと後が楽になる。</p>
+  <h2>動かす単位で分ける</h2>
+  <p>部品は別々に動かしたい単位で分ける。キャラクターの腕を振りたいなら、腕は体と別の部品にする。棒グラフの棒を1本ずつ伸ばしたいなら、棒は1本ずつ別にする。1枚の絵として作ってしまうと、あとから切り分けるのに手間がかかる。どこを分けるかはコンテ（<a href="#mg-2">8C.2</a>）に書いた動きから決める。動かさない所まで細かく分けると、部品が増えて扱いにくくなるので、分けすぎにも気をつける。</p>
+  <p>好きな作品の動きを、どの部品がどう動いているかに分けて見ると、自分の作品の分け方の参考になる。動画1は1つのモーショングラフィックスを部品と動きに分解して、作り方を探る手順を見せている。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/75h1AA9Ywvc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="モーショングラフィックス『要素の分解』を覚えて再現方法を探ろう！【AfterEffects/チュートリアル】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>モーショングラフィックス『要素の分解』を覚えて再現方法を探ろう！【AfterEffects/チュートリアル】（Putti Monkey Wrench）。参考にしたい作品を、形の部品と動きに分けて、作り方を探る手順を説明している。<a class="yt" href="https://www.youtube.com/watch?v=75h1AA9Ywvc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>アンカーポイントを決める</h2>
+  <p>部品を回したり、大きくしたりするときの中心になる点を、アンカーポイントと呼ぶ。同じ棒を同じ角度だけ回しても、中心が真ん中にあればその場でくるりと回り、端にあれば付け根から振れる（図1）。時計の針、ドア、腕は端を中心に回る物だ。物の付け根がどこにあるかを考えて、動かす前にアンカーポイントを置いておく。</p>
+  <p>大きくするときも同じだ。中心が真ん中にあれば四方へ広がり、下の端にあれば床から伸び上がるように大きくなる。グラフの棒を下から伸ばしたいなら、棒の下の端にアンカーポイントを置く。</p>
+  <figure class="fig" aria-label="同じ棒を同じ角度だけ回した2つの例。中心が真ん中だとその場で回り、中心が端だと付け根から振れる">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="140" y="98" width="120" height="24" rx="12" fill="#32006A" opacity=".25" transform="rotate(-30 200 110)"/>
+      <rect x="140" y="98" width="120" height="24" rx="12" fill="#32006A"/>
+      <rect x="454" y="98" width="132" height="24" rx="12" fill="#32006A" opacity=".25" transform="rotate(-30 466 110)"/>
+      <rect x="454" y="98" width="132" height="24" rx="12" fill="#32006A"/>
+      <g fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"><path d="M260,110 A60,60 0 0,0 251.96,80"/><path d="M140,110 A60,60 0 0,0 148.04,140"/><path d="M586,110 A120,120 0 0,0 569.92,50"/></g>
+      <g stroke="#000" stroke-width="1.5"><circle cx="200" cy="110" r="5" fill="#fff"/><circle cx="466" cy="110" r="5" fill="#fff"/></g>
+      <g font-size="13" text-anchor="middle"><text x="200" y="186">中心が真ん中</text><text x="520" y="186">中心が端</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="200" y="206">その場で回る（プロペラ）</text><text style="fill:#5C5C5C" x="520" y="206">付け根から振れる（時計の針）</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>同じ棒を、同じ30度だけ回した。白い丸がアンカーポイント、薄い棒が回したあとの位置。</figcaption>
+  </figure>
+
+  <h2>親子関係でまとめて動かす</h2>
+  <p>部品同士をつないで、片方を動かすともう片方がついてくるようにする仕組みを、親子関係（ペアレント）と呼ぶ。腕なら、上腕を親、前腕を子、手を孫としてつなぐ（図2）。上腕を肩で回すと、前腕と手も一緒に回る。そのうえで前腕だけをひじで曲げれば、手もついてくる。1つずつ位置を合わせなくても、体の動きのつながりが自然に作れる。</p>
+  <p>親子関係はキャラクター以外にも使える。いくつもの図形をまとめて動かしたいときは、画面に映らない目印の部品（After Effectsではヌルと呼ぶ）を親にして、その目印を動かす。まとまり全体の動きと、部品ごとの細かい動きを分けて調整できるので、修正も楽になる。</p>
+  <figure class="fig" aria-label="腕の親子関係。上腕が親、前腕が子、手が孫。親の上腕を肩で回すと、前腕と手も一緒に回る">
+    <svg viewBox="0 0 720 240" role="img">
+      <g opacity=".25" transform="rotate(25 130 90)"><rect x="120" y="80" width="120" height="20" rx="10" fill="#32006A"/><rect x="220" y="80" width="100" height="20" rx="10" fill="#32006A"/><circle cx="330" cy="90" r="14" fill="#32006A"/></g>
+      <rect x="120" y="80" width="120" height="20" rx="10" fill="#32006A"/><rect x="220" y="80" width="100" height="20" rx="10" fill="#32006A" opacity=".7"/><circle cx="330" cy="90" r="14" fill="#32006A" opacity=".45"/>
+      <g stroke="#000" stroke-width="1.5" fill="#fff"><circle cx="130" cy="90" r="5"/><circle cx="230" cy="90" r="5"/><circle cx="310" cy="90" r="5"/></g>
+      <path d="M344,90 A214,214 0 0,1 323.95,180.44" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="66">肩</text><text style="fill:#5C5C5C" x="230" y="66">ひじ</text><text style="fill:#5C5C5C" x="310" y="66">手首</text></g>
+      <g fill="#fff" stroke="#32006A" stroke-width="2"><rect x="460" y="40" width="160" height="34"/><rect x="460" y="98" width="160" height="34"/><rect x="460" y="156" width="160" height="34"/></g>
+      <g font-size="14" text-anchor="middle"><text x="540" y="62">上腕（親）</text><text x="540" y="120">前腕（子）</text><text x="540" y="178">手（孫）</text></g>
+      <g stroke="#32006A" stroke-width="2"><line x1="540" y1="74" x2="540" y2="92"/><line x1="540" y1="132" x2="540" y2="150"/></g>
+      <g fill="#32006A"><polygon points="534,90 546,90 540,98"/><polygon points="534,148 546,148 540,156"/></g>
+      <text x="230" y="224" font-size="12" text-anchor="middle" style="fill:#5C5C5C">親を肩で回すと、子と孫も一緒に回る（薄い腕）</text>
+    </svg>
+    <figcaption><span class="no">図2</span>腕の親子関係。白い丸はそれぞれの部品のアンカーポイント。肩の点を中心に上腕を25度回すと、つながった前腕と手が同じだけついてくる。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/eR3TUNQtsJ0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="イラストの関節を動かす！アニメーションの基礎 親子関係とヌル【After Effects】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>イラストの関節を動かす！アニメーションの基礎 親子関係とヌル【After Effects】（ティップスマッシュ / TipSmash【図解で学ぶAfterEffectsのTips】）。イラストの腕や脚を、親子関係とヌルでつないで動かす方法を、図を使って説明している。<a class="yt" href="https://www.youtube.com/watch?v=eR3TUNQtsJ0" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/koBN3NQO9VI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="after effects　超初心者講座 11　アンカーポイント と 親子" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>after effects　超初心者講座 11　アンカーポイント と 親子（スタジオしいな AE Tube）。アンカーポイントの動かし方と親子関係を、初めての人向けに順を追って説明している。<a class="yt" href="https://www.youtube.com/watch?v=koBN3NQO9VI" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>ベクターで作る</h2>
+  <p>図形の作り方には点と線の位置を数式で持つベクターと、細かい色の点（ピクセル）の並びで持つラスターがある。ベクターの図形は、どれだけ大きくしても輪郭がぼやけない。モーショングラフィックスでは図形を画面いっぱいに拡大したり、寄って中に入ったりすることが多いので、図形やロゴはベクターで作るのが基本だ。写真や手描きの質感のようにラスターでしか作れない素材は、使う一番大きなサイズより大きく作っておく（<a href="#prep-2">1.2</a>）。</p>
+
+  <h2>レイヤーと名前を整理する</h2>
+  <p>部品が増えるほど、レイヤーの数も増える。レイヤーには「背景」「棒グラフ_1本目」のように、見ただけで何か分かる名前を付け、場面ごと、まとまりごとにまとめておく。IllustratorやPhotoshopで作った素材を読み込む場合は、元のファイルの時点で、動かす単位でレイヤーを分け、名前を付けておくと、読み込んだあとにそのまま使える。</p>
+  <p>色も整理しておく。スタイルフレームで決めた色（<a href="#mg-2">8C.2</a>）を、色の名前と値の一覧にしておき、部品にはその色だけを使う。あとで全体の色を変えたくなったとき、一覧の色を差し替えるだけで済むように作れるツールもある。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>動かし始めてから、回転の中心（アンカーポイント）がずれている、部品が足りない、といった問題に気づくことがある。作った素材を読み込んだら、本格的に動かす前に、各部品を少し動かして確かめておく。</p>
+  <p>動かし始めてから、アンカーポイントがずれている、部品が足りない、といった問題に気づくことがある。素材を読み込んだら、本格的に動かす前に、各部品を少しずつ動かし、回して、思った所で曲がるかを確かめておく。もう1つは、作業の途中で部品の大きさを変えることだ。親子関係でつないだあとに親の大きさを変えると、子も一緒に大きさが変わる。大きさはつなぐ前に決めておく。</p>
 </template>
 
 <template id="body-mg-4">
+  <p>部品がそろったら、動きを付ける。モーショングラフィックスの動きは形に重さや勢いを与えるだけでなく、どこを見ればいいかを見る人に知らせる役目も持つ。この章ではキーフレームとイージング、視線の順番に合わせてずらすこと、アニメーションの12原則の使い方、形そのものを変える動き、ループ、動きの速さと止める時間を見ていく。イージングの考え方は動き編の「イージング」（<a href="#motion-2">3.2</a>）で扱った。</p>
+
   <h2>キーフレームとイージング</h2>
-  <p>動きは、ある時点の位置や大きさを記録するキーフレームを置き、その間をソフトに補間させて作る。キーフレームの間の速さの変化を決めるのがイージングだ。グラフエディタで速度の変化を見ながら調整すると、動きを意図どおりに作り込める。考え方は動き編の「イージング」で扱っている。</p>
+  <p>動きはある時点の位置、大きさ、回転、<span class="noterm">不透明度</span>などを記録するキーフレームを置き、その間をソフトに補間させて作る。キーフレームの間の速さの変化を決めるのがイージングだ。モーショングラフィックスでは、画面に入ってくる形は速く入って減速して止まり、出ていく形はゆっくり動き出して加速して抜ける、という組み合わせが基本になる。止まり際の減速を長めにすると、形が落ち着く所がはっきりして、見る人の目もそこで止まる。</p>
+  <p>どの値にどんなイージングを付けたかは、グラフエディタで速さのグラフを見ながら確かめる（<a href="#motion-2">3.2</a>）。同じイージングでも、動く距離が長いほど、一番速い所の速さは上がる。距離の違う動きを並べるときは、グラフの形をそろえるだけでなく、実際に再生して勢いがそろっているかを見る。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/cJQrkAwg2_M?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="AviUtl Tutorial イージングを使った初歩のモーショングラフィックス MG with easing" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>AviUtl Tutorial イージングを使った初歩のモーショングラフィックス MG with easing（Motsu Nikomi）。AviUtlで、イージングを付けた図形の動きを組み合わせて、短いモーショングラフィックスを作っている。<a class="yt" href="https://www.youtube.com/watch?v=cJQrkAwg2_M" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
-  <h2>動き出しをずらす</h2>
-  <p>複数の要素を同時に動かすと、機械的に見えやすい。動き出しを数フレームずつずらすと、波のような流れが生まれる。どの順番でずらすかで、見る人の視線の流れを作れる。</p>
+  <h2>視線の順番に合わせてずらす</h2>
+  <p>いくつもの形を同時に同じ動きで出すと、1枚の板が出てきたように見える。動き始めを数フレームずつずらすと、形が順に現れ、見る人の目もその順番で画面を追う（図1）。ずらす順番は見てほしい順番にする。横書きの文字と同じく、左上から右へ、次の段へと進むZ型の順（<a href="#visual-2">2.2</a>）にすれば、自然に読める。一番見てほしい形だけを最後に、少し間を置いて出す、という使い方もできる。</p>
+  <p>このずらし方は文字PVの「文字を動かす」（<a href="#moji-5">8B.5</a>）で扱ったオーバーラッピングと同じ考え方だ。ずらす量が少なければまとまった速い動きに、多ければ1つずつ数えるような動きになる。</p>
+  <figure class="fig" aria-label="6つの形をZ型の順に番号を付け、1から順に動き始めをずらした例。右は各形が動いている時間の帯">
+    <svg viewBox="0 0 720 240" role="img">
+      <rect x="30" y="30" width="310" height="174" fill="#fff" stroke="#000" stroke-width="2"/>
+      <path d="M81.7,73.5 L288.3,73.5 L81.7,160.5 L288.3,160.5" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <g fill="#32006A"><rect x="53.7" y="45.5" width="56" height="56"/><rect x="157" y="45.5" width="56" height="56"/><rect x="260.3" y="45.5" width="56" height="56"/><rect x="53.7" y="132.5" width="56" height="56"/><rect x="157" y="132.5" width="56" height="56"/><rect x="260.3" y="132.5" width="56" height="56"/></g>
+      <g font-size="18" text-anchor="middle" dominant-baseline="central"><text style="fill:#fff" x="81.7" y="73.5">1</text><text style="fill:#fff" x="185" y="73.5">2</text><text style="fill:#fff" x="288.3" y="73.5">3</text><text style="fill:#fff" x="81.7" y="160.5">4</text><text style="fill:#fff" x="185" y="160.5">5</text><text style="fill:#fff" x="288.3" y="160.5">6</text></g>
+      <g font-size="12" text-anchor="end" dominant-baseline="central"><text x="400" y="47">1</text><text x="400" y="73">2</text><text x="400" y="99">3</text><text x="400" y="125">4</text><text x="400" y="151">5</text><text x="400" y="177">6</text></g>
+      <g fill="#32006A"><rect x="412" y="40" width="130" height="14"/><rect x="432" y="66" width="130" height="14"/><rect x="452" y="92" width="130" height="14"/><rect x="472" y="118" width="130" height="14"/><rect x="492" y="144" width="130" height="14"/><rect x="512" y="170" width="130" height="14"/></g>
+      <line x1="412" y1="196" x2="680" y2="196" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="686,196 676,191 676,201" fill="#5C5C5C"/>
+      <text x="680" y="216" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間</text>
+      <text x="185" y="228" font-size="13" text-anchor="middle" style="fill:#5C5C5C">点線：Z型の読む順番</text>
+    </svg>
+    <figcaption><span class="no">図1</span>左の番号の順に、動き始めを同じだけずらしている（右の帯の左端が動き始め）。形の中心は画面を横に6等分、縦に4等分した線の上にそろえている。</figcaption>
+  </figure>
 
-  <h2>アニメーションの12原則から使えるもの</h2>
-  <p>図形の動きにも、アニメーションの12原則は応用できる。動く前の「予備動作」、止まった後の「フォロースルー」、加速と減速の「スローイン・スローアウト」、潰れて伸びる「スクワッシュ＆ストレッチ」。どれも図形に重さや弾みを与える。12原則の一覧と成り立ちは、動き編の「<a href="#motion-4">歴史：動きの原則</a>」にまとめている。</p>
+  <h2>アニメーションの12原則をモーショングラフィックスに使う</h2>
+  <p>アニメーションの12原則はキャラクターを動かすために整理された原則だが、図形の動きにもそのまま当てはめられる。12の原則の成り立ちと一覧は動き編の「歴史：動きの原則」（<a href="#motion-4">3.4</a>）に、12項目を文字の動きに当てはめた一覧は文字PVの「文字を動かす」（<a href="#moji-5">8B.5</a>）にまとめた。ここでは、モーショングラフィックスで特によく使うものに絞る（このサイトの整理）。</p>
+  <ul>
+    <li>スクワッシュ＆ストレッチ：丸や四角が跳ねるとき、速く動いている間は進む向きに伸ばし、床に着いた瞬間は横に潰す（図2）。形の大きさ（面積）は変えないのがこつで、変えると膨らんだり縮んだりして見える。</li>
+    <li>予備動作：グラフの棒が伸びる前に少しだけ縮む、矢印が飛ぶ前に少し後ろへ下がる。次に動く所を、見る人に先に知らせる。</li>
+    <li>フォロースルーとオーバーラッピング：止まった形が少し行き過ぎて戻る。親子関係（<a href="#mg-3">8C.3</a>）でつないだ部品は、子を少し遅らせて動かすと、全体が一つの塊に見えなくなる。</li>
+    <li>弧（アーク）：形を画面の端から端へ移すとき、まっすぐではなく弧を描いて動かすと、投げられたような自然な動きになる。</li>
+    <li>ステージング：一度に動かす形を絞り、ほかは止めておく。説明動画では今話している所だけを動かすと、どこを見ればいいかが一目で分かる。</li>
+    <li>副次的な動き：丸が着地した瞬間に、周りに小さな線が飛ぶ。主な動きの勢いを、小さな動きが支える。</li>
+  </ul>
+  <figure class="fig" aria-label="跳ねる丸のスクワッシュ＆ストレッチ。頂点では丸のまま、落ちる途中は進む向きに伸び、着地で横に潰れる">
+    <svg viewBox="0 0 720 250" role="img">
+      <path d="M80,50 Q190,50 300,186 Q410,50 520,50" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <line x1="40" y1="200" x2="560" y2="200" stroke="#000" stroke-width="2"/>
+      <circle cx="80" cy="50" r="20" fill="#32006A"/>
+      <ellipse cx="200" cy="90.5" rx="25" ry="16" fill="#32006A" transform="rotate(34 200 90.5)"/>
+      <ellipse cx="300" cy="186" rx="28.57" ry="14" fill="#32006A"/>
+      <ellipse cx="400" cy="90.5" rx="25" ry="16" fill="#32006A" transform="rotate(-34 400 90.5)"/>
+      <circle cx="520" cy="50" r="20" fill="#32006A"/>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="80" y="224">頂点：丸</text><text style="fill:#5C5C5C" x="200" y="224">伸びる</text><text style="fill:#5C5C5C" x="300" y="224">潰れる</text><text style="fill:#5C5C5C" x="400" y="224">伸びる</text><text style="fill:#5C5C5C" x="520" y="224">頂点：丸</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="635" y="110">形を変えても</text><text style="fill:#5C5C5C" x="635" y="130">面積は</text><text style="fill:#5C5C5C" x="635" y="150">変えない</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>跳ねる丸のスクワッシュ＆ストレッチ。点線は丸の中心の通り道（放物線）。落ちる途中の丸はその場所での進む向き（点線の向き）に長く伸ばし、着地の瞬間は横に潰している。どの形も半径20の丸と同じ面積にしてある。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/6egh-pV5zoo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ANIMATION TECHNIQUES That EVERY Motion Graphic Designer Should Know!" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>ANIMATION TECHNIQUES That EVERY Motion Graphic Designer Should Know!（7 Minute AE Tutorials）。予備動作や行き過ぎなど、図形の動きに使う原則を、After Effectsの作例で見せている。英語。<a class="yt" href="https://www.youtube.com/watch?v=6egh-pV5zoo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/I-5q8nNHJSQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="12 Principles of ANIMATION 🌻 Animating all 12" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>12 Principles of ANIMATION 🌻 Animating all 12（Swallow Tales）。12の原則を、1つずつ短いアニメーションにして見せている。英語。<a class="yt" href="https://www.youtube.com/watch?v=I-5q8nNHJSQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>形そのものを変える</h2>
+  <p>モーショングラフィックスでは位置や大きさだけでなく、形そのものを動かすことが多い。線を、引いていくように端から描いて見せる。四角の角を丸めて円にする。円を割って扇形にし、円グラフにする。ある形が別の形に変わると、2つが同じものだ、あるいは一方が他方になった、という関係が伝わる。説明動画では、この関係を見せる力がとても大きい。</p>
+  <p>形を変えるときは、変わる前と後の形の点の数と並び順が対応しているかで、途中の形が変わる。対応がずれていると、途中で形がねじれたり、裏返ったりする。きれいに変わらないときは、点の数と始まりの点の位置をそろえてみる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/WkQhWDiFtDo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="アライトモーションで水溜り風なシェイプモーションの作成方法を紹介！　【モーショングラフィックス】【Alight Motion】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>アライトモーションで水溜り風なシェイプモーションの作成方法を紹介！　【モーショングラフィックス】【Alight Motion】（リモート会議室）。スマホのAlight Motionで、図形の形を変えながら動かす作り方を紹介している。<a class="yt" href="https://www.youtube.com/watch?v=WkQhWDiFtDo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>ループで作る</h2>
+  <p>SNSやWebの画面、イベントの会場では、同じ動きを繰り返し流すループの映像がよく使われる。ループは、最後のコマが最初のコマにそのままつながるように作る。最後のキーフレームを最初と同じ値にし、イージングもつなぎ目で速さがそろうように合わせる。つなぎ目で止まって見えるときは、最初と最後のどちらかで、値が1コマ分重なっていないかを確かめる（<a href="#moji-5">8B.5</a>の「場面をつなぐ」と同じ考え方だ）。</p>
+  <p>同じ動きを何度も繰り返す部品は、キーフレームを並べる代わりに、式（After Effectsではエクスプレッション）で繰り返しを指定することもできる。揺らぐ、回り続ける、といった動きも式で作れるので、手で付ける動きと使い分けると手間が減る。</p>
+
+  <h2>速さと止める時間</h2>
+  <p>動きの速さは何を伝えたいかで決める。情報を伝える場面では、形が止まってから、見る人が中身を読み取るまでの時間を残す。数字や文字が出たら、読める時間（<a href="#visual-4">2.4</a>）だけ止めておく。気分を伝える場面では止める時間を短くして、動き続けることで勢いを作ってもよい。どちらの場面でも、全部の形を同じ速さで動かさず、大きく重い形はゆっくり、小さく軽い形は速く、のように差を付けると、形ごとの性格が出る。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>イージングのプリセットを全部の動きに同じようにかけると、どの動きも同じ感触になる。要素ごとに、どんな重さの物として見せたいかを決めてから調整する。</p>
+  <p>イージングのプリセットを全部の動きに同じようにかけると、どの動きも同じ感触になる。形ごとに、どんな重さの物として見せたいかを決めてから調整する。もう1つは、動かしているうちに、動きの数が増えすぎることだ。画面のあちこちが同時に動くと、どこを見ればいいかが分からなくなる。一度に動く主役は1つにし（<a href="#motion-1">3.1</a>）、ほかは止めるか、小さく動かすだけにする。</p>
 </template>
 
 <template id="body-mg-5">
-  <h2>形と動きでつなぐ</h2>
-  <p>モーショングラフィックスでは、場面を切り替えるとき、図形が広がって次の画面になる、ある形が別の形に変わる、といった方法でつなぐことが多い。前の場面の形や色を次の場面に引き継ぐと、つなぎ目を感じさせずに場面が変わる。</p>
+  <p>モーショングラフィックスは場面が次々に変わる。切り替えのたびに画面がばらばらに見えると、伝えたい流れが途切れる。前の場面の形や色や動きを次の場面に引き継ぐと、場面が変わっても1本の流れとして見える。この章では形でつなぐ4つの型、つなぎ方が伝える意味、動きの向き、つなぎの長さを見ていく。前の場面の要素、動き、カメラの動きを引き継ぐ3つのつなぎ方は、文字PVの「文字を動かす」（<a href="#moji-5">8B.5</a>）の「場面をつなぐ」で扱ったので、合わせて読んでほしい。</p>
 
-  <h2>つなぎの方向をそろえる</h2>
-  <p>動きの方向がつなぎの前後でそろっていると、流れが途切れずに見える。右へ流れて消えた要素の後は、次の要素も右から入ってくる、というように方向をそろえる。方向を急に変えると、そこで区切りが生まれる。区切りを作りたいときは、あえて変える。</p>
+  <h2>形でつなぐ4つの型</h2>
+  <p>モーショングラフィックスでよく使われるつなぎ方には、次のような型がある（図1）。1つ目は色の面で覆う方法で、丸や帯が広がって画面を埋め、その色がそのまま次の場面の背景になる。2つ目は寄って中に入る方法で、画面の中の小さな窓や形に寄っていき、その中が次の場面になる。3つ目は形を変える方法で、前の場面の四角が丸に変わり、その丸が次の場面の主役になる（<a href="#mg-4">8C.4</a>）。4つ目は形の中から見せる方法で、斜めの帯や図形の形をしたマスク（<a href="#composite-2">6.2</a>）が動き、その中から次の場面が現れる。</p>
+  <figure class="fig" aria-label="形でつなぐ4つの型。色の面で覆う、寄って中に入る、形を変える、形の中から見せる">
+    <svg viewBox="0 0 720 190" role="img">
+      <defs><clipPath id="mq-mgtr1"><rect x="20" y="40" width="155" height="87"/></clipPath></defs>
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="20" y="40" width="155" height="87"/><rect x="195" y="40" width="155" height="87"/><rect x="370" y="40" width="155" height="87"/><rect x="545" y="40" width="155" height="87"/></g>
+      <circle cx="97.5" cy="83.5" r="28" fill="#32006A"/>
+      <circle cx="97.5" cy="83.5" r="48" fill="none" stroke="#32006A" stroke-width="1.5" stroke-dasharray="4 3" clip-path="url(#mq-mgtr1)"/>
+      <rect x="250.5" y="71.1" width="44" height="24.8" fill="#32006A"/>
+      <g stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"><line x1="250.5" y1="71.1" x2="199" y2="44"/><line x1="294.5" y1="71.1" x2="346" y2="44"/><line x1="250.5" y1="95.9" x2="199" y2="123"/><line x1="294.5" y1="95.9" x2="346" y2="123"/></g>
+      <rect x="395.5" y="66.5" width="34" height="34" fill="#32006A"/>
+      <circle cx="482.5" cy="83.5" r="17" fill="#32006A"/>
+      <line x1="436" y1="83.5" x2="452" y2="83.5" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="459,83.5 450,78.5 450,88.5" fill="#5C5C5C"/>
+      <polygon points="637.5,40 700,40 700,127 607.5,127" fill="#32006A"/>
+      <line x1="614" y1="83.5" x2="594" y2="83.5" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="587,83.5 596,78.5 596,88.5" fill="#5C5C5C"/>
+      <g font-size="13" text-anchor="middle"><text x="97.5" y="152">色の面で覆う</text><text x="272.5" y="152">寄って中に入る</text><text x="447.5" y="152">形を変える</text><text x="622.5" y="152">形の中から見せる</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="97.5" y="172">広がって次の背景になる</text><text style="fill:#5C5C5C" x="272.5" y="172">窓の中が次の場面</text><text style="fill:#5C5C5C" x="447.5" y="172">四角が丸になって次へ</text><text style="fill:#5C5C5C" x="622.5" y="172">帯の向こうに次の場面</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>形でつなぐ4つの型（このサイトの整理）。どの型も図形の中心か境目を画面の真ん中に置いて描いている。実際の作品では、覆いながら形を変える、のように組み合わせることが多い。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/iTsm-DBjGtM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="トランジションについて学ぼう-シェイプアニメーション編-【AfterEffects/チュートリアル】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>トランジションについて学ぼう-シェイプアニメーション編-【AfterEffects/チュートリアル】（Putti Monkey Wrench）。図形の動きで画面を覆って場面を切り替えるトランジションを、作りながら説明している。<a class="yt" href="https://www.youtube.com/watch?v=iTsm-DBjGtM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/2x4iFDGfkY4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【チュートリアル】After Effects シェイプアニメーションでトランジションを作る" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【チュートリアル】After Effects シェイプアニメーションでトランジションを作る（Liquid Block inc.）。図形のアニメーションで作るトランジションの作り方を紹介している。<a class="yt" href="https://www.youtube.com/watch?v=2x4iFDGfkY4" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>つなぎ方が伝える意味</h2>
+  <p>つなぎ方を選ぶときは、2つの場面がどんな関係にあるかを考える。形を変えてつなぐと、前の場面のものが次の場面のものになった、という続きの関係が伝わる。寄って中に入ると、次の場面は前の場面の中身、くわしい話だ、と伝わる。色の面で覆う切り替えは話題をはっきり変えたいときに向く。同じ関係の場面には同じつなぎ方を使うと、見る人はつなぎ方だけで、話がどこへ進んだかをつかめるようになる。</p>
+
+  <h2>動きの向きをそろえる</h2>
+  <p>動きの向きがつなぎの前後でそろっていると、流れが途切れずに見える（図2）。右へ流れて抜けた形の後は、次の形も左から入って右へ進む。向きを急に逆にすると、そこで区切りが生まれる。章が変わる所のように、区切りを見せたいときは、あえて逆にする。作品全体で、話が進むときは右へ、戻るときは左へ、と決めておくと、見る人も向きで話の流れを読める。</p>
+  <figure class="fig" aria-label="つなぎの前後で動きの向きをそろえた例と、逆にした例">
+    <svg viewBox="0 0 720 220" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="170" y="30" width="120" height="67.5"/><rect x="330" y="30" width="120" height="67.5"/><rect x="170" y="130" width="120" height="67.5"/><rect x="330" y="130" width="120" height="67.5"/></g>
+      <g stroke="#9A9A9A" stroke-width="1.2" stroke-dasharray="4 3"><line x1="310" y1="24" x2="310" y2="104"/><line x1="310" y1="124" x2="310" y2="204"/></g>
+      <g fill="#32006A"><circle cx="250" cy="63.75" r="14"/><circle cx="370" cy="63.75" r="14"/><circle cx="250" cy="163.75" r="14"/><circle cx="410" cy="163.75" r="14"/></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="268" y1="63.75" x2="279" y2="63.75"/><line x1="388" y1="63.75" x2="399" y2="63.75"/><line x1="268" y1="163.75" x2="279" y2="163.75"/><line x1="392" y1="163.75" x2="381" y2="163.75"/></g>
+      <g fill="#5C5C5C"><polygon points="286,63.75 277,58.75 277,68.75"/><polygon points="406,63.75 397,58.75 397,68.75"/><polygon points="286,163.75 277,158.75 277,168.75"/><polygon points="374,163.75 383,158.75 383,168.75"/></g>
+      <g font-size="13" text-anchor="end" dominant-baseline="central"><text x="150" y="63.75">そろえる</text><text x="150" y="163.75">逆にする</text></g>
+      <g font-size="12" dominant-baseline="central"><text style="fill:#5C5C5C" x="470" y="63.75">続いて見える</text><text style="fill:#5C5C5C" x="470" y="163.75">そこで区切りに見える</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="230" y="20">前の場面</text><text style="fill:#5C5C5C" x="390" y="20">次の場面</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>点線がつなぎ目。上は前の場面で右へ抜けた丸に続いて、次の場面でも丸が左から右へ進む。下は、次の場面の丸が右から左へ戻る。矢印はどれも丸の進む側に置いている。</figcaption>
+  </figure>
+
+  <h2>つなぎの長さ</h2>
+  <p>つなぎにかける時間は見せたい場面の時間を削って作られる。つなぎが長いほど、場面そのものを見せる時間は短くなる。つなぎは前の場面の中身を見終わったあとに始め、次の場面の主役が落ち着いて見える所で終わるように長さを決める。曲に合わせる作品では、つなぎの真ん中、つまり画面が入れ替わる瞬間を、拍や小節の頭に合わせると、音と画が一緒に切り替わる（<a href="#sound-2">4.2</a>）。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>トランジションに凝りすぎると、つなぎの動きばかりが目立ち、本来見せたい画面が短くなる。トランジションは見せたい画面を引き立てるためのもの、と考えて長さを決める。</p>
+  <p>トランジションに凝りすぎると、つなぎの動きばかりが目立ち、本来見せたい画面が短くなる。トランジションは見せたい画面を引き立てるためのもの、と考えて長さを決める。もう1つは、場面ごとに違う型を使い、作品全体のつなぎ方がばらばらになることだ。使う型は2〜3種類に絞り、どの関係の場面にどの型を使うかを決めておくと、まとまって見える。</p>
 </template>
 
 <template id="body-mg-6">
-  <h2>効果音と音ハメ</h2>
-  <p>図形が出る、弾む、消える瞬間に小さな効果音を付けると、動きの質感がはっきりする。BGMの拍に動きの区切りを合わせると、画と音が一体に感じられる。合わせる所と外す所の考え方は、音編の「タイミングと音ハメ」で扱っている。</p>
+  <p>動きとつなぎができたら、音を付け、画面を仕上げて書き出す。モーショングラフィックスの効果音は形に重さや手触りを与え、動きの印象をはっきりさせる。この章では効果音の付け方と強弱、拍への合わせ方、モーションブラー、色と質感の仕上げ、グラデーションの段、書き出しと納品の形を見ていく。</p>
+
+  <h2>効果音で動きに手触りを付ける</h2>
+  <p>形が出る、弾む、消える、つながる瞬間に、短い効果音を付ける。空気を切るような「シュッ」は速く動く形に、軽い「ポン」は小さな丸が現れる所に、低い「ドン」は大きな形が着地する所に合わせる、というように、音の高さと重さを形の大きさと速さにそろえる。大きな形に高く軽い音を付けると、見た目と音の重さが食い違って見える。どんな音を、どこに足すかの考え方は音編の「雰囲気と沈黙」（<a href="#sound-4">4.4</a>）で扱った。</p>
+  <p>効果音には強弱を付ける（図1）。一番見せたい動きに一番強い音を付け、小さな動きには控えめな音を付けるか、何も付けない。全部の動きに同じ強さの音を付けると、どれが大事な動きかが音から分からなくなる。</p>
+  <figure class="fig" aria-label="拍、動き、効果音を並べたタイムライン。一番見せたい動きに強い音、小さな動きに控えめな音、付けない動きもある">
+    <svg viewBox="0 0 720 230" role="img">
+      <g font-size="13" text-anchor="end" dominant-baseline="central"><text x="62" y="50">拍</text><text x="62" y="96">動き</text><text x="62" y="160">効果音</text></g>
+      <line x1="80" y1="50" x2="680" y2="50" stroke="#D9D9D9" stroke-width="1.5"/>
+      <g stroke="#5C5C5C" stroke-width="2"><line x1="80" y1="42" x2="80" y2="58"/><line x1="155" y1="42" x2="155" y2="58"/><line x1="230" y1="42" x2="230" y2="58"/><line x1="305" y1="42" x2="305" y2="58"/><line x1="380" y1="42" x2="380" y2="58"/><line x1="455" y1="42" x2="455" y2="58"/><line x1="530" y1="42" x2="530" y2="58"/><line x1="605" y1="42" x2="605" y2="58"/><line x1="680" y1="42" x2="680" y2="58"/></g>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="3 3"><line x1="155" y1="58" x2="155" y2="180"/><line x1="230" y1="58" x2="230" y2="180"/><line x1="380" y1="58" x2="380" y2="180"/><line x1="530" y1="58" x2="530" y2="180"/><line x1="605" y1="58" x2="605" y2="180"/><line x1="680" y1="58" x2="680" y2="180"/></g>
+      <g fill="#32006A"><polygon points="155,86 165,96 155,106 145,96"/><polygon points="230,86 240,96 230,106 220,96"/><polygon points="380,80 396,96 380,112 364,96"/><polygon points="530,86 540,96 530,106 520,96"/><polygon points="605,86 615,96 605,106 595,96"/><polygon points="680,86 690,96 680,106 670,96"/></g>
+      <line x1="80" y1="180" x2="680" y2="180" stroke="#5C5C5C" stroke-width="1.5"/>
+      <g fill="#BF00BF"><rect x="147" y="166" width="16" height="14"/><rect x="222" y="166" width="16" height="14"/><rect x="368" y="130" width="24" height="50"/><rect x="522" y="166" width="16" height="14"/><rect x="597" y="166" width="16" height="14"/></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="192.5" y="204">小さな動き：控えめ</text><text style="fill:#5C5C5C" x="380" y="204">一番見せたい動き：強い音</text><text style="fill:#5C5C5C" x="567.5" y="204">小さな動き：控えめ</text><text style="fill:#5C5C5C" x="680" y="204">付けない</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>拍、動き、効果音を並べたタイムライン。◆が動きの瞬間、紫の棒の高さが効果音の強さ。どの動きも拍の上に置き、効果音は動きの瞬間にそろえている。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/duryIPdNVY8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="How To Edit Sounds Effects To Motion Graphics | Tutorial" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>How To Edit Sounds Effects To Motion Graphics | Tutorial（SonduckFilm）。モーショングラフィックスの動きに、効果音を選んで合わせていく手順を見せている。英語。<a class="yt" href="https://www.youtube.com/watch?v=duryIPdNVY8" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/8WWsS5oDKpU?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Sound Design for Motion Graphics" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>Sound Design for Motion Graphics（VFXcreate Studios）。モーショングラフィックスの音作り（サウンドデザイン）の考え方と進め方を説明している。英語。<a class="yt" href="https://www.youtube.com/watch?v=8WWsS5oDKpU" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/rzOkHC5tZyA?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Basic SOUND DESIGN for Animation in 90 sec (types of sounds, keywords, websites)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>Basic SOUND DESIGN for Animation in 90 sec (types of sounds, keywords, websites)（Kristina ExplainersEasy）。アニメーションに付ける音の種類と、効果音を探すときの言葉を90秒でまとめている。英語。<a class="yt" href="https://www.youtube.com/watch?v=rzOkHC5tZyA" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>拍に合わせる</h2>
+  <p>BGMのある作品では、動きの区切りを拍に合わせると、画と音が一体に感じられる。形が止まる瞬間、場面が入れ替わる瞬間を、拍や小節の頭に置く。1拍が何フレームになるかの計算と、合わせる所と外す所の選び方は、音編の「タイミングと音ハメ」（<a href="#sound-2">4.2</a>）で扱った。説明動画ではナレーションが主役になるので、動きはナレーションの言葉に合わせ、BGMは小さめにして、言葉の邪魔をしない音量にする（<a href="#sound-3">4.3</a>）。</p>
+
+  <h2>モーションブラー</h2>
+  <p>速く動く形の軌跡を、少しぼかして残す効果をモーションブラーと呼ぶ。実際のカメラで速い物を撮ると、シャッターが開いている間に物が動くので、自然にぶれが写る。コンピューターで作る図形にはこのぶれがないので、速い動きがカクカクと飛んで見えることがある。モーションブラーを入れると、動きがなめらかにつながって見える。</p>
+  <p>ぶれの量は実写の180度シャッター（<a href="#vlog-3">8A.3</a>）と同じ考え方で決められる。多くのソフトでは、シャッターの開く角度を設定でき、180度にすると実写に近い量になる。ただし、細い線や小さな文字は、ぶれると読めなくなる。読ませたい形は、止まり際にぶれが残らないように、減速して止めておく。</p>
 
   <h2>色と質感の仕上げ</h2>
-  <p>最後に、全体の色味やコントラストを整え、ノイズ、グロー、モーションブラーなどの質感を加える。モーションブラーは、速い動きに軌跡を残し、動きを滑らかに見せる。仕上げの考え方は合成編の<a href="#composite-5">「仕上げ」</a>で扱っている。</p>
+  <p>最後に、全体の色味と明るさの差を整え、必要なら粒子（グレイン）やノイズ、光のにじみ（グロー）などの質感を加える。平らな色の図形だけの画面は、質感を少し足すと、印刷物や紙のような手触りが出る。質感は作品を通して1種類にそろえ、文字にも図形にも同じものをかける。考え方は文字PVの「背景と仕上げ」（<a href="#moji-6">8B.6</a>）、何のためにかけるか、やりすぎをどう見分けるかは合成編の「仕上げ」（<a href="#composite-5">6.5</a>）で扱っている。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/_adsiabGQNo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CG感を消す。グレインの効果的な使い方【After Effects】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>CG感を消す。グレインの効果的な使い方【After Effects】（STUDIO PEAR by リーススケ）。コンピューターで作った画面に粒子を足して、平らな見た目をやわらげる使い方を説明している。<a class="yt" href="https://www.youtube.com/watch?v=_adsiabGQNo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/XC7NjTOKGyw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【After Effects チュートリアル】ノイズの質感を作る" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画5</span>【After Effects チュートリアル】ノイズの質感を作る（IEMON. TV (3DCG、モーショングラフィックス)）。図形や背景にノイズの質感を加える作り方を紹介している。<a class="yt" href="https://www.youtube.com/watch?v=XC7NjTOKGyw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
-  <h2>書き出しの設定</h2>
-  <p>投稿先の推奨する解像度とfpsに合わせて書き出す。細い線や細かいグラデーションは、圧縮で崩れやすいので、書き出した後に確認する。</p>
+  <h2>グラデーションの段に気をつける</h2>
+  <p>モーショングラフィックスでは、色が少しずつ変わるグラデーションの背景がよく使われる。なだらかなはずのグラデーションに、等高線のような段が見えてしまうことがあり、これをバンディングと呼ぶ（図2）。色の変化がゆるやかで、使える色の段階が足りないときに起きやすい。作業中の画面ではなめらかでも、書き出して圧縮されると段が出ることも多い。</p>
+  <p>段を目立たなくするには、グラデーションの上にごく細かい粒子やノイズを薄く重ねる方法がよく使われる。色の境目が粒で細かく混ざり、段が見えにくくなる。作業のときの色の細かさ（ビット数）を上げられるソフトなら、上げておくのも一つの方法だ。書き出したら、暗い背景のグラデーションの所を投稿先の画質で見て、段が出ていないかを確かめる。</p>
+  <figure class="fig" aria-label="段の見えるグラデーションと、細かい粒を重ねたなめらかなグラデーションの比較">
+    <svg viewBox="0 0 720 200" role="img">
+      <defs>
+        <linearGradient id="mq-mggrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#32006A"/><stop offset="1" stop-color="#E8E0F0"/></linearGradient>
+        <filter id="mq-mgnoise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0" intercept=".22"/></feComponentTransfer></filter>
+      </defs>
+      <g><rect x="30" y="30" width="38.75" height="100" fill="#32006A"/><rect x="68.75" y="30" width="38.75" height="100" fill="#4C207D"/><rect x="107.5" y="30" width="38.75" height="100" fill="#664090"/><rect x="146.25" y="30" width="38.75" height="100" fill="#8060A3"/><rect x="185" y="30" width="38.75" height="100" fill="#9A80B7"/><rect x="223.75" y="30" width="38.75" height="100" fill="#B4A0CA"/><rect x="262.5" y="30" width="38.75" height="100" fill="#CEC0DD"/><rect x="301.25" y="30" width="38.75" height="100" fill="#E8E0F0"/></g>
+      <rect x="30" y="30" width="310" height="100" fill="none" stroke="#000" stroke-width="1.5"/>
+      <rect x="380" y="30" width="310" height="100" fill="url(#mq-mggrad)"/>
+      <rect x="380" y="30" width="310" height="100" filter="url(#mq-mgnoise)"/>
+      <rect x="380" y="30" width="310" height="100" fill="none" stroke="#000" stroke-width="1.5"/>
+      <g font-size="13" text-anchor="middle"><text x="185" y="156">段が見える（バンディング）</text><text x="535" y="156">細かい粒を重ねる</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="185" y="176">色の段階が足りず、境目が線に見える</text><text style="fill:#5C5C5C" x="535" y="176">境目が粒で混ざり、段が見えにくい</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>左は、わかりやすいように段を8つに強調した。実際のバンディングはもっと細かい段で、暗い色や彩度の低い色のグラデーションで目立ちやすい。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/5h2lg7iO_SE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="How To Remove Colour Banding In Your After Effects Gradients" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画6</span>How To Remove Colour Banding In Your After Effects Gradients（Motion Caddy）。After Effectsのグラデーションに出る段を、設定とノイズで目立たなくする方法を説明している。英語。<a class="yt" href="https://www.youtube.com/watch?v=5h2lg7iO_SE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>書き出しと納品</h2>
+  <p>書き出しは投稿先が勧める解像度、fps、ビットレートを目安にする（<a href="#vlog-6">8A.6</a>）。細い線、小さな文字、細かいグラデーションは圧縮で崩れやすいので、書き出したあとに、投稿先の画質で一度見て確かめる。</p>
+  <p>仕事では、同じ映像を何種類かの形で納めることが多い。15秒と30秒の版、横型と縦型の版、繰り返し流すためのループの版などだ（<a href="#mg-1">8C.1</a>）。ロゴのアニメーションや画面に重ねる文字のように、ほかの映像に重ねて使う素材は、背景を透明にしたまま書き出す。透明の情報（アルファチャンネル、<a href="#composite-1">6.1</a>）を持てる形式でないと、透明だった所が黒や白で埋まるので、納める形式を先に確かめておく。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>効果音を全部の動きに付けると、うるさくなる。一番見せたい動きに強い音を付け、それ以外は控えめにするか、付けない。</p>
+  <p>効果音を全部の動きに付けると、うるさくなる。一番見せたい動きに強い音を付け、それ以外は控えめにするか、付けない。もう1つは、仕上げの効果を重ねるほど、編集中の再生も書き出しも重くなることだ。作業中は質感やモーションブラーを切っておき、確かめるときだけ入れると、タイミングの調整がしやすい。</p>
 </template>
 <template id="body-yukkuri-1">
   <h2>このジャンルで何を魅せるか</h2>
@@ -4776,6 +5150,36 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <text x="196" y="14" font-size="12" text-anchor="middle" style="fill:#00BF00">行き過ぎて戻る</text>
   </svg>
 </template>
+<template id="tipfig-anchor">
+  <svg viewBox="0 0 360 130" role="img" aria-label="アンカーポイントが真ん中の棒と端の棒を同じ角度だけ回した図">
+<rect x="45" y="52" width="90" height="16" rx="8" fill="#32006A" opacity=".25" transform="rotate(-30 90 60)"/>
+<rect x="45" y="52" width="90" height="16" rx="8" fill="#32006A"/>
+<rect x="222" y="52" width="98" height="16" rx="8" fill="#32006A" opacity=".25" transform="rotate(-30 230 60)"/>
+<rect x="222" y="52" width="98" height="16" rx="8" fill="#32006A"/>
+<circle cx="90" cy="60" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="230" cy="60" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="90" y="112" font-size="12" text-anchor="middle" style="fill:#5C5C5C">真ん中：その場で回る</text>
+<text x="271" y="112" font-size="12" text-anchor="middle" style="fill:#5C5C5C">端：付け根から振れる</text>
+  </svg>
+</template>
+<template id="tipfig-parent">
+  <svg viewBox="0 0 360 130" role="img" aria-label="上腕を親、前腕を子にした腕。親を回すと子もついてくる">
+<g opacity=".25" transform="rotate(25 70 40)"><rect x="62" y="32" width="86" height="16" rx="8" fill="#32006A"/><rect x="132" y="32" width="72" height="16" rx="8" fill="#32006A"/><circle cx="212" cy="40" r="10" fill="#32006A"/></g>
+<rect x="62" y="32" width="86" height="16" rx="8" fill="#32006A"/><rect x="132" y="32" width="72" height="16" rx="8" fill="#32006A" opacity=".7"/><circle cx="212" cy="40" r="10" fill="#32006A" opacity=".45"/>
+<circle cx="70" cy="40" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="140" cy="40" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="180" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">親（上腕）を肩で回すと、子（前腕と手）もついてくる</text>
+  </svg>
+</template>
+<template id="tipfig-banding">
+  <svg viewBox="0 0 360 120" role="img" aria-label="段の見えるグラデーションと、粒を重ねたなめらかなグラデーション">
+<defs><linearGradient id="mq-tbgrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#32006A"/><stop offset="1" stop-color="#E8E0F0"/></linearGradient>
+<filter id="mq-tbnoise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0" intercept=".22"/></feComponentTransfer></filter></defs>
+<rect x="10" y="10" width="40" height="70" fill="#32006A"/><rect x="50" y="10" width="40" height="70" fill="#664090"/><rect x="90" y="10" width="40" height="70" fill="#9A80B7"/><rect x="130" y="10" width="40" height="70" fill="#CEC0DD"/>
+<rect x="190" y="10" width="160" height="70" fill="url(#mq-tbgrad)"/><rect x="190" y="10" width="160" height="70" filter="url(#mq-tbnoise)"/>
+<text x="90" y="104" font-size="12" text-anchor="middle" style="fill:#5C5C5C">段が見える</text>
+<text x="270" y="104" font-size="12" text-anchor="middle" style="fill:#5C5C5C">粒を重ねて目立たなくする</text>
+  </svg>
+</template>
 <template id="tipfig-jump">
   <svg viewBox="0 0 360 130" role="img" aria-label="ジャンプ率の低い画面と高い画面">
 <rect x="8" y="8" width="164" height="92" fill="#fff" stroke="#000" stroke-width="2"/>
@@ -5186,12 +5590,12 @@ var PARTS = [
    {id:"moji-6",pub:true,body:"body-moji-6",mins:5,title:"背景と仕上げ",sub:"文字を引き立てる",summary:"背景の3種類、動く背景の上で文字の読みやすさを保つ、質感をそろえる、グローや色収差と色の仕上げ、背景の素材の権利、書き出しと縦型版まで。",outline:["背景の役割","文字と背景の明るさの差を保つ","質感をそろえる","光と色の仕上げ","背景の素材の権利","書き出しと投稿先","詰まりやすい所"],further:["composite-5","visual-4","composite-1"]}
   ]},
   {id:"genre-mg",k:"C",title:"モーショングラフィックス",sub:"スタイルフレームが土台",summary:"スタイルフレームのデザインが土台になるジャンル。デザイン・色・イージングの比重が大きい。",articles:[
-   {id:"mg-1",pub:true,tk:true,body:"body-mg-1",mins:1,title:"モーショングラフィックスで何を魅せるか",sub:"ジャンルの全体像",summary:"図形と色と動きで情報や気分を伝えるジャンル。重要な軸と制作の流れ、参考にするものをまとめる。",outline:["このジャンルで何を魅せるか","重要な軸：デザイン、色、イージング","作り方の流れ","参考にするもの"]},
-   {id:"mg-2",pub:true,tk:true,body:"body-mg-2",mins:1,title:"コンテとスタイルフレーム",sub:"動かす前に止めた絵を決める",summary:"動かす前に、要所の画面を1枚の絵として仕上げておく。全体の流れはコンテで決める。",outline:["コンテで流れを決める","スタイルフレームを作る","構図の型（三分割法など）","詰まりやすい所"]},
-   {id:"mg-3",pub:true,tk:true,body:"body-mg-3",mins:1,title:"アセットを作る",sub:"動かしやすく組む",summary:"図形やイラストを、後で動かしやすい形に分けて作る。レイヤーの分け方と名前の付け方。",outline:["動かす単位で分ける","レイヤーを整理する","詰まりやすい所"]},
-   {id:"mg-4",pub:true,tk:true,body:"body-mg-4",mins:1,title:"動きを付ける",sub:"イージングとタイミング",summary:"キーフレームの置き方、イージング、動き出しのずらし方。アニメーションの12原則も参考にする。",outline:["キーフレームとイージング","動き出しをずらす","アニメーションの12原則から使えるもの","詰まりやすい所"]},
-   {id:"mg-5",pub:true,tk:true,body:"body-mg-5",mins:1,title:"トランジション",sub:"場面をつなぐ動き",summary:"場面と場面を、図形や動きの流れでつなぐ。つなぎ目を見せない工夫。",outline:["形と動きでつなぐ","つなぎの方向をそろえる","詰まりやすい所"]},
-   {id:"mg-6",pub:true,tk:true,body:"body-mg-6",mins:1,title:"音と仕上げ",sub:"音ハメと書き出し",summary:"効果音とBGMに動きを合わせ、色と質感を整えて書き出す。",outline:["効果音と音ハメ","色と質感の仕上げ","書き出しの設定","詰まりやすい所"]}
+   {id:"mg-1",pub:true,body:"body-mg-1",mins:8,title:"モーショングラフィックスで何を魅せるか",sub:"ジャンルの全体像",summary:"フィッシンガーの抽象アニメーション、ソール・バスのタイトル、ホイットニーとMotion Graphics Inc.（1960年）、After Effects（1993年）、『デザインあ』までの成り立ち、情報・名前・気分の3つの使い方、重要な軸（デザイン、色、動き、音）、作り方の流れ、向いているツール（After Effects、AviUtl、Alight Motion）、仕事で作るときの段階とブランドガイドライン、リールまで。",outline:["モーショングラフィックスの成り立ち","モーショングラフィックスで魅せるもの","重要な軸：デザイン、色、動き、音","作り方の流れ","向いているツール","仕事で作るモーショングラフィックス","参考にするもの","やってみよう：好きな作品を止めて形と色を数える"],further:["visual-2","motion-2","mg-2"]},
+   {id:"mg-2",pub:true,body:"body-mg-2",mins:6,title:"コンテとスタイルフレーム",sub:"動かす前に止めた絵を決める",summary:"1文で目的を決める、ムードボードで方向を決める、コンテで流れとつなぎを書く、スタイルフレームとそのルール、動く形の先に余白を空ける三分割法、グリッドで場面をそろえる、アニマティックで時間を確かめるまで。",outline:["1文で目的を決める","参考を集める：ムードボード","コンテで流れを決める","スタイルフレームを作る","三分割法で置き場所を決める","グリッドで場面をそろえる","絵を時間に並べる：アニマティック","詰まりやすい所"],further:["visual-2","visual-1","structure-1"]},
+   {id:"mg-3",pub:true,body:"body-mg-3",mins:5,title:"アセットを作る",sub:"動かしやすく組む",summary:"動かす単位で部品を分ける、回す中心（アンカーポイント）の置き場所、親子関係とヌルでまとめて動かす、拡大しても崩れないベクター、レイヤーの名前と色の整理まで。",outline:["動かす単位で分ける","アンカーポイントを決める","親子関係でまとめて動かす","ベクターで作る","レイヤーと名前を整理する","詰まりやすい所"],further:["mg-2","mg-4","composite-1"]},
+   {id:"mg-4",pub:true,body:"body-mg-4",mins:7,title:"動きを付ける",sub:"イージングとタイミング",summary:"入る動きと出る動きのイージング、見てほしい順番にずらす、アニメーションの12原則の図形への使い方（スクワッシュ＆ストレッチなど6つ）、形そのものを変える、ループの作り方、速さと止める時間まで。",outline:["キーフレームとイージング","視線の順番に合わせてずらす","アニメーションの12原則をモーショングラフィックスに使う","形そのものを変える","ループで作る","速さと止める時間","詰まりやすい所"],further:["motion-2","motion-4","moji-5"]},
+   {id:"mg-5",pub:true,body:"body-mg-5",mins:5,title:"トランジション",sub:"場面をつなぐ動き",summary:"色の面で覆う、寄って中に入る、形を変える、形の中から見せる、の4つの型、つなぎ方が伝える2つの場面の関係、動きの向きをそろえる、つなぎの長さと拍まで。",outline:["形でつなぐ4つの型","つなぎ方が伝える意味","動きの向きをそろえる","つなぎの長さ","詰まりやすい所"],further:["moji-5","edit-1","mg-4"]},
+   {id:"mg-6",pub:true,body:"body-mg-6",mins:7,title:"音と仕上げ",sub:"音ハメと書き出し",summary:"形の大きさと速さに合わせた効果音と強弱、拍とナレーションへの合わせ方、モーションブラーとシャッター角度、色と質感の仕上げ、グラデーションの段（バンディング）、書き出しと透明背景などの納品の形まで。",outline:["効果音で動きに手触りを付ける","拍に合わせる","モーションブラー","色と質感の仕上げ","グラデーションの段に気をつける","書き出しと納品","詰まりやすい所"],further:["sound-2","composite-5","moji-6"]}
   ]},
   {id:"genre-yukkuri",k:"D",title:"ゆっくり実況",sub:"声と字幕で整理する",summary:"声と字幕のタイミング、画面レイアウトで情報を整理する力が中心になるジャンル。",articles:[
    {id:"yukkuri-1",pub:true,tk:true,body:"body-yukkuri-1",mins:1,title:"ゆっくり実況で何を魅せるか",sub:"ジャンルの全体像",summary:"合成音声のキャラクターの掛け合いで、情報や面白さを整理して届けるジャンル。重要な軸と制作の流れ、参考にするものをまとめる。",outline:["このジャンルで何を魅せるか","重要な軸：音の情報量、レイアウト、構成","作り方の流れ","参考にするもの"]},
@@ -5406,7 +5810,7 @@ var GLOSSARY=[
  {t:"チェーホフの銃",d:"画面に置いた物は見る人への約束になるので、使わない物は置かない、という考え方。",l:"structure-1"},
  {t:"ブリーフ",d:"仕事の依頼で渡される、目的・見る人・尺・使う場所などをまとめた資料。",l:"structure-1"},
  {t:"構成表",d:"場面の順番と、それぞれに使う尺を表にしたもの。",l:"structure-1"},
- {t:"Vコン",a:["ビデオコンテ","アニマティクス"],d:"絵コンテの絵を実際の尺で並べ、仮の音を付けた動画。作り込む前に時間で確かめるために作る。",l:"structure-1"},
+ {t:"Vコン",a:["ビデオコンテ","アニマティクス","アニマティック"],d:"絵コンテの絵を実際の尺で並べ、仮の音を付けた動画。作り込む前に時間で確かめるために作る。",l:"structure-1"},
  {t:"視聴維持率",d:"動画のそれぞれの時点で、まだ見ている人の割合。グラフで、どこで離れられたかが分かる。",l:"structure-2"},
  {t:"コールドオープン",d:"タイトルや主題歌より前に、本編の一部を置く始め方。",l:"structure-2"},
  {t:"イン・メディアス・レス",d:"話を最初からではなく、出来事の途中から始める語り方。",l:"structure-2"},
@@ -5449,8 +5853,19 @@ var GLOSSARY=[
  {t:"テロップ",d:"画面に重ねて出す文字。発言を読ませたり、強調したりする。",l:"cut-4"},
  {t:"立ち絵",d:"ゆっくり実況などで、画面の端に表示するキャラクターの絵。",l:"yukkuri-4"},
  {t:"アセット",d:"作品の中で使う図形、イラスト、文字などの素材。",l:"mg-3"},
- {t:"アンカーポイント",d:"レイヤーを回転・拡大するときの中心になる点。",l:"mg-3"},
+ {t:"アンカーポイント",img:"tipfig-anchor",d:"部品を回したり大きくしたりするときの中心になる点。真ん中に置くとその場で回り、端に置くと付け根から振れる。",l:"mg-3"},
  {t:"トランジション",d:"場面と場面をつなぐ切り替えの演出。",l:"mg-5"},
+ {t:"インフォグラフィック",d:"数字や仕組みなどの情報を、図形や絵で一目で分かるように表したもの。",l:"mg-1"},
+ {t:"ブランドガイドライン",d:"会社や商品のロゴの扱い、使ってよい色、書体などを決めた資料。仕事で作る映像もこれに従う。",l:"mg-1"},
+ {t:"デモリール",d:"作り手が自分の作品の見せ場をつないだ短い映像。仕事を探すときに見せる。単にリールとも呼ぶ。",l:"mg-1"},
+ {t:"ムードボード",d:"作品の見た目の方向を決めるために、参考になる画像や映像の1コマを1枚に集めたもの。",l:"mg-2"},
+ {t:"グリッド",d:"画面の端からの余白と、何本かの縦横の線を決めたもの。要素の端をそろえると、場面が変わっても見た目がまとまる。",l:"mg-2"},
+ {t:"親子関係",a:["ペアレント"],img:"tipfig-parent",d:"部品同士をつなぎ、親を動かすと子もついてくるようにする仕組み。腕なら上腕を親、前腕を子にする。",l:"mg-3"},
+ {t:"ヌル",d:"画面には映らない、動かすための目印の部品（After Effectsの呼び方）。親にして、まとめて動かすのに使う。",l:"mg-3"},
+ {t:"ベクター",d:"点と線の位置を数式で持つ図形の形式。どれだけ拡大しても輪郭がぼやけない。",l:"mg-3"},
+ {t:"ラスター",d:"細かい色の点（ピクセル）の並びで持つ画像の形式。写真など。作った大きさより拡大するとぼやける。",l:"mg-3"},
+ {t:"エクスプレッション",d:"After Effectsで、動きや値を式で指定する仕組み。繰り返しや揺らぎを、キーフレームを並べずに作れる。",l:"mg-4"},
+ {t:"バンディング",img:"tipfig-banding",d:"なだらかなはずのグラデーションに、等高線のような段が見えること。細かい粒を薄く重ねると目立ちにくくなる。",l:"mg-6"},
  {t:"ポリゴン",img:"tipfig-ngon",d:"3DCGの形を作る面の一つ一つ。頂点の数で三角ポリゴン、四角ポリゴン、Nゴンと呼び分ける。",l:"cg-2"},
  {t:"Nゴン",img:"tipfig-ngon",d:"頂点が5つ以上ある面。曲げたり滑らかにしたりすると、しわや影の乱れが出やすい。",l:"cg-2"},
  {t:"エッジループ",img:"tipfig-loop",d:"四角ポリゴンの辺が、縦や横に一続きにつながった線。まとめて選んだり、足して形を締めたりできる。",l:"cg-2"},
