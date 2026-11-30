@@ -4434,82 +4434,382 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>効果音を全部の動きに付けると、うるさくなる。一番見せたい動きに強い音を付け、それ以外は控えめにするか、付けない。もう1つは、仕上げの効果を重ねるほど、編集中の再生も書き出しも重くなることだ。作業中は質感やモーションブラーを切っておき、確かめるときだけ入れると、タイミングの調整がしやすい。</p>
 </template>
 <template id="body-yukkuri-1">
-  <h2>このジャンルで何を魅せるか</h2>
-  <p>ゆっくり実況は、合成音声で話すキャラクターの掛け合いで、ゲームの実況や解説を進めるジャンルだ。作り手の声を出さずに、情報と面白さを整理して届けられる。何を、どの順番で、どれだけ分かりやすく伝えるかが中心になる。</p>
+  <p>ゆっくり実況は合成音声で話す2人のキャラクターの掛け合いで、ゲームの実況や知識の解説を進めるジャンルだ。作り手が自分の声や顔を出さずに、何を、どの順番で、どれだけ分かりやすく伝えるかで勝負できる。この章では、ゆっくり実況の成り立ち、このジャンルで何を魅せるのか、本編のどの軸が特に大事か、作り方の流れ、向いているツール、投稿して広告収入を得るときに気をつけることをまとめる。</p>
 
-  <h2>重要な軸：音の情報量、レイアウト、構成</h2>
-  <p>特に比重が大きいのは、声と字幕の聞き取りやすさ（音編の「音の情報量」）、画面のレイアウト（画編の「構図」と「文字とタイポグラフィ」）、話の構成（構成編の「フック」「起承転結と情報の出し方」）だ。</p>
+  <h2>ゆっくり実況の成り立ち</h2>
+  <p>「ゆっくり」はゲーム『東方Project』の二次創作から生まれたキャラクターだ。博麗霊夢と霧雨魔理沙の頭だけを描いたアスキーアート（文字を並べて描いた絵）に「ゆっくりしていってね！！！」と言わせたものがネットの掲示板で広まり、のちにイラストになって今の姿が定まった。</p>
+  <p>声は株式会社アクエストの音声合成エンジンAquesTalkから来ている。AquesTalkが最初に公開されたのは2006年5月25日で、これを使って文章を読み上げる無料ソフトSofTalkや棒読みちゃんの声が、ゆっくりの声として使われるようになった。2008年ごろには、この声でゆっくりにしゃべらせる動画がニコニコ動画に現れ、ゲームを遊びながら2人が話す「ゆっくり実況プレイ」が広まった。2009年には、その年の人気作を選ぶ企画も行われている（ニコニコ大百科による）。</p>
+  <p>はじめは読み上げソフトで作った音声を、別の編集ソフトに並べて動画にしていた。そこへ、饅頭遣い氏が作ったゆっくりMovieMaker（ゆっくりムービーメーカー）が、セリフの音声、字幕、立ち絵（画面の端に出すキャラクターの絵）をまとめて扱えるようにし、作る手間を大きく減らした。いまはYouTubeにも広がり、ゲームの実況だけでなく、歴史や科学や事件を説明する「ゆっくり解説」、キャラクターの会話劇を見せる「ゆっくり茶番劇」も作られている。ゆっくり以外の合成音声のキャラクター（VOICEVOXのずんだもんなど）を使った、同じ形の動画も多い。</p>
+
+  <h2>ゆっくり実況で魅せるもの</h2>
+  <p>ゆっくり実況で魅せたいものは型によって大きく3つに分けられる（図1）。1つ目は実況で、ゲームを遊ぶ様子を見せながら、プレイの面白さや腕前を伝える。2つ目は解説で、調べたことを順に見せ、見る人に分かったという気持ちを持ち帰ってもらう。3つ目は茶番劇で、キャラクター同士の会話そのものを物語として楽しんでもらう。</p>
+  <p>どの型でも中心にあるのは、2人の掛け合いで情報を整理することだ。1人が説明し、もう1人が見る人の代わりに質問したりツッコんだりすると、一方的な説明より話の筋が追いやすくなる。中心の定義（<a href="#intro-1">0.1</a>）に当てはめれば、この回で何を持ち帰ってほしいかを決め、台本、声、字幕、画面の配置をそこへ向けるのがゆっくり実況の設計だ。</p>
+  <figure class="fig" aria-label="ゆっくり実況の3つの型。ゲームを遊ぶ実況、知識を伝える解説、会話で物語を演じる茶番劇。どれも下に字幕の帯がある">
+    <svg viewBox="0 0 720 210" role="img">
+      <rect x="30" y="30" width="200" height="112" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g fill="#9A9A9A"><rect x="30" y="102" width="200" height="20"/></g>
+      <rect x="62" y="84" width="14" height="18" fill="#000"/>
+      <g fill="#fff" stroke="#000" stroke-width="2"><rect x="260" y="30" width="200" height="112"/><rect x="490" y="30" width="200" height="112"/></g>
+      <g fill="#32006A"><rect x="322" y="78" width="16" height="22"/><rect x="342" y="64" width="16" height="36"/><rect x="362" y="70" width="16" height="30"/><rect x="382" y="50" width="16" height="50"/></g>
+      <line x1="314" y1="100" x2="406" y2="100" stroke="#000" stroke-width="2"/>
+      <line x1="490" y1="104.7" x2="690" y2="104.7" stroke="#9A9A9A" stroke-width="1.5"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="556.7" y1="30" x2="556.7" y2="122"/><line x1="623.3" y1="30" x2="623.3" y2="122"/></g>
+      <g stroke="#000" stroke-width="2"><circle cx="188" cy="88" r="12" fill="#BFBF00"/><circle cx="212" cy="88" r="12" fill="#BF0000"/><circle cx="282" cy="98" r="12" fill="#BF0000"/><circle cx="438" cy="98" r="12" fill="#BFBF00"/><circle cx="556.7" cy="86.7" r="18" fill="#BF0000"/><circle cx="623.3" cy="86.7" r="18" fill="#BFBF00"/></g>
+      <rect x="30" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="70" y="129" width="120" height="6" fill="#fff"/><rect x="260" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="300" y="129" width="120" height="6" fill="#fff"/><rect x="490" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="530" y="129" width="120" height="6" fill="#fff"/>
+      <g font-size="14" text-anchor="middle"><text x="130" y="166">実況：ゲームを遊ぶ</text><text x="360" y="166">解説：知識を伝える</text><text x="590" y="166">茶番劇：物語を演じる</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="188">プレイの面白さと腕前</text><text style="fill:#5C5C5C" x="360" y="188">調べたことを順に見せる</text><text style="fill:#5C5C5C" x="590" y="188">キャラクター同士の会話劇</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>ゆっくり実況の3つの型（このサイトの整理）。丸は2人のキャラクター、下の黒い帯はセリフの字幕。茶番劇では2人の中心を三分割の縦線に置き、向かい合わせている。</figcaption>
+  </figure>
+
+  <h2>重要な軸：構成、音、文字と配置、テンポ</h2>
+  <p>本編の6つの要素のうち、ゆっくり実況で特に比重が大きいのは4つだ（図2）。1つ目は構成で、何をどの順番で話すかを台本で決める（<a href="#structure-3">7.3</a>）。2つ目は音で、合成音声の読みと間、BGMとの釣り合いを整える（<a href="#sound-3">4.3</a>）。3つ目は文字と配置で、字幕と立ち絵と本編を1つの画面に収める（<a href="#visual-1">2.1</a>、<a href="#visual-4">2.4</a>）。4つ目はテンポで、録画の要らない所を切り、話の速さを保つ（<a href="#edit-3">5.3</a>）。</p>
+  <p>ゆっくり実況では、見る人は画面より先に声と字幕で話を追うことが多い。画面がきれいでも、話の順番が分かりにくかったり、声が聞き取りにくかったりすると、そこで見るのをやめてしまう。この編で、台本の章（<a href="#yukkuri-2">8D.2</a>）を最初に置いているのはそのためだ。</p>
+  <figure class="fig" aria-label="ゆっくり実況での6つの編の比重。構成と音が一番大きく、画と編集が続き、合成と動きは小さめ">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">画（配置・字幕）</text><text x="120" y="82">動き</text><text x="120" y="120">音（声・効果音）</text><text x="120" y="158">編集（テンポ）</text><text x="120" y="196">合成</text><text x="120" y="234">構成（台本）</text></g>
+      <rect x="140" y="26" width="440" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="150" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="500" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="460" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="200" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="520" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="300" y="82">立ち絵の口パク、揺れ</text><text style="fill:#5C5C5C" x="350" y="196">立ち絵と字幕を本編に重ねる</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>ゆっくり実況での各編の比重（このサイトの見立てで、測った数字ではない）。解説では構成の比重がさらに大きくなり、茶番劇では立ち絵の動きの比重が大きくなる。</figcaption>
+  </figure>
 
   <h2>作り方の流れ</h2>
-  <p>この編では、台本を書く → 音声の調整 → 立ち絵と画面レイアウト → 字幕とテロップ → 素材の録画と編集、の順に章を立てている。実際には素材を先に録画してから台本を書く人も多く、順番は作り手によって違う。</p>
+  <p>この編は台本を書く（<a href="#yukkuri-2">8D.2</a>）→ 音声の調整（<a href="#yukkuri-3">8D.3</a>）→ 立ち絵と画面レイアウト（<a href="#yukkuri-4">8D.4</a>）→ 字幕とテロップ（<a href="#yukkuri-5">8D.5</a>）→ 素材の録画と編集（<a href="#yukkuri-6">8D.6</a>）の順に章を立てている（図3）。実際の順番は型によって違う。解説や茶番劇は台本から書き始めることが多いが、ゲームの実況は先に遊んで録画し、録画を見返しながら台本を書くことが多い。どちらの場合も、セリフを入力すると音声と字幕が一緒にできるので、台本と字幕を別々に作る必要はない。</p>
+  <figure class="fig" aria-label="ゆっくり実況の作り方の流れ。台本、音声、レイアウト、字幕とテロップ、録画と編集。実況では録画から台本へ戻る矢印がある">
+    <svg viewBox="0 0 720 170" role="img">
+      <g fill="#32006A"><rect x="20" y="50" width="120" height="50"/><rect x="160" y="50" width="120" height="50"/><rect x="300" y="50" width="120" height="50"/><rect x="440" y="50" width="120" height="50"/><rect x="580" y="50" width="120" height="50"/></g>
+      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="80" y="80">台本</text><text style="fill:#fff" x="220" y="80">音声</text><text style="fill:#fff" x="360" y="80">レイアウト</text><text style="fill:#fff" x="500" y="80">字幕とテロップ</text><text style="fill:#fff" x="640" y="80">録画と編集</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="80" y="38">8D.2</text><text style="fill:#5C5C5C" x="220" y="38">8D.3</text><text style="fill:#5C5C5C" x="360" y="38">8D.4</text><text style="fill:#5C5C5C" x="500" y="38">8D.5</text><text style="fill:#5C5C5C" x="640" y="38">8D.6</text></g>
+      <path d="M640,104 C640,150 80,150 80,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="74,114 80,102 86,114" fill="#5C5C5C"/>
+      <text x="360" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">実況では先に録画し、見返しながら台本を書く</text>
+    </svg>
+    <figcaption><span class="no">図3</span>ゆっくり実況の作り方の流れ。解説や茶番劇は台本から始めることが多く、実況は録画から始めることが多い。どちらでも、字幕と音声は台本から一緒に作られる。</figcaption>
+  </figure>
+
+  <h2>向いているツール</h2>
+  <p>ツールは作品の良し悪しを決めないが、ジャンルによって向き不向きはある。ゆっくり実況は、セリフの音声と字幕と立ち絵を1行ずつそろえて並べる作業が中心なので、それを一度にできるソフトが向いている。</p>
+  <ul>
+    <li><b>ゆっくりMovieMaker4（YMM4）</b>：饅頭遣い氏が配布している、ゆっくり実況用の動画編集ソフト。Windows専用（Windows 8.1以前、Mac、スマホでは動かない）。セリフを入力すると、声の音声と字幕が同時にでき、話しているキャラクターの立ち絵が口を動かす。ゆっくりの声（AquesTalk）が最初から入っていて、VOICEVOXなど、ほかの音声合成ソフトの声も選べる。動画の書き出しまでこのソフトだけでできる。</li>
+  </ul>
+  <p>YMM4は無料で使えるが、広告収入を得る動画（YouTubeの収益化など）にAquesTalkの声を使うときは、AquesTalkの使用ライセンスを買う必要がある。YMM4の配布ページの案内では、AquesTalkが入った通常版のYMM4で収益化する場合は、ゆっくりの声を使っていなくてもライセンスが必要で、AquesTalkを入れない軽量版（YMM4 Lite）なら、収益化しても無料で使える。ライセンスの条件は変わることがあるので、作り始める前に配布ページで確かめておく。凝った動きや画面効果を付けたいときは、AviUtlなどのほかの編集ソフトと組み合わせる作り手もいる（動画3）。この編で扱う台本、声、配置、字幕、テンポの考え方はどのツールでも同じように使える。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/YE6O_qznuos?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ゆっくり実況の作り方#4】ゆっくりムービーメーカー4・基本的な使い方●初心者講座 【YMM4】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【ゆっくり実況の作り方#4】ゆっくりムービーメーカー4・基本的な使い方●初心者講座 【YMM4】（寅モンチャンネル / TORAMON channel）。YMM4の画面の見方と、セリフを打って音声と字幕を作る基本の操作。<a class="yt" href="https://www.youtube.com/watch?v=YE6O_qznuos" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/M_DLqMUnE2I?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【初心者向けYMM4解説】ゆっくり解説・実況風動画の作り方、基本的な編集の流れを解説【ゆっくりムービーメーカー動画編集】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【初心者向けYMM4解説】ゆっくり解説・実況風動画の作り方、基本的な編集の流れを解説【ゆっくりムービーメーカー動画編集】（ハチバンの動画編集メモ）。YMM4で解説動画を1本作るときの、基本的な編集の流れ。<a class="yt" href="https://www.youtube.com/watch?v=M_DLqMUnE2I" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>投稿して広告収入を得るときに気をつけること</h2>
+  <p>ゆっくり実況は個人が作って投稿することが多いジャンルだが、YouTubeで収益化したり、ほかの人のチャンネルから台本や編集を頼まれたりすると、仕事として作ることになる。そのときは、作品の中身とは別に、使っているものの権利と投稿先の決まりを確かめておく必要がある。</p>
+  <p>1つ目は遊ぶゲームの権利だ。ゲームの映像や音楽には著作権があり、実況動画を投稿してよいか、収益化してよいかは、ゲームを作った会社ごとのガイドラインで決まっている。たとえば任天堂は2018年11月29日にガイドラインを出し、個人の投稿はYouTubeパートナープログラムなどの指定された仕組みによるなら収益化してよいとしている。一方で、作り手のコメントや工夫が入っていない、ゲームの映像をただ写しただけの投稿は認めていない。『東方Project』の動画配信のガイドライン（2021年7月8日更新）も、個人の実況や配信を認め、動画サイトの公式の仕組みによる収益化を認めているが、原作のエンディングを公開することは禁じている。遊ぶゲームが決まったら、まずその会社のガイドラインを読む。</p>
+  <p>2つ目は声の権利だ。前の節の通り、AquesTalkの声を使った動画で収益化するにはライセンスが要る。2022年7月23日には、SofTalkの作者のcncc氏が、ライセンスの条件をめぐってアクエストと折り合いが付かず、SofTalkでのAquesTalkの対応をやめると発表した。使っている声がどの音声合成エンジンのもので、そのエンジンが何を認めているかを知っておく。</p>
+  <p>3つ目は投稿先の決まりだ。YouTubeは2025年7月15日に収益化の指針を更新し、それまで「繰り返しの多いコンテンツ」と呼んでいた、同じ型で大量に作られた中身の違いが少ない動画を、収益化の対象から外す方針をはっきりさせた。ゆっくり解説は同じ画面の型に文章だけを入れ替えて作りやすいので、この線に近づきやすい。自分で調べたこと、自分の見方、編集の工夫を足して、その回にしかない中身を作ることが、作品としても、収益化を続けるうえでも大事になる。</p>
+  <p>最後に、2022年には「ゆっくり茶番劇」という言葉が個人に商標登録され、5月15日にその人が使用料を求めると発表したことで大きな騒ぎになった。ニコニコ動画を運営するドワンゴが5月23日に登録を無効にする手続きを進めると発表し、登録はその年の6月に放棄された。2023年7月には特許庁が登録を無効とする判断を出している。みんなで育ててきた文化の名前でも、権利の扱いで作り手が困ることがある、という例として知っておきたい。</p>
 
   <h2>参考にするもの</h2>
-  <p>参考になるのは、他のゆっくり実況や解説動画、テレビのバラエティや教育番組のテロップの使い方だ（参考作品は今後、詳しい部員のレビューを受けて選ぶ）。</p>
+  <p>一番の参考はほかのゆっくり実況やゆっくり解説だ。ニコニコ動画とYouTubeで「ゆっくり実況」「ゆっくり解説」と検索すると、ゲームや題材ごとにたくさんの作品が見つかる。好きな作品を見るときは、最初の30秒で何を約束しているか、1回のセリフはどれくらいの長さか、字幕と立ち絵がどこに置かれているか、という目で見ると、作り方の型が見えてくる。映像の外では、テレビのバラエティ番組のテロップの付け方、教育番組の説明の順番、漫才のボケとツッコミの間の取り方が参考になる。2人で話を進める、という点では同じ仕事をしているからだ。</p>
+  <p>動画3〜動画6は、ゆっくり実況の作り手が自分の作り方を話している動画だ。動画4と動画5は編集の方針が正反対で、同じジャンルでも魅せたいものによって作り方が変わることがよく分かる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/bTrtmg2MQS4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくり実況の作り方｜AviUtlもつかってYMM4だけよりも凝った編集をしよう" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>ゆっくり実況の作り方｜AviUtlもつかってYMM4だけよりも凝った編集をしよう（らみやみ）。台本から書き出しまでの流れと、YMM4とAviUtlの使い分けを、作り手が自分の作業で見せている。<a class="yt" href="https://www.youtube.com/watch?v=bTrtmg2MQS4" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/84Z5yl38xvI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【初心者向け】面白いカオス編集なゆっくり実況を作るにはどうしたら良いの? オススメ設定から編集のコツ&amp;サムネ~公開まで全解説!!【ゆっくり実況】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【初心者向け】面白いカオス編集なゆっくり実況を作るにはどうしたら良いの? オススメ設定から編集のコツ&amp;サムネ~公開まで全解説!!【ゆっくり実況】（すーぱーあろま / SuperAroma）。にぎやかな編集のゆっくり実況を作る作り手が、設定、編集のコツ、サムネイル、公開までを話している。<a class="yt" href="https://www.youtube.com/watch?v=84Z5yl38xvI" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/NX6_9XzVVI8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【編集控え】エモいゆっくり実況を作るコツ" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画5</span>【編集控え】エモいゆっくり実況を作るコツ（映像学区 | 映像学区 / eizo-gak）。動画4とは逆に、編集を控えめにして空気を伝えるゆっくり実況の作り方を説明している。<a class="yt" href="https://www.youtube.com/watch?v=NX6_9XzVVI8" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/p7hNE1mnSEg?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【アーカイブ】ゆっくり実況の編集はどのくらい時間がかかるのか" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画6</span>【アーカイブ】ゆっくり実況の編集はどのくらい時間がかかるのか（まめえだ）。作り手が実際の編集作業を見せながら、1本にかかる時間を話している配信の記録。<a class="yt" href="https://www.youtube.com/watch?v=p7hNE1mnSEg" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>やってみよう：1分の掛け合いを作る</h2>
+  <p>最初の練習は身近な疑問を1つ選び、2人の掛け合いで1分に収める動画だ。たとえば「自動販売機の『あたたか〜い』はなぜ伸ばすのか」「横断歩道の白線はなぜ途切れているのか」のように、答えが1つにまとまる問いがよい。</p>
+  <ol>
+    <li>問いと答えを1文ずつ書く（<a href="#yukkuri-2">8D.2</a>）。</li>
+    <li>説明役と質問役を決め、10往復ほどの台本を書く。1回のセリフは字幕2行に収める。</li>
+    <li>YMM4に台本を入れ、読み間違いを3か所以上見つけて辞書で直す（<a href="#yukkuri-3">8D.3</a>）。</li>
+    <li>画面に資料の画像を1枚置き、立ち絵が資料のほうを向くように配置する（<a href="#yukkuri-4">8D.4</a>）。</li>
+    <li>一番伝えたい言葉を1つだけ強調テロップにする（<a href="#yukkuri-5">8D.5</a>）。</li>
+    <li>書き出したら、スマホのスピーカーで、字幕を見ずに音だけで1回、音を消して字幕だけで1回見る。どちらでも話が分かれば完成だ。</li>
+  </ol>
+  <p>1分に収まらないときは、問いが大きすぎることが多い。問いを小さくするか、本題を1つに絞る。</p>
 </template>
 
 <template id="body-yukkuri-2">
+  <p>ゆっくり実況では、話の中身も、声も、字幕も、すべて台本から作られる。台本が分かりにくければ、あとの工程でどれだけ整えても分かりにくいままだ。この章では、伝えることを1文で決める、冒頭で問いを出す、構成の組み立て、掛け合いの役割分担、キャラクターの口調、1回のセリフの長さ、事実の確かめ方を見ていく。</p>
+
   <h2>何を伝える回か決める</h2>
-  <p>台本を書く前に、この回で見る人に何を持ち帰ってほしいかを1文で決める。ゲームのある場面の面白さか、攻略の情報か、ある話題の解説か。決まっていないと、掛け合いが脱線したまま戻ってこなくなりやすい。</p>
+  <p>台本を書く前に、この回を見た人に何を持ち帰ってほしいかを1文で決める。決め方は構成編の「何を魅せるか決める」（<a href="#structure-1">7.1</a>）と同じだ。実況なら「このボスは2回目の形が変わった所で盾を構えれば勝てる」、解説なら「横断歩道の白線が途切れているのは、雨水を流すためだ」のように書く。1文が決まっていないと、掛け合いが脱線したまま戻ってこなくなりやすい。脱線は面白さにもなるが、戻る場所があってこその脱線だ。</p>
+
+  <h2>冒頭で問いを出す</h2>
+  <p>ゆっくり解説の多くは、最初の数十秒で「なぜ〜なのか」という問いを出し、最後にその答えを言って終わる（図1）。問いが先に出ていると、見る人は答えを知りたくて見続け、途中の説明もその答えへ向かう道として聞ける。これは構成編の「フック」（<a href="#structure-2">7.2</a>）と、「起承転結と情報の出し方」（<a href="#structure-3">7.3</a>）の考え方そのものだ。実況では、問いの代わりに「今回はこのボスを倒す」のような目標を最初に言う。</p>
+  <figure class="fig" aria-label="10分の解説の構成の例。最初の30秒で問いを出し、前提、本題3つ、まとめで問いに答える">
+    <svg viewBox="0 0 720 170" role="img">
+      <path d="M56,40 C56,4 648,4 648,36" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="642,32 648,44 654,32" fill="#5C5C5C"/>
+      <text x="360" y="30" font-size="12" text-anchor="middle" style="fill:#5C5C5C">最後に、最初の問いに答える</text>
+      <g font-size="13" text-anchor="middle"><text x="56" y="56">問い</text><text x="120" y="56">前提</text><text x="248" y="56">本題1</text><text x="408" y="56">本題2</text><text x="552" y="56">本題3</text><text x="648" y="56">まとめ</text></g>
+      <rect x="40" y="62" width="32" height="36" fill="#00214C" stroke="#fff" stroke-width="2"/><rect x="72" y="62" width="96" height="36" fill="#9A9A9A" stroke="#fff" stroke-width="2"/><rect x="168" y="62" width="160" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="328" y="62" width="160" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="488" y="62" width="128" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="616" y="62" width="64" height="36" fill="#00214C" stroke="#fff" stroke-width="2"/>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><line x1="40" y1="98" x2="40" y2="104" stroke="#000" stroke-width="1.5"/><text x="40" y="120">0分</text><line x1="168" y1="98" x2="168" y2="104" stroke="#000" stroke-width="1.5"/><text x="168" y="120">2分</text><line x1="296" y1="98" x2="296" y2="104" stroke="#000" stroke-width="1.5"/><text x="296" y="120">4分</text><line x1="424" y1="98" x2="424" y2="104" stroke="#000" stroke-width="1.5"/><text x="424" y="120">6分</text><line x1="552" y1="98" x2="552" y2="104" stroke="#000" stroke-width="1.5"/><text x="552" y="120">8分</text><line x1="680" y1="98" x2="680" y2="104" stroke="#000" stroke-width="1.5"/><text x="680" y="120">10分</text></g>
+      <g font-size="12" style="fill:#5C5C5C"><text x="40" y="150">最初の30秒で、この回の問いを出す（<tspan>7.2のフック</tspan>）</text><text x="680" y="150" text-anchor="end">本題は3つ前後に分ける</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>10分の解説の構成の例（このサイトの整理で、長さは目安）。問いと答えを両端に置くと、途中の本題がどこへ向かっているかを見る人が見失いにくい。</figcaption>
+  </figure>
+  <p>問いと答えの間は、前提、本題、まとめの順に組むと迷いにくい。前提では、答えを理解するのに必要な最低限のことだけを話す。本題は3つ前後に分け、それぞれの最後に小さなまとめを入れると、途中から見始めた人も付いてこられる。</p>
 
   <h2>掛け合いの役割分担</h2>
-  <p>2人のキャラクターに、説明する役と、質問したりツッコんだりする役を分けることが多い。質問役が見る人の代わりに疑問を口にすることで、説明が一方的にならず、分かりやすくなる。役割を固定しすぎず、たまに入れ替えると単調さが減る。</p>
+  <p>2人のキャラクターには、説明する役と、質問したりツッコんだりする役を分けることが多い。質問役は、見る人の代わりに「それってどういうこと？」と口にする役だ。説明役が一人でしゃべり続けると講義になるが、質問役が疑問をはさむと会話になり、説明が一方的に聞こえなくなる。動画1は、この行き来を「会話のキャッチボール」と呼んで説明している。</p>
+  <p>質問役が言う疑問は、見る人がその時点で思いそうなことを選ぶ。説明役が難しい言葉を使ったら、質問役が聞き返す。見る人が先回りして分かりそうな所では、質問役が先に答えを言ってしまい、説明役が「その通り」と受ける。役割をたまに入れ替えると、単調さも減る。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ptuza-pNi7A?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【基礎から学ぶゆっくり解説】台本のコツは「会話のキャッチボール」！霊夢・魔理沙の頻出フレーズを学んで自然なやりとりを演出しよう" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【基礎から学ぶゆっくり解説】台本のコツは「会話のキャッチボール」！霊夢・魔理沙の頻出フレーズを学んで自然なやりとりを演出しよう（SS@YMM4 YouTubeの使い方をゆっくり解説）。説明と質問を行き来させる台本の書き方を、よく使う言い回しと一緒に説明している。<a class="yt" href="https://www.youtube.com/watch?v=ptuza-pNi7A" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>キャラクターの口調と性格を決める</h2>
+  <p>2人の口調と性格は、回によって変えずにそろえておく。ゆっくりの霊夢と魔理沙なら、魔理沙は「〜だぜ」と話す、霊夢は落ち着いて聞き返す、のように、多くの作品で共有されている口調がある。口調がそろっていると、字幕を見なくても誰が話しているかが分かり、セリフを書くときにも迷わない。性格を決めるときは、どちらが詳しく、どちらが見る人に近い立場なのかを先に決めると、セリフが自然に分かれる（動画2）。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/v1kuiU9pv2A?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【基礎から学ぶゆっくり解説】「霊夢」と「魔理沙」を理解してますか？キャラクターの性格や口調、視点を学べば台本のセリフがスラスラ書けるんです！「漫才」や「天然ボケ」を意識して視聴者の心を掴みましょう！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【基礎から学ぶゆっくり解説】「霊夢」と「魔理沙」を理解してますか？キャラクターの性格や口調、視点を学べば台本のセリフがスラスラ書けるんです！「漫才」や「天然ボケ」を意識して視聴者の心を掴みましょう！（SS@YMM4 YouTubeの使い方をゆっくり解説）。2人の性格と口調、どちらの立場から話すかを決めておく考え方。<a class="yt" href="https://www.youtube.com/watch?v=v1kuiU9pv2A" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
   <h2>1回のセリフの長さ</h2>
-  <p>1回のセリフが長すぎると、字幕が読みきれず、聞く側も疲れる。長い説明は、相づちや質問を挟んで区切る。セリフの長さを変えることで、会話のテンポも作れる。</p>
+  <p>ゆっくり実況では、セリフはふつう、声が鳴っている間だけ字幕として出る。1回のセリフが長いと、字幕が何行にもなって読みきれず、聞く側も疲れる。このサイトでは、1回のセリフを字幕1〜2行に収まる長さにすることを勧める。長い説明は質問や相づちをはさんで区切る（図2）。</p>
+  <figure class="fig" aria-label="長い説明を、質問と相づちで区切った台本の比較。区切ると1回のセリフが短くなる">
+    <svg viewBox="0 0 720 200" role="img">
+      <g font-size="14" text-anchor="end"><text x="124" y="59">区切らない</text><text x="124" y="119">区切る</text></g>
+      <g font-size="13" text-anchor="middle"><rect x="140" y="40" width="440" height="28" fill="#BFBF00"/><text x="360" y="59" style="fill:#000">説明が続く（字幕を何枚も読ませる）</text><rect x="140" y="100" width="146" height="28" fill="#BFBF00"/><text x="213" y="119" style="fill:#000">説明</text><rect x="290" y="100" width="40" height="28" fill="#BF0000"/><text x="310" y="119" style="fill:#fff">質問</text><rect x="334" y="100" width="146" height="28" fill="#BFBF00"/><text x="407" y="119" style="fill:#000">説明</text><rect x="484" y="100" width="50" height="28" fill="#BF0000"/><text x="509" y="119" style="fill:#fff">相づち</text><rect x="538" y="100" width="148" height="28" fill="#BFBF00"/><text x="612" y="119" style="fill:#000">説明</text></g>
+      <g font-size="12"><rect x="140" y="150" width="14" height="14" fill="#BFBF00"/><text x="160" y="162">説明する役</text><rect x="260" y="150" width="14" height="14" fill="#BF0000"/><text x="280" y="162">質問する役</text></g>
+      <text x="140" y="190" font-size="12" style="fill:#5C5C5C">説明の中身は同じ。区切ると1回のセリフが字幕1〜2行に収まり、聞く側が一息つける</text>
+    </svg>
+    <figcaption><span class="no">図2</span>長い説明を質問と相づちで区切る。棒の長さはセリフの長さ。区切った分だけ全体は少し長くなるが、見る人が付いてこられる。</figcaption>
+  </figure>
+  <p>字幕が読めるかどうかは、セリフの長さと声の速さで決まる。画編の「文字とタイポグラフィ」（<a href="#visual-4">2.4</a>）で紹介したNetflixの日本語字幕のガイドラインは、読む速さの上限を1秒あたり4文字としている。合成音声はふつう、これより速く読み上げる。声が速い回ほど、1回のセリフを短くしないと、字幕を読む人が置いていかれる。</p>
+
+  <h2>事実を確かめ、出典を残す</h2>
+  <p>解説の台本では、書いたことが正しいかを確かめる手間を惜しまない。調べた情報はどこに書いてあったか（本の題名、ページ、ウェブサイトの名前とURL）を台本の横にメモしておく。1つの情報源だけに頼らず、公式の発表や、もとの資料に当たれるものはそこまでたどる。調べた出典を動画の説明欄に載せておくと、見る人も確かめられ、間違いを指摘されたときに直しやすい。</p>
+  <p>ゲームの実況でも、攻略の情報やゲームの仕様を言うときは、どの版の話かを書いておく。アップデートで変わることがあるからだ。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>書いている本人には分かっている前提を、説明し忘れることがある。台本を書いたら、その話題を知らない人のつもりで読み返し、分からない所がないかを確かめる。</p>
+  <p>書いている本人には分かっている前提を、説明し忘れることがある。台本を書いたら、その話題を知らない人のつもりで読み返し、分からない言葉がそのまま出ていないかを確かめる。YMM4に入れて一度声で聞いてみると、目で読んだときには気づかなかった、長すぎるセリフや、同じ言い回しの繰り返しに気づける。</p>
+  <p>ボケやツッコミを入れすぎて、本題が進まなくなることもある。笑いを入れる所は、本題の区切りや、難しい説明の直後のような、見る人が一息つきたい所に絞る。</p>
 </template>
 
 <template id="body-yukkuri-3">
-  <h2>読みと抑揚を直す</h2>
-  <p>合成音声は、漢字の読みやアクセントを間違えることがある。固有名詞やゲーム用語は特に間違えやすい。読み上げソフトで読みを指定し直す、ひらがなで入力する、といった方法で直す。抑揚や速さを調整できるソフトなら、強調したい言葉で少しゆっくりにすると伝わりやすい。</p>
+  <p>合成音声は入力した文章をそのまま読み上げるので、読み間違いも、不自然なアクセントも、そのまま動画に残る。この章では、読みを直す辞書、アクセントと抑揚の調整、声の速さ、セリフの間、BGMと効果音との釣り合いを見ていく。</p>
+
+  <h2>読みを直す</h2>
+  <p>合成音声は、漢字の読みを間違えることがある。「今日（きょう／こんにち）」のように読みが複数ある言葉、ゲームの用語、人や場所の名前は特に間違えやすい。読み間違いを見つけたら、ソフトの辞書に正しい読みを登録する（辞書登録）。一度登録すれば、同じ言葉は次から正しく読まれる。辞書を使わずに、その場だけひらがなで入力する方法もあるが、字幕もひらがなになってしまうので、字幕と読みを別に指定できるソフトならそちらを使う。</p>
+  <p>読み間違いは目で台本を読んでいるだけでは見つからない。書き出す前に、字幕を見ずに声だけを通して聞き、引っかかる所に印を付けていく。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/QLxmpOYuRnQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくりのイントネーション、発音と辞書について解説！【YMM4解説/ゆっくりムービーメーカー4】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>ゆっくりのイントネーション、発音と辞書について解説！【YMM4解説/ゆっくりムービーメーカー4】（らみやみ）。読み間違いとイントネーションを、YMM4の辞書で直す方法。<a class="yt" href="https://www.youtube.com/watch?v=QLxmpOYuRnQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>アクセントと抑揚を直す</h2>
+  <p>AquesTalkのような音声合成では、言葉のどこを高く読むか（アクセント）や、どこで区切るかを、記号で細かく指定できる（動画2）。全部のセリフを直す必要はない。大事な言葉、問いの部分、オチの一言など、聞き手に一番届けたい所から直していく。</p>
+  <p>疑問文の語尾を上げる、強調したい言葉の前に短い間を入れる、強調したい言葉だけ少し遅く読ませる、といった調整で、同じ文章でも伝わり方が変わる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/BzM62t0vnS8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくり(AquesTalk)のアクセント記号を使いこなそう | ゆっくり解説の作り方「kanji2koe編」【ゆっくりムービーメーカー YMM4，Softalk，棒読みちゃん，ゆっくろいど，ゆくサク】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>ゆっくり(AquesTalk)のアクセント記号を使いこなそう | ゆっくり解説の作り方「kanji2koe編」【ゆっくりムービーメーカー YMM4，Softalk，棒読みちゃん，ゆっくろいど，ゆくサク】（ゆっくり不確かさchannel）。AquesTalkのアクセントや区切りを、記号で細かく指定する方法。<a class="yt" href="https://www.youtube.com/watch?v=BzM62t0vnS8" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>声の速さを決める</h2>
+  <p>声の速さはジャンルと内容で変える（動画3）。テンポのよい実況やギャグの多い茶番劇は速め、新しい言葉が次々に出てくる解説は少しゆっくりめにすると聞きやすい。キャラクターごとに少し速さを変えておくと、2人の声の違いが分かりやすくなる。</p>
+  <p>速さを変えたら、1回のセリフの長さ（<a href="#yukkuri-2">8D.2</a>）も見直す。声を速くすると、同じ長さのセリフでも字幕が出ている時間が短くなるからだ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/sMquZW_JI5w?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【基礎から学ぶゆっくり解説】ゆっくり動画のテンポ、速すぎ？遅すぎ？…ゆっくりボイスの速度を見直して調整しよう！実はジャンルによって最適な速度は変わるんです…YMM4特有のボイス調整までしっかり解説！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>【基礎から学ぶゆっくり解説】ゆっくり動画のテンポ、速すぎ？遅すぎ？…ゆっくりボイスの速度を見直して調整しよう！実はジャンルによって最適な速度は変わるんです…YMM4特有のボイス調整までしっかり解説！（SS@YMM4 YouTubeの使い方をゆっくり解説）。声の速さを、ジャンルに合わせて見直す考え方と、YMM4での調整。<a class="yt" href="https://www.youtube.com/watch?v=sMquZW_JI5w" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
   <h2>間の取り方</h2>
-  <p>セリフとセリフの間が詰まりすぎると慌ただしく、空きすぎると間延びする。ツッコミは少し早めに入れ、話題が変わる所では少し長めに間を取る。間の考え方は編集編の「テンポを作る」で扱っている。</p>
+  <p>セリフとセリフの間の長さでも、話の流れが伝わる（図1）。ボケにすぐツッコむ所は間を詰め、話題が変わる所は少し長めに空ける。間が全部同じだと、どこで話が切り替わったのかが分かりにくい。間とテンポの考え方は編集編の「テンポを作る」（<a href="#edit-3">5.3</a>）で扱った。</p>
+  <figure class="fig" aria-label="セリフの間の長さの例。ツッコミの前は0.2秒と短く、話題が変わる前は0.8秒と長い">
+    <svg viewBox="0 0 720 200" role="img">
+      <g font-size="12"><rect x="40" y="22" width="14" height="14" fill="#BFBF00"/><text x="60" y="34">キャラクターA</text><rect x="170" y="22" width="14" height="14" fill="#BF0000"/><text x="190" y="34">キャラクターB</text></g>
+      <g font-size="13" text-anchor="middle"><rect x="40" y="60" width="220" height="32" fill="#BFBF00"/><text x="150" y="81" style="fill:#000">ボケ</text><rect x="280" y="60" width="80" height="32" fill="#BF0000"/><text x="320" y="81" style="fill:#fff">ツッコミ</text><rect x="390" y="60" width="130" height="32" fill="#BFBF00"/><text x="455" y="81" style="fill:#000">説明</text><rect x="600" y="60" width="100" height="32" fill="#BF0000"/><text x="650" y="81" style="fill:#fff">次の話題</text></g>
+      <g font-size="12" text-anchor="middle"><path d="M260,100 L260,106 L280,106 L280,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="270" y="124">0.2秒</text><path d="M360,100 L360,106 L390,106 L390,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="375" y="124">0.3秒</text><path d="M520,100 L520,106 L600,106 L600,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="560" y="124">0.8秒</text></g>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="270" y="150">ツッコミは間を詰める</text><text x="560" y="150">話題が変わる所は空ける</text></g>
+      <line x1="40" y1="180" x2="140" y2="180" stroke="#000" stroke-width="2"/><text x="148" y="184" font-size="12" style="fill:#5C5C5C">1秒</text>
+    </svg>
+    <figcaption><span class="no">図1</span>セリフとセリフの間の例（秒数はこのサイトの目安で、決まりではない）。間の長さで、同じ話題の続きか、話が変わったかが伝わる。</figcaption>
+  </figure>
 
-  <h2>BGM・効果音とのバランス</h2>
-  <p>合成音声は、BGMの音量が大きいと埋もれやすい。声が鳴っている間はBGMを控えめにする。効果音は笑いどころや驚きの瞬間を強調するのに使うが、多すぎると声が聞き取りにくくなる。優先順位の考え方は音編の「音の情報量」で扱っている。</p>
+  <h2>BGM・効果音との釣り合い</h2>
+  <p>合成音声は人の声に比べて声の厚みが少なく、BGMの音量が大きいと埋もれやすい。声が鳴っている間はBGMを控えめにする（ダッキング、<a href="#sound-3">4.3</a>）。BGMは声と同じ高さの音が少ない曲、たとえば歌のない曲や、静かな曲を選ぶと、声とぶつかりにくい。</p>
+  <p>効果音は、ツッコミや驚きの瞬間を強めるのに使う。ただ、セリフごとに効果音を鳴らすと、声が聞き取りにくくなり、効果音そのものの意味も薄れる。効果音を鳴らす所は、話の山場や区切りに絞る。書き出す前に、動画全体の音の大きさが投稿先の目安に合っているかも確かめる（ラウドネス、<a href="#sound-3">4.3</a>）。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>イヤホンでは聞き取れても、スマホのスピーカーで聞くとBGMに声が埋もれることがある。書き出した後に、別の機器でも聞いて確かめる。</p>
+  <p>イヤホンでは聞き取れても、スマホのスピーカーで聞くとBGMに声が埋もれることがある。書き出した後に、スマホのスピーカーでも聞いて確かめる。</p>
+  <p>台本を直したときに、読みの辞書を登録した言葉を別の書き方に変えてしまい、また読み間違えることもある。台本を直したら、直した所だけでも、もう一度声で聞く。</p>
 </template>
 
 <template id="body-yukkuri-4">
+  <p>ゆっくり実況の画面には、ゲームや資料などの本編、キャラクターの立ち絵、字幕が同時に並ぶ。どこに何を置くかが決まっていないと、見る人はどこを見ればいいか迷う。この章では、画面の領域の分け方、立ち絵の向き、表情と動き、立ち絵の素材の権利を見ていく。</p>
+
   <h2>画面の領域を決める</h2>
-  <p>ゆっくり実況の画面には、ゲームなどの本編の画面、キャラクターの立ち絵、字幕が同時に並ぶ。まず、本編をどれだけの大きさで見せるか、立ち絵と字幕をどこに置くかを決める。本編の大事な情報（体力の表示やミニマップなど）に、立ち絵や字幕が重ならないようにする。</p>
-  <p>レイアウトは、回によって変えずに統一しておくと、見る人がどこを見ればいいか迷わない。</p>
+  <p>まず、本編をどれだけの大きさで見せるか、立ち絵と字幕をどこに置くかを決める（図1）。よく使われるのは、本編を画面いっぱいに置き、立ち絵を右下、字幕を下の帯にまとめる配置だ。体力の表示やミニマップのような、本編の大事な情報には立ち絵や字幕を重ねない。ゲームによって大事な情報の場所は違うので、遊ぶゲームの画面を見てから配置を決める。</p>
+  <p>解説では、画面の中央に資料の画像や図を置き、立ち絵を左右の端に置くことが多い。どの配置でも、三分割の線（<a href="#visual-1">2.1</a>）を下敷きにして、要素の中心や端を線と交点にそろえると、画面がまとまって見える。</p>
+  <figure class="fig" aria-label="ゆっくり実況の画面配置の例。体力とミニマップは隠さず、立ち絵は右下の区画、字幕は下の帯に固定する">
+    <svg viewBox="0 0 720 265" role="img">
+      <rect x="160" y="20" width="400" height="225" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="293.3" y1="20" x2="293.3" y2="245"/><line x1="426.7" y1="20" x2="426.7" y2="245"/><line x1="160" y1="95" x2="560" y2="95"/><line x1="160" y1="170" x2="560" y2="170"/></g>
+      <rect x="172" y="32" width="90" height="12" fill="#BF0000"/>
+      <rect x="500" y="32" width="48" height="48" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="524" cy="56" r="4" fill="#BF0000"/>
+      <g fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="3 3"><rect x="167" y="27" width="100" height="22"/><rect x="495" y="27" width="58" height="58"/></g>
+      <g stroke="#000" stroke-width="2"><circle cx="473.3" cy="193" r="18" fill="#BF0000"/><circle cx="513.3" cy="193" r="18" fill="#BFBF00"/></g>
+      <rect x="160" y="211" width="400" height="34" fill="#000" opacity=".8"/><rect x="260" y="225" width="200" height="6" fill="#fff"/>
+      <g stroke="#000" stroke-width="1"><line x1="150" y1="38" x2="167" y2="38"/><line x1="150" y1="228" x2="160" y2="228"/><line x1="553" y1="56" x2="566" y2="56"/><line x1="531.3" y1="193" x2="566" y2="193"/></g>
+      <g font-size="13" text-anchor="end"><text x="146" y="42">体力の表示（隠さない）</text><text x="146" y="232">字幕は下の帯に固定</text></g>
+      <g font-size="13"><text x="570" y="60">ミニマップ（隠さない）</text><text x="570" y="197">立ち絵は右下にまとめる</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>ゆっくり実況の画面配置の例。点線は三分割の線。2人の立ち絵のまとまりの中心を右下の区画の真ん中に、字幕の中心を画面の真ん中に合わせている。ゲームの大事な表示（点線の四角）には何も重ねない。</figcaption>
+  </figure>
+  <p>決めた配置は回によって変えずに統一する。同じシリーズを続けて見る人は、どこに何があるかを覚えているので、配置が毎回同じなら、目を動かさずに話に集中できる。</p>
+
+  <h2>立ち絵の向き</h2>
+  <p>人は、絵の中の人物が見ている方向へ目を向ける。画面の端に置いた立ち絵が画面の外を向いていると、見る人の目も画面の外へ流れる。立ち絵は画面の内側、資料や本編のほうへ向ける（図2）。左右の端に2人を置くときは、2人とも中央を向かせる。立ち絵の素材が1方向しか向いていないときは、左右を反転して使う。</p>
+  <figure class="fig" aria-label="立ち絵の向きの比較。外を向くと視線が画面の外へ逃げ、内を向くと視線が資料へ向かう">
+    <svg viewBox="0 0 720 240" role="img">
+      <rect x="30" y="20" width="300" height="169" fill="#fff" stroke="#000" stroke-width="2"/><rect x="90" y="50" width="130" height="80" fill="#32006A" opacity=".25" stroke="#32006A" stroke-width="2"/><circle cx="280" cy="90" r="26" fill="#BFBF00" stroke="#000" stroke-width="2"/><circle cx="282" cy="86" r="3" fill="#000"/><circle cx="294" cy="86" r="3" fill="#000"/><line x1="310" y1="90" x2="360" y2="90" stroke="#000" stroke-width="2"/><polygon points="352,84 364,90 352,96" fill="#000"/><rect x="390" y="20" width="300" height="169" fill="#fff" stroke="#000" stroke-width="2"/><rect x="450" y="50" width="130" height="80" fill="#32006A" opacity=".25" stroke="#32006A" stroke-width="2"/><circle cx="640" cy="90" r="26" fill="#BFBF00" stroke="#000" stroke-width="2"/><circle cx="626" cy="86" r="3" fill="#000"/><circle cx="638" cy="86" r="3" fill="#000"/><line x1="610" y1="90" x2="590" y2="90" stroke="#000" stroke-width="2"/><polygon points="592,84 580,90 592,96" fill="#000"/>
+      <g font-size="14" text-anchor="middle"><text x="180" y="214">外を向く</text><text x="540" y="214">内を向く</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="180" y="234">見る人の目も画面の外へ流れる</text><text style="fill:#5C5C5C" x="540" y="234">見る人の目が資料へ向かう</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>立ち絵の向き。画面の端に置く立ち絵は、画面の内側（資料や本編）を向けると、見る人の目もそちらへ向かう（<a href="#visual-1">2.1</a>の視線の考え方）。</figcaption>
+  </figure>
 
   <h2>立ち絵の表情と動き</h2>
-  <p>立ち絵の表情を、話の内容に合わせて変えると、感情が伝わりやすくなる。話しているキャラクターの口を動かす、少し揺らすといった動きも、誰が話しているかを示す合図になる。動かしすぎると本編から目がそれるので、控えめにする。</p>
+  <p>立ち絵の表情を、話の内容に合わせて変えると、感情が伝わりやすくなる。驚く、笑う、困る、怒る、くらいの表情があれば、ほとんどの場面に対応できる。話しているキャラクターの口を声に合わせて開け閉めする口パク、ときどき目を閉じるまばたきは、誰が話しているかの合図になり、立ち絵が生きて見える（動画1、動画2）。</p>
+  <p>体を揺らす、跳ねる、といった動きは、驚きや笑いの瞬間に絞る。いつも動いていると、本編から目がそれる。立ち絵の動きは動き編の「動きの設計」（<a href="#motion-1">3.1</a>）と同じく、何のために動かすのかを決めてから付ける。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/9Vwt58LR4cg?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="動く立ち絵の導入/口パクをYMM4だけで設定【ゆっくりムービーメーカー4解説】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>動く立ち絵の導入/口パクをYMM4だけで設定【ゆっくりムービーメーカー4解説】（らみやみ）。動く立ち絵を読み込み、口パクを設定する手順。<a class="yt" href="https://www.youtube.com/watch?v=9Vwt58LR4cg" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/Y-sqjufK5JM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【2022最新版】ゆっくりムービーメーカー4 口パク・まばたき・ほっぺのやり方解説！ゆっくり実況の作り方" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【2022最新版】ゆっくりムービーメーカー4 口パク・まばたき・ほっぺのやり方解説！ゆっくり実況の作り方（無坂AI）。口パク、まばたきなど、立ち絵を生きて見せる細かい動きの付け方。<a class="yt" href="https://www.youtube.com/watch?v=Y-sqjufK5JM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>立ち絵の素材の権利</h2>
+  <p>ゆっくりの立ち絵は、絵を描いた人が素材として配布しているものを使うことが多い。素材には、配布している人が決めた利用規約がある。収益化してよいか、作者の名前をどこにどう書くか、絵を加工してよいか、を使う前に読んでおく。規約は素材ごとに違うので、2つ以上の素材を組み合わせるときは、それぞれの規約を確かめる。『東方Project』のキャラクターを使う場合は、『東方Project』のガイドライン（<a href="#yukkuri-1">8D.1</a>）にも従う。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>立ち絵を大きくしすぎると、本編の画面が狭くなる。縦型やスマホで見られることも考えて、小さな画面でも本編が見えるかを確かめる。</p>
+  <p>立ち絵を大きくしすぎると、本編の画面が狭くなる。スマホの小さな画面で見ても、本編の様子が分かるかを確かめる。縦型の短い動画に作り直すときは、横型の配置をそのまま縮めず、本編を上、立ち絵と字幕を下、のように並べ直す。</p>
 </template>
 
 <template id="body-yukkuri-5">
-  <h2>セリフ字幕の読みやすさ</h2>
-  <p>ゆっくり実況では、合成音声の聞き取りにくさを補うため、セリフを全て字幕で出すことが多い。字幕は、背景のゲーム画面に負けないよう、縁取りや帯で読みやすくする。1行に入れる文字数を決めておくと、読む目の動きが安定する。読みやすさの考え方は画編の「文字とタイポグラフィ」で扱っている。</p>
+  <p>ゆっくり実況では、合成音声の聞き取りにくさを補うため、セリフを全て字幕で出すことが多い。音を消して見る人もいるので、字幕だけで話が分かることも大事だ。この章では、セリフ字幕の読みやすさ、キャラクターごとの色分け、字幕の切り替え、強調テロップの使い方を見ていく。</p>
 
-  <h2>強調テロップ</h2>
-  <p>セリフ字幕とは別に、大事な言葉や笑いどころを大きく出す強調テロップがある。字幕と同じ見た目にすると埋もれるので、大きさ、色、位置、動きで区別する。使いすぎると強調の意味が薄れる。</p>
+  <h2>セリフ字幕の読みやすさ</h2>
+  <p>ゲームの画面は、明るい所と暗い所が場面ごとに入れ替わる。白い字幕は明るい所で背景に溶け、黒い字幕は暗い所で見えなくなる。字幕には縁取りを付けるか、下に半透明の帯を敷き、どの背景の上でも字の形が残るようにする（図1）。書体は、線の太さがそろったゴシック体が読みやすい（<a href="#visual-4">2.4</a>）。</p>
+  <figure class="fig" aria-label="明るい縞の背景に白い字幕を置いた比較。縁取りがないと読みにくく、縁取りがあると読める">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="30" y="20" width="20" height="150" fill="#fff"/><rect x="50" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="70" y="20" width="20" height="150" fill="#fff"/><rect x="90" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="110" y="20" width="20" height="150" fill="#fff"/><rect x="130" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="150" y="20" width="20" height="150" fill="#fff"/><rect x="170" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="190" y="20" width="20" height="150" fill="#fff"/><rect x="210" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="230" y="20" width="20" height="150" fill="#fff"/><rect x="250" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="270" y="20" width="20" height="150" fill="#fff"/><rect x="290" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="310" y="20" width="20" height="150" fill="#fff"/><rect x="330" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="370" y="20" width="20" height="150" fill="#fff"/><rect x="390" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="410" y="20" width="20" height="150" fill="#fff"/><rect x="430" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="450" y="20" width="20" height="150" fill="#fff"/><rect x="470" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="490" y="20" width="20" height="150" fill="#fff"/><rect x="510" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="530" y="20" width="20" height="150" fill="#fff"/><rect x="550" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="570" y="20" width="20" height="150" fill="#fff"/><rect x="590" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="610" y="20" width="20" height="150" fill="#fff"/><rect x="630" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="650" y="20" width="20" height="150" fill="#fff"/><rect x="670" y="20" width="20" height="150" fill="#BFBFBF"/>
+      <g fill="none" stroke="#000" stroke-width="2"><rect x="30" y="20" width="320" height="150"/><rect x="370" y="20" width="320" height="150"/></g>
+      <g font-size="24" text-anchor="middle"><text x="190" y="140" style="fill:#fff">ここで右に曲がるぜ</text><text x="530" y="140" style="fill:#fff;stroke:#000;stroke-width:6px;stroke-linejoin:round;paint-order:stroke">ここで右に曲がるぜ</text></g>
+      <g font-size="14" text-anchor="middle"><text x="190" y="196">縁取りなし</text><text x="530" y="196">縁取りあり</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="190" y="218">明るい所で字が背景に溶ける</text><text style="fill:#5C5C5C" x="530" y="218">どの背景の上でも字の形が残る</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>字幕の縁取り。ゲームの画面は明るい所と暗い所が入れ替わるので、字幕は縁取りか帯で、どちらの上でも読めるようにする。</figcaption>
+  </figure>
+  <p>字幕の位置と大きさは固定する。毎回同じ場所に同じ大きさで出ると、見る人の目は字幕の場所を覚え、読む目の動きが安定する。1行に入れる文字数も決めておき、それを超えるセリフは2行にするか、台本の段階で区切る（<a href="#yukkuri-2">8D.2</a>）。行を変える位置は、言葉の途中ではなく、意味の切れ目にする。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/bLbYJ1ZthQE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ゆっくり解説】字幕のクオリティを上げる方法！！！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【ゆっくり解説】字幕のクオリティを上げる方法！！！（へるさん）。字幕の書体、縁取り、位置など、読みやすさを上げる工夫。<a class="yt" href="https://www.youtube.com/watch?v=bLbYJ1ZthQE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
 
   <h2>キャラクターごとの色分け</h2>
-  <p>キャラクターごとに字幕の色を決めておくと、誰が話しているかがすぐ分かる。色で情報を分ける考え方は、画編の「色」で扱っている。</p>
+  <p>キャラクターごとに字幕の色（文字の色や縁取りの色）を決めておくと、誰が話しているかがすぐ分かる。ゆっくりの霊夢なら赤、魔理沙なら黄、のように、キャラクターの服や髪の色に合わせると覚えやすい。色で情報を分ける考え方は、画編の「色」（<a href="#visual-3">2.3</a>）で扱った。色の差だけに頼ると、色の見分けにくい人には伝わらないので、立ち絵の口パクや字幕の位置など、ほかの手がかりも合わせて使う。</p>
+
+  <h2>字幕を切り替える</h2>
+  <p>セリフ字幕は、声が鳴り始めると同時に出て、次のセリフに切り替わる。切り替えの瞬間に一瞬だけ何も出ていないと、字幕がちらついて見える。前の字幕を次の字幕が出るまで残すか、切り替えの間隔を詰めるかを、ソフトの設定で決めておく（動画2）。セリフ字幕には、出るときの動きを付けないことが多い。毎回動くと、読み始めるのが遅れるからだ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/WoGCyJshqUM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="0.0ミリ秒・・・？　テロップ表示間隔機能【ゆっくりムービーメーカー４】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>0.0ミリ秒・・・？　テロップ表示間隔機能【ゆっくりムービーメーカー４】（thy・All /yukkuri）。YMM4で字幕が切り替わる間隔を調整する機能の説明。<a class="yt" href="https://www.youtube.com/watch?v=WoGCyJshqUM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>強調テロップ</h2>
+  <p>セリフ字幕とは別に、大事な言葉や笑いどころを大きく出す強調テロップがある。セリフ字幕と同じ見た目にすると埋もれるので、大きさ、色、位置ではっきり区別する（図2）。強調テロップは短く、多くても数語にする。数が多いと、どれが本当に大事なのかが分からなくなる。1本の中で、強調テロップを使う所は、話の山場に絞る。</p>
+  <p>画面の中の文字はセリフ字幕、強調テロップ、注釈（「※」で付ける補足や出典）の3種類に分けて、大きさの段階を決めておくとよい。どの文字も同じ大きさだと、どれから読めばいいか分からない。</p>
+  <figure class="fig" aria-label="画面の中の3種類の文字。強調テロップは大きく上の横線に、セリフ字幕は下の帯に固定、注釈は小さく左上に">
+    <svg viewBox="0 0 720 300" role="img">
+      <rect x="40" y="15" width="480" height="270" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="200" y1="15" x2="200" y2="285"/><line x1="360" y1="15" x2="360" y2="285"/><line x1="40" y1="105" x2="520" y2="105"/><line x1="40" y1="195" x2="520" y2="195"/></g>
+      <text x="52" y="33" font-size="12" style="fill:#5C5C5C">※2026年11月時点の仕様</text>
+      <text x="280" y="122" font-size="48" font-weight="700" text-anchor="middle" style="fill:#BF0000;stroke:#fff;stroke-width:8px;stroke-linejoin:round;paint-order:stroke">全滅！</text>
+      <rect x="40" y="245" width="480" height="40" fill="#000" opacity=".8"/>
+      <text x="280" y="271" font-size="18" text-anchor="middle" style="fill:#fff">まさか、ここで全滅するとはな</text>
+      <g stroke="#000" stroke-width="1"><line x1="210" y1="29" x2="536" y2="29"/><line x1="356" y1="105" x2="536" y2="105"/><line x1="520" y1="265" x2="536" y2="265"/></g>
+      <g font-size="13"><text x="540" y="33">注釈：小さく端に</text><text x="540" y="109">強調：大きく短く、たまに</text><text x="540" y="269">字幕：位置と大きさを固定</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>画面の中の3種類の文字。大きさの差をはっきり付けると、どれを先に読むかが迷わずに決まる（<a href="#moji-3">8B.3</a>のジャンプ率）。強調テロップは、文字の中心を上の横線に合わせている。</figcaption>
+  </figure>
+  <p>色の意味も、1本の中でそろえる。赤を「注意」に使ったら、ほかの意味では使わない。強調テロップの色、注釈の色、キャラクターの色が重ならないように、最初に色の割り当てを決めておく。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>字幕と音声の内容がずれていることがある。台本を直したときに、字幕と音声の片方だけを直してしまうのが原因になりやすい。書き出す前に、音声を聞きながら字幕を通して確かめる。</p>
+  <p>字幕と音声の中身がずれていることがある。台本を直したときに、字幕と読みの片方だけを直してしまうのが原因になりやすい。書き出す前に、音声を聞きながら字幕を通して読み、ずれがないかを確かめる。</p>
+  <p>強調テロップが、ゲームの大事な表示や立ち絵に重なっていないかも確かめる。強調テロップは大きいので、置く場所によっては本編を隠してしまう。</p>
 </template>
 
 <template id="body-yukkuri-6">
+  <p>ゆっくり実況のうち、ゲームの実況では、遊んだ様子の録画が本編の素材になる。録画は長く、そのまま並べると間延びする。この章では、素材の録画、録りながら目印を付けること、話に合わせて素材を切る方法、早送りと速さの変え方、ネタバレの扱いを見ていく。</p>
+
   <h2>素材を録画する</h2>
-  <p>ゲームの画面は、OBS Studioなどの録画ソフトや、ゲーム機の録画機能で録る。録画の解像度とfpsは、書き出す動画に合わせておくと、後で変換しなくて済む。長時間の録画はファイルが大きくなるので、保存先の空きを確かめておく。</p>
+  <p>パソコンのゲームの画面は、OBS Studioのような録画ソフトで録る。ゲーム機の画面は、ゲーム機の録画機能か、キャプチャーボード（ゲーム機の映像をパソコンに取り込む機器）とOBS Studioで録る（動画1、動画2）。録画の解像度とfpsは、書き出す動画に合わせておくと、後で変換しなくて済む（<a href="#prep-1">1.1</a>、<a href="#prep-2">1.2</a>）。ゲームの音と、ほかの音（パソコンの通知音など）が混ざらないよう、録る前に通知を切っておく。</p>
+  <p>長い時間を録るとファイルが大きくなるので、保存先の空きを確かめておく。1時間の録画で数十GBになることもある。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/iXrlNeyM4zA?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【とっても丁寧解説】OBS Studioゲーム動画向け高画質録画設定：PS5&amp;Switchなどを高画質で録画！【2024年末最新完全ガイド】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【とっても丁寧解説】OBS Studioゲーム動画向け高画質録画設定：PS5&amp;Switchなどを高画質で録画！【2024年末最新完全ガイド】（きょうのクリエイト）。OBS Studioで、ゲーム機の画面をきれいに録る設定。<a class="yt" href="https://www.youtube.com/watch?v=iXrlNeyM4zA" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/dEI60pj1mMw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="OBSでPCゲームを録画する方法！YouTube投稿に向けて、出力・音声・映像・オーディオ詳細・ゲーム画面などの設定方法を紹介します。" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>OBSでPCゲームを録画する方法！YouTube投稿に向けて、出力・音声・映像・オーディオ詳細・ゲーム画面などの設定方法を紹介します。（meoTube）。パソコンのゲームをOBS Studioで録るときの、出力と音声の設定。<a class="yt" href="https://www.youtube.com/watch?v=dEI60pj1mMw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>録りながら目印を付ける</h2>
+  <p>録画の量が多いと、使う場面を探すだけで時間がかかる。遊びながら、面白かった場面、失敗した場面、台本に使えそうな場面の時刻をメモしておくと、見返す時間が短くなる（図1）。メモは「12:30 ボスの2回目で盾が間に合った」のように、時刻と一言で十分だ。このメモがそのまま台本のたたき台になる。</p>
 
   <h2>話に合わせて素材を切る</h2>
-  <p>録画した素材は、台本の話の流れに合わせて切り、並べる。話に関係のない移動や待ち時間は、早送りにするか、切って詰める。逆に、話の見せ場になる場面は、ゆっくり見せる。素材の切り方は、話の構成に従う。</p>
+  <p>録画した素材は台本の話の流れに合わせて切り、並べる。話に関係のない移動、待ち時間、同じ操作の繰り返しは、切って詰めるか、早送りにする。逆に、話の見せ場になる場面は元の速さで残し、場合によってはスローにする（図1）。</p>
+  <figure class="fig" aria-label="長い録画から使う所だけを選んで短い動画にする図。録りながら付けた目印の所を使い、移動の場面は早送りにする">
+    <svg viewBox="0 0 720 215" role="img">
+      <g font-size="13"><text x="40" y="36">録画（全部）</text><text x="40" y="176">完成（使う所だけ）</text></g>
+      <polygon points="85,44 95,44 90,54" fill="#000"/><polygon points="255,44 265,44 260,54" fill="#000"/><polygon points="375,44 385,44 380,54" fill="#000"/><polygon points="595,44 605,44 600,54" fill="#000"/>
+      <g stroke="#000" stroke-width="1.5" fill="none"><rect x="40" y="60" width="640" height="24"/></g>
+      <line x1="120" y1="84" x2="70" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="280" y1="84" x2="124" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="425" y1="84" x2="193" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="515" y1="84" x2="253.25" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="630" y1="84" x2="298.5" y2="130" stroke="#9A9A9A" stroke-width="1"/><rect x="40" y="60" width="50" height="24" fill="#D9D9D9"/><rect x="90" y="60" width="60" height="24" fill="#32006A"/><rect x="150" y="60" width="110" height="24" fill="#D9D9D9"/><rect x="260" y="60" width="40" height="24" fill="#32006A"/><rect x="300" y="60" width="80" height="24" fill="#D9D9D9"/><rect x="380" y="60" width="90" height="24" fill="#32006A"/><rect x="470" y="60" width="90" height="24" fill="#9B80B5"/><rect x="560" y="60" width="40" height="24" fill="#D9D9D9"/><rect x="600" y="60" width="60" height="24" fill="#32006A"/><rect x="660" y="60" width="20" height="24" fill="#D9D9D9"/><rect x="40" y="130" width="60" height="24" fill="#32006A"/><rect x="104" y="130" width="40" height="24" fill="#32006A"/><rect x="148" y="130" width="90" height="24" fill="#32006A"/><rect x="242" y="130" width="22.5" height="24" fill="#9B80B5"/><rect x="268.5" y="130" width="60" height="24" fill="#32006A"/>
+      <g font-size="12" text-anchor="middle"><text x="515" y="77" style="fill:#fff">×4</text><text x="253.25" y="147" style="fill:#fff">×4</text></g>
+      <g font-size="12"><polygon points="335,190 345,190 340,200" fill="#000"/><text x="352" y="200">録りながら付けた目印</text><rect x="490" y="189" width="14" height="14" fill="#32006A"/><text x="510" y="200">使う</text><rect x="550" y="189" width="14" height="14" fill="#9B80B5"/><text x="570" y="200">早送り</text><rect x="620" y="189" width="14" height="14" fill="#D9D9D9"/><text x="640" y="200">切る</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>長い録画から使う所を選ぶ。録りながら目印を付けておくと、見返す時間が短くなる。移動や待ち時間は切るか早送りにし、話の見せ場は元の速さで残す。</figcaption>
+  </figure>
+  <p>早送りにした所には「×4」のように倍率を小さく出しておくと、見る人は時間が飛んだことが分かる。切った所の前後で画面が急に変わるときは、短いつなぎ（暗転や、場所や時間を示すテロップ）を入れる。どこを残すかの判断は台本の1文（<a href="#yukkuri-2">8D.2</a>）に戻って決める。その1文に関係しない場面は、どんなに面白くても別の回に回す（動画3）。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/B9s_zvM94-o?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゲーム実況者になりたい人！カットをして映像を見やすくしていこう【編集編その１】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>ゲーム実況者になりたい人！カットをして映像を見やすくしていこう【編集編その１】（びんちゃん&amp;つるしたさん）。ゲーム実況の録画から、見やすくなるように切る所を選ぶ考え方。<a class="yt" href="https://www.youtube.com/watch?v=B9s_zvM94-o" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>テンポを保つ</h2>
+  <p>ゆっくり実況のテンポはセリフの間（<a href="#yukkuri-3">8D.3</a>）と、素材の切り方の両方で決まる。セリフが続いているのに画面が長く止まっている、画面が動いているのにセリフがない、という所が続くと、見る人は飽きる。セリフのない所が続くときは、BGMや効果音、強調テロップで間を埋めるか、その部分を短くする。テンポの考え方は編集編の「テンポを作る」（<a href="#edit-3">5.3</a>）で扱った。</p>
+
+  <h2>ネタバレとゲームのガイドライン</h2>
+  <p>物語のあるゲームでは、どこまで見せるかに気をつける。ゲームの会社によっては、エンディングや物語の大事な場面の公開を禁じたり、発売からしばらくの間は公開できる範囲を決めたりしている。投稿する前に、そのゲームのガイドライン（<a href="#yukkuri-1">8D.1</a>）をもう一度確かめる。物語の結末に触れる回は、動画の題名やサムネイルにネタバレを入れず、冒頭でネタバレがあることを伝える。</p>
+  <p>書き出しの設定は、Vlog編の「色と仕上げ」（<a href="#vlog-6">8A.6</a>）で紹介したYouTubeの推奨の設定が目安になる。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>録画の量が多すぎると、使う場面を探すだけで時間がかかる。録画しながら、面白い場面の時刻をメモしておくと、編集が速くなる。ゲームによっては、配信や動画投稿のガイドラインがあるので、事前に確認する。</p>
+  <p>録画した時点の操作の失敗や、見せたくない画面（個人情報が写った通知など）は、書き出す前に見返して切る。とくに、パソコンの画面全体を録ったときは、ゲーム以外の画面が映り込んでいないかを確かめる。</p>
+  <p>録画を全部使おうとして、動画が長くなりすぎることもある。録画の長さと完成の長さは別物だと割り切り、台本の1文に必要な場面だけを残す。</p>
 </template>
 
 <template id="body-mad-1">
@@ -5307,6 +5607,22 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <text x="290" y="140" font-size="12" text-anchor="middle">当たると潰れる</text>
   </svg>
 </template>
+<template id="tipfig-kuchipaku">
+  <svg viewBox="0 0 360 120" role="img" aria-label="口を閉じる、半分開く、開くの3枚の絵を声に合わせて切り替える図">
+<g fill="#BFBF00" stroke="#000" stroke-width="2"><circle cx="60" cy="50" r="28"/><circle cx="180" cy="50" r="28"/><circle cx="300" cy="50" r="28"/></g>
+<g fill="#000"><circle cx="50" cy="44" r="3"/><circle cx="70" cy="44" r="3"/><circle cx="170" cy="44" r="3"/><circle cx="190" cy="44" r="3"/><circle cx="290" cy="44" r="3"/><circle cx="310" cy="44" r="3"/></g>
+<line x1="52" y1="62" x2="68" y2="62" stroke="#000" stroke-width="2"/>
+<ellipse cx="180" cy="62" rx="8" ry="4" fill="#000"/><ellipse cx="300" cy="63" rx="9" ry="8" fill="#000"/>
+<g font-size="13" text-anchor="middle"><text x="60" y="102">閉じる</text><text x="180" y="102">半分</text><text x="300" y="102">開く</text></g>
+  </svg>
+</template>
+<template id="tipfig-fuchidori">
+  <svg viewBox="0 0 360 112" role="img" aria-label="明るい背景と暗い背景にまたがる白い字に黒い縁取りを付け、どちらの上でも読める図">
+<rect x="20" y="10" width="160" height="70" fill="#fff" stroke="#000" stroke-width="1.5"/><rect x="180" y="10" width="160" height="70" fill="#5C5C5C" stroke="#000" stroke-width="1.5"/>
+<text x="180" y="60" font-size="36" text-anchor="middle" style="fill:#fff;stroke:#000;stroke-width:6px;stroke-linejoin:round;paint-order:stroke">縁取り字幕</text>
+<text x="180" y="104" font-size="12" text-anchor="middle" style="fill:#5C5C5C">明るい所でも暗い所でも字の形が残る</text>
+  </svg>
+</template>
 <template id="tipfig-ducking">
   <svg viewBox="0 0 360 148" role="img" aria-label="声が鳴っている間だけBGMの音量の線が下がる図">
 <text x="4" y="30" font-size="13" text-anchor="start">声</text>
@@ -5588,13 +5904,13 @@ var PARTS = [
    {id:"mg-5",pub:true,body:"body-mg-5",mins:5,title:"トランジション",sub:"場面をつなぐ動き",summary:"色の面で覆う、寄って中に入る、形を変える、形の中から見せる、の4つの型、つなぎ方が伝える2つの場面の関係、動きの向きをそろえる、つなぎの長さと拍まで。",outline:["形でつなぐ4つの型","つなぎ方が伝える意味","動きの向きをそろえる","つなぎの長さ","詰まりやすい所"],further:["moji-5","edit-1","mg-4"]},
    {id:"mg-6",pub:true,body:"body-mg-6",mins:7,title:"音と仕上げ",sub:"音ハメと書き出し",summary:"形の大きさと速さに合わせた効果音と強弱、拍とナレーションへの合わせ方、モーションブラーとシャッター角度、色と質感の仕上げ、グラデーションの段（バンディング）、書き出しと透明背景などの納品の形まで。",outline:["効果音で動きに手触りを付ける","拍に合わせる","モーションブラー","色と質感の仕上げ","グラデーションの段に気をつける","書き出しと納品","詰まりやすい所"],further:["sound-2","composite-5","moji-6"]}
   ]},
-  {id:"genre-yukkuri",k:"D",title:"ゆっくり実況",sub:"声と字幕で整理する",summary:"声と字幕のタイミング、画面レイアウトで情報を整理する力が中心になるジャンル。",articles:[
-   {id:"yukkuri-1",pub:true,tk:true,body:"body-yukkuri-1",mins:1,title:"ゆっくり実況で何を魅せるか",sub:"ジャンルの全体像",summary:"合成音声のキャラクターの掛け合いで、情報や面白さを整理して届けるジャンル。重要な軸と制作の流れ、参考にするものをまとめる。",outline:["このジャンルで何を魅せるか","重要な軸：音の情報量、レイアウト、構成","作り方の流れ","参考にするもの"]},
-   {id:"yukkuri-2",pub:true,tk:true,body:"body-yukkuri-2",mins:1,title:"台本を書く",sub:"掛け合いで情報を整理する",summary:"2人の掛け合いで、説明と面白さを両立させる台本の書き方。",outline:["何を伝える回か決める","掛け合いの役割分担","1回のセリフの長さ","詰まりやすい所"]},
-   {id:"yukkuri-3",pub:true,tk:true,body:"body-yukkuri-3",mins:1,title:"音声の調整",sub:"聞き取りやすい声にする",summary:"合成音声の読み間違いや抑揚を直し、BGMや効果音と聞き取りやすく混ぜる。",outline:["読みと抑揚を直す","間の取り方","BGM・効果音とのバランス","詰まりやすい所"]},
-   {id:"yukkuri-4",pub:true,tk:true,body:"body-yukkuri-4",mins:1,title:"立ち絵と画面レイアウト",sub:"どこに何を置くか",summary:"立ち絵、字幕、本編の画面を、1つの画面にどう配置するか。",outline:["画面の領域を決める","立ち絵の表情と動き","詰まりやすい所"]},
-   {id:"yukkuri-5",pub:true,tk:true,body:"body-yukkuri-5",mins:1,title:"字幕とテロップ",sub:"読ませる文字",summary:"セリフ字幕と強調テロップの読みやすさ、色分け、出すタイミング。",outline:["セリフ字幕の読みやすさ","強調テロップ","キャラクターごとの色分け","詰まりやすい所"]},
-   {id:"yukkuri-6",pub:true,tk:true,body:"body-yukkuri-6",mins:1,title:"素材の録画と編集",sub:"本編の画面を作る",summary:"ゲームなどの本編素材の録画と、話に合わせた切り方。",outline:["素材を録画する","話に合わせて素材を切る","詰まりやすい所"]}
+  {id:"genre-yukkuri",k:"D",title:"ゆっくり実況",sub:"声と字幕で整理する",summary:"台本と声と字幕で情報を整理するジャンル。構成・音・文字と配置・テンポの比重が大きい。",articles:[
+   {id:"yukkuri-1",pub:true,body:"body-yukkuri-1",mins:10,title:"ゆっくり実況で何を魅せるか",sub:"ジャンルの全体像",summary:"東方Projectの二次創作のアスキーアート、AquesTalk（2006年）とSofTalk、ニコニコ動画のゆっくり実況プレイ、ゆっくりMovieMakerまでの成り立ち、実況・解説・茶番劇の3つの型、重要な軸（構成、音、文字と配置、テンポ）、作り方の流れ、向いているツール（YMM4）とAquesTalkのライセンス、ゲームのガイドラインとYouTubeの収益化の方針、1分の掛け合いを作る練習まで。",outline:["ゆっくり実況の成り立ち","ゆっくり実況で魅せるもの","重要な軸：構成、音、文字と配置、テンポ","作り方の流れ","向いているツール","投稿して広告収入を得るときに気をつけること","参考にするもの","やってみよう：1分の掛け合いを作る"],further:["structure-3","sound-3","visual-4"]},
+   {id:"yukkuri-2",pub:true,body:"body-yukkuri-2",mins:7,title:"台本を書く",sub:"掛け合いで情報を整理する",summary:"伝えることを1文で決める、冒頭で問いを出し最後に答える構成、説明役と質問役の分担、キャラクターの口調、字幕1〜2行に収まるセリフの長さ、事実の確かめ方と出典の残し方まで。",outline:["何を伝える回か決める","冒頭で問いを出す","掛け合いの役割分担","キャラクターの口調と性格を決める","1回のセリフの長さ","事実を確かめ、出典を残す","詰まりやすい所"],further:["structure-1","structure-2","structure-3"]},
+   {id:"yukkuri-3",pub:true,body:"body-yukkuri-3",mins:5,title:"音声の調整",sub:"聞き取りやすい声にする",summary:"合成音声の読み間違いを辞書で直す、アクセントと抑揚の調整、ジャンルに合わせた声の速さ、セリフの間の長さ、BGMと効果音との釣り合いまで。",outline:["読みを直す","アクセントと抑揚を直す","声の速さを決める","間の取り方","BGM・効果音との釣り合い","詰まりやすい所"],further:["sound-3","edit-3","yukkuri-2"]},
+   {id:"yukkuri-4",pub:true,body:"body-yukkuri-4",mins:5,title:"立ち絵と画面レイアウト",sub:"どこに何を置くか",summary:"本編・立ち絵・字幕の領域を三分割の線にそろえて決める、立ち絵を画面の内側へ向ける、表情と口パク、立ち絵の素材の利用規約まで。",outline:["画面の領域を決める","立ち絵の向き","立ち絵の表情と動き","立ち絵の素材の権利","詰まりやすい所"],further:["visual-1","motion-1","yukkuri-5"]},
+   {id:"yukkuri-5",pub:true,body:"body-yukkuri-5",mins:5,title:"字幕とテロップ",sub:"読ませる文字",summary:"縁取りと帯で字幕を読みやすくする、キャラクターごとの色分け、字幕の切り替え、強調テロップと注釈の大きさの段階まで。",outline:["セリフ字幕の読みやすさ","キャラクターごとの色分け","字幕を切り替える","強調テロップ","詰まりやすい所"],further:["visual-4","visual-3","moji-3"]},
+   {id:"yukkuri-6",pub:true,body:"body-yukkuri-6",mins:5,title:"素材の録画と編集",sub:"本編の画面を作る",summary:"OBS Studioとキャプチャーボードでの録画、録りながら目印を付ける、話に合わせて切る・早送りにする、テンポを保つ、ネタバレとゲームのガイドラインまで。",outline:["素材を録画する","録りながら目印を付ける","話に合わせて素材を切る","テンポを保つ","ネタバレとゲームのガイドライン","詰まりやすい所"],further:["edit-3","prep-1","vlog-6"]}
   ]},
   {id:"genre-mad",k:"E",title:"音MAD",sub:"音が主役になる",summary:"音が主役で画が従になるジャンル。素材選びと音の編集が中心で、素材と権利の扱いも欠かせない。",articles:[
    {id:"mad-1",pub:true,tk:true,body:"body-mad-1",mins:1,title:"音MADで何を魅せるか",sub:"ジャンルの全体像",summary:"素材の声や音を楽曲に合わせて組み直すジャンル。重要な軸と制作の流れ、参考にするものをまとめる。",outline:["このジャンルで何を魅せるか","重要な軸：音、素材選び、タイミング","作り方の流れ","参考にするもの"]},
@@ -5843,6 +6159,13 @@ var GLOSSARY=[
  {t:"オーバーラッピング",img:"tipfig-stagger",d:"部分ごとに少しずつ遅れて動くこと。文字では、1文字ずつ動き始めをずらす形で使う。",l:"moji-5"},
  {t:"テロップ",d:"画面に重ねて出す文字。発言を読ませたり、強調したりする。",l:"cut-4"},
  {t:"立ち絵",d:"ゆっくり実況などで、画面の端に表示するキャラクターの絵。",l:"yukkuri-4"},
+ {t:"AquesTalk",d:"株式会社アクエストの音声合成エンジン。2006年に最初に公開された。ゆっくりの声として知られ、収益化する動画に使うには使用ライセンスが必要。",l:"yukkuri-1"},
+ {t:"ゆっくりMovieMaker",d:"ゆっくり実況用の動画編集ソフト。セリフを入力すると音声と字幕ができ、立ち絵が口を動かす。今の版はYMM4。",l:"yukkuri-1",a:["YMM4"]},
+ {t:"東方Project",d:"上海アリス幻樂団のZUN氏が作るゲームのシリーズ。ゆっくりは、このシリーズの二次創作から生まれた。",l:"yukkuri-1"},
+ {t:"辞書登録",d:"合成音声のソフトに、言葉の正しい読みやアクセントを登録すること。一度登録すれば、同じ言葉は次から正しく読まれる。",l:"yukkuri-3"},
+ {t:"口パク",img:"tipfig-kuchipaku",d:"声に合わせて、キャラクターの口の絵を閉じる・開くで切り替えること。誰が話しているかの合図になる。",l:"yukkuri-4"},
+ {t:"縁取り",img:"tipfig-fuchidori",d:"文字の外側に別の色の線を付けること。明るい背景でも暗い背景でも、字の形が残って読める。",l:"yukkuri-5"},
+ {t:"キャプチャーボード",d:"ゲーム機などの映像をパソコンに取り込む機器。録画ソフトと組み合わせて使う。",l:"yukkuri-6"},
  {t:"アセット",d:"作品の中で使う図形、イラスト、文字などの素材。",l:"mg-3"},
  {t:"アンカーポイント",img:"tipfig-anchor",d:"部品を回したり大きくしたりするときの中心になる点。真ん中に置くとその場で回り、端に置くと付け根から振れる。",l:"mg-3"},
  {t:"トランジション",d:"場面と場面をつなぐ切り替えの演出。",l:"mg-5"},
