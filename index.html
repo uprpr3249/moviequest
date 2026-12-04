@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
 <style>
 /* Direction: the SMPTE color-bar test pattern. Each 編 is one bar; its color follows it everywhere.
    Everything else stays black on white so the bars are the only loud thing. */
@@ -102,7 +103,7 @@ p,li{text-wrap:pretty}
 .strip a:hover{opacity:1}
 .snav{position:relative}
 .pmenu{position:absolute;left:0;right:0;top:10px;display:flex;gap:1px;background:var(--paper);height:76px;
-  visibility:hidden;transform:scaleY(0);transform-origin:top;transition:transform .18s cubic-bezier(.2,.7,.2,1),visibility 0s .18s;box-shadow:0 1px 0 var(--rule)}
+  visibility:hidden;transform:scaleY(0);transform-origin:top;transition:transform .18s cubic-bezier(.2,.7,.2,1),visibility 0s .18s;box-shadow:0 1px 0 var(--line)}
 .snav:hover .pmenu,.snav.open .pmenu,.snav:focus-within .pmenu{visibility:visible;transform:scaleY(1);transition:transform .18s cubic-bezier(.2,.7,.2,1),visibility 0s}
 .pmenu a{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:8px 8px 7px;text-decoration:none;min-width:0}
 .pmenu .nm{font-family:var(--display);font-size:clamp(.72rem,1.5vw,1rem);line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -137,7 +138,7 @@ p,li{text-wrap:pretty}
 .body .fig{margin:2em 0 2.2em}
 .body .fig svg{display:block;width:100%;height:auto}
 .body .fig video{display:block;width:100%;height:auto;background:#000}
-.body .fig svg text{font-family:var(--body);fill:var(--ink)}
+.body .fig svg text{font-family:var(--body)}
 .body .fig.render .shots{display:grid;gap:8px}.body .fig.render .c2{grid-template-columns:repeat(2,1fr)}.body .fig.render .c3{grid-template-columns:repeat(3,1fr)}.body .fig.render .c1{grid-template-columns:1fr}.body .fig.render .shot img{display:block;width:100%;height:auto;background:var(--shade)}.body .fig.render .shot .lb{display:block;margin-top:4px;font-size:.8rem;color:var(--gray);line-height:1.5}@media (max-width:560px){.body .fig.render .wide.c2,.body .fig.render .wide.c3{grid-template-columns:1fr}}
 .body .fig figcaption,.body .ref figcaption{margin-top:10px;font-size:.9rem;color:var(--gray);line-height:1.7}
 .body .fig figcaption .no,.body .ref figcaption .no{color:var(--ink);margin-right:.8em}
@@ -180,7 +181,7 @@ p,li{text-wrap:pretty}
 .tip .im{background:#fff;padding:10px;margin:4px 0 10px;width:min(19em,calc(100vw - 80px))}
 .tip .im svg{display:block;width:100%;height:auto}
 .tip .im .ph{display:flex;gap:4px}.tip .im .ph figure{margin:0;flex:1;min-width:0}.tip .im .ph img{display:block;width:100%;height:auto}.tip .im .ph figcaption{font-size:.72rem;line-height:1.4;color:#000;text-align:center;margin-top:3px}
-.tip .im svg text{font-family:var(--body);fill:var(--ink)}
+.tip .im svg text{font-family:var(--body)}
 .tip .tt{font-family:var(--display);font-size:.95rem;margin:0 0 4px}
 .tip p{margin:0}
 .tip a{display:inline-block;margin-top:6px;color:#fff;font-size:.82rem;opacity:.8}
@@ -257,13 +258,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <body>
 <div id="app"></div>
 <template id="body-intro-1">
-  <h2>映像は静止画の連続である</h2>
-  <p>まず仕組みの話から始める。映像とは静止画の連続である。フィルムのコマ、動画ファイルのフレーム、パラパラ漫画のページ。形は違っても、止まった絵を高速で切り替えることで「動いて見える」という点は共通している。パラパラ漫画は、1枚1枚はただの絵なのに、めくる速さが上がった瞬間にキャラクターが走り出す。映像の出発点は、静止画の集まりが時間の中で動きに変わる、この仕組みにある。</p>
+  <h2>映像は静止画の連続</h2>
+  <p>まず仕組みの話から始める。映像は静止画の連続だ。フィルムのコマ、動画ファイルのフレーム、パラパラ漫画のページ。形は違っても、止まった絵を高速で切り替えることで「動いて見える」点は共通している。パラパラ漫画は、1枚1枚はただの絵なのに、めくる速さが上がった瞬間にキャラクターが走り出す。止まった絵の集まりが時間の中で動きに変わる、これが映像の基本的な仕組みになる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/heRuLp7CyTM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The horse in motion (Eadweard Muybridge) 1878" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画1</span>The horse in motion (Eadweard Muybridge) 1878（Channel Stop）。1878年、マイブリッジが走る馬を連続写真で撮り、それを順に切り替えた映像。1枚ずつはただの写真だ。<a class="yt" href="https://www.youtube.com/watch?v=heRuLp7CyTM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
-  <p>ただし、これは仕組みの定義にすぎない。監視カメラの映像も名作映画も、仕組みの上ではどちらも静止画の連続だ。この定義だけでは良い映像とそうでない映像の違いを説明できない。その違いを言葉にすることが、このサイト全体の仕事になる。</p>
+  <p>ただし、これはあくまで仕組みの話だ。監視カメラの映像も名作映画も、仕組みの上ではどちらも静止画の連続で変わらない。これだけでは良い映像とそうでない映像の違いを説明できないので、その違いを言葉にしていくのがこのサイト全体のテーマになる。</p>
 
   <h2>物差し：どこで止めても、いい絵になる</h2>
   <p>良い映像を見分ける物差しとして、このサイトでは次の目安を使う。<strong>良い映像はどこで一時停止しても、いい絵になっている。</strong></p>
@@ -283,9 +284,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <p class="lab">このサイトの定義</p>
     <p class="q">良い映像は、どの要素にも「何を魅せたいか」の意図が設計されている。</p>
   </div>
-  <p>大事なのは「どの要素にも」の部分だ。ジャンルによって、要素の重みは変わる。画が主役の作品もあれば、音が主役の作品もある。重みが小さいことと、意図がないことは別の話だ。脇役の要素が「なんとなく」「初期設定のまま」になっている映像は、見る人に小さな引っかかりを残しやすい。目立たない要素にまで理由が通っている映像は、全体として強くなる。</p>
-  <p>偶然撮れた一瞬が良い、という反論もあるだろう。それでも、その一瞬を残し、その位置に置くと決めたのは作り手だ。意図は撮影の瞬間だけでなく、選ぶことと並べることにも宿る。</p>
-  <p>ここで言う要素とは本編を構成する6つ、画・動き・音・編集・合成・構成のことだ。良い映像の条件をこの6つに分け、1つずつ言葉にしていく。それがこのサイトのやり方である。</p>
+  <p>ここでポイントになるのが「どの要素にも」の部分だ。ジャンルによって、要素の重みは変わる。画が主役の作品もあれば、音が主役の作品もある。重みが小さいことと、意図がないことは別の話だ。脇役の要素が「なんとなく」「初期設定のまま」になっている映像は、見る人に小さな引っかかりを残しやすい。目立たない要素にまで理由が通っている映像は、全体として強くなる。</p>
+  <p>偶然撮れた一瞬が良い、という反論もあるだろう。それでも、その一瞬を残し、その位置に置くと決めたのは作り手だ。意図は撮影の瞬間だけでなく、選ぶことと並べることにも表れる。</p>
+  <p>ここで言う要素とは本編を構成する6つ、画・動き・音・編集・合成・構成のことだ。良い映像の条件をこの6つに分け、1つずつ言葉にしていく。</p>
 </template>
 <template id="body-intro-3">
   <h2>このサイトの立場：定義は物差しとして置く</h2>
@@ -298,19 +299,19 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>180度ルールは2人の会話のような場面で、2人を結ぶ想定線（イマジナリーライン）の片側からだけ撮る、というものだ。線を越えて反対側から撮ると、画面の中で2人の左右が入れ替わり、見る人は誰がどちらを向いているのか一瞬分からなくなる。30度ルールは同じ被写体を続けて映すとき、カメラの位置を30度以上変える、というものだ。角度の変化が小さいと、つなぎ目がジャンプカット（画面が飛んだように見えるつなぎ）に見えやすい。</p>
   <figure class="fig" aria-label="180度ルールの図：上から見た2人とカメラの位置">
     <svg viewBox="0 0 600 345" role="img">
-      <rect x="0" y="0" width="600" height="165" fill="#F2F2F2"/>
-      <text x="16" y="28" font-size="19">この側からなら、どこから撮ってもいい</text>
+      <rect x="0" y="165" width="600" height="180" fill="#F2F2F2"/>
+      <text x="300" y="30" font-size="18" text-anchor="middle" style="fill:#BF0000">線を越えると、AとBの左右が入れ替わる</text>
+      <g transform="translate(300,82) rotate(90)"><rect x="-18" y="-12" width="36" height="24" fill="#fff" stroke="#BF0000" stroke-width="2.5"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#fff" stroke="#BF0000" stroke-width="2.5"/></g>
+      <line x1="280" y1="62" x2="320" y2="102" stroke="#BF0000" stroke-width="3"/><line x1="320" y1="62" x2="280" y2="102" stroke="#BF0000" stroke-width="3"/>
       <line x1="0" y1="165" x2="600" y2="165" stroke="#BF0000" stroke-width="3" stroke-dasharray="10 7"/>
-      <text x="16" y="194" font-size="18" style="fill:#BF0000">イマジナリーライン</text>
+      <text x="16" y="152" font-size="18" style="fill:#BF0000">イマジナリーライン</text>
       <circle cx="220" cy="165" r="24" fill="#000"/><text x="220" y="171" font-size="20" text-anchor="middle" style="fill:#fff">A</text>
       <circle cx="380" cy="165" r="24" fill="#000"/><text x="380" y="171" font-size="20" text-anchor="middle" style="fill:#fff">B</text>
-      <g transform="translate(130,70) rotate(35)"><rect x="-18" y="-12" width="36" height="24" fill="#000"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#000"/></g>
-      <text x="86" y="122" font-size="18">カメラ1</text>
-      <g transform="translate(470,70) rotate(145)"><rect x="-18" y="-12" width="36" height="24" fill="#000"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#000"/></g>
-      <text x="436" y="122" font-size="18">カメラ2</text>
-      <g transform="translate(300,258) rotate(-90)"><rect x="-18" y="-12" width="36" height="24" fill="#fff" stroke="#BF0000" stroke-width="2.5"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#fff" stroke="#BF0000" stroke-width="2.5"/></g>
-      <line x1="280" y1="238" x2="320" y2="278" stroke="#BF0000" stroke-width="3"/><line x1="320" y1="238" x2="280" y2="278" stroke="#BF0000" stroke-width="3"/>
-      <text x="300" y="330" font-size="18" text-anchor="middle" style="fill:#BF0000">線を越えると、AとBの左右が入れ替わる</text>
+      <g transform="translate(130,258) rotate(-30)"><rect x="-18" y="-12" width="36" height="24" fill="#000"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#000"/></g>
+      <text x="130" y="300" font-size="18" text-anchor="middle">カメラ1</text>
+      <g transform="translate(470,258) rotate(-150)"><rect x="-18" y="-12" width="36" height="24" fill="#000"/><polygon points="18,-8 32,-14 32,14 18,8" fill="#000"/></g>
+      <text x="470" y="300" font-size="18" text-anchor="middle">カメラ2</text>
+      <text x="16" y="332" font-size="18">この側からなら、どこから撮ってもいい</text>
     </svg>
     <figcaption><span class="no">図1</span>180度ルールを上から見た図。カメラ1とカメラ2はどちらもAを左、Bを右に映す。線の反対側に置いたカメラでは、AとBの左右が逆になる。</figcaption>
   </figure>
@@ -352,7 +353,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>例3：ドグマ95</h2>
-  <p>1995年3月13日、デンマークの映画監督ラース・フォン・トリアーとトマス・ヴィンターベアは、パリで「ドグマ95」という映画運動を発表した。2人は「純潔の誓い」と呼ぶ10か条を自分たちに課した。撮影はロケのみでセットを持ち込まない、カメラは手持ち、映像と別に音を作らない、ジャンル映画は撮らない、監督の名前をクレジットしない、といった内容だ。</p>
+  <p>1995年3月、デンマークの映画監督ラース・フォン・トリアーとトマス・ヴィンターベアは、コペンハーゲンで宣言文に署名し（3月13日）、同月20日にパリで「ドグマ95」という映画運動を発表した。2人は「純潔の誓い」と呼ぶ10か条を自分たちに課した。撮影はロケのみでセットを持ち込まない、カメラは手持ち、映像と別に音を作らない、ジャンル映画は撮らない、監督の名前をクレジットしない、といった内容だ。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/lZg46C_wAUY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Festen (1998) - Trailer HQ - DK Version" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画3</span>Festen (1998) - Trailer HQ - DK Version（Nimbus Film）。『セレブレーション』の予告編。制作会社による公開。手持ちカメラとロケ撮影の質感が分かる。<a class="yt" href="https://www.youtube.com/watch?v=lZg46C_wAUY" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -360,9 +361,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>ここでのルールは誰かに守らされるものとして作られてはいない。豪華なセットや後付けの音楽に頼らない映画を撮るために、作り手が自分から選んだ縛りだ。ルールそのものが一つの流派の主張になっている。しかも、作った本人たちも完全には守れていない。ヴィンターベアは『セレブレーション』の撮影中に窓を覆った（小道具と照明を足した）と告白しており、トリアーも『イディオッツ』で音楽を使っている。運動は2005年に終わった。</p>
 
   <h2>型とどう付き合うか</h2>
-  <p>3つの例を並べると、型やルールの正体が見えてくる。どの型も、誰かが「見る人に何を伝えたいか」を考えた末に残した答えだ。180度ルールは「空間を迷わせない」ための答えで、ドグマ95は「飾りに頼らない」ための答えだった。</p>
+  <p>3つの例を並べると、型やルールが何のために作られてきたかが見えてくる。どれも、誰かが「見る人に何を伝えたいか」を考えた末に残した答えだ。180度ルールは「空間を迷わせない」ための答えで、ドグマ95は「飾りに頼らない」ための答えだった。</p>
   <p>だから、このサイトは型を否定しない。型は先人が出した答えの集まりとして役に立つ。特に仕事で映像を作る場合、型は人と人をつなぐ共通言語になる。監督やクライアントと話すとき、「ここは線を越えてもいいですか」と言えるのは、全員が同じ型を知っているからだ。</p>
-  <p>型を破るのも自由だ。ただ、破るときは、破ることで何を魅せたいのかを説明できるようにしておきたい。理由のある崩しと、知らずに崩れたものは、見る人には違って見えることが多い。<strong>型を知ったうえで、使うか破るかを自分で選ぶ。</strong>それがこのサイトの勧める付き合い方である。</p>
+  <p>型を破るのも自由だ。ただ、破るときは、破ることで何を魅せたいのかを説明できるようにしておきたい。理由のある崩しと、知らずに崩れたものは、見る人には違って見えることが多い。<strong>型を知ったうえで、使うか破るかを自分で選ぶ。</strong>このサイトでは、そうした付き合い方を勧めている。</p>
 </template>
 <template id="body-intro-4">
   <h2>映像には、そう作られている理由がある</h2>
@@ -388,27 +389,27 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>理論を学ぶと、型にはまった映像しか作れなくなるのではないか、という心配もあるだろう。</p>
   <p>このサイトでは理論を、感覚で「いい」と感じたものに後から理由を付ける道具として扱う。感覚で選んだ構図が、理論で説明できることは多い。説明できれば、その感覚を次の作品でも再現できる。理論で説明できないのに良いと感じるものがあれば、それは新しい発見として大事にすればいい。</p>
   <p>理論を学ばずに良い映像を作る人もいる。そうした人も、たくさんの映像を見るうちに、理由を言葉にしないまま体で覚えているのだろう、とこのサイトは考えている。理論はその道のりを短くする手段の一つだ。</p>
-  <p>何を使うかを決めるのは、0.3で書いたとおり作り手自身だ。理由を知ったうえで、自分の映像に何を持ち込むかを選ぶ。そのための材料を集めることが、理論を学ぶ意味である。</p>
+  <p>何を使うかを決めるのは、0.3で書いたとおり作り手自身だ。理由を知ったうえで、自分の映像に何を持ち込むかを選ぶ。その判断材料を増やしておけるのが、理論を学ぶ意味だ。</p>
 </template>
 <template id="body-intro-5">
   <h2>学ばずに作るという選び方もある</h2>
   <p>0.4では理論を学ぶ意味を書いた。ただ、このサイトは学ぶことも強制しない。今は理論を読まずに作り始め、作りながら困ったときに必要な記事だけを開く。それも一つのやり方だ。</p>
   <p>作りたいものがはっきりしているなら、先に1本作ってみると、自分が何を分かっていないのかが見えやすい。分からない所が見えてから読むと、記事の内容が自分の作品の話として入ってくる。</p>
-  <p>どちらを選ぶかは、作り手が決めればいい。この記事では、どちらを選んだ人にも使える読み方を書く。</p>
+  <p>どちらを選ぶかは、作り手が自由に決めて構わない。この記事では、どちらを選んだ人にも使える読み方を書く。</p>
 
   <h2>全部を一度に理解しなくていい</h2>
   <p>このサイトは序論を含めて9つの編に分かれ、それぞれの編がいくつかの章に分かれている。全部を順番に読み通す前提では作っていない。</p>
-  <p>映像には、構図、色、動き、音、編集、合成、構成と、考えることが多い。全部を一度に頭に入れようとすると、どれも中途半端になりやすい。編と章に分けたのは、一度に抱える量を減らし、自分のペースで進められるようにするためだ。</p>
-  <p>一度読んで分からなかった記事も、作品を何本か作った後に読み返すと、意味がつかめることがある。<strong>最初から全部を理解できなくていい。</strong></p>
+  <p>映像には、構図、色、動き、音、編集、合成、構成と、考えることが多い。全部を一度に頭に入れようとすると、どれも中途半端になりがちだ。編と章に分けたのは、一度に抱える量を減らし、自分のペースで進められるようにするためだ。</p>
+  <p>一度読んで分からなかった記事も、作品を何本か作った後に読み返すと、意味がつかめることがある。<strong>最初から全部を理解できなくても問題ない。</strong></p>
 
   <h2>詰まった所から読む</h2>
-  <p>目次の順番に読む必要はない。今作っている作品で詰まっている所があれば、その章から開いていい。</p>
-  <p>たとえば動きがカクカクして見えるなら、動き編のイージングや、準備編のコマとfpsの章から読めばいい。記事の中でほかの章の話が出てくるときは、どの章で扱っているかを書いてある。分からない言葉が出てきたら、そこだけ戻ればいい。</p>
+  <p>目次の順番に読む必要はない。今作っている作品で詰まっている所があれば、その章から直接開こう。</p>
+  <p>たとえば動きがカクカクして見えるなら、動き編のイージングや、準備編のコマとfpsの章から読み始める。記事の中でほかの章の話が出てくるときは、どの章で扱っているかを書いてあるので、分からない言葉が出てきたらそこだけ戻れば十分だ。</p>
 
   <h2>1記事で区切る</h2>
   <p>このサイトの記事は1記事で1つのテーマだけを扱う。どの記事も数分で読める長さにしてあり、記事の上に読む時間の目安を書いている。</p>
-  <p>1記事読んだら、そこでやめていい。何記事も続けて読むより、読んだことを次の作品で一つ試すほうが身につく、とこのサイトは考えている。</p>
-  <p>記事の最後には「続けて読む」として、関係する記事を挙げている。続きを読みたくなったときの入口に使えばいい。</p>
+  <p>1記事読んだら、そこで一度閉じてしまおう。何記事も続けて読むより、読んだことを次の作品で一つ試すほうが身につく、とこのサイトは考えている。</p>
+  <p>記事の最後には「続けて読む」として、関係する記事を挙げている。続きを読みたくなったときの入口として使ってみてほしい。</p>
 
   <h2>困りごと索引の使い方</h2>
   <p>何が原因で詰まっているのか、自分でもはっきりしないことがある。「なんか安っぽく見える」「なんか退屈に感じる」のような、言葉にしにくい違和感だ。</p>
@@ -419,13 +420,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>このページでは、このサイトの作りと、本文を読むときの約束ごとを説明する。</p>
 
   <h2>編と章の作り</h2>
-  <p>このサイトは序論と8つの編でできている。トップのカラーバーの1本1本が1つの編で、バーの色はその編の色として、全てのページで使われる。画編なら水色、音編なら赤紫、という具合だ。章の一覧や、本文の見出しの横の小さな四角も、その編の色になっている。</p>
+  <p>このサイトは序論と8つの編でできている。トップのカラーバーの1本1本が1つの編で、バーの色はその編の色として、全てのページで使われる。画編なら水色、音編なら赤紫、という具合だ。トップの編見出しやページ上部の編名の横の小さな四角も、その編の色になっている。</p>
   <p>章には「2.1」のような番号が付いている。前の数字が編、後ろの数字がその編の中の章を表す。応用編だけは、編の中にVlogや3DCGといったジャンルがあり、「8G.4」のように、編、ジャンルの記号、章の順に並べている。8G.4なら、応用編（8）の3DCG（G）の4章目だ。</p>
   <p>ページの上にある細い色の帯は、全ての章を順に並べたものだ。今読んでいる章が黒い枠で示されるので、サイト全体のどのあたりにいるかが分かる。帯の1つ1つを押すと、その章に移れる。</p>
 
   <h2>用語の吹き出し</h2>
   <p>本文の中で点線の下線が付いた言葉は、カーソルを合わせると短い説明が出る。スマホではその言葉を押すと出る。たとえば、構図の型の一つである三分割法にカーソルを合わせてみてほしい。説明の下には、その言葉を詳しく扱っている章へのリンクがある。</p>
-  <p>下線を付けるのは、その記事の中で最初に出てくる1回だけだ。全てに付けると本文が読みにくくなるからである。説明を読んでも分からないときや、下線のない所で意味を確かめたいときは、トップの黒い帯にある「用語索引」を開くと、全ての用語を章の順に一覧できる。</p>
+  <p>下線を付けるのは、その記事の中で最初に出てくる1回だけだ。全てに付けると本文が読みにくくなるからだ。説明を読んでも分からないときや、下線のない所で意味を確かめたいときは、トップの黒い帯にある「用語索引」を開くと、全ての用語を章の順に一覧できる。</p>
 
   <h2>図と動画</h2>
   <p>本文の図はこのサイトのために作ったものだ。線と文字の図はSVGという形式で描いていて、拡大しても線や文字が粗くならないので、細かい所はスマホでも拡大して見てほしい。一部の図は動いて、変化の様子を見せる。</p>
@@ -531,9 +532,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>試すのに大きな作品はいらない。数秒の習作でも、いつもの作品の1カットでもいい。</p>
 
   <h2>全部読まなくていい</h2>
-  <p>このサイトは全編を読み終えることを目標にしていない。作りたいジャンルに必要な章が分かれば、それ以外の章は後回しにしていい。</p>
-  <p>どこで止めるかの目安として、このサイトは次のように考えている。好きな作品を見て「なぜこう見えるのか」を考えたとき、知らない技法や言葉にほとんど出会わなくなったら、そのジャンルについては一区切りついたと言っていい。そこから先は、記事を読むより作品を作って見るほうが得るものが多い。</p>
-  <p>作るジャンルが変われば、必要な章も変わる。そのときにまた戻ってくればいい。</p>
+  <p>このサイトは全編を読み終えることを目標にしていない。作りたいジャンルに必要な章が分かれば、それ以外の章は後回しにして構わない。</p>
+  <p>どこで止めるかの目安として、このサイトは次のように考えている。好きな作品を見て「なぜこう見えるのか」を考えたとき、知らない技法や言葉にほとんど出会わなくなったら、そのジャンルについては一区切りついたと見ていい。そこから先は、記事を読むより作品を作って見るほうが得るものが多い。</p>
+  <p>作るジャンルが変われば、必要な章も変わる。そのときにまた戻ってくれば十分だ。</p>
 
   <h2>ジャンル別の読む順番の例</h2>
   <p>以下は、応用編の7ジャンルについて、基礎の編から先に読んでおくと入りやすい章の例だ。順番を決めるものではなく、どこから手を付けるか迷ったときの目安として使ってほしい。</p>
@@ -605,15 +606,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
         <rect x="694" y="28" width="8" height="6"/><rect x="694" y="126" width="8" height="6"/>
       </g>
       <g fill="#fff">
-        <rect x="34" y="40" width="106" height="80"/><rect x="146" y="40" width="106" height="80"/><rect x="258" y="40" width="106" height="80"/>
-        <rect x="370" y="40" width="106" height="80"/><rect x="482" y="40" width="106" height="80"/><rect x="594" y="40" width="96" height="80"/>
+        <rect x="33" y="40" width="104" height="80"/><rect x="143" y="40" width="104" height="80"/><rect x="253" y="40" width="104" height="80"/>
+        <rect x="363" y="40" width="104" height="80"/><rect x="473" y="40" width="104" height="80"/><rect x="583" y="40" width="104" height="80"/>
       </g>
       <g fill="#BFBF00">
-        <circle cx="52" cy="100" r="11"/><circle cx="179" cy="82" r="11"/><circle cx="306" cy="68" r="11"/>
-        <circle cx="433" cy="68" r="11"/><circle cx="560" cy="82" r="11"/><circle cx="672" cy="100" r="11"/>
+        <circle cx="51" cy="100" r="11"/><circle cx="175" cy="82" r="11"/><circle cx="299" cy="68" r="11"/>
+        <circle cx="423" cy="68" r="11"/><circle cx="547" cy="82" r="11"/><circle cx="671" cy="100" r="11"/>
       </g>
-      <text x="87" y="162" font-size="15" text-anchor="middle">1</text><text x="199" y="162" font-size="15" text-anchor="middle">2</text><text x="311" y="162" font-size="15" text-anchor="middle">3</text>
-      <text x="423" y="162" font-size="15" text-anchor="middle">4</text><text x="535" y="162" font-size="15" text-anchor="middle">5</text><text x="642" y="162" font-size="15" text-anchor="middle">6</text>
+      <text x="85" y="162" font-size="15" text-anchor="middle">1</text><text x="195" y="162" font-size="15" text-anchor="middle">2</text><text x="305" y="162" font-size="15" text-anchor="middle">3</text>
+      <text x="415" y="162" font-size="15" text-anchor="middle">4</text><text x="525" y="162" font-size="15" text-anchor="middle">5</text><text x="635" y="162" font-size="15" text-anchor="middle">6</text>
     </svg>
     <figcaption><span class="no">図1</span>1コマずつ見ると、ボールの位置が少しずつ違うだけの止まった絵だ。これを素早く切り替えると、ボールが弧を描いて飛ぶように見える。</figcaption>
   </figure>
@@ -670,7 +671,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>画質は解像度だけで決まらない</h2>
   <p>同じフルHDでも、きれいに見える映像と、ぼやけたりブロック状に崩れたりする映像がある。違いを生む大きな要因は圧縮だ。</p>
   <p>動画のファイルはそのままでは大きすぎるので、見た目に気づかれにくい情報を間引いて小さくしている。1秒あたりにどれだけの情報量を使うかをビットレートと呼ぶ。ビットレートが低いと、細かい模様や動きの激しい場面で、画面がブロック状に崩れやすい。紙吹雪、水しぶき、細かいノイズのような、コマごとに大きく変わる画は特に崩れやすい。</p>
-  <p>投稿サイトは、アップロードされた動画をさらに圧縮し直す。手元ではきれいだったのに、投稿したら崩れた、ということが起きるのはこのためだ。撮影時のピントや手ぶれも、画質を左右する。解像度は画質を決める条件の一つにすぎない。</p>
+  <p>投稿サイトは、アップロードされた動画をさらに圧縮し直す。手元ではきれいだったのに、投稿したら崩れた、ということが起きるのはこのためだ。撮影時のピントや手ぶれも画質に大きく響くので、解像度だけでは決まらない。</p>
 
   <h2>アスペクト比の種類</h2>
   <p>アスペクト比は、画面の横と縦の比率だ。今の動画で一番多いのは16:9。古いテレビは4:3で、映画には2.39:1前後の横長の比率（シネマスコープ）がある。スマホで見るショート動画は、16:9を縦にした9:16が標準になっている。SNSの投稿では、正方形の1:1も使われる。</p>
@@ -787,13 +788,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図4</span>数字はおおよその目安。同じ「白い光」に見えても、光源によって色はかなり違う。</figcaption>
   </figure>
-  <p>人の目は、光の色が変わっても白いものを白く感じるように、自然に補正している。カメラはそうはいかないので、光の色に合わせて「どの色を白として写すか」を設定する。これがホワイトバランスだ。電球の部屋で撮った映像がオレンジっぽくなったり、日陰で撮った映像が青っぽくなったりするのは、ホワイトバランスが光に合っていないからである。</p>
+  <p>人の目は、光の色が変わっても白いものを白く感じるように、自然に補正している。カメラはそうはいかないので、光の色に合わせて「どの色を白として写すか」を設定する。これがホワイトバランスだ。電球の部屋で撮った映像がオレンジっぽくなったり、日陰で撮った映像が青っぽくなったりするのは、ホワイトバランスが光に合っていないからだ。</p>
   <p>場所を変えて撮った素材をつなぐと、カットごとに色味が飛ぶことがある。撮るときにホワイトバランスをそろえておくか、編集で色を合わせる必要がある。逆に、あえてオレンジ寄りや青寄りに振って、時間帯や気分を伝えることもできる。夕方の温かさや、夜の冷たさは、色温度でかなり表現できる。</p>
 </template>
 
 <template id="body-prep-4">
   <h2>音は空気の振動</h2>
-  <p>音の正体は空気の震えだ。スピーカーやのどが空気を押したり引いたりすると、その揺れが波になって耳まで届く。この揺れを横に時間、縦に揺れの大きさを取って描いたものを波形と呼ぶ。編集ソフトの音のトラックに出ているギザギザも、この波形だ。</p>
+  <p>音は空気の震えでできている。スピーカーやのどが空気を押したり引いたりすると、その揺れが波になって耳まで届く。この揺れを横に時間、縦に揺れの大きさを取って描いたものを波形と呼ぶ。編集ソフトの音のトラックに出ているギザギザも、この波形だ。</p>
   <p>波形を見ると、音の基本的な性質のうち2つが読み取れる。揺れの大きさが音量、揺れの細かさが音の高さにあたる。</p>
   <figure class="fig" aria-label="揺れの大きさが違う2つの波と、揺れの細かさが違う2つの波を並べた図">
     <svg viewBox="0 0 720 260" role="img">
@@ -900,7 +901,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>操作はこのサイトの外で学ぶ</h2>
   <p>このサイトではソフトの操作手順は扱わない。操作はソフトごとの公式の説明や解説動画の方が詳しく、版が変わるたびに古くなるからだ。</p>
-  <p>ここで扱うのは、どのソフトを使っても変わらない、何をなぜするかの部分である。操作を調べるときは、「やりたいこと」を言葉で言えると探しやすい。このサイトで覚えた用語は、そのまま検索の言葉としても使える。</p>
+  <p>ここで扱うのは、ソフトが変わってもそのまま使える「何を、なぜするか」の部分だ。操作を調べるときは、「やりたいこと」を言葉で言えると探しやすい。このサイトで覚えた用語は、そのまま検索の言葉としても使える。</p>
 </template>
 
 <template id="body-visual-1">
@@ -1058,25 +1059,35 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <li>F型：左端に沿って上から下へ見ていき、ところどころで右へ読み進める。Nielsen Norman Groupが2006年に発表した、Webページを読む人の視線の計測で見られた動き方だ。文字の多い画面では、大事な言葉を行の頭（左側）に置くと拾われやすい。</li>
     <li>N型：縦書きの画面の型。右上から下へ読み、1列読み終えたら左の列の上へ移る。縦書きのポスターや題字で、読ませたい順に右から左へ要素を並べる。</li>
   </ul>
-  <figure class="fig" aria-label="Z型、F型、N型のそれぞれで、画面の中を目が動く順番を線と番号で示した図">
+  <figure class="fig" aria-label="Z型、F型、N型のそれぞれで、画面の中を目が動く順番を矢印と番号で示した図">
     <svg viewBox="0 0 720 230" role="img">
       <rect x="0" y="0" width="220" height="150" fill="#F2F2F2"/>
       <rect x="250" y="0" width="220" height="150" fill="#F2F2F2"/>
       <rect x="500" y="0" width="220" height="150" fill="#F2F2F2"/>
       <g fill="#BFBFBF">
         <rect x="16" y="16" width="80" height="24"/><rect x="140" y="16" width="64" height="44"/><rect x="16" y="104" width="90" height="12"/><rect x="16" y="122" width="70" height="12"/><rect x="150" y="110" width="54" height="24"/>
-        <rect x="266" y="16" width="188" height="12"/><rect x="266" y="40" width="150" height="12"/><rect x="266" y="64" width="90" height="12"/><rect x="266" y="88" width="110" height="12"/><rect x="266" y="112" width="70" height="12"/>
-        <rect x="684" y="16" width="16" height="118"/><rect x="652" y="16" width="16" height="96"/><rect x="620" y="16" width="16" height="110"/><rect x="530" y="16" width="40" height="40"/>
+        <rect x="266" y="16" width="188" height="12"/><rect x="266" y="42" width="136" height="12"/><rect x="266" y="68" width="150" height="12"/><rect x="266" y="94" width="86" height="12"/><rect x="266" y="120" width="70" height="12"/>
+        <rect x="676" y="16" width="18" height="118"/><rect x="612" y="16" width="18" height="118"/><rect x="524" y="20" width="52" height="110"/>
       </g>
-      <g fill="none" stroke="#00BFBF" stroke-width="3" stroke-linejoin="round">
-        <path d="M30 28 H180 L40 120 H185"/>
-        <path d="M262 22 H440 M262 22 V130 M262 46 H400 M262 94 H360"/>
-        <path d="M692 14 V136 L660 14 V116 L628 14 V130"/>
+      <g fill="none" stroke="#008C8C" stroke-width="3" stroke-linejoin="round">
+        <path d="M28 28 H182 L36 122 H182"/>
+        <path d="M266 22 H444 M266 22 V128 M266 74 H406"/>
+        <path d="M685 20 V128 L621 24 V128"/>
+        <path d="M621 128 L550 28 V124" stroke-dasharray="4 3"/>
       </g>
+      <g fill="#008C8C">
+        <polygon points="190,122 178,116 178,128"/>
+        <polygon points="452,22 440,16 440,28"/>
+        <polygon points="414,74 402,68 402,80"/>
+        <polygon points="266,136 260,124 272,124"/>
+        <polygon points="550,134 544,122 556,122"/>
+        <circle cx="28" cy="28" r="9"/><circle cx="266" cy="22" r="9"/><circle cx="685" cy="24" r="9"/>
+      </g>
+      <g font-size="11" text-anchor="middle" style="fill:#fff"><text x="28" y="32">1</text><text x="266" y="26">1</text><text x="685" y="28">1</text></g>
       <g font-size="16" text-anchor="middle"><text x="110" y="180">Z型</text><text x="360" y="180">F型</text><text x="610" y="180">N型</text></g>
       <g font-size="13" text-anchor="middle" style="fill:#5C5C5C"><text x="110" y="202">要素の少ない画面</text><text x="360" y="202">文字の多い画面</text><text x="610" y="202">縦書きの画面</text></g>
     </svg>
-    <figcaption><span class="no">図2</span>シアンの線が目の動く順番。灰色の四角は、題名、絵、文字の行の代わり。</figcaption>
+    <figcaption><span class="no">図2</span>1の丸から矢印の向きへ目が動く順番。灰色の四角は、題名、絵、文字の行の代わり。</figcaption>
   </figure>
   <p>映像では、1枚の画面が映っている時間が短い。読む順番に沿って置けば、見る人は迷わずに情報を順に拾える。順番を崩して置くと、目が戻ったり飛んだりして、読み切る前に次の画面に変わってしまう。もちろん型は決まりではないので、あえて順番を崩して、目に引っかかりを作ることもできる。</p>
 
@@ -1206,7 +1217,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <g font-size="44">
         <text x="0" y="62" style="font-family:'Hiragino Mincho ProN','Yu Mincho','YuMincho','Noto Serif JP',serif">映像の時間</text>
         <text x="0" y="122" style="font-family:'Hiragino Sans','Yu Gothic','Noto Sans JP',sans-serif">映像の時間</text>
-        <text x="0" y="182" style="font-family:'Hiragino Maru Gothic ProN','Zen Maru Gothic','M PLUS Rounded 1c','Hiragino Sans',sans-serif">映像の時間</text>
+        <text x="0" y="182" style="font-family:'Zen Maru Gothic','Hiragino Maru Gothic ProN','M PLUS Rounded 1c','Hiragino Sans',sans-serif">映像の時間</text>
       </g>
       <g font-size="15" style="fill:#5C5C5C"><text x="300" y="54">明朝体：落ち着き、物語らしさ</text><text x="300" y="114">ゴシック体：はっきり、現代的</text><text x="300" y="174">丸ゴシック：柔らかい、親しみ</text></g>
     </svg>
@@ -1296,14 +1307,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>三点照明と明暗の比</h2>
   <p>人物や物を照らすときの出発点として、三点照明という組み立て方がある。主になる光（キーライト）を斜め前から当て、その反対側から弱い光（フィルライト）を当てて影を和らげ、後ろから光（リムライト）を当てて輪郭を光らせ、背景から浮かせる。</p>
   <figure class="fig" aria-label="被写体を真上から見て、斜め前にキーライト、反対の斜め前にフィルライト、後ろにリムライト、手前にカメラを置いた配置図">
-    <svg viewBox="0 0 720 270" role="img">
+    <svg viewBox="0 0 720 285" role="img">
       <circle cx="360" cy="120" r="30" fill="#00BFBF"/>
       <text x="360" y="125" font-size="13" text-anchor="middle">被写体</text>
       <rect x="335" y="222" width="50" height="30" fill="#000"/><path d="M350 222 L360 206 L370 222Z" fill="#000"/>
       <text x="400" y="244" font-size="14">カメラ</text>
       <g stroke="#BFBF00" stroke-width="3"><line x1="200" y1="210" x2="332" y2="134"/><line x1="530" y1="210" x2="390" y2="134"/><line x1="440" y1="30" x2="380" y2="96"/></g>
       <g fill="#BFBF00"><rect x="174" y="200" width="44" height="30" transform="rotate(-30 196 215)"/><rect x="514" y="204" width="36" height="24" transform="rotate(30 532 216)" opacity=".55"/><rect x="430" y="10" width="34" height="24" transform="rotate(-40 447 22)"/></g>
-      <g font-size="16"><text x="70" y="250">キーライト（強い）</text><text x="540" y="250">フィルライト（弱い）</text><text x="480" y="34">リムライト</text></g>
+      <g font-size="16"><text x="196" y="270" text-anchor="middle">キーライト（強い）</text><text x="532" y="270" text-anchor="middle">フィルライト（弱い）</text><text x="480" y="34">リムライト</text></g>
     </svg>
     <figcaption><span class="no">図2</span>真上から見た三点照明の配置。キーで形を作り、フィルで影の濃さを決め、リムで輪郭を背景から切り離す。</figcaption>
   </figure>
@@ -1311,7 +1322,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <div class="shots c3"><div class="shot"><img src="img/blender/03_key.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キーだけ</span></div><div class="shot"><img src="img/blender/03_key_fill.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル</span></div><div class="shot"><img src="img/blender/03_key_fill_rim.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル＋リム</span></div></div>
     <figcaption><span class="no">図3</span>図2の配置で、ライトを1つずつ足した。キーだけだと影の側が暗く沈む。フィルを足すと影が和らぐ。リムを足すと頭や肩の輪郭が光り、背景から離れて見える。</figcaption>
   </figure>
-  <p>三点照明は全部をそろえなければいけないものではない。ライトが1つしかなければ、キーライトの位置だけ決めればいい。<strong>どこから光が来ているかを決めることが、ライティングの最初の一歩になる。</strong></p>
+  <p>三点照明は全部をそろえなければいけないものではない。ライトが1つしかなければ、キーライトの位置だけ決めればいい。<strong>まずはどこから光が来ているかを決めることから始める。</strong></p>
   <p>キーとフィルの明るさの比で、画の気分は大きく変わる。フィルを強くして影を薄くすると、画面全体が明るいハイキーになり、軽さや清潔さ、楽しさが出る。フィルを弱くするか無くして暗い部分を多く残すと、ローキーになり、緊張感や秘密めいた空気が出る。</p>
   <figure class="fig render" aria-label="同じ胸像のハイキーとローキーを並べたレンダー2枚">
     <div class="shots c2"><div class="shot"><img src="img/blender/04_highkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ハイキー</span></div><div class="shot"><img src="img/blender/04_lowkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ローキー</span></div></div>
@@ -1358,14 +1369,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <svg viewBox="0 0 720 230" role="img">
       <g fill="#00BF00">
         <circle cx="50" cy="170" r="12" opacity=".25"/><circle cx="105" cy="148" r="12" opacity=".35"/><circle cx="160" cy="126" r="12" opacity=".45"/><circle cx="215" cy="104" r="12" opacity=".6"/><circle cx="270" cy="82" r="12" opacity=".75"/><circle cx="325" cy="60" r="12"/>
-        <circle cx="400" cy="170" r="12" opacity=".25"/><circle cx="430" cy="110" r="12" opacity=".35"/><circle cx="480" cy="70" r="12" opacity=".45"/><circle cx="540" cy="50" r="12" opacity=".6"/><circle cx="610" cy="48" r="12" opacity=".75"/><circle cx="675" cy="60" r="12"/>
+        <circle cx="400" cy="170" r="12" opacity=".25"/><circle cx="441" cy="114" r="12" opacity=".35"/><circle cx="490" cy="76" r="12" opacity=".45"/><circle cx="545" cy="54" r="12" opacity=".6"/><circle cx="606" cy="48" r="12" opacity=".75"/><circle cx="675" cy="60" r="12"/>
       </g>
-      <g fill="none" stroke="#D9D9D9" stroke-width="2"><line x1="50" y1="170" x2="325" y2="60"/><path d="M400 170 Q440 50 675 60"/></g>
+      <g fill="none" stroke="#D9D9D9" stroke-width="2"><line x1="50" y1="170" x2="325" y2="60"/><path d="M400 170 Q495 10 675 60"/></g>
       <g font-size="16" text-anchor="middle"><text x="190" y="218">直線：まっすぐ結ぶ</text><text x="540" y="218">弧：曲線を描く</text></g>
     </svg>
     <figcaption><span class="no">図1</span>薄い玉ほど前のコマ。同じ始点と終点でも、弧を描くと、投げた物や振った手のような自然さが出る。直線はレールの上を動く機械のような印象になる。</figcaption>
   </figure>
-  <p>まっすぐな動きが悪いわけではない。文字が画面の端から滑り込む、図形がグリッドに沿って並び替わる。機械らしさや整然とした感じを魅せたいときは、直線を選べばいい。<strong>大事なのは、直線か弧かを魅せたい印象から選ぶことだ。</strong></p>
+  <p>まっすぐな動きが悪いわけではない。文字が画面の端から滑り込む、図形がグリッドに沿って並び替わる。機械らしさや整然とした感じを魅せたいときは、直線を選べばいい。<strong>直線にするか弧にするかは、魅せたい印象から選ぶ。</strong></p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/I1_tZ9LhJD4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="7. Arcs - 12 Principles of Animation" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画1</span>7. Arcs - 12 Principles of Animation（AlanBeckerTutorials）。弧を描く動きと、まっすぐな動きの違いを、短いアニメで見せる（英語）。<a class="yt" href="https://www.youtube.com/watch?v=I1_tZ9LhJD4" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -1383,11 +1394,12 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
         <rect x="620" y="80" width="40" height="40" opacity=".45"/><rect x="580" y="80" width="40" height="40"/>
       </g>
       <g stroke="#000" stroke-width="2" fill="none"><path d="M70 150 L70 160 L160 160 L160 150"/><path d="M190 150 L190 160 L530 160 L530 150"/><path d="M570 150 L570 160 L660 160 L660 150"/></g>
-      <g font-size="15" text-anchor="middle"><text x="115" y="184">予備動作（溜め）</text><text x="360" y="184">本体の動き</text><text x="610" y="184">フォロースルー</text></g>
+      <g font-size="15" text-anchor="middle"><text x="115" y="184">予備動作（溜め）</text><text x="360" y="184">本体の動き</text><text x="615" y="184">行き過ぎて戻る</text></g>
       <path d="M140 50 L80 50 M80 50 L88 44 M80 50 L88 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
       <path d="M220 50 L560 50 M560 50 L552 44 M560 50 L552 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+      <path d="M645 50 L595 50 M595 50 L603 44 M595 50 L603 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
     </svg>
-    <figcaption><span class="no">図2</span>右へ動く前に一度左へ下がり（予備動作）、止まる位置を少し行き過ぎてから戻る（フォロースルー）。枠だけの四角が動き出す前の位置。どちらも数コマで十分に伝わる。</figcaption>
+    <figcaption><span class="no">図2</span>右へ動く前に一度左へ下がり（予備動作）、止まる位置を少し行き過ぎてから戻る（次章で扱うオーバーシュート。止まり際の余韻としてフォロースルーと合わせて使われる）。枠だけの四角が動き出す前の位置。どちらも数コマで十分に伝わる。</figcaption>
   </figure>
   <p>1つの物の中でも、部分ごとに止まる時間をずらすと、さらに柔らかく見える。人が走って止まったとき、体が止まっても、髪や腕は少し遅れて止まる。モーショングラフィックスでも、四角形が止まった後に、中の文字や付属の線が数コマ遅れて止まるようにすると、1つの物としてのまとまりと重さが出る。</p>
 
@@ -1419,7 +1431,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図4</span>このコマだけを止めて見ると、玉には見えない。前後のコマと続けて見ると、一瞬で大きく動いた速さとして受け取られる。</figcaption>
   </figure>
-  <p>大事なのは、崩れが偶然ではなく、速さを伝えるために置かれていることだ。0.1の定義に照らせば、崩れたコマにも「何を魅せたいか」の意図が設計されている状態である。</p>
+  <p>肝心なのは、その崩れが偶然ではなく、速さを伝えるために置かれている点だ。0.1の定義に照らせば、崩れたコマにも「何を魅せたいか」の意図が入っている。</p>
 
   <h2>実写では撮る前に動きを決める</h2>
   <p>実写やVlogでは、被写体の動きを後から作り直すことは難しい。そのぶん、撮る前に動きを決めておく。人がどちらから画面に入り、どちらへ歩いて、どこで止まるか。手前から奥へ歩くのか、横切るのか。画面の外から入ってくるのか、最初から画面の中にいるのか。</p>
@@ -1445,7 +1457,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図1</span>どちらも9コマで同じ距離を進む。玉の間隔が広い所ほど、1コマで大きく進む、つまり速い。下の段は、ゆっくり動き出し、真ん中で一番速くなり、ゆっくり止まる。</figcaption>
   </figure>
-  <p>機械らしさを魅せたいときは、あえて等速を選べばいい。時計の秒針、流れ続けるテロップ、一定の速さで回る地球儀。等速もイージングの選び方の一つである。</p>
+  <p>機械らしさを魅せたいときは、あえて等速を選べばいい。時計の秒針、流れ続けるテロップ、一定の速さで回る地球儀。等速もイージングの選び方の一つだ。</p>
 
   <h2>加速と減速の呼び方</h2>
   <p>ゆっくり加速して動き出すことと、ゆっくり減速して止まることには、イーズイン、イーズアウトという呼び名がある。ただし、どちらをインと呼ぶかは、ソフトや本によって逆になっていることがある。ある所では「イーズイン」が動き出しのことで、別の所では止まり際のことを指す。</p>
@@ -1467,11 +1479,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図2</span>灰色が等速、緑が加速と減速を付けた動き。値のグラフでは、線の傾きが急な所ほど速い。速度のグラフでは、線が高い所ほど速い。緑の動きは、真ん中で一番速くなる。</figcaption>
   </figure>
-  <p>値のグラフは、どこからどこへ動くかが読みやすい。速度のグラフは、どこで一番速くなり、どれだけ長く減速しているかが読みやすい。どちらのグラフでも、読むことは同じで、速さがどう変わっているかである。</p>
+  <p>値のグラフは、どこからどこへ動くかが読みやすい。速度のグラフは、どこで一番速くなり、どれだけ長く減速しているかが読みやすい。どちらのグラフでも、確かめているのは速さの変化だ。</p>
   <p>イージングをソフトに用意された設定だけで付けていると、どの動きも似た感触になりがちだ。グラフを見て、速さの山がどこにあるか、山の形がとがっているかなだらかかを読めるようになると、動きを意図どおりに作り込める。</p>
 
   <h2>重い、軽い、弾む</h2>
-  <p>同じ距離を同じ時間で動いても、イージングの付け方で、物の重さや勢いの感じ方が変わる。図3は、4つの玉が同じ距離を同じ時間で動いている。違うのはイージングだけだ。</p>
+  <p>同じ距離を同じ時間で動いても、イージングの付け方で、物の重さや勢いの感じ方が変わる。図3の4つの玉は、どれも同じ距離を同じ時間で動いていて、イージングだけを変えている。</p>
   <figure class="fig" aria-label="4つの玉が同じ距離を同じ時間で右へ動く動く図。上から等速、ゆっくり動き出して急に止まる、素早く出てゆっくり止まる、止まる位置を行き過ぎて戻る">
     <svg viewBox="0 0 720 300" role="img">
       <g stroke="#D9D9D9" stroke-width="2"><line x1="120" y1="50" x2="660" y2="50"/><line x1="120" y1="120" x2="660" y2="120"/><line x1="120" y1="190" x2="660" y2="190"/><line x1="120" y1="260" x2="660" y2="260"/><line x1="630" y1="30" x2="630" y2="280" stroke-dasharray="4 4"/></g>
@@ -1512,7 +1524,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <template id="body-motion-3">
   <h2>固定で見せる強さ</h2>
   <p>カメラを動かさない固定のショットは、画面の中の動きをそのまま見せる。被写体の小さな表情や仕草が際立ち、見る人は画面の中を落ち着いて見回せる。<a href="#motion-1">3.1</a>で、大事な動きの前後に止まった時間を置くと書いた。カメラにとっての止まった時間が、固定のショットだ。</p>
-  <p>カメラが動かないことは、何もしていないことと同じではない。動かないこと自体が、「この画面をじっと見てほしい」という合図になる。<strong>カメラを動かすかどうか迷ったら、まず固定で撮れないかを考えると、動かす理由がはっきりする。</strong></p>
+  <p>カメラを動かさないのも立派な演出になる。画を固定しておくと、見る人は画面の中の動きや表情に目を向けやすい。<strong>カメラを動かすかどうか迷ったら、まず固定で撮れないかを考えると、動かす理由がはっきりする。</strong></p>
 
   <h2>カメラの動きの種類</h2>
   <p>カメラの動きは大きく2つに分けられる。カメラの位置はそのままで向きだけを変える動きと、カメラごと場所を移す動きだ。</p>
@@ -1528,12 +1540,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <svg viewBox="0 0 720 250" role="img">
       <g fill="#000">
         <rect x="95" y="110" width="40" height="28"/><path d="M135 116 L152 106 L152 142 L135 132Z"/>
-        <rect x="335" y="150" width="40" height="28" transform="rotate(-90 355 164)"/><path d="M345 144 L335 127 L375 127 L365 144Z"/>
+        <rect x="335" y="116" width="40" height="28" transform="rotate(-90 355 130)"/><path d="M345 110 L335 93 L375 93 L365 110Z"/>
         <rect x="575" y="150" width="40" height="28" transform="rotate(-90 595 164)"/><path d="M585 144 L575 127 L615 127 L605 144Z"/>
       </g>
       <g fill="none" stroke="#00BF00" stroke-width="4">
         <path d="M170 70 A70 70 0 0 1 170 178"/><path d="M170 70 L160 80 M170 70 L182 76"/><path d="M170 178 L160 168 M170 178 L182 172"/>
-        <path d="M355 110 L355 40"/><path d="M345 52 L355 40 L365 52"/>
+        <path d="M355 82 L355 34"/><path d="M345 46 L355 34 L365 46"/>
+        <path d="M355 162 L355 210"/><path d="M345 198 L355 210 L365 198"/>
         <path d="M530 200 L660 200"/><path d="M540 190 L530 200 L540 210"/><path d="M650 190 L660 200 L650 210"/>
       </g>
       <g font-size="16" text-anchor="middle"><text x="120" y="236">パン：その場で向きを変える</text><text x="355" y="236">ドリー：前後に動く</text><text x="595" y="236">トラック：横に動く</text></g>
@@ -1551,7 +1564,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>ズームとドリーは見え方が違う</h2>
-  <p>ズームもドリーも、被写体を大きく写すという点では同じだ。違うのは、背景の写り方である。ドリーで近づくと、手前の被写体は大きくなるが、遠くの背景はあまり大きくならない。被写体と背景の距離の関係が変わり、空間の中を進んでいく感覚が出る。ズームで寄ると、被写体も背景も同じ割合で大きくなる。写真の一部を切り抜いて拡大したのと同じで、空間の中を進む感覚は出ない。</p>
+  <p>ズームもドリーも、被写体を大きく写すという点では同じだ。違うのは、背景の写り方だ。ドリーで近づくと、手前の被写体は大きくなるが、遠くの背景はあまり大きくならない。被写体と背景の距離の関係が変わり、空間の中を進んでいく感覚が出る。ズームで寄ると、被写体も背景も同じ割合で大きくなる。写真の一部を切り抜いて拡大したのと同じで、空間の中を進む感覚は出ない。</p>
   <figure class="fig" aria-label="人物の大きさをそろえて比べた図。カメラが遠くからズームで寄った左の画では、背景の山が大きく迫って見える。カメラが近づいた右の画では、背景の山が小さく遠くに見える">
     <svg viewBox="0 0 720 250" role="img">
       <rect x="30" y="20" width="300" height="180" fill="#F2F2F2"/>
@@ -1609,7 +1622,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <figure class="fig" aria-label="1878年から2002年までの年表。マイブリッジの連続写真、恐竜ガーティ、ディズニーの社内講座、鉄腕アトム、The Illusion of Life、ラセターの論文、ペナーのイージング式">
     <svg viewBox="0 0 720 220" role="img">
       <line x1="30" y1="110" x2="690" y2="110" stroke="#000" stroke-width="2"/>
-      <g fill="#00BF00"><circle cx="40" cy="110" r="7"/><circle cx="150" cy="110" r="7"/><circle cx="250" cy="110" r="7"/><circle cx="370" cy="110" r="7"/><circle cx="470" cy="110" r="7"/><circle cx="570" cy="110" r="7"/><circle cx="670" cy="110" r="7"/></g>
+      <g fill="#00BF00"><circle cx="40" cy="110" r="7"/><circle cx="150" cy="110" r="7"/><circle cx="250" cy="110" r="7"/><circle cx="370" cy="110" r="7"/><circle cx="470" cy="110" r="7"/><circle cx="570" cy="110" r="7"/><circle cx="660" cy="110" r="7"/></g>
       <g font-size="15" text-anchor="middle">
         <text x="40" y="92">1878</text><text x="40" y="70">連続写真</text>
         <text x="150" y="140">1914</text><text x="150" y="162">恐竜ガーティ</text>
@@ -1617,7 +1630,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
         <text x="370" y="140">1963</text><text x="370" y="162">鉄腕アトム</text>
         <text x="470" y="92">1981</text><text x="470" y="70">12原則の本</text>
         <text x="570" y="140">1987</text><text x="570" y="162">3DCGへ</text>
-        <text x="670" y="92">2002</text><text x="670" y="70">イージング式</text>
+        <text x="660" y="92">2002</text><text x="660" y="70">イージング式</text>
       </g>
       <text x="360" y="208" font-size="14" text-anchor="middle" fill="#5C5C5C">間隔は年の長さに比例していない</text>
     </svg>
@@ -1762,15 +1775,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>拍をフレームに直す</h2>
   <p>音楽には、一定の間隔で刻まれる拍がある。1分間の拍の数をBPMと呼ぶ。1拍の長さは60をBPMで割った秒数になる。BPM120なら0.5秒だ。</p>
   <p>映像は1秒をコマに分けているので、拍の長さをフレーム数に直せる。1拍の秒数にfpsを掛ければいい。BPM120、30fpsなら、0.5×30で、1拍は15フレームになる。拍がフレームの境目にぴったり乗るので、合わせやすい組み合わせだ。</p>
-  <figure class="fig" aria-label="30fpsのフレームの目盛りの上に、BPM120の拍が15フレームごとに乗る図と、BPM128の拍がフレームの境目から少しずつずれていく図">
+  <figure class="fig" aria-label="30fpsのフレームの目盛りの上に、BPM120の拍が15フレームごとに乗る図と、BPM125の拍がフレームの境目から少しずつずれていく図">
     <svg viewBox="0 0 720 230" role="img">
       <g stroke="#D9D9D9" stroke-width="1">
         <line x1="40" y1="70" x2="40" y2="90"/><line x1="58" y1="70" x2="58" y2="90"/><line x1="76" y1="70" x2="76" y2="90"/><line x1="94" y1="70" x2="94" y2="90"/><line x1="112" y1="70" x2="112" y2="90"/><line x1="130" y1="70" x2="130" y2="90"/><line x1="148" y1="70" x2="148" y2="90"/><line x1="166" y1="70" x2="166" y2="90"/><line x1="184" y1="70" x2="184" y2="90"/><line x1="202" y1="70" x2="202" y2="90"/><line x1="220" y1="70" x2="220" y2="90"/><line x1="238" y1="70" x2="238" y2="90"/><line x1="256" y1="70" x2="256" y2="90"/><line x1="274" y1="70" x2="274" y2="90"/><line x1="292" y1="70" x2="292" y2="90"/><line x1="310" y1="70" x2="310" y2="90"/><line x1="328" y1="70" x2="328" y2="90"/><line x1="346" y1="70" x2="346" y2="90"/><line x1="364" y1="70" x2="364" y2="90"/><line x1="382" y1="70" x2="382" y2="90"/><line x1="400" y1="70" x2="400" y2="90"/><line x1="418" y1="70" x2="418" y2="90"/><line x1="436" y1="70" x2="436" y2="90"/><line x1="454" y1="70" x2="454" y2="90"/><line x1="472" y1="70" x2="472" y2="90"/><line x1="490" y1="70" x2="490" y2="90"/><line x1="508" y1="70" x2="508" y2="90"/><line x1="526" y1="70" x2="526" y2="90"/><line x1="544" y1="70" x2="544" y2="90"/><line x1="562" y1="70" x2="562" y2="90"/><line x1="580" y1="70" x2="580" y2="90"/><line x1="598" y1="70" x2="598" y2="90"/><line x1="616" y1="70" x2="616" y2="90"/><line x1="634" y1="70" x2="634" y2="90"/><line x1="652" y1="70" x2="652" y2="90"/><line x1="670" y1="70" x2="670" y2="90"/>
         <line x1="40" y1="160" x2="40" y2="180"/><line x1="58" y1="160" x2="58" y2="180"/><line x1="76" y1="160" x2="76" y2="180"/><line x1="94" y1="160" x2="94" y2="180"/><line x1="112" y1="160" x2="112" y2="180"/><line x1="130" y1="160" x2="130" y2="180"/><line x1="148" y1="160" x2="148" y2="180"/><line x1="166" y1="160" x2="166" y2="180"/><line x1="184" y1="160" x2="184" y2="180"/><line x1="202" y1="160" x2="202" y2="180"/><line x1="220" y1="160" x2="220" y2="180"/><line x1="238" y1="160" x2="238" y2="180"/><line x1="256" y1="160" x2="256" y2="180"/><line x1="274" y1="160" x2="274" y2="180"/><line x1="292" y1="160" x2="292" y2="180"/><line x1="310" y1="160" x2="310" y2="180"/><line x1="328" y1="160" x2="328" y2="180"/><line x1="346" y1="160" x2="346" y2="180"/><line x1="364" y1="160" x2="364" y2="180"/><line x1="382" y1="160" x2="382" y2="180"/><line x1="400" y1="160" x2="400" y2="180"/><line x1="418" y1="160" x2="418" y2="180"/><line x1="436" y1="160" x2="436" y2="180"/><line x1="454" y1="160" x2="454" y2="180"/><line x1="472" y1="160" x2="472" y2="180"/><line x1="490" y1="160" x2="490" y2="180"/><line x1="508" y1="160" x2="508" y2="180"/><line x1="526" y1="160" x2="526" y2="180"/><line x1="544" y1="160" x2="544" y2="180"/><line x1="562" y1="160" x2="562" y2="180"/><line x1="580" y1="160" x2="580" y2="180"/><line x1="598" y1="160" x2="598" y2="180"/><line x1="616" y1="160" x2="616" y2="180"/><line x1="634" y1="160" x2="634" y2="180"/><line x1="652" y1="160" x2="652" y2="180"/><line x1="670" y1="160" x2="670" y2="180"/>
       </g>
-      <g stroke="#BF00BF" stroke-width="4"><line x1="40" y1="55" x2="40" y2="95"/><line x1="310" y1="55" x2="310" y2="95"/><line x1="580" y1="55" x2="580" y2="95"/>
-        <line x1="40" y1="145" x2="40" y2="185"/><line x1="293" y1="145" x2="293" y2="185"/><line x1="546" y1="145" x2="546" y2="185"/></g>
-      <g font-size="15"><text x="40" y="40">BPM120・30fps：1拍＝15フレーム。拍がいつも目盛りに乗る</text><text x="40" y="132">BPM128・30fps：1拍＝約14.06フレーム。目盛りから少しずつずれる</text></g>
+      <g stroke="#BF00BF" stroke-width="3"><line x1="40" y1="55" x2="40" y2="95"/><line x1="310" y1="55" x2="310" y2="95"/><line x1="580" y1="55" x2="580" y2="95"/>
+        <line x1="40" y1="145" x2="40" y2="185"/><line x1="299" y1="145" x2="299" y2="185"/><line x1="558" y1="145" x2="558" y2="185"/></g>
+      <g font-size="15"><text x="40" y="40">BPM120・30fps：1拍＝15フレーム。拍がいつも目盛りに乗る</text><text x="40" y="132">BPM125・30fps：1拍＝14.4フレーム。目盛りから少しずつずれる</text></g>
       <g font-size="13" style="fill:#5C5C5C"><text x="40" y="216">灰色の目盛りが1フレーム、紫の線が拍の位置</text></g>
     </svg>
     <figcaption><span class="no">図1</span>上は、拍がどれも目盛りの上に来る。下は、拍が目盛りの間に落ち、ずれ方が拍ごとに変わる。ずれた所では、前後どちらのフレームに合わせるかを選ぶことになる。</figcaption>
@@ -1780,7 +1793,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>合わせる場所を選ぶ</h2>
   <p>全ての拍に合わせると、単調で疲れる映像になりやすい。<strong>曲の中で強く聞こえる所を選んで、大きな変化を置く。</strong>合わせる場所の候補は、たとえば次のような所だ。</p>
   <ul>
-    <li>ドラムのキック（低い「ドン」）とスネア（高い「パン」）</li>
+    <li>ドラムのキック（低い「ドン」）とスネア（高い「<span class="noterm">パン</span>」）</li>
     <li>歌の歌い出しや、言葉の頭</li>
     <li>小節の頭（4拍ごとの1拍目など）</li>
     <li>曲の展開が変わる所（サビに入る所、音が急に減る所）</li>
@@ -1788,12 +1801,12 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>曲の展開に合わせて、カットの細かさを変える方法もある。静かな所では1つのカットを長く見せ、盛り上がる所ではカットを細かくする。曲の構成が、そのまま映像の構成になる。</p>
   <figure class="fig" aria-label="曲の構成（イントロ、Aメロ、Bメロ、サビ）の帯の下に、カットの切れ目を縦線で描いた図。サビでは縦線の間隔が狭くなる">
     <svg viewBox="0 0 720 200" role="img">
-      <g fill="#BF00BF"><rect x="40" y="40" width="120" height="34" opacity=".3"/><rect x="160" y="40" width="200" height="34" opacity=".5"/><rect x="360" y="40" width="120" height="34" opacity=".7"/><rect x="480" y="40" width="200" height="34"/></g>
-      <g font-size="15" text-anchor="middle"><text x="100" y="63">イントロ</text><text x="260" y="63">Aメロ</text><text x="420" y="63">Bメロ</text><text x="580" y="63" style="fill:#fff">サビ</text></g>
-      <rect x="40" y="100" width="640" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
-      <g stroke="#000" stroke-width="2"><line x1="160" y1="100" x2="160" y2="140"/><line x1="260" y1="100" x2="260" y2="140"/><line x1="360" y1="100" x2="360" y2="140"/><line x1="420" y1="100" x2="420" y2="140"/><line x1="480" y1="100" x2="480" y2="140"/><line x1="505" y1="100" x2="505" y2="140"/><line x1="530" y1="100" x2="530" y2="140"/><line x1="555" y1="100" x2="555" y2="140"/><line x1="580" y1="100" x2="580" y2="140"/><line x1="605" y1="100" x2="605" y2="140"/><line x1="630" y1="100" x2="630" y2="140"/><line x1="655" y1="100" x2="655" y2="140"/></g>
+      <g fill="#BF00BF"><rect x="60" y="40" width="100" height="34" opacity=".3"/><rect x="160" y="40" width="200" height="34" opacity=".5"/><rect x="360" y="40" width="100" height="34" opacity=".7"/><rect x="460" y="40" width="200" height="34"/></g>
+      <g font-size="15" text-anchor="middle"><text x="110" y="63">イントロ</text><text x="260" y="63">Aメロ</text><text x="410" y="63">Bメロ</text><text x="560" y="63" style="fill:#fff">サビ</text></g>
+      <rect x="60" y="100" width="600" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+      <g stroke="#000" stroke-width="2"><line x1="160" y1="100" x2="160" y2="140"/><line x1="260" y1="100" x2="260" y2="140"/><line x1="360" y1="100" x2="360" y2="140"/><line x1="410" y1="100" x2="410" y2="140"/><line x1="460" y1="100" x2="460" y2="140"/><line x1="485" y1="100" x2="485" y2="140"/><line x1="510" y1="100" x2="510" y2="140"/><line x1="535" y1="100" x2="535" y2="140"/><line x1="560" y1="100" x2="560" y2="140"/><line x1="585" y1="100" x2="585" y2="140"/><line x1="610" y1="100" x2="610" y2="140"/><line x1="635" y1="100" x2="635" y2="140"/></g>
       <g font-size="14"><text x="0" y="62">曲</text><text x="0" y="126">カット</text></g>
-      <g font-size="13" style="fill:#5C5C5C"><text x="40" y="172">縦線がカットの切れ目。切れ目はどれも展開の境目か拍の上に置いている</text></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="60" y="172">縦線がカットの切れ目。切れ目はどれも展開の境目か拍の上に置いている</text></g>
     </svg>
     <figcaption><span class="no">図2</span>イントロとAメロでは1つのカットを長く見せ、サビでは拍ごとに切り替える。展開の境目には、必ずしもカットを置く必要はないが、置くと変化がはっきりする。</figcaption>
   </figure>
@@ -1814,15 +1827,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <svg viewBox="0 0 720 190" role="img">
       <line x1="40" y1="90" x2="680" y2="90" stroke="#000" stroke-width="2"/>
       <rect x="295" y="70" width="295" height="40" fill="#BF00BF" opacity=".35"/>
-      <line x1="401" y1="55" x2="401" y2="125" stroke="#000" stroke-width="2"/>
+      <line x1="373" y1="55" x2="373" y2="125" stroke="#000" stroke-width="2"/>
       <g stroke="#BF00BF" stroke-width="3"><line x1="295" y1="62" x2="295" y2="118"/><line x1="590" y1="62" x2="590" y2="118"/></g>
-      <g font-size="15" text-anchor="middle"><text x="401" y="45">ぴったり</text><text x="295" y="145">45ミリ秒早い</text><text x="590" y="145">125ミリ秒遅い</text></g>
+      <g font-size="15" text-anchor="middle"><text x="373" y="45">ぴったり</text><text x="295" y="145">45ミリ秒早い</text><text x="590" y="145">125ミリ秒遅い</text></g>
       <g font-size="14"><text x="40" y="70">← 音が早い</text><text x="600" y="70">音が遅い →</text></g>
       <g font-size="13" style="fill:#5C5C5C"><text x="40" y="180">帯の中は、ずれに気付きにくい範囲（ITU-R BT.1359）</text></g>
     </svg>
     <figcaption><span class="no">図3</span>音が早い側の方が、ずれに気付かれやすい。音を少し遅らせる分には、早める場合より気付かれにくい。</figcaption>
   </figure>
-  <p>この数字は、放送で音と画を別々に送るときの許容範囲の話だ。映画の口の動きとセリフは、もっと厳しく、前後22ミリ秒以内にそろえることが求められる（同）。編集で音ハメをするときは、数字より自分の目と耳を信じていいが、音が画より先に鳴るずれには特に気を付ける、と覚えておくと役に立つ。</p>
+  <p>この数字は、放送規格の前提として調べられた「人がずれに気付き始める限界」の目安で、実際の放送伝送ではこれより厳しい範囲に収める。映画の口の動きとセリフもさらに厳しく、前後22ミリ秒以内にそろえることが求められる（同）。編集で音ハメをするときは、数字より自分の目と耳を信じて構わないが、音が画より先に鳴るずれには特に気を付ける、と覚えておくと役に立つ。</p>
 
   <h2>外す、ためる、裏拍</h2>
   <p>合わせることを覚えたら、外すことも設計の対象になる。</p>
@@ -1885,7 +1898,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <path d="M200 190 C260 190 280 60 365 60 C450 60 470 190 530 190" fill="#BF00BF" opacity=".35"/>
       <path d="M60 100 L230 100 C270 100 300 150 365 150 C430 150 460 100 500 100 L690 100" fill="none" stroke="#000" stroke-width="3"/>
       <path d="M230 100 L500 100" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
-      <g font-size="14"><text x="66" y="24">大きさ</text><text x="600" y="214">周波数（高い →）</text></g>
+      <g font-size="14"><text x="66" y="24">大きさ</text><text x="690" y="214" text-anchor="end">周波数（高い →）</text></g>
       <g font-size="14" style="fill:#5C5C5C"><text x="365" y="214" text-anchor="middle">数百Hz〜数千Hz</text></g>
       <g font-size="15"><text x="80" y="90">BGM（黒い線）</text><text x="300" y="52">声（紫の山）</text></g>
     </svg>
@@ -1972,7 +1985,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図1</span>沈黙はその前に音があるから目立つ。沈黙の後に来る音は、ずっと鳴っていた場合より大きく感じられる。</figcaption>
   </figure>
-  <p>沈黙を使うには、その前に音があることが前提になる。ずっと静かな映像では、沈黙は目立たない。<strong>鳴っている時間と鳴っていない時間の差を設計することが、沈黙の使い方である。</strong></p>
+  <p>沈黙を使うには、その前に音があることが前提になる。ずっと静かな映像では、沈黙は目立たない。<strong>鳴っている時間と鳴っていない時間の差を作るのが、沈黙の扱い方だ。</strong></p>
   <p>完全な無音にせず、BGMだけを止めて環境音を残す方法もある。完全な無音は再生が止まったと思われることもあるので、長く続けるなら、かすかな環境音を残しておくと、場面が続いていることが伝わる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/o1hggJOIY_c?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="EXC3_CM3（kkmfd）" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -2026,7 +2039,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>アニメが音と同期する（1924〜1928年）</h2>
   <p>アニメと音の同期も、この時代に始まった。フライシャー兄弟は、1924年から1926年にかけて、フィルムに音を焼き付ける方式で、歌に合わせて歌詞の上をボールが跳ねる短編「Song Car-Tunes」を作った。ただ、音を最後まで同期させ続けることはできなかった。1928年8月には、ポール・テリーの音付きアニメ『ディナー・タイム』も公開されたが、観客の受けは良くなかった（英語版ウィキペディア「Steamboat Willie」「Dinner Time (film)」による）。</p>
-  <p>1928年11月18日、ディズニーの『蒸気船ウィリー』がニューヨークで公開された。「最初の音付きアニメ」と広く誤解されてきたが、音と動きがぴったり合う楽しさを多くの人に印象付けた作品である。録音では、演奏者が拍を保つために、拍を刻む音（クリック・トラック）を使った。1928年9月の最初の録音は失敗し、2回目は、テンポを示す跳ねるボールの映像を演奏者に見せて成功した（英語版ウィキペディア「Steamboat Willie」による）。</p>
+  <p>1928年11月18日、ディズニーの『蒸気船ウィリー』がニューヨークで公開された。「最初の音付きアニメ」と広く誤解されてきたが、音と動きがぴったり合う楽しさを多くの人に印象付けた作品だ。録音では、1928年9月の1回目が失敗した後、2回目はフィルム上に描いた「跳ねるボール」の映像（のちのクリック・トラックの原型にあたる視覚的な拍の目印）を指揮者や演奏者に見せてテンポを合わせ、成功した（英語版ウィキペディア「Steamboat Willie」による）。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/I5pG1wbRKOg?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Steamboat Willie (1928 Film) - 4K Film Remaster" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画2</span>Steamboat Willie（1928年）の高画質版（Did You Catch This?）。口笛や、動物を楽器のように鳴らす場面で、音と動きが合わせてある。<a class="yt" href="https://youtu.be/I5pG1wbRKOg" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -2050,7 +2063,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>波形を見て合わせられる今</h2>
-  <p>『蒸気船ウィリー』の録音では、演奏者がクリック・トラックを聞き、跳ねるボールを見ながら、画に音を合わせた。今は、編集ソフトの画面に音の波形が表示され、誰でも1フレーム単位で、画と音の位置を見比べながら合わせられる。</p>
+  <p>『蒸気船ウィリー』の録音では、フィルムに描かれた跳ねるボールを見ながら演奏者が画に音を合わせた。今は、編集ソフトの画面に音の波形が表示され、誰でも1フレーム単位で、画と音の位置を見比べながら合わせられる。</p>
   <p>音MADのような、素材の音を1音ずつ切って並べるジャンルが生まれたのも（<a href="#intro-2b">0.2b</a>）、画と音を細かく見て合わせられる環境があったからだ。<strong>道具は変わったが、拍の位置を決め、そこに画を置くという考え方は、約100年前のアニメーターの工夫の延長線上にある。</strong></p>
 </template>
 
@@ -2058,7 +2071,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>編集は撮った素材を並べる作業に見える。でも実際に一番多く決めているのは、どこで切るかだ。この章では、切る位置の選び方と、カットとカットのつなぎ方を見ていく。</p>
 
   <h2>カットとは何を切ることか</h2>
-  <p>カットには2つの意味がある。1つは、カメラが回り始めてから止まるまでの一続きの映像のこと（ショットとも呼ぶ）。もう1つは、その映像を編集で切る行為のことだ。<strong>編集でカットするとは、素材の中から見せる時間を選び、見せない時間を捨てることである。</strong></p>
+  <p>カットには2つの意味がある。1つは、カメラが回り始めてから止まるまでの一続きの映像のこと（ショットとも呼ぶ）。もう1つは、その映像を編集で切る行為のことだ。<strong>編集でカットするのは、素材の中から見せる時間を選び、見せない時間を削る作業だ。</strong></p>
   <figure class="fig" aria-label="1本の素材の帯のうち、真ん中の一部分だけを選んで使い、前後は捨てる図。選んだ部分の始まりと終わりに、入りと出の印がある">
     <svg viewBox="0 0 720 200" role="img">
       <rect x="30" y="60" width="660" height="50" fill="#D9D9D9"/>
@@ -2124,9 +2137,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <rect x="230" y="40" width="70" height="150" fill="#D9D9D9"/><circle cx="245" cy="120" r="6" fill="#000"/>
       <circle cx="120" cy="70" r="16" fill="#000"/><rect x="104" y="90" width="32" height="70" fill="#000"/>
       <line x1="136" y1="105" x2="215" y2="118" stroke="#BF0000" stroke-width="8" stroke-linecap="round"/>
+      <defs><clipPath id="e1f3"><rect x="400" y="20" width="300" height="170"/></clipPath></defs>
       <rect x="400" y="20" width="300" height="170" fill="none" stroke="#000" stroke-width="2"/>
       <rect x="560" y="20" width="140" height="170" fill="#D9D9D9"/><circle cx="600" cy="105" r="18" fill="#000"/>
-      <line x1="400" y1="120" x2="570" y2="108" stroke="#BF0000" stroke-width="26" stroke-linecap="round"/>
+      <line x1="395" y1="120" x2="570" y2="108" stroke="#BF0000" stroke-width="26" stroke-linecap="round" clip-path="url(#e1f3)"/>
       <g stroke="#BF0000" stroke-width="3" fill="#BF0000"><line x1="335" y1="105" x2="380" y2="105"/><polygon points="380,97 394,105 380,113"/></g>
       <g font-size="15" text-anchor="middle"><text x="170" y="215">手を伸ばし始める（引き）</text><text x="550" y="215">手が届く（アップ）</text></g>
     </svg>
@@ -2266,8 +2280,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図2</span>アメリカの映画の平均ショット長。Cutting, Brunick, DeLong「How act structure sculpts shot lengths and shot transitions in Hollywood film」（2011年）の数字から作った。</figcaption>
   </figure>
-  <p>同じ研究では、カメラが動くショットの割合は、この間にむしろ減っていた。画面が忙しく感じられるようになったのは、カメラを動かすようになったからではなく、カットが短くなり、動くものを多く映すようになったからだという。テレビのCM、MV、そしてネット動画を見て育った人が増え、見る人が速い編集に慣れてきたことも、よく理由に挙げられる（<a href="#edit-4">5.4</a>）。</p>
-  <p>ただし、短ければ良いという意味ではない。1955年の『七年目の浮気』の26.2秒は、長回しの中で俳優の会話をじっくり見せる作りだ。カットが長いことも、短いことも、それぞれの作品の選択である。</p>
+  <p>Cuttingらの同じ2011年の別論文（「Quicker, faster, darker」）では、カメラが動くショットの割合は、この間にむしろ減っていた。画面が忙しく感じられるようになったのは、カメラを動かすようになったからではなく、カットが短くなり、動くものを多く映すようになったからだという。テレビのCM、MV、そしてネット動画を見て育った人が増え、見る人が速い編集に慣れてきたことも、よく理由に挙げられる（<a href="#edit-4">5.4</a>）。</p>
+  <p>ただし、短ければ良いという意味ではない。1955年の『七年目の浮気』の26.2秒は、長回しの中で俳優の会話をじっくり見せる作りだ。カットを長くするのも短くするのも、作品ごとの選び方だ。</p>
 
   <h2>間（ま）を置く</h2>
   <p>テンポは速ければ良いわけではない。ずっと速いと、見る人は疲れ、どこが大事か分からなくなる。大事なセリフの後、驚きの前、オチの直前に、あえて少し長い間を取ると、そこが強調される。</p>
@@ -2306,7 +2320,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>同じジャンルでも、作り手ごとにテンポは違う。それが、その人の作品らしさになっていることも多い。</p>
 
   <h2>やってみよう：好きな作品のカットの長さを測る</h2>
-  <p>好きな動画を1本選び、最初の1分間で、カットが何回切り替わったかを数える。60秒を回数で割れば、その1分の平均ショット長が出る。次に、自分の作品の最初の1分でも同じように数えてみよう。数字の差が大きければ、それが「なんか長い」「なんか忙しい」の正体かもしれない。数えるときは、速い所と遅い所がどこにあるかも、メモしておくといい。</p>
+  <p>好きな動画を1本選び、最初の1分間で、カットが何回切り替わったかを数える。60秒をカットの数（切り替わった回数＋1）で割れば、その1分の平均ショット長が出る。次に、自分の作品の最初の1分でも同じように数えてみよう。数字の差が大きければ、そこに「なんか長い」「なんか忙しい」の原因が出ているかもしれない。数えるときは、速い所と遅い所がどこにあるかも、メモしておくといい。</p>
 </template>
 
 <template id="body-edit-4">
@@ -2402,7 +2416,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <figure class="fig" aria-label="左に色の画、中央に白黒のアルファ、右に背景の上に重ねた結果。アルファの白い所だけが残り、縁の灰色の所は半透明になる">
     <svg viewBox="0 0 720 220" role="img">
       <rect x="20" y="30" width="180" height="140" fill="#0000BF"/>
-      <circle cx="110" cy="100" r="45" fill="#BFBF00"/>
+      <circle cx="110" cy="100" r="52" fill="#BFBF00"/>
       <rect x="270" y="30" width="180" height="140" fill="#000"/>
       <defs><radialGradient id="c1a"><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
       <circle cx="360" cy="100" r="52" fill="url(#c1a)"/>
@@ -2415,7 +2429,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図2</span>色の情報とは別に、どこを見せるかの白黒の情報を持つ。右の結果では、アルファが白い円の中だけが残り、縁の灰色の所は下が少し透けて見える。</figcaption>
   </figure>
-  <p>アルファの考え方は次の章で扱うマスクと同じだ。違いは、素材の中に最初から入っているか、合成するときに後から作るかである。注意したいのは書き出しだ。よく使われる動画の形式の中には、透明な所を持てないものがある。透明のつもりで書き出した素材が、黒や白の背景付きになっていたら、形式を確かめる。</p>
+  <p>アルファの考え方は次の章で扱うマスクと同じで、素材の中に最初から入っているか、合成するときに後から作るかが違うだけだ。注意したいのは書き出しだ。よく使われる動画の形式の中には、透明な所を持てないものがある。透明のつもりで書き出した素材が、黒や白の背景付きになっていたら、形式を確かめる。</p>
 
   <h2>描画モード：明るくする系と暗くする系</h2>
   <p>上のレイヤーを下のレイヤーにどう混ぜるかを決めるのが、描画モードだ。基本の「通常」は、上の画で下を覆う。ほかのモードは、上と下の明るさを計算して混ぜる。</p>
@@ -2468,12 +2482,12 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>4つ目はボケだ。背景がぼけているのに、手前に置いた素材だけ輪郭がくっきりしていると、切り抜いた紙のように見える。逆に、くっきりした背景に、ぼけた素材を置いても浮く。ピントの合い方を、置く位置の奥行きに合わせる。</p>
   <p>5つ目は粒子だ。スマホで暗い所を撮ると画面がざらつくが、3DCGや画像素材はつるつるしている。ざらついた背景につるつるの素材を置くと、そこだけ質が違って見える。素材に背景と同じくらいのノイズを足すと、同じカメラで撮ったように見えやすい。</p>
   <p>6つ目は動きだ。手持ちで揺れている映像に、ぴたりと止まった文字を置くと、文字が画面に貼ってあるように見える。背景の揺れに合わせて動かすには、<a href="#composite-3">6.3</a>で扱うトラッキングを使う。速く動く物にはブレ（モーションブラー）も付ける。</p>
-  <p>直す順番は、明るさの幅、色味、ボケと粒子、動き、の順に進めるのがこのサイトの勧めだ。明るさがずれたままだと、色をどれだけ合わせても浮いて見えるからである。光の向きと影は、なるべく合成の前に合わせておく。</p>
+  <p>直す順番は、動き、明るさの幅、色味、ボケ、粒子の順に進めるのがこのサイトの勧めだ。位置やブレが合っていないと合成がずれ、明るさがずれたままだと色をどれだけ合わせても浮いて見える。粒子を最後にするのは、その後に変形やぼかしをかけると粒子まで崩れてしまうからだ。光の向きと影は、なるべく合成の前に合わせておく。</p>
 
   <h2>なじませる合成と見せる合成</h2>
   <p>ここまでの話は、合成した物を本当にそこにあるように見せたいときの話だ。実写のVFXや、3DCGを実写に置く場面では、合成したことに気付かれないのがゴールになる。</p>
   <p>一方で、合成したことをわざと見せる作り方もある。文字PVやモーショングラフィックスのコラージュ、白いフチを付けた切り抜き、紙のざらつきをあえて残した画面、ゆっくり実況の立ち絵。ここでは、素材が浮いていることそのものが見た目の味になっている。6つの項目も、そろえる所と、わざとずらす所を選ぶための物差しとして使える。たとえば、光の向きはばらばらでも、粒子だけは全部の素材にそろえてかけると、ばらばらの素材が1つの作品としてまとまって見える。</p>
-  <p><strong>大事なのは、どちらを狙っているかを先に決めることだ。</strong>なじませたいのか、見せたいのか。そこが決まっていないと、見る人には、狙って浮かせたのか、なじませ損ねたのかが区別できない。ここでも出発点は、その画で何を魅せたいかである。</p>
+  <p><strong>どちらを狙うかは先に決めておきたい。</strong>なじませたいのか、あえて見せたいのかが決まっていないと、見る人には狙って浮かせたのか、なじませ損ねたのかが分からない。どちらを選ぶかも、その画で何を魅せたいかで決まる。</p>
 
   <h2>やってみよう：1枚の写真に別の写真の物を置く</h2>
   <p>机の上をスマホで撮る。別の場所で撮った写真から、マグカップなどの物を1つ切り抜き、机の写真に置く。最初は、ほぼ確実に浮いて見えるはずだ。そこで6つの項目を上から1つずつ確かめ、1つ直すたびに画面を保存しておく。最後に、最初の1枚と並べて見比べると、どの項目がずれていたかがはっきりする。次からは、撮る段階でそこをそろえておけばいい。</p>
@@ -2492,8 +2506,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <defs><filter id="c2f"><feGaussianBlur stdDeviation="5"/></filter></defs>
       <polygon points="320,150 360,55 400,150" fill="#fff" filter="url(#c2f)"/>
       <rect x="520" y="30" width="180" height="140" fill="#fff" stroke="#000" stroke-width="1.5"/>
-      <defs><clipPath id="c2c"><polygon points="570,150 610,55 650,150"/></clipPath></defs>
-      <g clip-path="url(#c2c)"><rect x="520" y="30" width="180" height="140" fill="#0000BF"/><circle cx="630" cy="120" r="22" fill="#BFBF00"/></g>
+      <defs><mask id="c2m"><rect x="520" y="30" width="180" height="140" fill="#000"/><polygon points="570,150 610,55 650,150" fill="#fff" filter="url(#c2f)"/></mask></defs>
+      <g mask="url(#c2m)"><rect x="520" y="30" width="180" height="140" fill="#0000BF"/><circle cx="650" cy="120" r="22" fill="#BFBF00"/></g>
       <g font-size="22" text-anchor="middle"><text x="235" y="108">＋</text><text x="485" y="108">＝</text></g>
       <g font-size="14" text-anchor="middle"><text x="110" y="200">素材</text><text x="360" y="200">マスク（縁をぼかした）</text><text x="610" y="200">見える所だけ残る</text></g>
     </svg>
@@ -2531,7 +2545,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>緑と青の使い分け</h2>
-  <p>背景の幕に緑や青が使われるのは、人の肌の色から遠く、分けやすいからだ。フィルムの時代には青が主に使われた。肌の色から最も遠く、当時のカラーフィルムの方式では青の層が最も粒子が細かかったからである。デジタルのカメラが広まると、緑が多く使われるようになった。多くのカメラの撮像素子は、緑を受け取る点が赤や青の2倍あるので、緑は少ない光でも明るく、きれいに写る。衣装や小道具に緑が少ないことも理由に挙げられている（Lensrentals「A Brief History of Chromakeying」による）。</p>
+  <p>背景の幕に緑や青が使われるのは、人の肌の色から遠く、分けやすいからだ。フィルムの時代には青が主に使われた。肌の色から最も遠く、3本のフィルムに分けて撮る当時のテクニカラー方式では青に割り当てたフィルムの粒子が細かかったからだ。デジタルのカメラが広まると、緑が多く使われるようになった。多くのカメラの撮像素子は、緑を受け取る点が赤や青の2倍あるので、緑は少ない光でも明るく、きれいに写る。衣装や小道具に緑が少ないことも理由に挙げられている（Lensrentals「A Brief History of Chromakeying」による）。</p>
   <figure class="fig" aria-label="カメラの撮像素子の色の並びを4行4列で表した図。16マスのうち8マスが緑、赤と青は4マスずつ">
     <svg viewBox="0 0 720 220" role="img">
       <g stroke="#fff" stroke-width="2">
@@ -2555,22 +2569,23 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p><strong>キーイングのきれいさは撮影の段階でほぼ決まる。</strong>後からの調整で取り返せる量には限りがあるので、撮る前に次のことを確かめておきたい。</p>
   <figure class="fig" aria-label="上から見た撮影の配置図。奥に緑の幕、幕の左右に幕を照らすライト。人物は幕から離れて立ち、人物用のライトが前にある。カメラは手前">
     <svg viewBox="0 0 720 280" role="img">
-      <rect x="160" y="20" width="400" height="16" fill="#00BF00"/>
-      <text x="160" y="58" font-size="13" style="fill:#5C5C5C">緑の幕</text>
-      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="120,70 150,60 150,90"/><polygon points="600,70 570,60 570,90"/></g>
-      <g stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"><line x1="150" y1="72" x2="260" y2="36"/><line x1="570" y1="72" x2="460" y2="36"/></g>
-      <g font-size="13"><text x="40" y="110">幕用のライト</text><text x="580" y="110">幕用のライト</text></g>
+      <rect x="160" y="24" width="400" height="16" fill="#00BF00"/>
+      <text x="360" y="16" font-size="13" text-anchor="middle" style="fill:#5C5C5C">緑の幕</text>
+      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="120,74 150,64 150,94"/><polygon points="600,74 570,64 570,94"/></g>
+      <g stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"><line x1="150" y1="76" x2="260" y2="40"/><line x1="570" y1="76" x2="460" y2="40"/></g>
+      <g font-size="13"><text x="40" y="114">幕用のライト</text><text x="580" y="114">幕用のライト</text></g>
       <circle cx="360" cy="150" r="18" fill="#000"/>
-      <line x1="360" y1="40" x2="360" y2="130" stroke="#0000BF" stroke-width="2"/>
-      <g fill="#0000BF"><polygon points="352,48 360,38 368,48"/><polygon points="352,122 360,132 368,122"/></g>
-      <text x="372" y="90" font-size="13" style="fill:#0000BF">離す</text>
+      <text x="386" y="155" font-size="13">人物</text>
+      <line x1="360" y1="44" x2="360" y2="130" stroke="#0000BF" stroke-width="2"/>
+      <g fill="#0000BF"><polygon points="352,52 360,42 368,52"/><polygon points="352,122 360,132 368,122"/></g>
+      <text x="372" y="92" font-size="13" style="fill:#0000BF">離す</text>
       <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="250,200 270,180 285,205"/></g>
       <line x1="272" y1="192" x2="342" y2="158" stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"/>
       <text x="170" y="228" font-size="13">人物用のライト</text>
       <rect x="345" y="235" width="30" height="20" fill="#000"/><polygon points="352,235 360,222 368,235" fill="#000"/>
       <text x="390" y="252" font-size="13">カメラ</text>
     </svg>
-    <figcaption><span class="no">図4</span>幕と人物を別々のライトで照らし、人物は幕から離して立たせる。幕にむらがなく、人物の影や緑の照り返しが幕に落ちないほど、抜きやすい。</figcaption>
+    <figcaption><span class="no">図4</span>幕と人物を別々のライトで照らし、人物は幕から離して立たせる。幕にむらがなく、人物の影が幕に落ちず、幕の緑の照り返しも人物に届かないほど抜きやすい。</figcaption>
   </figure>
   <p>1つ目は、幕にむらなく光を当てることだ。しわや影で明るさがまだらになると、暗い所だけ抜け残る。布はなるべくぴんと張る。2つ目は、人物を幕から離すことだ。近いと人物の影が幕に落ち、幕の緑が人物に照り返して、髪や肩が緑っぽくなる。3つ目は、写す物に背景の色を入れないこと。緑の服はもちろん、眼鏡や光る物に幕が映り込むと、その部分が抜けてしまう。4つ目は、動きのブレを減らすことだ。ブレた所は背景の色と混ざって半透明になり、抜きにくい。</p>
   <p>もう1つ、人物に当てる光の向きを、合成先の背景に合わせておく。<a href="#composite-1">6.1</a>の「光の向きと影」は、後から直すのが一番難しい項目だからだ。</p>
@@ -2603,9 +2618,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <circle cx="90" cy="100" r="5" fill="#BF0000"/><circle cx="160" cy="130" r="5" fill="#BF0000"/>
       <line x1="95" y1="103" x2="154" y2="127" stroke="#BF0000" stroke-width="1.5" stroke-dasharray="4 3"/>
       <rect x="290" y="85" width="70" height="30" fill="#0000BF" opacity=".25"/>
-      <g transform="rotate(-20 385 125)"><rect x="345" y="105" width="90" height="40" fill="#0000BF"/></g>
       <circle cx="290" cy="85" r="5" fill="#BF0000"/><circle cx="360" cy="115" r="5" fill="#BF0000"/>
-      <circle cx="341" cy="122" r="5" fill="#BF0000"/><circle cx="425" cy="98" r="5" fill="#BF0000"/>
+      <g transform="rotate(-20 385 125)"><rect x="345" y="105" width="90" height="40" fill="#0000BF"/><circle cx="345" cy="105" r="5" fill="#BF0000"/><circle cx="435" cy="145" r="5" fill="#BF0000"/></g>
       <polygon points="530,70 660,50 670,160 520,150" fill="#0000BF"/>
       <g fill="#BF0000"><circle cx="530" cy="70" r="5"/><circle cx="660" cy="50" r="5"/><circle cx="670" cy="160" r="5"/><circle cx="520" cy="150" r="5"/></g>
       <g font-size="16" text-anchor="middle"><text x="125" y="215">1点：位置</text><text x="360" y="215">2点：＋回転・大きさ</text><text x="595" y="215">4点：＋傾いた面の形</text></g>
@@ -2671,7 +2685,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>光は足し、影は掛ける</h2>
   <p>光のパスを足すのは、現実の光が足し算だからだ。2つのライトで照らせば、明るさは2つ分になる。<a href="#composite-1">6.1</a>の描画モードで言えば「加算」にあたる。一方、隅や物の接する所が暗くなる遮蔽（アンビエントオクルージョン）のような、光を減らすパスは、掛け算（乗算）で重ねる。白い所は変わらず、暗い所だけが暗くなる。</p>
   <p>この足し算が正しく働くには、画像の数値が光の量に比例している必要がある。値が2倍なら光も2倍、という状態だ。これをリニア（線形）な値と呼ぶ。ふだん見ている画像の多くは、人の目に合わせて暗い所に細かさを多く割り振る形で記録されていて、光の量とは比例していない。そのまま足し算すると、明るさが合わない（OpenEXRの解説「Scene-Linear Image Representation」による）。</p>
-  <p>そのため、パスはリニアな値のまま、細かい数値を記録できる形式で書き出すことが多い。ILMが1999年に作り、2003年に公開したOpenEXRという形式は、明るさの幅の広い数値を記録でき、反射や拡散、透明度など多くのパスを1つのファイルにまとめて入れられる（英語版ウィキペディア「OpenEXR」による）。</p>
+  <p>そのため、パスはリニアな値のまま、細かい数値を記録できる形式で書き出すことが多い。ILMが1999年に作り、2003年に公開したOpenEXRという形式は、明るさの幅の広い数値を記録でき、反射や拡散、<span class="noterm">透明度</span>など多くのパスを1つのファイルにまとめて入れられる（英語版ウィキペディア「OpenEXR」による）。</p>
 
   <h2>色ではないパス：深度、法線、ID</h2>
   <p>パスには、光のかわりに情報を記録するものもある。</p>
@@ -2683,7 +2697,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>IDのパスは、物ごとや素材ごとに色を塗り分けたものだ。合成の段階で「この車だけ」「この壁の材質だけ」を選んで、色や明るさを調整できる。クリプトマットという、物の名前から自動で選べる仕組みもある。選ぶ手間が減るので、IDのパスは最初から出しておくと便利だ。</p>
 
   <h2>パスで直せること、直せないこと</h2>
-  <p>パスで直せるのは、明るさ、色、つやの強さ、光のにじみ、ボケ、霧のように、すでに描かれている物の見え方だ。<strong>直せないのは、物の形、カメラの位置、影の落ちる方向のように、画そのものの組み立てである。</strong>これらを変えたいときは、3DCGに戻ってレンダリングし直す。</p>
+  <p>パスで直せるのは、明るさ、色、つやの強さ、光のにじみ、ボケ、霧のように、すでに描かれている物の見え方だ。<strong>直せないのは、物の形、カメラの位置、影の落ちる方向といった画そのものの組み立てだ。</strong>これらを変えたいときは、3DCGに戻ってレンダリングし直す。</p>
   <p>パスに分けておくと、全体の調子を見ながら素早く決められる。そのぶん、完璧な画をレンダリングで作ることにこだわらず、合成で詰める余地を残しておく作り方もある。どこまでを3DCGで決め、どこからを合成で決めるかは、作品とかけられる時間で選ぶ。</p>
 
   <h2>実写に3DCGを置く</h2>
@@ -2824,7 +2838,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>日本では、1954年の『ゴジラ』（監督・本多猪四郎）で、円谷英二が特殊技術を担当した。円谷は当初ストップモーションを考えていたが、人が着ぐるみに入ってミニチュアのセットの中で演じる方法を選んだ。この作り方は、のちにスーツメーションと呼ばれるようになる。本編の撮影が51日だったのに対し、特撮の撮影は71日かかった（英語版ウィキペディア「Godzilla (1954 film)」による）。ミニチュア、着ぐるみ、合成を組み合わせる日本の特撮は、ここから怪獣映画やテレビの特撮番組へと受け継がれていく。</p>
 
   <h2>コンピューターの中の合成（1970年代末〜1990年代）</h2>
-  <p>1970年代の終わり、ニューヨーク工科大学のアルヴィ・レイ・スミスとエド・キャットムルが、画像に透明度を記録するアルファチャンネルの考え方を取り入れた（<a href="#composite-1">6.1</a>）。1984年には、トーマス・ポーターとトム・ダフが論文「Compositing Digital Images」で、アルファを持つ画像同士を重ねる計算を整理した（英語版ウィキペディア「Alpha compositing」による）。今の合成ソフトの「重ねる」は、この計算の上にある。</p>
+  <p>1970年代の終わり、ニューヨーク工科大学のアルヴィ・レイ・スミスとエド・キャットムルが、画像に<span class="noterm">透明度</span>を記録するアルファチャンネルの考え方を取り入れた（<a href="#composite-1">6.1</a>）。1984年には、トーマス・ポーターとトム・ダフが論文「Compositing Digital Images」で、アルファを持つ画像同士を重ねる計算を整理した（英語版ウィキペディア「Alpha compositing」による）。今の合成ソフトの「重ねる」は、この計算の上にある。</p>
   <p>映画で最初にデジタル合成が使われた作品はどれかについては、はっきりした答えがない。1985年の『ヤング・シャーロック ピラミッドの謎』で、ステンドグラスの騎士が窓から抜け出してくる場面がよく挙げられるが、ほかの作品を挙げる人もいる（befores &amp; afters「VFX firsts: what was the first film to use a digital composite?」による）。1980年代の終わりから、デジタル合成がオプチカル合成に取って代わり始めた。1988年の『ロジャー・ラビット』でも、まだ1000を超えるカットでオプチカル・プリンターが必要だったが、1990年代の半ばには、コンピューターの画がそれを上回るようになった（英語版ウィキペディア「Optical printer」による）。</p>
 
   <h2>撮影の場で合成する今（2019年〜）</h2>
@@ -2840,7 +2854,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-structure-1">
-  <p>撮りたい景色がある、使いたい曲がある、作りたい動きがある。作品はたいてい、そんな断片から始まる。断片のまま作り始めると、途中で何を足し、何を削ればいいかが決められなくなる。構成は、作品で何を魅せたいかを決めることから始まる。0.1の定義で言えば、全ての要素が向かう先を決める作業だ。編集編がカット単位の時間の設計なら、構成編は作品全体の時間の設計である。この章では、その出発点の決め方と、決めたことを形に残す方法を見ていく。</p>
+  <p>撮りたい景色がある、使いたい曲がある、作りたい動きがある。作品はたいてい、そんな断片から始まる。断片のまま作り始めると、途中で何を足し、何を削ればいいかが決められなくなる。構成は、作品で何を魅せたいかを決めることから始まる。0.1の定義で言えば、全ての要素が向かう先を決める作業だ。編集編がカット単位の時間設計なら、構成編は作品全体の時間設計になる。この章では、その決め方と、決めたことを形に残す方法を見ていく。</p>
 
   <h2>魅せたいものを1文で言う</h2>
   <p><strong>魅せたいものは1文で言えるところまで絞る。</strong>映画やテレビの業界には、作品を1文でまとめたログラインという言葉がある。もとは1982年ごろ、テレビの番組表で番組の筋を短く紹介する欄を指して使われた言葉で、今では企画を売り込むときに、中心の対立と見どころを1文で伝えるものとして使われている。</p>
@@ -2960,7 +2974,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>フックは再生する前から始まっている</h2>
-  <p>見る人が動画を開く前に目にするのは、サムネイルとタイトルだ。この2つは、「この動画を見るとこういうものが得られる」という約束になる。冒頭の数秒で見る人が確かめているのは、その約束が守られそうかどうかである。YouTubeのヘルプも、冒頭で離れる人が多いときの直し方として、サムネイルとタイトルを中身に合わせることを挙げている。</p>
+  <p>見る人が動画を開く前に目にするのは、サムネイルとタイトルだ。この2つは、「この動画を見るとこういうものが得られる」という約束になる。冒頭の数秒で見る人が確かめているのは、その約束が守られそうかどうかだ。YouTubeのヘルプも、冒頭で離れる人が多いときの直し方として、サムネイルとタイトルを中身に合わせることを挙げている。</p>
   <p>だから、<strong>フックは冒頭だけで考えずに、サムネイルとタイトルと一緒に設計する。</strong>サムネイルで見せた場面が、冒頭ですぐに見えるか、少なくとも見えそうだと分かるか。切り抜きでのタイトルとサムネイルの作り方は<a href="#cut-5">8F.5</a>で扱う。</p>
 
   <h2>フックの型</h2>
@@ -3024,14 +3038,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <g stroke="#D9D9D9" stroke-dasharray="3 3"><line x1="115" y1="40" x2="115" y2="150"/><line x1="190" y1="40" x2="190" y2="150"/><line x1="265" y1="40" x2="265" y2="150"/></g>
       <path d="M40,135 L115,120 L190,105 L210,60 L265,75 L340,90" fill="none" stroke="#00214C" stroke-width="3"/>
       <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="77" y="145">起</text><text x="152" y="145">承</text><text x="227" y="145">転</text><text x="302" y="145">結</text></g>
-      <path d="M380,140 C460,138 500,130 540,115 S620,60 650,45 L680,140" fill="none" stroke="#00214C" stroke-width="3"/>
-      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="450" y="128">序</text><text x="580" y="128">破</text><text x="668" y="128">急</text></g>
+      <path d="M380,136 C460,134 500,124 540,108 S620,58 648,44 L676,136" fill="none" stroke="#00214C" stroke-width="3"/>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="445" y="122">序</text><text x="555" y="132">破</text><text x="635" y="132">急</text></g>
       <g stroke="#D9D9D9" stroke-dasharray="3 3"><line x1="115" y1="200" x2="115" y2="310"/><line x1="265" y1="200" x2="265" y2="310"/></g>
       <path d="M40,295 L115,280 L130,262 L265,240 L280,215 L310,205 L340,280" fill="none" stroke="#00214C" stroke-width="3"/>
       <g fill="#00214C"><circle cx="115" cy="280" r="4"/><circle cx="265" cy="240" r="4"/></g>
       <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="77" y="305">設定</text><text x="190" y="305">対立</text><text x="302" y="305">解決</text></g>
-      <path d="M380,295 L440,290 L530,215 L620,290 L680,300" fill="none" stroke="#00214C" stroke-width="3"/>
-      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="410" y="305">導入</text><text x="485" y="270">上昇</text><text x="530" y="208">頂点</text><text x="575" y="270">下降</text><text x="650" y="305">破局</text></g>
+      <path d="M380,292 L440,287 L530,214 L620,287 L680,294" fill="none" stroke="#00214C" stroke-width="3"/>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="410" y="276">導入</text><text x="472" y="242">上昇</text><text x="530" y="204">頂点</text><text x="588" y="242">下降</text><text x="652" y="276">破局</text></g>
     </svg>
     <figcaption><span class="no">図1</span>4つの型を、気持ちの高まりの線で比べた模式図。線の形はこのサイトでの説明のための描き方で、どの型にも決まった形があるわけではない。三幕構成の点はプロットポイント。</figcaption>
   </figure>
@@ -3045,11 +3059,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>型は長い物語のためだけのものではない。1分の動画でも、何の動画かを伝え（起）、それを広げ（承）、予想外のことを起こし（転）、着地させる（結）、という流れとして使える。</p>
   <figure class="fig" aria-label="60秒の動画を起承転結で分けた例。起は0〜10秒、承は10〜35秒、転は35〜50秒、結は50〜60秒">
     <svg viewBox="0 0 720 200" role="img">
-      <rect x="20" y="40" width="113" height="50" fill="#00214C" opacity=".35"/>
-      <rect x="133" y="40" width="284" height="50" fill="#00214C" opacity=".55"/>
+      <rect x="20" y="40" width="113" height="50" fill="#00214C" opacity=".25"/>
+      <rect x="133" y="40" width="284" height="50" fill="#00214C" opacity=".68"/>
       <rect x="417" y="40" width="170" height="50" fill="#00214C"/>
-      <rect x="587" y="40" width="113" height="50" fill="#00214C" opacity=".75"/>
-      <g font-size="18" text-anchor="middle" style="fill:#fff"><text x="76" y="72">起</text><text x="275" y="72">承</text><text x="502" y="72">転</text><text x="643" y="72">結</text></g>
+      <rect x="587" y="40" width="113" height="50" fill="#00214C" opacity=".82"/>
+      <g font-size="18" text-anchor="middle"><text x="76" y="72" style="fill:#00214C">起</text><text x="275" y="72" style="fill:#fff">承</text><text x="502" y="72" style="fill:#fff">転</text><text x="643" y="72" style="fill:#fff">結</text></g>
       <g font-size="12" style="fill:#5C5C5C"><text x="20" y="110">0秒</text><text x="133" y="110">10</text><text x="417" y="110">35</text><text x="587" y="110">50</text><text x="700" y="110" text-anchor="end">60</text></g>
       <g font-size="13" text-anchor="middle"><text x="76" y="145">何の動画か</text><text x="275" y="145">手順や出来事を重ねる</text><text x="502" y="145">予想外の出来事</text><text x="643" y="145">着地</text></g>
       <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="76" y="168">フック</text><text x="275" y="168">ここが一番長い</text><text x="502" y="168">見る人の予想を外す</text><text x="643" y="168">オチ</text></g>
@@ -3069,7 +3083,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="400" y="57" font-size="13" text-anchor="middle">ただの会話（見る人は爆弾を知らない）</text>
       <text x="675" y="90" font-size="12" text-anchor="middle" style="fill:#5C5C5C">爆発</text>
       <rect x="150" y="135" width="40" height="34" fill="#00214C"/>
-      <defs><linearGradient id="s3g" x1="0" x2="1"><stop offset="0" stop-color="#00214C" stop-opacity=".25"/><stop offset="1" stop-color="#00214C" stop-opacity=".85"/></linearGradient></defs>
+      <defs><linearGradient id="s3g" x1="0" x2="1"><stop offset="0" stop-color="#00214C" stop-opacity=".62"/><stop offset="1" stop-color="#00214C" stop-opacity="1"/></linearGradient></defs>
       <rect x="190" y="135" width="470" height="34" fill="url(#s3g)"/>
       <rect x="660" y="135" width="30" height="34" fill="#00214C"/>
       <text x="170" y="190" font-size="12" text-anchor="middle" style="fill:#5C5C5C">爆弾を見せる</text>
@@ -3078,7 +3092,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図3</span>ヒッチコックの爆弾のたとえ。色の濃さは見る人の緊張の強さを表す。素材は同じでも、見る人に先に知らせるかどうかで、緊張が続く時間が変わる。</figcaption>
   </figure>
-  <p>ヒッチコックは、驚かせることそのものが目的の場面、たとえばどんでん返しの場面では、サプライズを使うとも言っている。どちらが上というものではない。<strong>大事なのは、見る人に何を知らせ、何を伏せておくかを、作り手が選んでいるという点だ。</strong></p>
+  <p>ヒッチコックは、驚かせることそのものが目的の場面、たとえばどんでん返しの場面では、サプライズを使うとも言っている。どちらが上というものではない。<strong>見る人に何を知らせ、何を伏せておくかを、作り手が狙って選んでいるかどうかで決まる。</strong></p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/DPFsuc_M_3E?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Alfred Hitchcock On Mastering Cinematic Tension" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画2</span>Alfred Hitchcock On Mastering Cinematic Tension（American Film Institute）。AFIのセミナーで、ヒッチコック本人が場面に緊張を生む方法を語る。英語。<a class="yt" href="https://www.youtube.com/watch?v=DPFsuc_M_3E" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -3095,7 +3109,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>情報を小出しにする</h2>
   <p>見る人が「次はどうなるのか」「答えは何か」と思っている間は、作品から離れにくい。問いを立て、答えを少し遅らせる。答えを出したら、次の問いを立てる。長い動画は、この小さな問いと答えを繰り返して組み立てると、最後まで見てもらいやすくなる。</p>
-  <p>小出しにしすぎると、見る人は何の話か分からずに離れてしまう。解説動画で最初に「今日はこの3つを話す」と地図を渡すのは、問いを隠すのとは逆向きの方法だが、見る人が迷わずについて来られる。<strong>何を先に渡し、何を後に取っておくかの釣り合いを決めることが、情報の出し方の設計である。</strong></p>
+  <p>小出しにしすぎると、見る人は何の話か分からずに離れてしまう。解説動画で最初に「今日はこの3つを話す」と地図を渡すのは、問いを隠すのとは逆向きの方法だが、見る人が迷わずについて来られる。<strong>何を先に渡し、何を後に取っておくかの釣り合いを決めていくのが、情報の出し方の設計だ。</strong></p>
 
   <h2>型を外すときの判断</h2>
   <p>型どおりに作ると、分かりやすい代わりに、先が読めることもある。転をあえて置かない、結を見せずに終える、時間の順番を入れ替える、といった外し方で、余韻や驚きを作れる。0.3で書いたとおり、型を外すなら、外すことで何を魅せたいのかを説明できるようにしておきたい。型を知っていると、外したときにどこが外れているのかを自分で説明できる。</p>
@@ -3344,7 +3358,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>Bロールを撮る</h2>
   <p>話している人や主な出来事を撮った素材をAロール、その間に挟む風景や手元、小物などの素材をBロールと呼ぶ。Bロールの役割は3つある。話の間をつなぐこと、場所の空気を伝えること、カットの継ぎ目を隠すことだ（使い方は<a href="#vlog-5">8A.5</a>）。</p>
-  <p>1つの場所で、数秒ずつ何種類か撮っておくと、編集の選択肢が増える。このサイトの勧めとしては、1カットを5秒以上回し、撮り始めと撮り終わりに1〜2秒の余白を残しておくと、編集でつなぎやすい。</p>
+  <p>1つの場所で、数秒ずつ何種類か撮っておくと、編集の選択肢が増える。このサイトの勧めとしては、1カットを5秒以上回し、撮り始めと撮り終わりに1〜2秒の<span class="noterm">余白</span>を残しておくと、編集でつなぎやすい。</p>
   <p>動きのあるBロールも撮っておく。カメラをゆっくり横に動かす、人や物が画面に入ってくる・出ていく（フレームイン、フレームアウト）などだ。人が画面の外へ出ていく所で切ると、次の場面へ自然に移れる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/HJSUbyEDjxQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Bロールって何？映像のクオリティを左右するめっちゃ大事なテクニックでした！【今更聞けない】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -3384,10 +3398,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <figure class="fig" aria-label="シャッタースピードによるブレの違い。速いとブレが少なくカクカク、180度でほどよいブレ、遅いとブレが多く流れる">
     <svg viewBox="0 0 720 210" role="img">
       <defs><linearGradient id="vlogblur" x1="0" x2="1"><stop offset="0" stop-color="#32006A" stop-opacity="0"/><stop offset="1" stop-color="#32006A" stop-opacity=".9"/></linearGradient></defs>
-      <g font-size="14"><text x="20" y="52">速い（1/500秒）</text><text x="20" y="112">180度（1/50秒）</text><text x="20" y="172">遅い（1/15秒）</text></g>
+      <g font-size="14"><text x="20" y="52">速い（1/500秒）</text><text x="20" y="112">180度（1/50秒）</text><text x="20" y="172">遅い（1/25秒）</text></g>
       <g fill="#32006A"><circle cx="260" cy="46" r="14"/><circle cx="380" cy="46" r="14"/><circle cx="500" cy="46" r="14"/><circle cx="620" cy="46" r="14"/></g>
       <g><rect x="224" y="92" width="50" height="28" rx="14" fill="url(#vlogblur)"/><rect x="344" y="92" width="50" height="28" rx="14" fill="url(#vlogblur)"/><rect x="464" y="92" width="50" height="28" rx="14" fill="url(#vlogblur)"/><rect x="584" y="92" width="50" height="28" rx="14" fill="url(#vlogblur)"/></g>
-      <g><rect x="188" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="308" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="428" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="548" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/></g>
+      <g><rect x="174" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="294" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="414" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/><rect x="534" y="152" width="100" height="28" rx="14" fill="url(#vlogblur)"/></g>
       <text x="700" y="202" font-size="12" text-anchor="end" style="fill:#5C5C5C">24fpsで右へ動く玉の、4コマ分（ブレの長さは模式）</text>
     </svg>
     <figcaption><span class="no">図2</span>シャッタースピードとブレ。1コマの中でシャッターが開いている時間が長いほど、動く物は長くブレて写る。</figcaption>
@@ -3539,23 +3553,24 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>色を目で見るだけでなく、図で確かめる道具にベクトルスコープがある（図2）。画面の色を、円の中心からどの方向にあるか（色相）、中心からどれだけ離れているか（彩度）で、点の集まりとして表す。多くのベクトルスコープには、中心から左上へ伸びるスキントーンラインが引いてある。人の肌の色は、明るい肌でも暗い肌でも、この線の近くに集まりやすい。肌の部分だけを選んで見たとき、点が線から大きく外れていれば、色味がずれていると分かる。ただ、照明の色や演出によっては、わざと外すこともある。線は目安として使う。</p>
   <figure class="fig" aria-label="ベクトルスコープの模式図。円の周りに赤、マゼンタ、青、シアン、緑、黄の位置があり、中心から左上へスキントーンラインが伸びる。肌の色の点が線の近くに集まっている例と、緑側にずれた例">
     <svg viewBox="0 0 720 300" role="img">
-      <g transform="translate(180,150)">
+      <g transform="translate(195,150)">
         <circle r="120" fill="#fff" stroke="#000" stroke-width="2"/>
         <circle r="60" fill="none" stroke="#D9D9D9" stroke-width="1"/>
         <line x1="-120" y1="0" x2="120" y2="0" stroke="#D9D9D9"/><line x1="0" y1="-120" x2="0" y2="120" stroke="#D9D9D9"/>
         <line x1="0" y1="0" x2="-65" y2="-100" stroke="#32006A" stroke-width="2.5"/>
-        <g font-size="13" font-weight="bold"><text x="-30" y="-108" style="fill:#BF0000">R</text><text x="48" y="-90" style="fill:#BF00BF">Mg</text><text x="104" y="22" style="fill:#0000BF">B</text><text x="24" y="114" style="fill:#00BFBF">Cy</text><text x="-60" y="96" style="fill:#00BF00">G</text><text x="-116" y="-22" style="fill:#BFBF00">Yl</text></g>
+        <g font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central"><text x="-26" y="-98" style="fill:#BF0000">R</text><text x="54" y="-84" style="fill:#BF00BF">Mg</text><text x="98" y="16" style="fill:#0000BF">B</text><text x="26" y="98" style="fill:#008C8C">Cy</text><text x="-54" y="84" style="fill:#007A00">G</text><text x="-98" y="-16" style="fill:#8A8A00">Yl</text></g>
         <g fill="#C0703A" opacity=".8"><circle cx="-22" cy="-30" r="4"/><circle cx="-26" cy="-38" r="4"/><circle cx="-18" cy="-26" r="4"/><circle cx="-30" cy="-44" r="4"/><circle cx="-20" cy="-36" r="4"/><circle cx="-34" cy="-48" r="4"/><circle cx="-14" cy="-20" r="4"/></g>
       </g>
-      <g transform="translate(500,150)">
+      <g transform="translate(525,150)">
         <circle r="120" fill="#fff" stroke="#000" stroke-width="2"/>
         <circle r="60" fill="none" stroke="#D9D9D9" stroke-width="1"/>
         <line x1="-120" y1="0" x2="120" y2="0" stroke="#D9D9D9"/><line x1="0" y1="-120" x2="0" y2="120" stroke="#D9D9D9"/>
         <line x1="0" y1="0" x2="-65" y2="-100" stroke="#32006A" stroke-width="2.5"/>
-        <g fill="#8A8F4A" opacity=".8"><circle cx="-40" cy="-10" r="4"/><circle cx="-48" cy="-16" r="4"/><circle cx="-36" cy="-4" r="4"/><circle cx="-54" cy="-20" r="4"/><circle cx="-44" cy="-6" r="4"/><circle cx="-30" cy="-2" r="4"/></g>
+        <g fill="#8A8F4A" opacity=".8"><circle cx="-40" cy="-8" r="4"/><circle cx="-48" cy="-14" r="4"/><circle cx="-36" cy="4" r="4"/><circle cx="-54" cy="-4" r="4"/><circle cx="-44" cy="12" r="4"/><circle cx="-30" cy="2" r="4"/></g>
       </g>
-      <g font-size="13" text-anchor="middle"><text x="180" y="292">肌の点が線の近く：自然に見えやすい</text><text x="500" y="292">線から黄・緑側へずれた：顔色が悪く見える</text></g>
-      <text x="10" y="44" font-size="12" style="fill:#32006A">スキントーンライン →</text>
+      <g font-size="13" text-anchor="middle"><text x="195" y="292">肌の点が線の近く：自然に見えやすい</text><text x="525" y="292">線から黄・緑側へずれた：顔色が悪く見える</text></g>
+      <text x="120" y="34" font-size="12" text-anchor="end" style="fill:#32006A">スキントーンライン</text>
+      <line x1="122" y1="36" x2="132" y2="48" stroke="#32006A" stroke-width="1.5"/>
     </svg>
     <figcaption><span class="no">図2</span>ベクトルスコープの模式図。色の位置や線の角度は形の説明のための目安で、表示の仕方は道具によって少しずつ違う。</figcaption>
   </figure>
@@ -3603,7 +3618,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <div class="frame"><iframe src="https://www.youtube.com/embed/3P0BKrOlBVM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="A Brief History of Lyric Videos" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画3</span>A Brief History of Lyric Videos（Tom Scott）。リリックビデオの歴史を、2分ほどで振り返る。英語。<a class="yt" href="https://www.youtube.com/watch?v=3P0BKrOlBVM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
-  <p>日本では、ニコニコ動画に投稿されたボーカロイドの曲が大きな流れを作った。ryo「メルト」（2007年）やwowaka「ローリンガール」（2010年）のように、歌詞を画面に大きく見せる動画が多く作られた。2008年12月24日には、ニンテンドーDSiでパラパラ漫画を作れる無料ソフト「うごくメモ帳」が配信され、そこで作られた、文字を動かす作品が「文字PV」と呼ばれていた。この様式がのちのボーカロイドのミュージックビデオの文字の見せ方に影響した、と見る人もいる。テレビで流れるミュージックビデオでも、サカナクション「アルクアラウンド」（2009年、関和亮監督）のように、歌詞の文字そのものを仕掛けにした作品が作られている。</p>
+  <p>日本では、ニコニコ動画に投稿されたボーカロイドの曲が大きな流れを作った。ハチ「マトリョシカ」（2010年）や黒うさP「千本桜」（2011年）のように歌詞を画面に大きく見せる作品や、曲に合わせてファンが歌詞の動きを付けた二次創作PVが多く作られた。2008年12月24日には、ニンテンドーDSiでパラパラ漫画を作れる無料ソフト「うごくメモ帳」が配信され、そこで作られた、文字を動かす作品が「文字PV」と呼ばれていた。この様式がのちのボーカロイドのミュージックビデオの文字の見せ方に影響した、と見る人もいる。テレビで流れるミュージックビデオでも、サカナクション「アルクアラウンド」（2009年、関和亮監督）のように、歌詞の文字そのものを仕掛けにした作品が作られている。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/cADu9rtlZGQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="サカナクション / アルクアラウンド -Music Video-" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画4</span>サカナクション / アルクアラウンド -Music Video-（サカナクション）。カメラが決まった位置に来たときだけ、空間に置かれた歌詞の文字が読める仕掛けになっている。<a class="yt" href="https://www.youtube.com/watch?v=cADu9rtlZGQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -3681,7 +3696,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>見るだけでなく、出す側に回ることもできる。PVSFにはインターネットで初めて公開する作品なら出せる。使う曲や素材が二次創作や非営利での利用を許しているかを確かめることも、参加の条件に入っている（曲の権利は<a href="#moji-2">8B.2</a>）。開催ごとの日程と条件は公式サイトで確かめてほしい。</p>
 
   <h2>参考にするもの</h2>
-  <p>好きな文字PVを、曲のどこで止めても1枚の絵になっているか、という目で見ると、置き場所の型が見えてくる。文字PVの外では、ポスター、本の表紙、雑誌の誌面、映画のタイトルが参考になる。文字だけで1枚の画面を作るという点では、文字PVと同じ仕事をしているからだ。</p>
+  <p>好きな文字PVを途中で止めながら、「1枚の絵としてどう組まれているか」を観察すると、文字の置き方の引き出しが増える。文字PVの外では、ポスター、本の表紙、雑誌の誌面、映画のタイトルが参考になる。文字だけで画面を成り立たせる、という点で共通しているからだ。</p>
 
   <h2>やってみよう：好きな文字PVを止めて見る</h2>
   <p>PVSFの再生リストなどから好きな文字PVを1本選び、10秒ごとに止めて、その画面の文字が図1の読ませる側か見せる側かを書き出す。サビとAメロで寄せ方が変わっているか、一番大きく見せている言葉は何かも書いておく。何本か比べると、作り手が曲のどこに力を入れたかが見えてくる。</p>
@@ -3696,13 +3711,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <figure class="fig" aria-label="曲の構成表の例。イントロ、Aメロ、Bメロ、サビ、間奏、Aメロ、サビ、大サビ、アウトロの区間と、曲の盛り上がりの線">
     <svg viewBox="0 0 720 230" role="img">
       <g stroke="#fff" stroke-width="2">
-        <rect x="20" y="150" width="50" height="34" fill="#32006A" opacity=".35"/><rect x="70" y="150" width="90" height="34" fill="#32006A" opacity=".5"/><rect x="160" y="150" width="70" height="34" fill="#32006A" opacity=".65"/><rect x="230" y="150" width="90" height="34" fill="#32006A"/><rect x="320" y="150" width="50" height="34" fill="#32006A" opacity=".35"/><rect x="370" y="150" width="90" height="34" fill="#32006A" opacity=".5"/><rect x="460" y="150" width="90" height="34" fill="#32006A"/><rect x="550" y="150" width="100" height="34" fill="#32006A"/><rect x="650" y="150" width="50" height="34" fill="#32006A" opacity=".35"/>
+        <rect x="20" y="150" width="58" height="34" fill="#32006A" opacity=".22"/><rect x="78" y="150" width="86" height="34" fill="#32006A" opacity=".68"/><rect x="164" y="150" width="68" height="34" fill="#32006A" opacity=".82"/><rect x="232" y="150" width="90" height="34" fill="#32006A"/><rect x="322" y="150" width="54" height="34" fill="#32006A" opacity=".22"/><rect x="376" y="150" width="86" height="34" fill="#32006A" opacity=".68"/><rect x="462" y="150" width="90" height="34" fill="#32006A"/><rect x="552" y="150" width="94" height="34" fill="#32006A"/><rect x="646" y="150" width="54" height="34" fill="#32006A" opacity=".22"/>
       </g>
-      <g font-size="12" text-anchor="middle"><text style="fill:#fff" x="45" y="172">イントロ</text><text style="fill:#fff" x="115" y="172">Aメロ</text><text style="fill:#fff" x="195" y="172">Bメロ</text><text style="fill:#fff" x="275" y="172">サビ</text><text style="fill:#fff" x="345" y="172">間奏</text><text style="fill:#fff" x="415" y="172">Aメロ</text><text style="fill:#fff" x="505" y="172">サビ</text><text style="fill:#fff" x="600" y="172">大サビ</text><text style="fill:#fff" x="675" y="172">終わり</text></g>
-      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="20" y="204">0:00</text><text style="fill:#5C5C5C" x="70" y="204">0:12</text><text style="fill:#5C5C5C" x="230" y="204">0:48</text><text style="fill:#5C5C5C" x="320" y="204">1:14</text><text style="fill:#5C5C5C" x="460" y="204">1:50</text><text style="fill:#5C5C5C" x="550" y="204">2:16</text><text style="fill:#5C5C5C" x="700" y="204">3:10</text></g>
-      <path d="M20,120 L70,110 L160,96 L230,70 L320,40 L370,108 L460,92 L550,36 L650,18 L700,112" fill="none" stroke="#32006A" stroke-width="3"/>
+      <g font-size="11" text-anchor="middle"><text style="fill:#32006A" x="49" y="171">イントロ</text><text style="fill:#fff" x="121" y="171">Aメロ</text><text style="fill:#fff" x="198" y="171">Bメロ</text><text style="fill:#fff" x="277" y="171">サビ</text><text style="fill:#32006A" x="349" y="171">間奏</text><text style="fill:#fff" x="419" y="171">Aメロ</text><text style="fill:#fff" x="507" y="171">サビ</text><text style="fill:#fff" x="599" y="171">大サビ</text><text style="fill:#32006A" x="673" y="171">終わり</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="20" y="204">0:00</text><text style="fill:#5C5C5C" x="78" y="204">0:12</text><text style="fill:#5C5C5C" x="232" y="204">0:48</text><text style="fill:#5C5C5C" x="322" y="204">1:14</text><text style="fill:#5C5C5C" x="462" y="204">1:50</text><text style="fill:#5C5C5C" x="552" y="204">2:16</text><text style="fill:#5C5C5C" x="700" y="204">3:10</text></g>
+      <path d="M20,122 L78,108 L164,96 L216,74 L244,44 L314,44 L349,106 L419,94 L474,40 L544,40 L599,20 L646,28 L700,114" fill="none" stroke="#32006A" stroke-width="3"/>
       <text x="20" y="24" font-size="12" style="fill:#5C5C5C">盛り上がり</text>
-      <text x="420" y="224" font-size="12" text-anchor="middle" style="fill:#5C5C5C">時間（例）</text>
+      <text x="360" y="224" font-size="12" text-anchor="middle" style="fill:#5C5C5C">時間（例）</text>
     </svg>
     <figcaption><span class="no">図1</span>曲の構成表の例（時間は架空）。区間の名前と始まる時間、盛り上がりの線を1枚にまとめておく。</figcaption>
   </figure>
@@ -3711,9 +3726,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p><strong>歌詞のすべての言葉を、同じ強さで見せる必要はない。</strong>書き出した歌詞を読み、立てる言葉、つまり大きく見せる言葉を選ぶ。候補になりやすいのは3種類だ。1つ目は曲の中心になる言葉で、曲名やサビで繰り返される言葉がこれに当たる。2つ目は物や景色を指す言葉で、文字の形や色で絵にしやすい。3つ目は歌い方に力の入る言葉で、高い音や長く伸ばす音に乗っている。選ばなかった言葉は小さく添えるか、流れるように見せる（図2）。</p>
   <figure class="fig" aria-label="架空の歌詞の3行から、立てる言葉に印を付けた例">
     <svg viewBox="0 0 720 220" role="img">
-      <g font-size="22"><text x="40" y="60">夜明けの<tspan style="fill:#32006A" font-size="30">駅</tspan>で　きみを待ってた</text><text x="40" y="118">言えなかった<tspan style="fill:#32006A" font-size="30">さよなら</tspan>が</text><text x="40" y="176">いまも<tspan style="fill:#32006A" font-size="30">白く</tspan>ほどけていく</text></g>
+      <g font-size="20"><text x="40" y="60">夜明けの<tspan style="fill:#32006A" font-size="28">駅</tspan>で　きみを待ってた</text><text x="40" y="118">言えなかった<tspan style="fill:#32006A" font-size="28">さよなら</tspan>が</text><text x="40" y="176">いまも<tspan style="fill:#32006A" font-size="28">白く</tspan>ほどけていく</text></g>
       <g font-size="12"><text style="fill:#5C5C5C" x="460" y="56">物や景色の言葉</text><text style="fill:#5C5C5C" x="460" y="114">曲の中心の言葉（繰り返す）</text><text style="fill:#5C5C5C" x="460" y="172">長く伸ばして歌う言葉</text></g>
-      <g stroke="#D9D9D9" stroke-width="1.5"><line x1="350" y1="52" x2="452" y2="52"/><line x1="350" y1="110" x2="452" y2="110"/><line x1="350" y1="168" x2="452" y2="168"/></g>
+      <g stroke="#D9D9D9" stroke-width="1.5"><line x1="376" y1="52" x2="452" y2="52"/><line x1="376" y1="110" x2="452" y2="110"/><line x1="376" y1="168" x2="452" y2="168"/></g>
     </svg>
     <figcaption><span class="no">図2</span>立てる言葉を選んだ例（歌詞はこのサイトで作った架空のもの）。1行に1つ程度に絞ると、どれが大事かが伝わりやすい。</figcaption>
   </figure>
@@ -3808,12 +3823,12 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="410" y="61" font-size="14" text-anchor="middle" style="fill:#fff">夜明けの駅で</text>
       <rect x="140" y="100" width="200" height="30" fill="#32006A"/><rect x="340" y="100" width="190" height="30" fill="#32006A" opacity=".75"/><rect x="530" y="100" width="150" height="30" fill="#32006A" opacity=".55"/>
       <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="240" y="121">夜明けの</text><text style="fill:#fff" x="435" y="121">駅</text><text style="fill:#fff" x="605" y="121">で</text></g>
-      <g fill="#32006A"><rect x="140" y="160" width="90" height="30"/><rect x="230" y="160" width="90" height="30" opacity=".85"/><rect x="320" y="160" width="90" height="30" opacity=".7"/><rect x="410" y="160" width="120" height="30" opacity=".85"/><rect x="530" y="160" width="150" height="30" opacity=".7"/></g>
-      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="185" y="181">よ</text><text style="fill:#fff" x="275" y="181">あ</text><text style="fill:#fff" x="365" y="181">け</text><text style="fill:#fff" x="470" y="181">の…</text><text style="fill:#fff" x="605" y="181">駅で</text></g>
+      <g fill="#32006A"><rect x="140" y="160" width="90" height="30"/><rect x="230" y="160" width="90" height="30" opacity=".82"/><rect x="320" y="160" width="90" height="30"/><rect x="410" y="160" width="90" height="30" opacity=".82"/><rect x="500" y="160" width="90" height="30"/><rect x="590" y="160" width="90" height="30" opacity=".82"/></g>
+      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="185" y="181">夜</text><text style="fill:#fff" x="275" y="181">明</text><text style="fill:#fff" x="365" y="181">け</text><text style="fill:#fff" x="455" y="181">の</text><text style="fill:#fff" x="545" y="181">駅</text><text style="fill:#fff" x="635" y="181">で</text></g>
       <line x1="140" y1="206" x2="680" y2="206" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="684,206 674,201 674,211" fill="#5C5C5C"/>
       <text x="680" y="224" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間</text>
     </svg>
-    <figcaption><span class="no">図1</span>出す単位の3通り。帯の左端が、その文字が出る瞬間。1文字ずつ出す場合も、漢字は読みのまとまりで出すことが多い。</figcaption>
+    <figcaption><span class="no">図1</span>出す単位の3通り。帯の左端が、その文字が出る瞬間。1文字ずつ出す場合でも、漢字は読みのまとまりでまとめて出すことがある。</figcaption>
   </figure>
 
   <h2>読める時間を確保する</h2>
@@ -3847,9 +3862,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <path d="M170,85 h40" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="216,85 206,80 206,90" fill="#5C5C5C"/>
       <g text-anchor="middle"><text x="330" y="94" font-size="14" style="fill:#32006A">駅</text><text x="380" y="102" font-size="40" style="fill:#32006A">駅</text></g>
       <g font-size="20" text-anchor="middle"><text x="465" y="94" style="fill:#32006A">よ</text><text x="490" y="94" style="fill:#32006A">あ</text><text x="515" y="94" style="fill:#32006A" opacity=".5">け</text><text x="540" y="94" style="fill:#32006A" opacity=".2">の</text></g>
-      <rect x="600" y="58" width="76" height="22" fill="#5C5C5C" opacity=".25"/>
-      <clipPath id="mq-mojimask"><rect x="600" y="80" width="76" height="34"/></clipPath>
-      <text x="638" y="112" font-size="34" text-anchor="middle" style="fill:#32006A" clip-path="url(#mq-mojimask)">駅</text>
+      <rect x="600" y="54" width="76" height="26" fill="#5C5C5C" opacity=".25"/>
+      <defs><clipPath id="mq-mojimask"><rect x="600" y="80" width="76" height="44"/></clipPath></defs>
+      <text x="638" y="98" font-size="34" text-anchor="middle" style="fill:#32006A" clip-path="url(#mq-mojimask)">駅</text>
       <line x1="596" y1="80" x2="680" y2="80" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
       <g font-size="13" text-anchor="middle"><text x="82" y="156">フェード</text><text x="221" y="156">スライド</text><text x="360" y="156">拡大</text><text x="499" y="156">1文字ずつ</text><text x="638" y="156">マスク</text></g>
       <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="82" y="176">透明から現れる</text><text style="fill:#5C5C5C" x="221" y="176">滑り込む</text><text style="fill:#5C5C5C" x="360" y="176">小さい所から</text><text style="fill:#5C5C5C" x="499" y="176">順に現れる</text><text style="fill:#5C5C5C" x="638" y="176">線の下からのぞく</text></g>
@@ -3898,7 +3913,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="680" y="214" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間（フレーム）</text><text x="70" y="30" font-size="12" style="fill:#5C5C5C">位置</text>
       <line x1="60" y1="160" x2="680" y2="160" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/><line x1="60" y1="70" x2="680" y2="70" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/>
       <path d="M60,160 L120,160 C150,160 160,176 190,176 C230,176 250,48 320,44 C360,42 370,78 410,74 C440,72 450,70 480,70 L680,70" fill="none" stroke="#32006A" stroke-width="3.5"/>
-      <g font-size="12" text-anchor="middle"><text style="fill:#32006A" x="190" y="200">予備動作</text><text style="fill:#32006A" x="255" y="110">速く動く</text><text style="fill:#32006A" x="320" y="34">行き過ぎる</text><text style="fill:#32006A" x="430" y="96">戻って止まる</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#32006A" x="190" y="212">予備動作</text><text style="fill:#32006A" x="206" y="108">速く動く</text><text style="fill:#32006A" x="320" y="34">行き過ぎる</text><text style="fill:#32006A" x="430" y="96">戻って止まる</text></g>
       <g font-size="12"><text style="fill:#5C5C5C" x="560" y="154">動く前の位置</text><text style="fill:#5C5C5C" x="560" y="64">止まる位置</text></g>
     </svg>
     <figcaption><span class="no">図3</span>言葉が飛び込んでくる動きの位置の変化。止まる位置が拍に来るように、動き出しを早めておく（<a href="#moji-4">8B.4</a>）。</figcaption>
@@ -3990,7 +4005,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>縦型のショート動画用にも作るときは、横型の画面を切り取るだけでは済まないことが多い。文字の置き場所が画面からはみ出したり、アプリのボタンに隠れたりするからだ。縦型の画面で、セーフエリア（<a href="#visual-4">2.4</a>）の内側に収まるように、文字の配置を作り直す。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>仕上げの効果を重ねるほど、編集中の再生も書き出しも重くなる。作業中は効果を切っておき、確かめるときだけ入れる、という進め方にすると、タイミングの調整がしやすい。もう1つは、背景を作り込むうちに文字より目立ってしまうことだ。仕上げの最後に、背景をぼかして文字だけが読めるかを見てみるといい。それでも画面の主役が文字に見えていれば、背景はちょうどいい強さになっている。</p>
+  <p>仕上げの効果を重ねるほど、編集中の再生も書き出しも重くなる。作業中は効果を切っておき、確かめるときだけ入れる、という進め方にすると、タイミングの調整がしやすい。もう1つは、背景を作り込むうちに文字より目立ってしまうことだ。仕上げの最後に、画面全体を細目で見るか、画面全体に軽くぼかしをかけて確かめてみるといい。それでも文字が主役として浮き上がっていれば、背景はちょうどいい強さになっている。</p>
 </template>
 
 <template id="body-mg-1">
@@ -4034,17 +4049,17 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>重要な軸：デザイン、色、動き、音</h2>
   <p>本編の6つの要素のうち、モーショングラフィックスで特に比重が大きいのは4つだ（図2）。1つ目はデザインで、形と書体と置き場所で1画面を作る（<a href="#visual-2">2.2</a>）。2つ目は色で、少ない色で画面と作品全体をまとめる（<a href="#visual-3">2.3</a>）。3つ目は動きで、イージングとタイミングで形に重さや勢いを与える（<a href="#motion-2">3.2</a>）。4つ目は音で、効果音と拍に動きを合わせる（<a href="#sound-2">4.2</a>）。</p>
-  <p>なかでもデザインと色の比重は大きい。isshin氏はインタビューで、モーショングラフィックスはモーションももちろん大事だが、グラフィックの面が大きい、と話し、話のまとめでは「いいグラフィックでなんぼ」と言っている（<a href="#visual-2">2.2</a>の動画1）。<strong>止めた1枚が弱いまま動かしても、動きでは補いきれない、ということだ。</strong>この編で、動かす前に1枚の絵を作る章（<a href="#mg-2">8C.2</a>）を最初に置いているのはそのためだ。</p>
+  <p>なかでもデザインと色の比重は大きい。isshin氏はインタビューで、モーショングラフィックスはモーションももちろん大事だが、グラフィックの面が大きい、と話し、話のまとめでは「いいグラフィックでなんぼ」と言っている（<a href="#visual-2">2.2</a>の動画1）。<strong>止めた1枚が弱いと、どれだけ動かしても補いきれない。</strong>この編で、動かす前に1枚の絵を作る章（<a href="#mg-2">8C.2</a>）を最初に置いているのはそのためだ。</p>
   <figure class="fig" aria-label="モーショングラフィックスでの6つの編の比重。画と動きが大きく、音と構成が中くらい、合成と編集が小さめ">
     <svg viewBox="0 0 720 270" role="img">
-      <g font-size="14" text-anchor="end"><text x="120" y="44">画（デザイン・色）</text><text x="120" y="82">動き</text><text x="120" y="120">音（効果音・拍）</text><text x="120" y="158">編集</text><text x="120" y="196">合成</text><text x="120" y="234">構成</text></g>
-      <rect x="140" y="26" width="520" height="24" fill="#00BFBF"/>
-      <rect x="140" y="64" width="470" height="24" fill="#00BF00"/>
-      <rect x="140" y="102" width="380" height="24" fill="#BF00BF"/>
-      <rect x="140" y="140" width="170" height="24" fill="#BF0000"/>
-      <rect x="140" y="178" width="280" height="24" fill="#0000BF"/>
-      <rect x="140" y="216" width="370" height="24" fill="#00214C"/>
-      <g font-size="12"><text style="fill:#5C5C5C" x="320" y="158">場面の切り替え</text><text style="fill:#5C5C5C" x="430" y="196">質感、仕上げ</text><text style="fill:#5C5C5C" x="520" y="234">伝える順番</text></g>
+      <g font-size="14" text-anchor="end"><text x="146" y="44">画（デザイン・色）</text><text x="146" y="82">動き</text><text x="146" y="120">音（効果音・拍）</text><text x="146" y="158">編集</text><text x="146" y="196">合成</text><text x="146" y="234">構成</text></g>
+      <rect x="162" y="26" width="500" height="24" fill="#00BFBF"/>
+      <rect x="162" y="64" width="450" height="24" fill="#00BF00"/>
+      <rect x="162" y="102" width="365" height="24" fill="#BF00BF"/>
+      <rect x="162" y="140" width="165" height="24" fill="#BF0000"/>
+      <rect x="162" y="178" width="270" height="24" fill="#0000BF"/>
+      <rect x="162" y="216" width="355" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="338" y="158">場面の切り替え</text><text style="fill:#5C5C5C" x="444" y="196">質感、仕上げ</text><text style="fill:#5C5C5C" x="528" y="234">伝える順番</text></g>
     </svg>
     <figcaption><span class="no">図2</span>モーショングラフィックスでの各編の比重（このサイトの見立てで、測った数字ではない）。実写の映像に図形を重ねる作品では、合成の比重が大きくなる。</figcaption>
   </figure>
@@ -4084,7 +4099,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>モーショングラフィックスの仕事を探すときは、自分の作品の見せ場をつないだ短い映像、リール（デモリール）を見せることが多い。0.1で見たisshin氏の『REEL 2022』もその一つだ。リールは数十秒から1〜2分ほどの短いものが多く、最初の数秒で一番いい場面を見せる、作品の数より質をそろえる、といった作り方は構成編（<a href="#structure-2">7.2</a>）の考え方がそのまま使える。</p>
 
   <h2>参考にするもの</h2>
-  <p>好きなモーショングラフィックスを、どこで止めても1枚の絵になっているか、という目で見ると、形と色の使い方の型が見えてくる。映像の外では、ポスター、ピクトグラム（絵文字の案内表示）、雑誌や本の図解、ロゴが参考になる。少ない形と色で一目で伝える、という点では、モーショングラフィックスと同じ仕事をしているからだ。isshin氏も同じ人の映像ばかり見ると無意識に似てしまうので、いろいろなジャンルを満遍なく見るよう勧めている（<a href="#visual-2">2.2</a>）。</p>
+  <p>好きなモーショングラフィックスを一時停止して眺めると、形と色のまとめ方に作り手ごとの癖があることが分かる。映像の外では、ポスター、ピクトグラム（絵文字の案内表示）、雑誌や本の図解、ロゴが参考になる。少ない形と色で一目で伝える工夫が詰まっているからだ。isshin氏も同じ人の映像ばかり見ると無意識に似てしまうので、いろいろなジャンルを満遍なく見るよう勧めている（<a href="#visual-2">2.2</a>）。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/jIctm1Zsasw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ラジオ】モーショングラフィックスを「工芸」として捉えてみる / 映像作家・菱川勢一のMotion Graphics探求【クリエイター夜のアトリエ】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画4</span>【ラジオ】モーショングラフィックスを「工芸」として捉えてみる / 映像作家・菱川勢一のMotion Graphics探求【クリエイター夜のアトリエ】（Vook 公式チャンネル）。映像作家の菱川勢一氏が、モーショングラフィックスを手仕事の工芸として捉える見方を話している。<a class="yt" href="https://www.youtube.com/watch?v=jIctm1Zsasw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -4517,7 +4532,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <ul>
     <li><b>ゆっくりMovieMaker4（YMM4）</b>：饅頭遣い氏が配布している、ゆっくり実況用の動画編集ソフト。Windows専用（Windows 8.1以前、Mac、スマホでは動かない）。セリフを入力すると、声の音声と字幕が同時にでき、話しているキャラクターの立ち絵が口を動かす。ゆっくりの声（AquesTalk）が最初から入っていて、VOICEVOXなど、ほかの音声合成ソフトの声も選べる。動画の書き出しまでこのソフトだけでできる。</li>
   </ul>
-  <p>YMM4は無料で使えるが、広告収入を得る動画（YouTubeの収益化など）にAquesTalkの声を使うときは、AquesTalkの使用ライセンスを買う必要がある。YMM4の配布ページの案内では、AquesTalkが入った通常版のYMM4で収益化する場合は、ゆっくりの声を使っていなくてもライセンスが必要で、AquesTalkを入れない軽量版（YMM4 Lite）なら、収益化しても無料で使える。ライセンスの条件は変わることがあるので、作り始める前に配布ページで確かめておく。凝った動きや画面効果を付けたいときは、AviUtlなどのほかの編集ソフトと組み合わせる作り手もいる（動画2）。この編で扱う台本、声、配置、字幕、テンポの考え方はどのツールでも同じように使える。</p>
+  <p>YMM4は無料で使えるが、広告収入を得る動画（YouTubeの収益化など）や受託編集・法人利用などの商用目的でAquesTalkの声を使うときは、AquesTalkの使用ライセンスを買う必要がある。YMM4にはAquesTalk 1・2・10の3種類が入っており、それぞれ別ライセンス（または3種を含む年額の商用コンテンツ向けライセンス）になる点に気をつけたい。またYMM4の配布ページの案内では、AquesTalkが入った通常版のYMM4で収益化する場合は、ゆっくりの声を使っていなくてもライセンスが必要で、AquesTalkを入れない軽量版（YMM4 Lite）なら、収益化しても無料で使える。ライセンスの条件は変わることがあるので、作り始める前に配布ページで確かめておく。凝った動きや画面効果を付けたいときは、AviUtlなどのほかの編集ソフトと組み合わせる作り手もいる（動画2）。この編で扱う台本、声、配置、字幕、テンポの考え方はどのツールでも同じように使える。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/YE6O_qznuos?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ゆっくり実況の作り方#4】ゆっくりムービーメーカー4・基本的な使い方●初心者講座 【YMM4】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画1</span>【ゆっくり実況の作り方#4】ゆっくりムービーメーカー4・基本的な使い方●初心者講座 【YMM4】（寅モンチャンネル / TORAMON channel）。YMM4の画面の見方と、セリフを打って音声と字幕を作る基本の操作。<a class="yt" href="https://www.youtube.com/watch?v=YE6O_qznuos" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -4531,7 +4546,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>最後に、2022年には「ゆっくり茶番劇」という言葉が個人に商標登録され、5月15日にその人が使用料を求めると発表したことで大きな騒ぎになった。ニコニコ動画を運営するドワンゴが5月23日に登録を無効にする手続きを進めると発表し、登録はその年の6月に放棄された。2023年7月には特許庁が登録を無効とする判断を出している。みんなで育ててきた文化の名前でも、権利の扱いで作り手が困ることがある、という例として知っておきたい。</p>
 
   <h2>参考にするもの</h2>
-  <p>一番の参考はほかのゆっくり実況やゆっくり解説だ。ニコニコ動画とYouTubeで「ゆっくり実況」「ゆっくり解説」と検索すると、ゲームや題材ごとにたくさんの作品が見つかる。好きな作品を見るときは、最初の30秒で何を約束しているか、1回のセリフはどれくらいの長さか、字幕と立ち絵がどこに置かれているか、という目で見ると、作り方の型が見えてくる。映像の外では、テレビのバラエティ番組のテロップの付け方、教育番組の説明の順番、漫才のボケとツッコミの間の取り方が参考になる。2人で話を進める、という点では同じ仕事をしているからだ。</p>
+  <p>一番の参考はほかのゆっくり実況やゆっくり解説だ。ニコニコ動画とYouTubeで「ゆっくり実況」「ゆっくり解説」と検索すると、ゲームや題材ごとにたくさんの作品が見つかる。最初の30秒で何を提示しているか、1回のセリフの長さ、字幕と立ち絵の置き場所を意識して見ておくと、自分の回を組むときの参考になる。映像の外では、テレビのバラエティ番組のテロップ、教育番組の説明の順番、漫才のボケとツッコミの間の取り方もそのまま活かせる。</p>
   <p>動画2〜動画4は、ゆっくり実況の作り手が自分の作り方を話している動画だ。動画3と動画4は編集の方針が正反対で、同じジャンルでも魅せたいものによって作り方が変わることがよく分かる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/bTrtmg2MQS4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくり実況の作り方｜AviUtlもつかってYMM4だけよりも凝った編集をしよう" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -4874,7 +4889,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>参考にするもの</h2>
-  <p>一番の参考はほかの音MADだ。ニコニコ動画やYouTubeで「音MAD」「YTPMV」のタグを見ると、素材や曲ごとにたくさんの作品が見つかる。合作は1本の中にたくさんの作り手のパートが並ぶので、作り方の違いを比べやすい。見るときは、どの素材の音を何の楽器に使っているか、音が鳴る瞬間にどの画を出しているか、曲のどこで演出を強めているか、という目で見ると、作り方の型が見えてくる。</p>
+  <p>一番の参考はほかの音MADだ。ニコニコ動画やYouTubeで「音MAD」「YTPMV」のタグを見ると、素材や曲ごとにたくさんの作品が見つかる。合作は1本の中にたくさんの作り手のパートが並ぶので、作り方の違いを比べやすい。どの素材の音を何の楽器に当てているか、音が鳴る瞬間にどの画を出しているか、曲のどこで演出を強めているかに注目して聴くと、手法の整理がしやすい。</p>
   <p>映像の外では、元になる素材そのものをよく見て聞いておくことが参考になる。どのキャラクターのどのセリフが印象に残っているかを知っていると、見る人が「このセリフをここで使うのか」と気づく組み合わせを作れる。曲の側では、作る曲を何度も聞き、どの楽器がどこで鳴っているかを聞き分けておく。</p>
   <p>動画3と動画4は、作り手が自分の作り方や練習を見せている動画だ。</p>
   <figure class="ref">
@@ -4960,10 +4975,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>切り出した声の高さを、曲の旋律に合わせて変える。音の高さは半音ごとに決まっていて、半音1つ上げると周波数は約1.06倍、12上げる（1オクターブ上げる）と2倍になる（図2）。DAWの多くは、切った音ごとに「何半音上げる・下げる」を指定できる。</p>
   <figure class="fig" aria-label="半音ごとに音の高さを上げたときの周波数の比。半音1つで約1.06倍、7つで約1.5倍、12で2倍になる">
     <svg viewBox="0 0 720 240" role="img">
-      <rect x="80" y="150.0" width="36" height="30.0" fill="#32006A"/><rect x="124" y="143.5" width="36" height="36.5" fill="#9A9A9A"/><rect x="168" y="136.5" width="36" height="43.5" fill="#9A9A9A"/><rect x="212" y="129.2" width="36" height="50.8" fill="#9A9A9A"/><rect x="256" y="121.4" width="36" height="58.6" fill="#9A9A9A"/><rect x="300" y="113.2" width="36" height="66.8" fill="#9A9A9A"/><rect x="344" y="104.4" width="36" height="75.6" fill="#9A9A9A"/><rect x="388" y="95.2" width="36" height="84.8" fill="#00BFBF"/><rect x="432" y="85.4" width="36" height="94.6" fill="#9A9A9A"/><rect x="476" y="75.0" width="36" height="105.0" fill="#9A9A9A"/><rect x="520" y="64.0" width="36" height="116.0" fill="#9A9A9A"/><rect x="564" y="52.3" width="36" height="127.7" fill="#9A9A9A"/><rect x="608" y="40.0" width="36" height="140.0" fill="#32006A"/>
+      <rect x="80" y="110.0" width="36" height="70.0" fill="#32006A"/><rect x="124" y="105.8" width="36" height="74.2" fill="#9A9A9A"/><rect x="168" y="101.4" width="36" height="78.6" fill="#9A9A9A"/><rect x="212" y="96.8" width="36" height="83.2" fill="#9A9A9A"/><rect x="256" y="91.8" width="36" height="88.2" fill="#9A9A9A"/><rect x="300" y="86.6" width="36" height="93.4" fill="#9A9A9A"/><rect x="344" y="81.0" width="36" height="99.0" fill="#9A9A9A"/><rect x="388" y="75.1" width="36" height="104.9" fill="#00BFBF"/><rect x="432" y="68.9" width="36" height="111.1" fill="#9A9A9A"/><rect x="476" y="62.3" width="36" height="117.7" fill="#9A9A9A"/><rect x="520" y="55.3" width="36" height="124.7" fill="#9A9A9A"/><rect x="564" y="47.9" width="36" height="132.1" fill="#9A9A9A"/><rect x="608" y="40.0" width="36" height="140.0" fill="#32006A"/>
       <line x1="70" y1="180" x2="660" y2="180" stroke="#000" stroke-width="1.5"/>
+      <g stroke="#9A9A9A" stroke-width="1"><line x1="142" y1="92" x2="142" y2="104"/><line x1="406" y1="62" x2="406" y2="73"/></g>
       <g font-size="12" text-anchor="middle"><text x="98" y="198">0</text><text x="142" y="198">+1</text><text x="406" y="198">+7</text><text x="626" y="198">+12</text></g>
-      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="98" y="142">1倍</text><text x="142" y="136">約1.06倍</text><text x="406" y="87">約1.5倍</text><text x="626" y="32">2倍</text></g>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="98" y="102">1倍</text><text x="142" y="86">約1.06倍</text><text x="406" y="56">約1.5倍</text><text x="626" y="32">2倍</text></g>
       <text x="70" y="226" font-size="13">上げる半音の数。棒の高さは、元の音に対する周波数の比</text>
     </svg>
     <figcaption><span class="no">図2</span>半音ごとの高さの変化。半音1つで周波数は約1.06倍になり、7つ上げると約1.5倍（完全5度）、12上げると2倍（1オクターブ）になる。紫が元の高さと1オクターブ上、水色が5度上。</figcaption>
@@ -4992,7 +5008,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>声で歌わせる</h2>
-  <p>人力ボーカロイドでは、素材の声を1音ずつ切り、歌詞の音に並べ替えて歌わせる。歌詞の「き」「ら」「き」「ら」が必要なら、素材の中から「き」と「ら」をそれぞれ探して切り出す。同じ音が見つからないときは、子音と母音を別の言葉から取ってつなぐ（「か」の頭の子音と「あ」の母音を合わせる、など）。</p>
+  <p>人力ボーカロイドでは、素材の声を1音ずつ切り、歌詞の音に並べ替えて歌わせる。歌詞の「き」「ら」「き」「ら」が必要なら、素材の中から「き」と「ら」をそれぞれ探して切り出す。同じ音が見つからないときは、子音と母音を別の言葉から取ってつなぐ（「き」の頭の子音と「あ」の母音を合わせて「か」を作る、など）。</p>
   <p>並べたあとに、1音ずつ高さと長さを旋律に合わせる。歌の伸ばす所は、母音の真ん中を少し繰り返したり、伸ばす機能を使ったりして長くする。自然に歌っているように聞こえるまでには根気が要るが、うまくいくと、素材の人物が本当に歌っているように聞こえる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/pp74u_4Ic3g?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【音MAD解説】人力ボカロのやり方" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -5004,8 +5020,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>リズムに合わせる</h2>
-  <p>高さを合わせた音を、曲の拍に合わせて並べる。DAWでBPMを曲と同じにしておけば、拍や16分音符の目盛り（グリッド）に音の頭を吸い付けて置ける。音MADは、あとで画をこの音の位置に合わせるので、ここで音の頭がそろっていると、画の作業もそろう。拍をフレームに直す考え方は<a href="#sound-2">4.2</a>で扱った。</p>
-  <p>すべてをグリッドにぴったり置くと、機械的に聞こえることもある。打楽器に使う音は目盛りにそろえ、旋律に使う声は言葉の聞こえ方を優先して少し前後させる、というように使い分ける。</p>
+  <p>高さを合わせた音を、曲の拍に合わせて並べる。DAWでBPMを曲と同じにしておけば、拍や16分音符の目盛り（<span class="noterm">グリッド</span>）に音の頭を吸い付けて置ける。音MADは、あとで画をこの音の位置に合わせるので、ここで音の頭がそろっていると、画の作業もそろう。拍をフレームに直す考え方は<a href="#sound-2">4.2</a>で扱った。</p>
+  <p>すべてを<span class="noterm">グリッド</span>にぴったり置くと、機械的に聞こえることもある。打楽器に使う音は目盛りにそろえ、旋律に使う声は言葉の聞こえ方を優先して少し前後させる、というように使い分ける。</p>
 
   <h2>詰まりやすい所</h2>
   <p>音程を合わせたつもりでも、曲と並べると少しずれて聞こえることがある。1音ずつ伴奏と一緒に聞き、外れて聞こえる所だけを直す。半音の単位では合わないときは、セント（半音の100分の1）単位で細かく動かせる設定を使う。</p>
@@ -5055,7 +5071,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <g font-size="13" text-anchor="middle"><text x="120" y="170">Aメロ</text><text x="240" y="170">Bメロ</text><text x="380" y="170" style="fill:#fff">サビ</text><text x="500" y="170">間奏</text><text x="610" y="170" style="fill:#fff">ラストサビ</text></g>
       <polyline points="60,120 180,112 300,80 300,50 460,46 460,110 540,104 540,30 680,24" fill="none" stroke="#BF00BF" stroke-width="3"/>
       <line x1="60" y1="130" x2="680" y2="130" stroke="#D9D9D9" stroke-width="1"/>
-      <g font-size="12" style="fill:#5C5C5C"><text x="64" y="104">切るだけ</text><text x="186" y="96">反転を足す</text><text x="306" y="40">拡大、揺れ、色を重ねる</text><text x="466" y="98">一度引く</text><text x="546" y="18">一番多く</text></g>
+      <g font-size="12" style="fill:#5C5C5C"><text x="64" y="104">切るだけ</text><text x="186" y="78">反転を足す</text><text x="306" y="40">拡大、揺れ、色を重ねる</text><text x="466" y="96">一度引く</text><text x="546" y="18">一番多く</text></g>
       <text x="60" y="206" font-size="12" style="fill:#5C5C5C">紫の線が演出の量。高いほど、反転や拡大などを重ねている</text>
     </svg>
     <figcaption><span class="no">図2</span>曲の展開に合わせて演出の量を変える（このサイトの整理で、一つの例）。最初から全部の演出を使うと、サビで強める手が残らない。間奏で一度引くと、ラストサビの盛り上がりが引き立つ。</figcaption>
@@ -5138,7 +5154,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <g font-size="13" text-anchor="middle"><text x="165" y="63" style="fill:#fff">素材の映像と音声</text><text x="165" y="99" style="fill:#fff">曲（作詞・作曲）</text><text x="165" y="135">録音された音源（原盤）</text><text x="165" y="167" font-size="12">素材に出てくる人</text></g>
       <g stroke="#5C5C5C" stroke-width="1.5"><line x1="280" y1="58" x2="330" y2="58"/><line x1="280" y1="94" x2="330" y2="94"/><line x1="280" y1="130" x2="330" y2="130"/><line x1="280" y1="162" x2="330" y2="162"/></g>
       <g font-size="13"><text x="340" y="62">アニメ・ゲーム・番組の会社などの著作権</text><text x="340" y="98">作詞者・作曲者（管理団体が預かることが多い）</text><text x="340" y="134">レコード会社など。原曲不使用なら関わらない</text><text x="340" y="166">発言を切り貼りされる本人の名誉や肖像</text></g>
-      <text x="40" y="212" font-size="12" style="fill:#5C5C5C">投稿サイトの音楽の契約が扱うのは、このうち「曲」の層だけだ</text>
+      <text x="40" y="212" font-size="12" style="fill:#5C5C5C">JASRACなどの包括契約が扱うのは、このうち「曲」の層だけだ</text>
     </svg>
     <figcaption><span class="no">図1</span>1本の音MADに関わる権利の層（このサイトの整理）。層ごとに権利を持つ人が違い、ある層の許可があっても、ほかの層の許可にはならない。</figcaption>
   </figure>
@@ -5304,7 +5320,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="630" y="252" font-size="12" text-anchor="end">要る前提の長さ →</text>
       <text x="130" y="24" font-size="12" text-anchor="end">面白さ</text>
       <rect x="150" y="30" width="225" height="90" fill="#32006A"/>
-      <rect x="385" y="30" width="225" height="90" fill="#32006A" opacity=".5"/>
+      <rect x="385" y="30" width="225" height="90" fill="#32006A" opacity=".72"/>
       <rect x="150" y="130" width="225" height="90" fill="#D9D9D9"/>
       <rect x="385" y="130" width="225" height="90" fill="#fff" stroke="#D9D9D9"/>
       <g font-size="13" text-anchor="middle"><text x="262" y="70" style="fill:#fff">そのまま切り抜く</text><text x="262" y="90" font-size="11" style="fill:#fff">一番の候補</text><text x="497" y="70" style="fill:#fff">前提を補って使う</text><text x="497" y="90" font-size="11" style="fill:#fff">8F.3の出番</text><text x="262" y="172">ショートや</text><text x="262" y="190">まとめの一部に</text><text x="497" y="180" style="fill:#5C5C5C">見送る</text></g>
@@ -5399,10 +5415,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     <svg viewBox="0 0 720 280" role="img">
       <rect x="40" y="20" width="400" height="225" fill="#D9D9D9"/>
       <rect x="160" y="70" width="160" height="150" fill="#fff" opacity=".7"/><text x="240" y="150" font-size="12" text-anchor="middle" style="fill:#5C5C5C">配信の画面</text>
-      <rect x="52" y="30" width="150" height="22" fill="#00214C"/><text x="60" y="46" font-size="12" style="fill:#fff">10分前に「絶対負けない」</text>
+      <rect x="52" y="30" width="172" height="22" fill="#00214C"/><text x="60" y="46" font-size="12" style="fill:#fff">10分前に「絶対負けない」</text>
       <text x="240" y="118" font-size="30" font-weight="bold" text-anchor="middle" style="fill:#BF0000;stroke:#fff;stroke-width:4;paint-order:stroke">負けた</text>
       <rect x="150" y="214" width="180" height="26" fill="#000" opacity=".6"/><text x="240" y="232" font-size="16" text-anchor="middle" style="fill:#fff">いや今のは練習だから</text>
-      <g stroke="#5C5C5C" stroke-width="1.2"><line x1="202" y1="41" x2="470" y2="60"/><line x1="290" y1="110" x2="470" y2="130"/><line x1="340" y1="227" x2="470" y2="210"/></g>
+      <g stroke="#5C5C5C" stroke-width="1.2"><line x1="224" y1="41" x2="470" y2="60"/><line x1="290" y1="110" x2="470" y2="130"/><line x1="340" y1="227" x2="470" y2="210"/></g>
       <g font-size="13"><text x="480" y="56">前提テロップ</text><text x="480" y="126">強調テロップ</text><text x="480" y="206">発言テロップ</text></g>
       <g font-size="11" style="fill:#5C5C5C"><text x="480" y="74">隅に小さく。読み終わる長さで出す</text><text x="480" y="144">見どころだけに。1本で数回まで</text><text x="480" y="224">下の中央。話者ごとに色を分ける</text></g>
       <text x="40" y="268" font-size="12" style="fill:#5C5C5C">配信の画面にある名前やコメント欄とテロップが重ならないよう、置き場所を決めておく</text>
@@ -5464,7 +5480,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <circle cx="654" cy="96" r="16" fill="#fff"/>
       <g fill="#00214C"><circle cx="649" cy="93" r="1.6"/><circle cx="659" cy="93" r="1.6"/><ellipse cx="654" cy="102" rx="3" ry="4"/></g>
       <text x="605" y="92" font-size="10" font-weight="bold" style="fill:#BFBF00">固まる</text>
-      <text x="602" y="134" font-size="11" style="fill:#00BF00">縮めても分かる</text>
+      <text x="602" y="134" font-size="11" style="fill:#007A00">縮めても分かる</text>
       <text x="30" y="200" font-size="12" style="fill:#5C5C5C">大きい四角が作業中の大きさ、隣の小さい四角がスマホの一覧での大きさの目安</text>
       <text x="30" y="220" font-size="12" style="fill:#5C5C5C">文字で全部説明しようとせず、表情と一言で場面を想像させる</text>
     </svg>
@@ -5521,7 +5537,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>YouTubeの収益化の決まり</h2>
   <p>権利者の許可があっても、YouTubeで広告の収益を受け取れるとは限らない。YouTubeのパートナープログラムには「再利用されたコンテンツ」の決まりがあり、他人の動画をほとんど手を加えずに使ったものは収益化の対象にならない。YouTubeの担当者は、切り抜き、まとめ、リアクションの動画も、独自の解説や編集、教育や娯楽としての価値を大きく加えていれば収益化を続けられる、と説明している。2025年7月15日の収益化ポリシーの更新は、大量に作られた繰り返しの多い動画を見分けやすくするためのもので、この再利用の決まりは変わっていない。</p>
-  <p>切り抜きで言えば、元の配信の一部をそのまま切り出しただけでは足りないということだ。場面を選び、前提を補い、テロップを付けて、元とは違う見やすさを作ること（<a href="#cut-3">8F.3</a>、<a href="#cut-4">8F.4</a>）が、作品としての価値にも、収益化の条件にもつながる。</p>
+  <p>切り抜きで言えば、元の配信の一部をそのまま切り出しただけでは足りない。場面を選び、前提を補い、テロップを付けて、元とは違う見やすさを作ること（<a href="#cut-3">8F.3</a>、<a href="#cut-4">8F.4</a>）が、作品としての価値にも、収益化の条件にもつながる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/y4H6rMC-0-U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【収益停止が激増】再利用されたコンテンツに該当する５つの条件。切抜動画や総集編が収益停止になる根本的な理由" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画1</span>【収益停止が激増】再利用されたコンテンツに該当する５つの条件。切抜動画や総集編が収益停止になる根本的な理由（動画集客チャンネル）。「再利用されたコンテンツ」と判断されやすい動画の特徴と、切り抜きや総集編で気をつける点を説明している。<a class="yt" href="https://www.youtube.com/watch?v=y4H6rMC-0-U" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -5619,7 +5635,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
 <template id="body-cg-3">
   <h2>色とつや</h2>
-  <p>マテリアルは、物の表面がどう光を返すかの設定だ。基本になるのは、表面の色、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つである。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
+  <p>マテリアルは、物の表面がどう光を返すかの設定だ。基本になるのは、表面の色、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つだ。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
   <figure class="fig render" aria-label="ラフネスとメタリックを変えた10個の球を並べた図">
     <div class="shots c1"><div class="shot"><img src="img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
     <figcaption><span class="no">図1</span>上の段は金属でない物、下の段は金属。左から右へ、ラフネスを0から1まで上げた。ラフネスが低いほど周りがくっきり映り込み、高いほど映り込みがぼやける。金属は、映り込みに自分の色が付く。</figcaption>
@@ -5641,7 +5657,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>骨を1本ずつ回して動かすのは手間がかかる。手首を動かすと腕全体がついてくる仕組み（IK）や、指をまとめて曲げる操作など、動かしやすい操作を作っておくと、次のアニメーションの工程が速くなる。</p>
 
   <h2>詰まりやすい所</h2>
-  <p>肩や肘を大きく曲げたときに、形が潰れたり、ねじれたりしやすい。リギングが終わったら、極端なポーズを取らせて、崩れる所がないかを確かめる。Blenderには人型の骨組みを自動で作る機能もある（機能名は要確認）。</p>
+  <p>肩や肘を大きく曲げたときに、形が潰れたり、ねじれたりしやすい。リギングが終わったら、極端なポーズを取らせて、崩れる所がないかを確かめる。Blenderには人型の骨組みを自動で作る標準アドオン（Rigify）もある。</p>
 </template>
 
 <template id="body-cg-5">
@@ -5664,7 +5680,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>空全体からの光を画像で与える方法（HDRIなど）を使うと、現実の空間に近い光を手早く作れる。</p>
 
   <h2>カメラの位置とレンズ</h2>
-  <p>カメラの位置と高さで、被写体の見え方が変わる。低い位置から見上げると大きく強く見え、高い位置から見下ろすと小さく見える。レンズの焦点距離も大事で、広角は遠近感が強く、望遠は遠近感が弱くなる。現実のカメラに近い焦点距離を選ぶと、見慣れた自然な画になりやすい。</p>
+  <p>カメラの位置と高さで、被写体の見え方が変わる。低い位置から見上げると大きく強く見え、高い位置から見下ろすと小さく見える。レンズの焦点距離も大事で、同じ大きさに写すときは、広角ほどカメラを近づけるため遠近感が強く、望遠ほど離れるため遠近感が弱く見える。現実のカメラに近い焦点距離を選ぶと、見慣れた自然な画になりやすい。</p>
   <figure class="fig render" aria-label="像の大きさをそろえて、焦点距離18mm、50mm、135mmで撮ったレンダー3枚">
     <div class="shots c3 wide"><div class="shot"><img src="img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
     <figcaption><span class="no">図1</span>像の大きさがそろうように、カメラの距離を変えて撮った。18mmの広角では奥の木と山が小さく遠くに見え、135mmの望遠では大きく迫って見える。50mmは、その間の見慣れた見え方になる。</figcaption>
@@ -5810,14 +5826,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 <template id="tipfig-letterbox">
   <svg viewBox="0 0 360 140" role="img" aria-label="16:9の画面の上下に黒い帯を入れて横長に見せる図">
-<rect x="70" y="8" width="220" height="124" fill="#BFEDED" stroke="#000" stroke-width="2.5"/>
-<rect x="70" y="8" width="220" height="16" fill="#000"/>
-<rect x="70" y="116" width="220" height="16" fill="#000"/>
-<path d="M70,100 L130,62 L170,86 L215,50 L290,96 L290,116 L70,116 Z" fill="#00BFBF"/>
-<text x="60" y="20" font-size="13" text-anchor="end">黒い帯</text>
-<text x="60" y="128" font-size="13" text-anchor="end">黒い帯</text>
-<text x="300" y="74" font-size="12" text-anchor="start" style="fill:#5C5C5C">16:9の中に</text>
-<text x="300" y="92" font-size="12" text-anchor="start" style="fill:#5C5C5C">横長の画</text>
+<rect x="64" y="10" width="212" height="120" fill="#BFEDED" stroke="#000" stroke-width="2.5"/>
+<rect x="64" y="10" width="212" height="16" fill="#000"/>
+<rect x="64" y="114" width="212" height="16" fill="#000"/>
+<path d="M64,98 L122,62 L160,84 L204,50 L276,94 L276,114 L64,114 Z" fill="#00BFBF"/>
+<text x="56" y="22" font-size="13" text-anchor="end">黒い帯</text>
+<text x="56" y="126" font-size="13" text-anchor="end">黒い帯</text>
+<text x="284" y="68" font-size="12" text-anchor="start" style="fill:#5C5C5C">16:9の中に</text>
+<text x="284" y="86" font-size="12" text-anchor="start" style="fill:#5C5C5C">2.39:1の画</text>
   </svg>
 </template>
 <template id="tipfig-rgb">
@@ -5960,15 +5976,18 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <template id="tipfig-readorder">
   <svg viewBox="0 0 360 136" role="img" aria-label="Z型、F型、N型の目の動く順番の図">
 <g transform="translate(6,6)"><rect x="0" y="0" width="110" height="102" fill="#fff" stroke="#000" stroke-width="2"/>
-<path d="M14,16 L96,16 L14,86 L96,86" fill="none" stroke="#00BFBF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16,18 L94,18 L16,84 L88,84" fill="none" stroke="#008C8C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="16" cy="18" r="5" fill="#008C8C"/><polygon points="98,84 86,78 86,90" fill="#008C8C"/>
 </g>
 <text x="61" y="128" font-size="14" text-anchor="middle">Z型</text>
 <g transform="translate(124,6)"><rect x="0" y="0" width="110" height="102" fill="#fff" stroke="#000" stroke-width="2"/>
-<path d="M14,14 L100,14 M14,14 L14,92 M14,46 L76,46" fill="none" stroke="#00BFBF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16,16 L90,16 M16,16 L16,84 M16,48 L72,48" fill="none" stroke="#008C8C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="16" cy="16" r="5" fill="#008C8C"/><polygon points="100,16 88,10 88,22" fill="#008C8C"/><polygon points="82,48 70,42 70,54" fill="#008C8C"/><polygon points="16,94 10,82 22,82" fill="#008C8C"/>
 </g>
 <text x="179" y="128" font-size="14" text-anchor="middle">F型</text>
 <g transform="translate(242,6)"><rect x="0" y="0" width="110" height="102" fill="#fff" stroke="#000" stroke-width="2"/>
-<path d="M96,88 L54,14 M54,88 L14,14" stroke="#D9D9D9" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><path d="M96,14 L96,88 M54,14 L54,88 M14,14 L14,88" fill="none" stroke="#00BFBF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92,86 L55,16 M55,86 L18,16" stroke="#9A9A9A" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><path d="M92,16 L92,86 M55,16 L55,86 M18,16 L18,80" fill="none" stroke="#008C8C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="16" r="5" fill="#008C8C"/><polygon points="18,92 12,80 24,80" fill="#008C8C"/>
 </g>
 <text x="297" y="128" font-size="14" text-anchor="middle">N型</text>
   </svg>
@@ -5983,28 +6002,30 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <div class="ph"><figure><img src="img/blender/04_highkey.webp" alt="" loading="lazy" decoding="async"><figcaption>ハイキー</figcaption></figure><figure><img src="img/blender/04_lowkey.webp" alt="" loading="lazy" decoding="async"><figcaption>ローキー</figcaption></figure></div>
 </template>
 <template id="tipfig-easing">
-  <svg viewBox="0 0 360 130" role="img" aria-label="等速と、加速して減速する動きのコマごとの位置の図">
+  <svg viewBox="0 0 360 144" role="img" aria-label="等速と、加速して減速する動きのコマごとの位置の図">
 <text x="4" y="30" font-size="13" text-anchor="start">等速</text>
-<circle cx="70.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.30"/>
-<circle cx="105.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.39"/>
-<circle cx="140.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.47"/>
-<circle cx="175.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.56"/>
-<circle cx="210.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.65"/>
-<circle cx="245.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.74"/>
-<circle cx="280.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.82"/>
-<circle cx="315.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.91"/>
+<circle cx="86.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.30"/>
+<circle cx="119.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.39"/>
+<circle cx="152.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.47"/>
+<circle cx="185.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.56"/>
+<circle cx="218.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.65"/>
+<circle cx="251.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.74"/>
+<circle cx="284.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.82"/>
+<circle cx="317.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.91"/>
 <circle cx="350.0" cy="26" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="1.00"/>
-<text x="4" y="86" font-size="13" text-anchor="start">加速→減速</text>
-<circle cx="86.0" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.30"/>
-<circle cx="97.3" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.39"/>
-<circle cx="127.2" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.47"/>
-<circle cx="169.5" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.56"/>
-<circle cx="218.0" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.65"/>
-<circle cx="266.5" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.74"/>
-<circle cx="308.8" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.82"/>
-<circle cx="338.7" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.91"/>
-<circle cx="350.0" cy="82" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="1.00"/>
-<text x="200" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">点は1コマごとの位置。間隔が広いほど速い</text>
+<text x="4" y="84" font-size="13" text-anchor="start">加速→減速</text>
+<circle cx="86.0" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.30"/>
+<circle cx="97.3" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.39"/>
+<circle cx="127.2" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.47"/>
+<circle cx="169.5" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.56"/>
+<circle cx="218.0" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.65"/>
+<circle cx="266.5" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.74"/>
+<circle cx="308.8" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.82"/>
+<circle cx="338.7" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="0.91"/>
+<circle cx="350.0" cy="80" r="8" fill="#00BF00" stroke="#000" stroke-width="1.5" opacity="1.00"/>
+<text x="148" y="106" font-size="12" text-anchor="middle" style="fill:#007A00">加速（イン）</text>
+<text x="292" y="106" font-size="12" text-anchor="middle" style="fill:#007A00">減速（アウト）</text>
+<text x="180" y="136" font-size="12" text-anchor="middle" style="fill:#5C5C5C">点は1コマごとの位置。間隔が広いほど速い</text>
   </svg>
 </template>
 <template id="tipfig-overshoot">
@@ -6016,7 +6037,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <line x1="30" y1="40" x2="340" y2="40" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="338" y="34" font-size="12" text-anchor="end" style="fill:#5C5C5C">止まる位置</text>
 <path d="M30,118 C110,118 120,10 190,22 C240,30 250,46 280,40 L340,40" fill="none" stroke="#00BF00" stroke-width="3.5"/>
-<text x="196" y="14" font-size="12" text-anchor="middle" style="fill:#00BF00">行き過ぎて戻る</text>
+<text x="196" y="14" font-size="12" text-anchor="middle" style="fill:#007A00">行き過ぎて戻る</text>
   </svg>
 </template>
 <template id="tipfig-anchor">
@@ -6083,8 +6104,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <line x1="30" y1="96" x2="340" y2="96" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/>
 <line x1="30" y1="34" x2="340" y2="34" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/>
 <path d="M30,96 L60,96 C80,96 85,108 105,108 C125,108 150,30 205,24 C230,22 240,40 260,34 L340,34" fill="none" stroke="#00BF00" stroke-width="3.5"/>
-<text x="66" y="88" font-size="12" text-anchor="middle" style="fill:#00BF00">予備動作</text>
-<text x="232" y="16" font-size="12" text-anchor="middle" style="fill:#00BF00">フォロースルー</text>
+<text x="105" y="138" font-size="12" text-anchor="middle" style="fill:#007A00">予備動作（溜め）</text>
+<text x="232" y="16" font-size="12" text-anchor="middle" style="fill:#007A00">止まり際の余韻</text>
   </svg>
 </template>
 <template id="tipfig-arc">
@@ -6235,18 +6256,19 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-r180">
-  <svg viewBox="0 0 360 160" role="img" aria-label="2人を結ぶ想定線の片側からだけ撮る180度ルールを上から見た図">
-<line x1="20" y1="58" x2="340" y2="58" stroke="#BF0000" stroke-width="2.5" stroke-dasharray="7 5"/>
-<circle cx="140" cy="58" r="16" fill="#fff" stroke="#000" stroke-width="2.5"/>
-<text x="140" y="63" font-size="15" text-anchor="middle">A</text>
-<circle cx="220" cy="58" r="16" fill="#fff" stroke="#000" stroke-width="2.5"/>
-<text x="220" y="63" font-size="15" text-anchor="middle">B</text>
-<g transform="translate(110 112) rotate(-60)"><rect x="-14" y="-10" width="22" height="20" fill="#000"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#000"/></g>
-<g transform="translate(250 112) rotate(-120)"><rect x="-14" y="-10" width="22" height="20" fill="#000"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#000"/></g>
-<text x="180" y="152" font-size="12" text-anchor="middle" style="fill:#5C5C5C">線のこちら側からだけ撮る</text>
-<g transform="translate(180 12) rotate(90)"><rect x="-14" y="-10" width="22" height="20" fill="#999"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#999"/></g>
-<path d="M160,2 L200,22 M200,2 L160,22" stroke="#BF0000" stroke-width="3"/>
-<text x="214" y="18" font-size="11" text-anchor="start" style="fill:#5C5C5C">越えると左右が入れ替わる</text>
+  <svg viewBox="0 0 360 172" role="img" aria-label="2人を結ぶ想定線の片側からだけ撮る180度ルールを上から見た図">
+<line x1="20" y1="70" x2="340" y2="70" stroke="#BF0000" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="24" y="62" font-size="12" style="fill:#BF0000">想定線</text>
+<circle cx="140" cy="70" r="16" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="140" y="75" font-size="15" text-anchor="middle">A</text>
+<circle cx="220" cy="70" r="16" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="220" y="75" font-size="15" text-anchor="middle">B</text>
+<g transform="translate(110 124) rotate(-60)"><rect x="-14" y="-10" width="22" height="20" fill="#000"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#000"/></g>
+<g transform="translate(250 124) rotate(-120)"><rect x="-14" y="-10" width="22" height="20" fill="#000"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#000"/></g>
+<text x="180" y="164" font-size="12" text-anchor="middle" style="fill:#5C5C5C">線のこちら側からだけ撮る</text>
+<g transform="translate(180 24) rotate(90)"><rect x="-14" y="-10" width="22" height="20" fill="#999"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#999"/></g>
+<path d="M160,12 L200,34 M200,12 L160,34" stroke="#BF0000" stroke-width="3"/>
+<text x="208" y="28" font-size="12" text-anchor="start" style="fill:#5C5C5C">越えると左右が逆</text>
   </svg>
 </template>
 <template id="tipfig-r30">
@@ -6264,42 +6286,42 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-crosscut">
-  <svg viewBox="0 0 360 124" role="img" aria-label="離れた場所の出来事を交互に見せ、だんだん切り替えを速める図">
-<rect x="10" y="30" width="70" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
-<text x="45" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
-<rect x="80" y="30" width="58" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
-<text x="109" y="56" font-size="12" text-anchor="middle">B</text>
-<rect x="138" y="30" width="46" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
-<text x="161" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
-<rect x="184" y="30" width="36" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
-<text x="202" y="56" font-size="12" text-anchor="middle">B</text>
-<rect x="220" y="30" width="28" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
-<text x="234" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
-<rect x="248" y="30" width="22" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
-<text x="259" y="56" font-size="12" text-anchor="middle">B</text>
-<rect x="270" y="30" width="18" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
-<text x="279" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
-<rect x="288" y="30" width="14" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
-<text x="295" y="56" font-size="9" text-anchor="middle">B</text>
-<rect x="302" y="30" width="12" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
-<text x="308" y="56" font-size="9" text-anchor="middle" style="fill:#fff">A</text>
-<rect x="314" y="30" width="12" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
-<text x="320" y="56" font-size="9" text-anchor="middle">B</text>
+  <svg viewBox="0 0 360 128" role="img" aria-label="離れた場所の出来事を交互に見せ、だんだん切り替えを速める図">
+<rect x="14" y="30" width="64" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
+<text x="46" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
+<rect x="78" y="30" width="54" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
+<text x="105" y="56" font-size="12" text-anchor="middle">B</text>
+<rect x="132" y="30" width="44" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
+<text x="154" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
+<rect x="176" y="30" width="36" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
+<text x="194" y="56" font-size="12" text-anchor="middle">B</text>
+<rect x="212" y="30" width="28" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
+<text x="226" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
+<rect x="240" y="30" width="24" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
+<text x="252" y="56" font-size="12" text-anchor="middle">B</text>
+<rect x="264" y="30" width="20" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
+<text x="274" y="56" font-size="12" text-anchor="middle" style="fill:#fff">A</text>
+<rect x="284" y="30" width="18" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
+<text x="293" y="56" font-size="11" text-anchor="middle">B</text>
+<rect x="302" y="30" width="18" height="40" fill="#BF0000" stroke="#000" stroke-width="1.5"/>
+<text x="311" y="56" font-size="11" text-anchor="middle" style="fill:#fff">A</text>
+<rect x="320" y="30" width="18" height="40" fill="#F6D9D9" stroke="#000" stroke-width="1.5"/>
+<text x="329" y="56" font-size="11" text-anchor="middle">B</text>
 <line x1="20" y1="92" x2="335.0" y2="92.0" stroke="#5C5C5C" stroke-width="2"/><polygon points="340.0,92.0 331.9,95.9 331.9,88.1" fill="#5C5C5C"/>
-<text x="180" y="116" font-size="11" text-anchor="middle" style="fill:#5C5C5C">Aの場所とBの場所を交互に。切り替えを速めると緊張が高まる</text>
-<text x="10" y="20" font-size="12" text-anchor="start">A：追う側　B：逃げる側</text>
+<text x="180" y="118" font-size="12" text-anchor="middle" style="fill:#5C5C5C">AとBを交互に。切り替えを速めると緊張が高まる</text>
+<text x="14" y="20" font-size="12" text-anchor="start">A：追う側　B：逃げる側</text>
   </svg>
 </template>
 <template id="tipfig-alpha">
-  <svg viewBox="0 0 360 126" role="img" aria-label="色の画像に、白は見せて黒は隠す白黒の情報を合わせると、白い所だけが残る図">
-<defs><pattern id="tf-chk" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#D9D9D9"/><rect x="6" y="6" width="6" height="6" fill="#D9D9D9"/></pattern><radialGradient id="tf-al"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
+  <svg viewBox="0 0 360 128" role="img" aria-label="色の画像に、白は見せて黒は隠す白黒の情報を合わせると、白い所だけが残る図">
+<defs><pattern id="tf-chk" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#D9D9D9"/><rect x="6" y="6" width="6" height="6" fill="#D9D9D9"/></pattern><radialGradient id="tf-al"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><radialGradient id="tf-res"><stop offset=".55" stop-color="#0000BF" stop-opacity="1"/><stop offset="1" stop-color="#0000BF" stop-opacity="0"/></radialGradient></defs>
 <rect x="8" y="12" width="96" height="84" fill="#0000BF"/>
 <rect x="132" y="12" width="96" height="84" fill="#000"/><circle cx="180" cy="54" r="36" fill="url(#tf-al)"/>
-<rect x="256" y="12" width="96" height="84" fill="url(#tf-chk)"/><circle cx="304" cy="54" r="36" fill="#0000BF"/>
+<rect x="256" y="12" width="96" height="84" fill="url(#tf-chk)"/><circle cx="304" cy="54" r="36" fill="url(#tf-res)"/>
 <text x="118" y="60" font-size="18" text-anchor="middle">＋</text>
 <text x="242" y="60" font-size="18" text-anchor="middle">＝</text>
 <text x="56" y="118" font-size="12" text-anchor="middle">色</text>
-<text x="180" y="118" font-size="11" text-anchor="middle">白は見せる・黒は隠す</text>
+<text x="180" y="118" font-size="12" text-anchor="middle">白＝見せる・黒＝隠す</text>
 <text x="304" y="118" font-size="12" text-anchor="middle">結果</text>
   </svg>
 </template>
@@ -6355,17 +6377,18 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <div class="ph"><figure><img src="img/blender/28_lens_18mm.webp" alt="" loading="lazy" decoding="async"><figcaption>18mm</figcaption></figure><figure><img src="img/blender/28_lens_50mm.webp" alt="" loading="lazy" decoding="async"><figcaption>50mm</figcaption></figure><figure><img src="img/blender/28_lens_135mm.webp" alt="" loading="lazy" decoding="async"><figcaption>135mm</figcaption></figure></div>
 </template>
 <template id="tipfig-threeact">
-  <svg viewBox="0 0 360 152" role="img" aria-label="三幕構成の設定・対立・解決と、幕の切れ目のプロットポイントの図">
+  <svg viewBox="0 0 360 166" role="img" aria-label="三幕構成の設定・対立・解決と、幕の切れ目のプロットポイントの図">
 <line x1="20" y1="120" x2="340.0" y2="120.0" stroke="#5C5C5C" stroke-width="2"/><polygon points="345.0,120.0 336.9,123.9 336.9,116.1" fill="#5C5C5C"/>
+<line x1="20" y1="120" x2="20" y2="16" stroke="#5C5C5C" stroke-width="2"/><polygon points="20,10 16,18 24,18" fill="#5C5C5C"/>
 <text x="342" y="138" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間</text>
-<path d="M20,104 C70,100 90,86 120,82 C170,76 200,60 236,28 C252,16 262,40 270,62 C290,96 320,100 340,102" fill="none" stroke="#00214C" stroke-width="3.5"/>
-<line x1="120" y1="8" x2="120" y2="120" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
-<line x1="236" y1="8" x2="236" y2="120" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
-<circle cx="120" cy="82" r="6" fill="#fff" stroke="#00214C" stroke-width="3"/><circle cx="236" cy="28" r="6" fill="#fff" stroke="#00214C" stroke-width="3"/>
-<text x="70" y="22" font-size="13" text-anchor="middle">設定</text>
-<text x="178" y="22" font-size="13" text-anchor="middle">対立</text>
-<text x="296" y="22" font-size="13" text-anchor="middle">解決</text>
-<text x="180" y="146" font-size="11" text-anchor="middle" style="fill:#5C5C5C">○がプロットポイント（話の向きが変わる所）</text>
+<path d="M20,104 C55,100 78,86 100,82 C155,74 205,60 260,28 C278,18 286,44 296,68 C312,96 326,100 340,102" fill="none" stroke="#00214C" stroke-width="3.5"/>
+<line x1="100" y1="12" x2="100" y2="120" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="260" y1="12" x2="260" y2="120" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="100" cy="82" r="6" fill="#fff" stroke="#00214C" stroke-width="3"/><circle cx="260" cy="28" r="6" fill="#fff" stroke="#00214C" stroke-width="3"/>
+<text x="60" y="24" font-size="13" text-anchor="middle">設定</text>
+<text x="180" y="24" font-size="13" text-anchor="middle">対立</text>
+<text x="300" y="24" font-size="13" text-anchor="middle">解決</text>
+<text x="180" y="158" font-size="12" text-anchor="middle" style="fill:#5C5C5C">○がプロットポイント（話の向きが変わる所）</text>
   </svg>
 </template>
 <template id="tipfig-kishoten">
@@ -6386,15 +6409,16 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-peakend">
-  <svg viewBox="0 0 360 152" role="img" aria-label="体験の記憶が一番強い瞬間と最後の瞬間で決まりやすいことを示した図">
+  <svg viewBox="0 0 360 166" role="img" aria-label="体験の記憶が一番強い瞬間と最後の瞬間で決まりやすいことを示した図">
 <line x1="20" y1="120" x2="340.0" y2="120.0" stroke="#5C5C5C" stroke-width="2"/><polygon points="345.0,120.0 336.9,123.9 336.9,116.1" fill="#5C5C5C"/>
+<line x1="20" y1="120" x2="20" y2="16" stroke="#5C5C5C" stroke-width="2"/><polygon points="20,10 16,18 24,18" fill="#5C5C5C"/>
 <text x="342" y="138" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間</text>
-<text x="26" y="16" font-size="12" text-anchor="start" style="fill:#5C5C5C">気持ちの強さ</text>
+<text x="28" y="18" font-size="12" text-anchor="start" style="fill:#5C5C5C">気持ちの強さ</text>
 <path d="M20,100 C60,96 80,80 110,84 C140,88 150,30 175,26 C200,24 210,90 240,92 C270,94 300,60 340,44" fill="none" stroke="#00214C" stroke-width="3.5"/>
 <circle cx="175" cy="26" r="7" fill="#fff" stroke="#00214C" stroke-width="3"/><circle cx="340" cy="44" r="7" fill="#fff" stroke="#00214C" stroke-width="3"/>
 <text x="163" y="18" font-size="13" text-anchor="end">ピーク</text>
 <text x="340" y="26" font-size="13" text-anchor="end">エンド</text>
-<text x="180" y="146" font-size="11" text-anchor="middle" style="fill:#5C5C5C">記憶は、一番強い所と最後の所で決まりやすい</text>
+<text x="180" y="158" font-size="12" text-anchor="middle" style="fill:#5C5C5C">記憶は、一番強い所と最後の所で決まりやすい</text>
   </svg>
 </template>
 <script>
@@ -6571,7 +6595,7 @@ var GLOSSARY=[
  {t:"補色",img:"tipfig-huewheel",d:"色相環で反対側にある色の組み合わせ。強いコントラストが出る。",l:"visual-3"},
  {t:"アクセントカラー",d:"全体を少ない色でまとめた中に、1色だけ差す目立つ色。",l:"visual-3"},
  {t:"三点照明",img:"tipfig-3point",d:"キーライト（主な光）、フィルライト（影を和らげる光）、リムライト（輪郭を出す光）で組み立てる照明の基本形。",l:"visual-5"},
- {t:"視線誘導",d:"画面の中の線や明るさの差などで、見る人の目の通り道を作ること。リーディングラインとも呼ぶ。",l:"visual-1"},
+ {t:"視線誘導",d:"画面の中の線や明るさの差などで、見る人の目の通り道を作ること。線を使う手法はリーディングラインと呼ぶ。",l:"visual-1"},
  {t:"絵コンテ",d:"映像の流れを、場面ごとの簡単な絵と説明で書いた設計図。何がどの順番で起きるかを決める。",l:"visual-2"},
  {t:"デザインの4原則",a:["4原則"],d:"近接・整列・反復・コントラストの4つ。ロビン・ウィリアムズ『ノンデザイナーズ・デザインブック』で示された。",l:"visual-2"},
  {t:"階層",d:"画面の要素に付ける見せる順番。一番見せたいものを一番強く、二番目以降を順に弱める。",l:"visual-2"},
@@ -6680,8 +6704,8 @@ var GLOSSARY=[
  {t:"視差",img:"tipfig-parallax",d:"カメラの位置が変わったとき、近い物は大きく、遠い物は小さく動いて見えること。",l:"composite-3"},
  {t:"トラッキングマーカー",d:"追う手がかりにするため、撮影のときに貼っておく小さな印。",l:"composite-3"},
  {t:"スタビライズ",d:"読み取った揺れを逆向きにかけて、映像の揺れを止めること。",l:"composite-3"},
- {t:"IDマスク",img:"tipfig-idmask",a:["クリプトマット"],d:"3DCGで、物や素材ごとに色分けして書き出したパス。合成で1つだけ選べる。",l:"composite-4"},
- {t:"深度パス",img:"tipfig-depth",d:"カメラからの距離を明るさで記録したパス。後から霧やボケを付けられる。",l:"composite-4"},
+ {t:"IDマスク",img:"tipfig-idmask",a:["クリプトマット","IDのパス"],d:"3DCGで、物や素材ごとに色分けして書き出したパス。合成で1つだけ選べる。",l:"composite-4"},
+ {t:"深度パス",img:"tipfig-depth",a:["深度のパス"],d:"カメラからの距離を明るさで記録したパス。後から霧やボケを付けられる。",l:"composite-4"},
  {t:"グレイン",d:"フィルムやカメラのざらつき（粒子）。全体に足すと素材がなじむ。",l:"composite-5"},
  {t:"ビネット",img:"tipfig-vignette",d:"画面の周りを少し暗くする効果。中心に目が向きやすくなる。",l:"composite-5"},
  {t:"色収差",d:"レンズの癖で、画面の端などで色が少しずれて写ること。",l:"composite-5"},
@@ -6793,7 +6817,7 @@ var GLOSSARY=[
  {t:"ボーン",d:"リギングで形の中に入れる骨。骨が動くと周りの形も動く。",l:"cg-4"},
  {t:"IK",d:"手先や足先を動かすと、腕や脚全体が自然についてくる仕組み。",l:"cg-4"},
  {t:"HDRI",d:"周囲の光の情報を含む画像。3DCGで空間全体の光として使う。",l:"cg-6"},
- {t:"焦点距離",img:"tipfig-lens",d:"レンズの画角を決める数字。小さいほど広角で遠近感が強く、大きいほど望遠で遠近感が弱い。",l:"cg-6"},
+ {t:"焦点距離",img:"tipfig-lens",d:"レンズの画角を決める数字。同じ大きさに写すとき、小さいほど近づくため遠近感が強く、大きいほど離れるため遠近感が弱く見える。",l:"cg-6"},
  {t:"レンダリング",d:"3DCGの空間を画像として書き出す工程。",l:"cg-7"}
 ];
 </script>
@@ -7001,13 +7025,21 @@ function linkTerms(root){
     var p=n.parentNode.closest("h2,h3,figure,.pull,.tk,.term,.noterm,a");
     return p?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
   var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  var isAsc=/[A-Za-z]/,isKana=/[ァ-ヴー]/;
   TERMS.forEach(function(t){
     if(used[t.g.t])return;
+    var w=t.w,a0=isAsc.test(w[0]),a1=isAsc.test(w[w.length-1]),k0=isKana.test(w[0]),k1=isKana.test(w[w.length-1]);
     for(var i=0;i<nodes.length;i++){
-      var n=nodes[i],k=n.nodeValue.indexOf(t.w);if(k<0)continue;
-      var after=n.splitText(k),rest=after.splitText(t.w.length);
+      var n=nodes[i],v=n.nodeValue,pos=0,k=-1;
+      while((k=v.indexOf(w,pos))>=0){
+        var prev=k>0?v[k-1]:"",next=k+w.length<v.length?v[k+w.length]:"";
+        if((a0&&isAsc.test(prev))||(a1&&isAsc.test(next))||(k0&&isKana.test(prev))||(k1&&isKana.test(next))){pos=k+1;continue}
+        break;
+      }
+      if(k<0)continue;
+      var after=n.splitText(k),rest=after.splitText(w.length);
       var s=document.createElement("span");s.className="term";s.tabIndex=0;s.setAttribute("role","button");
-      s.setAttribute("aria-label",t.w+"：用語の説明");s.dataset.g=GLOSSARY.indexOf(t.g);s.textContent=t.w;
+      s.setAttribute("aria-label",w+"：用語の説明");s.dataset.g=GLOSSARY.indexOf(t.g);s.textContent=w;
       after.parentNode.replaceChild(s,after);
       nodes.splice(i,1,n,rest);used[t.g.t]=1;break;
     }
@@ -7046,7 +7078,7 @@ addEventListener("resize",hideTip);
 
 function lk(id){var a=BY[id];return '<a class="'+(a.pub?"":"draft")+'" href="#'+a.id+'"><span class="sw" style="background:'+a.part.c+'"></span>'+a.num+' '+esc(a.title)+'</a>'}
 function viewTroubles(){
-  app.innerHTML=topBar(null,null)+'<main class="wrap idx"><h1>困りごとから探す</h1><p>理論の順番ではなく、作品で詰まっている症状から章を引く。灰色の章は、まだ章立てだけ。</p>'+
+  app.innerHTML=topBar(null,null)+'<main class="wrap idx"><h1>困りごとから探す</h1><p>理論の順番ではなく、作品で詰まっている症状から章を引く。</p>'+
    '<ul class="tr">'+TROUBLES.map(function(t){return '<li><span class="q">'+esc(t.q)+'</span><span class="ls">'+t.l.map(lk).join("")+'</span></li>'}).join("")+'</ul></main>'+FOOT;
 }
 function viewGlossary(){
