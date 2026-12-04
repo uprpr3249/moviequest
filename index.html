@@ -6024,9 +6024,9 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>ボケ（被写界深度）</h2>
   <p>3DCGのカメラは、初期のままだと手前から奥まで全部にピントが合う。現実のカメラでは、ピントを合わせた距離から離れるほどボケる。ピントの合う範囲を被写界深度と呼び、F値（絞り）が小さいほど、焦点距離が長いほど、被写体に近いほど、狭くなる。見せたい物にピントを合わせ、手前と奥を少しぼかすと、視線が自然に見せたい物へ向かう（図3）。</p>
-  <figure class="fig render" aria-label="F値を1、4、16に変えて書き出した同じ場面">
-    <div class="shots c3 wide"><div class="shot"><img src="img/blender/49_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F1</span></div><div class="shot"><img src="img/blender/49_dof_f4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F4</span></div><div class="shot"><img src="img/blender/49_dof_f16.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F16</span></div></div>
-    <figcaption><span class="no">図3</span>ガラスの破片と光の線が飛び交う場面に、橙色の結晶を1つ置き、そこにピントを合わせた（カメラから約1.7m、焦点距離35mm）。F値だけを変えて書き出している。F1では結晶だけがくっきりし、周りの破片や線が大きくぼけて、目がまっすぐ結晶に向かう。F16ではほとんど全部にピントが合い、線が重なって、どこを見ればいいかが分かりにくくなる。</figcaption>
+  <figure class="fig render" aria-label="F値を0.1、1、16に変えて書き出した同じ場面">
+    <div class="shots c3 wide"><div class="shot"><img src="img/blender/50_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F0.1</span></div><div class="shot"><img src="img/blender/50_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F1</span></div><div class="shot"><img src="img/blender/50_dof_f16.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F16</span></div></div>
+    <figcaption><span class="no">図3</span>手の上に光る玉が浮かぶ場面を、ピントの位置と焦点距離（18mm）はそのままに、F値だけ変えて書き出した。F0.1では奥のガラスの破片や細かい粒まで溶けるようにぼけ、手と玉だけが形として残る。F1では破片と粒が見えてきて、F16では粒の一つ一つまでくっきりする。3DCGのカメラでは、現実のレンズにはないF0.1のような値も設定できる。</figcaption>
   </figure>
   <p>ボケの量は、物の大きさで変わる。小さな物にぐっと寄ると大きくボケるので、物の大きさを現実に合わせておく（<a href="#cg-2">8G.2</a>）。大きさがでたらめだと、F値をそれらしく設定しても、ミニチュアのような不自然なボケ方になる。</p>
 
