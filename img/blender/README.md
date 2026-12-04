@@ -31,7 +31,7 @@
 - 37_bevel：角が鋭い箱／角を丸めた箱（8G.2）
 - 39_smudge_clean / 39_smudge_dirty：つやのむらなし／あり（8G.3）
 - 41_nofog / 41_fog：霧なし／あり（8G.6、Outdoorシーン、35mm）
-- 49_dof_f1 / f4 / f16（結晶を置いた版。古い画像が残らないよう48から改名）：F値の比較（8G.6。うーぱるぱるのファイル D:\blender　ファイル\claude_Blender\timelapse_MV.blend、シーン01_Intro、フレーム13、35mm。42_f*は差し替えで削除）
+- 50_dof_f0_1 / f1 / f16：F値の比較（8G.6。うーぱるぱるのファイル timelapse_MV.blend、シーン03_Chorus、フレーム1066、18mm。48・49_dof_f*は差し替えで削除）
 - 45_eevee / 45_cycles：EEVEEとCycles（8G.7、標準シーン）
 - 44_standard / 44_agx：ビュー変換の比較（8G.7）
 - 47_comp_step1〜4：素のレンダー→色を整える→ストリーク→ブルーム（8G.8。うーぱるぱるのファイル D:\blender　ファイル\backroom1.blend のコンポジットを途中で切って書き出した。4が完成形。46_step1〜4は差し替えで削除）
