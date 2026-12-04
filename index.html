@@ -6868,7 +6868,7 @@ function viewGroup(g){
 }
 function viewArticle(a){
   var p=a.part,pv=FLAT[a.i-1],nx=FLAT[a.i+1];
-  var h=topBar(a,p)+'<main class="wrap" style="--c:'+p.c+(p.ci=="#fff"?';--hl:color-mix(in srgb,'+p.c+' 55%,#fff)':'')+'"><header class="ahead"><p class="pn"><span class="sw" style="background:'+p.c+'"></span><a href="#'+p.id+'">'+esc(p.label)+'</a>'+(a.group?'<a href="#'+a.group.id+'">'+esc(a.group.title)+'</a>':'')+'<span>'+a.num+'</span></p>'+
+  var h=topBar(a,p)+'<main class="wrap" style="--c:'+p.c+';--hl:color-mix(in srgb,'+p.c+(p.ci=="#fff"?' 20%':' 40%')+',#fff)'+'"><header class="ahead"><p class="pn"><span class="sw" style="background:'+p.c+'"></span><a href="#'+p.id+'">'+esc(p.label)+'</a>'+(a.group?'<a href="#'+a.group.id+'">'+esc(a.group.title)+'</a>':'')+'<span>'+a.num+'</span></p>'+
    '<h1>'+esc(a.title)+'</h1><p class="sub">'+esc(a.sub)+'</p><p class="sum">'+esc(a.summary)+'</p>'+
    '<p class="meta">'+(a.pub?'<b>'+(a.tk?'叩き台':'本文あり')+'</b>　読むのに約'+a.mins+'分':'章立てのみ。本文は執筆中')+'</p></header>';
   if(a.pub){
