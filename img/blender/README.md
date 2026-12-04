@@ -34,5 +34,5 @@
 - 42_f1_4 / 42_f4 / 42_f16：F値の比較（8G.6、85mm）
 - 45_eevee / 45_cycles：EEVEEとCycles（8G.7、標準シーン）
 - 44_standard / 44_agx：ビュー変換の比較（8G.7）
-- 46_step1〜4：素のレンダー→グロー→ビネットと色収差→グレイン（8G.8。2〜4は書き出し後にPython（PIL）で加工）
+- 47_comp_step1〜4：素のレンダー→色を整える→ストリーク→ブルーム（8G.8。うーぱるぱるのファイル D:\blender　ファイル\backroom1.blend のコンポジットを途中で切って書き出した。4が完成形。46_step1〜4は差し替えで削除）
 - 元データは standard_scene.blend のシーン Smudge、DOF、Bevel（新規）と Scene、Outdoor。書き出しのPNGは Documents\MovieQuest_Blender\out。

@@ -6141,10 +6141,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>パスに分けておくと、反射だけを強める、特定の物の色だけを変える、といった調整を、レンダリングをやり直さずにできる。IDのパスで物を選び、その物だけを少し明るくして視線を集める、といった使い方もできる。1枚に何十分もかかる場面ほど、合成で直せる幅を残しておく価値は大きい。</p>
 
   <h2>カメラらしさを足す</h2>
-  <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>図2は、その様子を段階で見せたものだ。ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
-  <figure class="fig render" aria-label="素のレンダーに、グロー、ビネットと色収差、グレインを順に足した4段階">
-    <div class="shots c2"><div class="shot"><img src="img/blender/46_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="img/blender/46_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 グローを足す</span></div><div class="shot"><img src="img/blender/46_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 ビネットと色収差を足す</span></div><div class="shot"><img src="img/blender/46_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 グレインを足す</span></div></div>
-    <figcaption><span class="no">図2</span><a href="#cg-7">8G.7</a>の図2（Cycles）の画に、書き出した後の加工でカメラの癖を1つずつ足した。2では光る輪の周りがにじみ、3では画面の端が暗くなって視線が中央に寄り、4では細かい粒で質感が出る。違いが分かるよう、4の粒は少し強めにしている。</figcaption>
+  <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>図2は、色を整えてから光の効果を足していく様子を、段階で見せたものだ。ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
+  <figure class="fig render" aria-label="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階">
+    <div class="shots c2"><div class="shot"><img src="img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 色を整える</span></div><div class="shot"><img src="img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 光の筋（ストリーク）を足す</span></div><div class="shot"><img src="img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 光のにじみ（ブルーム）を足す。完成</span></div></div>
+    <figcaption><span class="no">図2</span>Blenderのコンポジターで、1枚のレンダーに処理を1つずつ足していった。2では彩度を上げて、壁と床の黄色を強めている。3では照明から細い光の筋が伸び、4では照明の周りに光がにじんで、天井が明るく霞んで見える。4つとも同じレンダーから作っていて、書き出し直しはしていない。</figcaption>
   </figure>
   <p>ただし、足しすぎると、今度は効果ばかりが目立つ。1つずつ足し、足すたびに外した状態と見比べて、なくても気にならない効果は外す。仕上げの考え方とやりすぎの見分け方は、合成編の<a href="#composite-5">「仕上げ」</a>で扱っている。</p>
 
