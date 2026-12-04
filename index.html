@@ -130,7 +130,7 @@ p,li{text-wrap:pretty}
 .body h2{font-family:var(--display);font-size:clamp(1.3rem,2.6vw,1.6rem);line-height:1.45;margin:2.4em 0 .7em}
 .body h2:first-child{margin-top:0}
 .body p{margin:0 0 1.15em}
-.body strong{font-weight:700;background:linear-gradient(transparent 74%,var(--hl,var(--c)) 74%)}
+.body strong{font-weight:700;padding-bottom:.12em;background:linear-gradient(var(--hl,var(--c)),var(--hl,var(--c))) no-repeat 0 100%/100% .26em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .body .pull{margin:2.2em 0}
 .body .pull .lab{font-size:.9rem;margin:0 0 8px}
 .body .pull .q{font-family:var(--display);font-size:clamp(1.35rem,3vw,1.75rem);line-height:1.55;margin:0}
@@ -6868,7 +6868,7 @@ function viewGroup(g){
 }
 function viewArticle(a){
   var p=a.part,pv=FLAT[a.i-1],nx=FLAT[a.i+1];
-  var h=topBar(a,p)+'<main class="wrap" style="--c:'+p.c+';--hl:color-mix(in srgb,'+p.c+(p.ci=="#fff"?' 20%':' 40%')+',#fff)'+'"><header class="ahead"><p class="pn"><span class="sw" style="background:'+p.c+'"></span><a href="#'+p.id+'">'+esc(p.label)+'</a>'+(a.group?'<a href="#'+a.group.id+'">'+esc(a.group.title)+'</a>':'')+'<span>'+a.num+'</span></p>'+
+  var h=topBar(a,p)+'<main class="wrap" style="--c:'+p.c+';--hl:color-mix(in srgb,'+p.c+(p.ci=="#fff"?' 20%':p.id=="intro"?' 75%':' 40%')+',#fff)'+'"><header class="ahead"><p class="pn"><span class="sw" style="background:'+p.c+'"></span><a href="#'+p.id+'">'+esc(p.label)+'</a>'+(a.group?'<a href="#'+a.group.id+'">'+esc(a.group.title)+'</a>':'')+'<span>'+a.num+'</span></p>'+
    '<h1>'+esc(a.title)+'</h1><p class="sub">'+esc(a.sub)+'</p><p class="sum">'+esc(a.summary)+'</p>'+
    '<p class="meta">'+(a.pub?'<b>'+(a.tk?'叩き台':'本文あり')+'</b>　読むのに約'+a.mins+'分':'章立てのみ。本文は執筆中')+'</p></header>';
   if(a.pub){
