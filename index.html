@@ -5587,7 +5587,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p><a href="#intro-1">0.1</a>の定義で言えば、どの使い方でも、見る人に何を受け取ってほしいかを決め、形と光とカメラをそこへ向けるのが3DCGの設計だ。3DCGは自由度が高く、作ろうと思えばどこまでも作り込める。<strong>作る前に「一番見せたい物」と「それをどの角度から見せるか」を決めておかないと、作業はいつまでも終わらない。</strong></p>
   <figure class="fig" aria-label="3DCGの3つの使い方。現実にない世界を作る、現実に足す、物をよく見せる">
     <svg viewBox="0 0 720 230" role="img">
-      <g fill="#fff" stroke="#000" stroke-width="2"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
+      <g fill="#fff"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
       <polygon points="60,130 100,70 130,105 160,60 205,130" fill="#32006A" opacity=".85"/>
       <circle cx="185" cy="58" r="12" fill="#BFBF00"/>
       <rect x="260" y="110" width="200" height="40" fill="#D9D9D9"/>
@@ -5597,6 +5597,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <rect x="560" y="122" width="60" height="6" fill="#000" opacity=".2"/>
       <rect x="568" y="56" width="44" height="66" rx="6" fill="#32006A"/>
       <rect x="574" y="64" width="32" height="44" fill="#E4DCEC"/>
+      <g fill="none" stroke="#000" stroke-width="2"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
       <g font-size="14" text-anchor="middle"><text x="130" y="176">現実にない世界を作る</text><text x="360" y="176">現実に足す</text><text x="590" y="176">物をよく見せる</text></g>
       <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="198">キャラクター、アニメ、ゲーム</text><text style="fill:#5C5C5C" x="360" y="198">実写への合成（VFX）</text><text style="fill:#5C5C5C" x="590" y="198">製品、建築、図解、MV</text></g>
       <text x="360" y="218" font-size="11" text-anchor="middle" style="fill:#5C5C5C">実写の部屋（灰色）に、3DCGの球と影を置いた</text>
@@ -5625,15 +5626,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>3DCG作りは、モデリング（<a href="#cg-2">8G.2</a>）→ マテリアルとテクスチャ（<a href="#cg-3">8G.3</a>）→ リギング（<a href="#cg-4">8G.4</a>）→ アニメーション（<a href="#cg-5">8G.5</a>）→ ライティングとカメラ（<a href="#cg-6">8G.6</a>）→ レンダリング（<a href="#cg-7">8G.7</a>）→ コンポジット（<a href="#cg-8">8G.8</a>）の順に進んでいく（図3）。動かない物だけを見せる作品なら、リギングとアニメーションは飛ばしてよい。</p>
   <p>本の目次のように順番に並べたが、実際には行ったり来たりする。特に大事なのは、最初に仮のカメラを置いておくことだ。どこから見るかが決まれば、作る物と作り込む所が決まり、作業の量がぐっと減る（<a href="#cg-2">8G.2</a>）。動きのある作品では、仮の形と仮のカメラだけで頭から終わりまで並べ、尺と構図を確かめてから作り込む。絵コンテやVコンの考え方（<a href="#structure-1">7.1</a>）がそのまま使える。</p>
   <figure class="fig" aria-label="3DCGの作り方の流れ。モデリング、質感、リギング、動き、光とカメラ、レンダー、合成。動かない物ならリギングと動きを飛ばす">
-    <svg viewBox="0 0 720 190" role="img">
+    <svg viewBox="0 0 720 202" role="img">
       <g fill="#32006A"><rect x="18" y="56" width="88" height="46"/><rect x="118" y="56" width="88" height="46"/><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/><rect x="418" y="56" width="88" height="46"/><rect x="518" y="56" width="88" height="46"/><rect x="618" y="56" width="88" height="46"/></g>
-      <g fill="#9F86BC"><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/></g>
+      <g fill="#755A96"><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/></g>
       <g font-size="13" text-anchor="middle"><text style="fill:#fff" x="62" y="84">モデリング</text><text style="fill:#fff" x="162" y="84">質感</text><text style="fill:#fff" x="262" y="84">リギング</text><text style="fill:#fff" x="362" y="84">動き</text><text style="fill:#fff" x="462" y="84">光とカメラ</text><text style="fill:#fff" x="562" y="84">レンダー</text><text style="fill:#fff" x="662" y="84">合成</text></g>
       <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="62" y="44">8G.2</text><text style="fill:#5C5C5C" x="162" y="44">8G.3</text><text style="fill:#5C5C5C" x="262" y="44">8G.4</text><text style="fill:#5C5C5C" x="362" y="44">8G.5</text><text style="fill:#5C5C5C" x="462" y="44">8G.6</text><text style="fill:#5C5C5C" x="562" y="44">8G.7</text><text style="fill:#5C5C5C" x="662" y="44">8G.8</text></g>
       <path d="M162,106 C180,150 440,150 458,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
       <polygon points="452,114 458,102 464,114" fill="#5C5C5C"/>
       <text x="310" y="168" font-size="12" text-anchor="middle" style="fill:#5C5C5C">動かない物だけなら、リギングと動きは飛ばす</text>
-      <text x="360" y="186" font-size="12" text-anchor="middle" style="fill:#5C5C5C">最初に仮のカメラを置いて、映る所を決めておく</text>
+      <text x="360" y="188" font-size="12" text-anchor="middle" style="fill:#5C5C5C">最初に仮のカメラを置いて、映る所を決めておく</text>
     </svg>
     <figcaption><span class="no">図3</span>3DCGの作り方の流れ。薄い色の2つ（リギングと動き）は、動かない物だけの作品なら飛ばせる。</figcaption>
   </figure>
@@ -5658,7 +5659,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>プリビズ：撮る前に3DCGで試す</h2>
-  <p>3DCGは、3DCGの作品を作るためだけに使われるわけではない。実写の映画やCM、ミュージックビデオでは、撮影の前に、簡単な形の人物やセットを3DCGで置き、カメラの位置、レンズ、動き、カットのつながりを動く映像で試すことがある。これをプリビズ（プリビジュアライゼーション）と呼ぶ。絵コンテ（<a href="#structure-1">7.1</a>）を、カメラと時間ごと動かして確かめる道具だと考えるといい。</p>
+  <p>実写の映画やCM、ミュージックビデオでも、撮影の前に簡単な形の人物やセットを3DCGで置き、カメラの位置、レンズ、動き、カットのつながりを動く映像で試すことがある。これをプリビズ（プリビジュアライゼーション）と呼ぶ。絵コンテ（<a href="#structure-1">7.1</a>）を、カメラと時間ごと動かして確かめる道具だと考えるといい。</p>
   <p>現場でカメラを何台も組み替えたり、大がかりなセットを作り直したりするより、3DCGの中で試す方がずっと安く速い。どのレンズなら画面に収まるか、クレーンはどの高さまで要るか、合成する所はどこか、といったことを撮影の前に決めておける。見た目はグレーの箱と人形くらいの簡単なもので十分で、大事なのは構図と動きとタイミングだ。ひとりで作るときも、凝った作品の前に、仮の形と仮のカメラだけで頭から終わりまで動かしてみるのは、プリビズと同じ考え方になる（<a href="#cg-6">8G.6</a>）。上の動画2でも、実写の撮影の前にBlenderでカメラの位置や動きを試している。</p>
 
   <h2>参考にするもの</h2>
@@ -5682,7 +5683,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-2">
-  <p>モデリングは、3DCGで物の形を作る工程だ。キャラクター、建物、小物、地面まで、画面に映る物はすべて何かの形で作る必要がある。この章では、どこから作り始めるか、作り方の種類、大きさの合わせ方、作り込む量の判断、面の組み方、素材の借り方までを見ていく。</p>
+  <p>モデリングは、3DCGで物の形を作る工程だ。キャラクター、建物、小物、地面まで、画面に映る物はすべて何かの形で作る必要がある。カメラに映る所から大きな塊で組み、必要な細部だけを足していくのが基本になる。</p>
 
   <h2>映る所から作る</h2>
   <p>最初に、カメラにどう映るかを決めておく。仮の箱を置いて仮のカメラから覗くだけでもいい。<strong>カメラに映らない裏側や、遠くて小さくしか映らない物は、細かく作り込まなくてよい。</strong>映画のセットが、カメラに映る面だけ作られているのと同じだ。どこから見るかが決まらないまま作り始めると、見えない所に時間をかけてしまいやすい。</p>
@@ -5764,7 +5765,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>詰まりやすい所</h2>
-  <p>面の向きが裏返っている、同じ位置に頂点や面が重なっている、といった形の乱れは、後の工程で表示やレンダリングの不具合になりやすい。Blenderなら、面の表と裏を青と赤で色分けする表示で裏返りを見つけ、近すぎる頂点をまとめる機能で重なりを消せる。作業の区切りごとに確かめておく。</p>
+  <p>面の向きが裏返っている、同じ位置に頂点や面が重なっている、といった形の乱れは、後の工程で表示やレンダリングの不具合になりやすい。Blenderなら、裏返った面を赤く表示する機能（面の向き）で裏返りを見つけ、近すぎる頂点をまとめる機能で重なりを消せる。作業の区切りごとに確かめておく。</p>
   <p>角が鋭すぎて作り物っぽく見えることも多い。現実の物の角は、机でもスマホでも、ほとんどが少しだけ丸い。角を少し丸めると、そこに光が当たって細いハイライトが出て、形が締まって見える（図4）。</p>
   <figure class="fig render" aria-label="角が鋭い箱と、角を少し丸めた箱の比較">
     <div class="shots c1"><div class="shot"><img src="img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">左は角が鋭いまま、右は角を少し丸めた</span></div></div>
@@ -5773,7 +5774,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-3">
-  <p>マテリアルとテクスチャは、物の質感を決める工程だ。同じ球でも、つやを変えるだけでビー玉にもゴムボールにも見える。この章では、質感の基本になる3つの値、テクスチャの種類と貼り方、本物らしく見せるむらまでを見ていく。</p>
+  <p>マテリアルとテクスチャは、物の質感を決める工程だ。同じ球でも、表面のつやを変えるだけでビー玉にもゴムボールにも見える。</p>
 
   <h2>色とつや</h2>
   <p>マテリアルは、物の表面がどう光を返すかの設定だ。いまの3DCGでは、現実の光の返り方に近づけて計算するPBR（物理ベースレンダリング）という考え方が主流で、Blenderの「プリンシプルドBSDF」もこれに沿っている。基本になるのは、表面の色（ベースカラー）、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つだ。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
@@ -5788,18 +5789,20 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>ノーマルマップは、形は平らなまま、面が向いている方向だけを画像で傾けて、光の当たり方を変える仕組みだ（図2）。細かい凹凸を全部形で作ると面の数が増えて重くなるが、ノーマルマップなら軽いまま凹凸に見せられる。ただし形は平らなので、横から見ると輪郭はまっすぐのままだ。輪郭まで変えたいときは、形そのものを変える（ディスプレイスメント）。</p>
   <figure class="fig" aria-label="形で作った凹凸と、平らな面にノーマルマップで凹凸を見せた場合の比較">
     <svg viewBox="0 0 720 250" role="img">
+      <defs><marker id="cgnm" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#0000BF"/></marker></defs>
       <g stroke="#000" stroke-width="2" fill="#E4DCEC">
         <path d="M30,150 L80,150 L80,110 L130,110 L130,150 L200,150 L200,110 L250,110 L250,150 L300,150 L300,190 L30,190 Z"/>
       </g>
-      <g stroke="#0000BF" stroke-width="2.5" stroke-linecap="round">
-        <line x1="55" y1="150" x2="55" y2="125"/><line x1="105" y1="110" x2="105" y2="85"/><line x1="80" y1="130" x2="55" y2="130"/><line x1="130" y1="130" x2="155" y2="130"/><line x1="225" y1="110" x2="225" y2="85"/><line x1="275" y1="150" x2="275" y2="125"/>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="50" y1="150" x2="50" y2="124"/><line x1="80" y1="130" x2="60" y2="130"/><line x1="105" y1="110" x2="105" y2="84"/><line x1="130" y1="130" x2="150" y2="130"/>
+        <line x1="165" y1="150" x2="165" y2="124"/><line x1="200" y1="130" x2="180" y2="130"/><line x1="225" y1="110" x2="225" y2="84"/><line x1="250" y1="130" x2="270" y2="130"/><line x1="282" y1="150" x2="282" y2="124"/>
       </g>
       <text x="165" y="222" font-size="14" text-anchor="middle">形で作った凹凸（面が多い）</text>
       <rect x="400" y="150" width="270" height="40" fill="#E4DCEC" stroke="#000" stroke-width="2"/>
-      <g stroke="#0000BF" stroke-width="2.5" stroke-linecap="round">
-        <line x1="425" y1="150" x2="425" y2="125"/><line x1="452" y1="150" x2="434" y2="132"/><line x1="475" y1="150" x2="475" y2="125"/><line x1="498" y1="150" x2="516" y2="132"/><line x1="545" y1="150" x2="545" y2="125"/><line x1="572" y1="150" x2="554" y2="132"/><line x1="595" y1="150" x2="595" y2="125"/><line x1="618" y1="150" x2="636" y2="132"/><line x1="650" y1="150" x2="650" y2="125"/>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="422" y1="150" x2="422" y2="124"/><line x1="452" y1="150" x2="434" y2="132"/><line x1="475" y1="150" x2="475" y2="124"/><line x1="498" y1="150" x2="516" y2="132"/>
+        <line x1="535" y1="150" x2="535" y2="124"/><line x1="572" y1="150" x2="554" y2="132"/><line x1="595" y1="150" x2="595" y2="124"/><line x1="618" y1="150" x2="636" y2="132"/><line x1="650" y1="150" x2="650" y2="124"/>
       </g>
-      <g fill="#000" opacity=".18"><rect x="434" y="152" width="18" height="36"/><rect x="554" y="152" width="18" height="36"/></g>
       <text x="535" y="222" font-size="14" text-anchor="middle">平らな面＋ノーマルマップ</text>
       <text x="360" y="40" font-size="13" text-anchor="middle" style="fill:#0000BF">青い矢印：面がどちらを向いているか（光の返り方を決める）</text>
       <text x="535" y="108" font-size="12" text-anchor="middle" style="fill:#5C5C5C">形は平らなまま、向きだけ傾ける</text>
@@ -5816,7 +5819,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
         <polygon points="70,90 150,120 150,210 70,180" fill="#C9B8DB"/>
         <polygon points="150,120 230,90 230,180 150,210" fill="#9F86BC"/>
       </g>
-      <g stroke="#BF0000" stroke-width="4" stroke-linecap="round"><line x1="150" y1="120" x2="150" y2="210"/><line x1="70" y1="90" x2="150" y2="60"/></g>
+      <g stroke="#BF0000" stroke-width="4" stroke-linecap="round"><line x1="150" y1="120" x2="150" y2="210"/><line x1="70" y1="90" x2="150" y2="60"/><line x1="150" y1="60" x2="230" y2="90"/><line x1="70" y1="180" x2="150" y2="210"/></g>
       <text x="150" y="240" font-size="14" text-anchor="middle">立体の箱</text>
       <path d="M262,135 L330,135" stroke="#5C5C5C" stroke-width="2"/><polygon points="330,128 342,135 330,142" fill="#5C5C5C"/>
       <text x="300" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">切り開く</text>
@@ -5825,11 +5828,10 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
         <rect x="374" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="430" y="76" width="56" height="56" fill="#9F86BC"/><rect x="486" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="542" y="76" width="56" height="56" fill="#9F86BC"/>
         <rect x="430" y="132" width="56" height="56" fill="#E4DCEC"/>
       </g>
-      <g stroke="#000" stroke-width="1" opacity=".5"><line x1="458" y1="88" x2="458" y2="120"/><line x1="444" y1="104" x2="472" y2="104"/></g>
       <text x="486" y="240" font-size="14" text-anchor="middle">平らに開いた展開図（UV）</text>
       <text x="486" y="214" font-size="12" text-anchor="middle" style="fill:#BF0000">赤い線（シーム）で切った</text>
     </svg>
-    <figcaption><span class="no">図3</span>箱を赤い線（シーム）で切り開くと、6枚の四角が並んだ展開図になる。この展開図の上に画像を描いたり貼ったりすると、立体の表面に映る。</figcaption>
+    <figcaption><span class="no">図3</span>箱を赤い線（シーム）などで切り開くと、6枚の四角が並んだ展開図になる。この展開図の上に画像を描いたり貼ったりすると、立体の表面に映る。</figcaption>
   </figure>
   <p>展開図の上で、面の大きさの比率が立体と違っていると、画像が伸びたり縮んだりして貼られる。開いたら、市松模様のテスト用の画像を貼り、マス目がどこも同じ大きさの正方形に見えるかを確かめる。</p>
 
@@ -5855,7 +5857,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-4">
-  <p>リギングは、キャラクターや物を動かすための仕組みを作る工程だ。形を作っただけのモデルは、粘土の像のように固まっている。骨を入れ、骨と形を結び付け、動かしやすい操作を用意して、はじめて次のアニメーションの工程で動かせるようになる。この章では、骨の入れ方、骨と形の結び付け、2つの動かし方、表情、自動で骨を入れる方法、物のリグまでを見ていく。</p>
+  <p>リギングは、キャラクターや物を動かすための仕組みを作る工程だ。形を作っただけのモデルは粘土の像のように固まっている。骨を入れ、骨と形を結び付け、動かしやすい操作を用意して、はじめて次のアニメーションの工程で動かせるようになる。</p>
 
   <h2>骨を入れる</h2>
   <p>人の体なら、関節の位置に骨（ボーン）を入れ、骨が動くと周りの形も一緒に動くように結び付ける。骨は親子関係（<a href="#mg-3">8C.3</a>）でつながっていて、肩の骨を回すと肘から先もついてくる。骨の付け根は、実際の関節の位置に合わせる。肘の骨が腕の真ん中からずれていると、曲げたときに腕が折れ曲がるように変形する。</p>
@@ -5885,14 +5887,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>2つの動かし方：FKとIK</h2>
   <p>骨の動かし方には2つある（図2）。FKは、肩、肘、手首の順に、根元から1つずつ回していく動かし方だ。腕を大きく振る、手首を回す、といった弧を描く動きを作りやすい。IKは、手先や足先の位置を先に決めると、その間の関節の角度をソフトが計算する動かし方だ。手を机に置いたまま体を動かす、足を地面に付けたまま歩く、といった、先が何かに固定される動きに向いている。</p>
   <figure class="fig" aria-label="FKとIKの違いを示す図。FKは根元から順に回し、IKは手先の位置を決めると肘が自動で決まる">
-    <svg viewBox="0 0 720 260" role="img">
+    <svg viewBox="0 0 720 272" role="img">
       <g stroke="#9A9A9A" stroke-width="2" stroke-dasharray="4 3" fill="none"><polyline points="80,80 180,80 280,80"/><polyline points="440,80 540,150 640,90"/></g>
       <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="80" y1="80" x2="160" y2="140"/><line x1="160" y1="140" x2="260" y2="160"/></g>
       <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="80" cy="80" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="260" cy="160" r="7"/></g>
       <path d="M118,60 A50,50 0 0 1 125,118" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="118,122 128,112 131,124" fill="#32006A"/>
-      <path d="M200,118 A40,40 0 0 1 198,158" fill="none" stroke="#32006A" stroke-width="2.5"/>
-      <text x="170" y="210" font-size="14" text-anchor="middle">FK：肩、肘、手首の順に回す</text>
-      <text x="170" y="232" font-size="12" text-anchor="middle" style="fill:#5C5C5C">腕を振る、手を回す動きに向く</text>
+      <path d="M200,118 A40,40 0 0 1 198,158" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="192,155 204,155 197,165" fill="#32006A"/>
+      <text x="170" y="232" font-size="14" text-anchor="middle">FK：肩、肘、手首の順に回す</text>
+      <text x="170" y="254" font-size="12" text-anchor="middle" style="fill:#5C5C5C">腕を振る、手を回す動きに向く</text>
       <rect x="580" y="186" width="120" height="10" fill="#D9D9D9"/>
       <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="440" y1="80" x2="560" y2="110"/><line x1="560" y1="110" x2="630" y2="180"/></g>
       <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="440" cy="80" r="7"/><circle cx="560" cy="110" r="7"/></g>
@@ -5923,7 +5925,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </figure>
 
   <h2>キャラクター以外のリグ</h2>
-  <p>リグはキャラクターだけのものではない。車の車輪が進んだ距離に合わせて回る、ドアが蝶番を軸に開く、時計の長針が1周すると短針が12分の1回る、といった仕組みも、リギングで作る。動きの決まりを先に仕組みとして作っておけば、あとは車を動かすだけで車輪が勝手に回る。</p>
+  <p>車の車輪が進んだ距離に合わせて回る、ドアが蝶番を軸に開く、時計の長針が1周すると短針が12分の1回る、といったキャラクター以外の仕組みもリギングで作る。動きの決まりを先に仕組みとして作っておけば、あとは車を動かすだけで車輪が勝手に回る。</p>
 
   <h2>詰まりやすい所</h2>
   <p>肩や肘を大きく曲げたときに、形が潰れたり、ねじれたりしやすい。リギングが終わったら、腕を真上に上げる、膝を深く曲げる、体を大きくひねる、といった極端なポーズを取らせて、崩れる所がないかを確かめる。確かめ用のポーズを保存しておくと、ウェイトを直すたびにすぐ見直せる。</p>
@@ -5931,7 +5933,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-5">
-  <p>アニメーションは、物やキャラクターに動きを付ける工程だ。3DCGでは、コマを1枚ずつ描く代わりに、要所のポーズを記録し、その間をソフトに計算させて動かす。手描きより手軽に滑らかな動きが作れる一方で、任せきりにすると重さのない、機械のような動きになりやすい。この章では、動きの記録と調整の仕方、ポーズから作る手順、重さの出し方、12原則の使い方、カメラの動き、参考の撮り方までを見ていく。</p>
+  <p>アニメーションは、物やキャラクターに動きを付ける工程だ。3DCGでは、コマを1枚ずつ描く代わりに、要所のポーズを記録し、その間をソフトに計算させて動かす。手描きより手軽に滑らかな動きが作れる一方で、任せきりにすると重さのない、機械のような動きになりやすい。</p>
 
   <h2>キーフレームとグラフエディタ</h2>
   <p>3DCGのアニメーションも、ある時点のポーズや位置をキーフレームとして記録し、その間をソフトに補間させて作る。グラフエディタでは、位置や回転の値が時間とともにどう変わるかが曲線で表示される（図1）。曲線の傾きが速さで、傾きが急な所ほど速く動いている。曲線の形を変えると、同じ2つのポーズの間でも、動きの印象ががらりと変わる。考え方は動き編の「イージング」（<a href="#motion-2">3.2</a>）で扱っている。</p>
@@ -5990,7 +5992,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-6">
-  <p>ライティングとカメラは、作った物をどう見せるかを決める工程だ。3DCGの光は、自分で置かなければ1つもない。カメラも、どこに置いてもいいし、どんなレンズにしてもいい。何でもできる分、画編と動き編で見た考え方がそのまま問われる。この章では、光の置き方、光の大きさと色、空気、カメラの位置とレンズ、ボケ、構図までを見ていく。</p>
+  <p>ライティングとカメラは、作った物をどう見せるかを決める工程だ。3DCGの光は自分で置かなければ1つもなく、カメラもどこにでも置けてどんなレンズにもできる。何でもできる分、画編と動き編で見た考え方がそのまま問われる。</p>
 
   <h2>見せたい所を照らす</h2>
   <p>3DCGのライティングは、見せたい所に光を当て、見せなくていい所を暗く落とす作業だ。光の向き、強さ、色、大きさを決める。主になる光（キーライト）、影を和らげる光（フィルライト）、輪郭を出す光（リムライト）の三点照明から組み立てるのが一つの出発点になる。考え方は画編の「光とライティング」（<a href="#visual-5">2.5</a>）で扱っていて、ライトを1つずつ足していったレンダーも載せている。</p>
@@ -6026,7 +6028,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>3DCGのカメラは、初期のままだと手前から奥まで全部にピントが合う。現実のカメラでは、ピントを合わせた距離から離れるほどボケる。ピントの合う範囲を被写界深度と呼び、F値（絞り）が小さいほど、焦点距離が長いほど、被写体に近いほど、狭くなる。見せたい物にピントを合わせ、手前と奥を少しぼかすと、視線が自然に見せたい物へ向かう（図3）。</p>
   <figure class="fig render" aria-label="F値を0.1と1に変えて書き出した同じ場面">
     <div class="shots c2 wide"><div class="shot"><img src="img/blender/50_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F0.1</span></div><div class="shot"><img src="img/blender/50_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F1</span></div></div>
-    <figcaption><span class="no">図3</span>手の上に光る玉が浮かぶ場面を、ピントの位置と焦点距離（18mm）はそのままに、F値だけ変えて書き出した。F0.1では奥のガラスの破片や細かい粒まで溶けるようにぼけ、手と玉だけが形として残る。F1では、奥の破片と細かい粒が見えてくる。3DCGのカメラでは、現実のレンズにはないF0.1のような値も設定できる。</figcaption>
+    <figcaption><span class="no">図3</span>手の上に光る玉が浮かぶ場面を、ピントの位置と焦点距離（18mm）はそのままに、F値だけ変えて書き出した。F0.1では奥のガラスの破片や細かい粒まで溶けるようにぼけ、手と玉だけが形として残る。F1では、奥の破片と細かい粒が見えてくる。18mmのような広角レンズは本来ボケにくいが、3DCGのカメラでは現実のレンズにはないF0.1のような極端な値も設定できる。</figcaption>
   </figure>
   <p>ボケの量は、物の大きさで変わる。小さな物にぐっと寄ると大きくボケるので、物の大きさを現実に合わせておく（<a href="#cg-2">8G.2</a>）。大きさがでたらめだと、F値をそれらしく設定しても、ミニチュアのような不自然なボケ方になる。</p>
 
@@ -6035,23 +6037,24 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>3DCGでは、カメラを動かすだけでなく、物の配置そのものを構図に合わせて動かせる（図4）。画面の端で切れてしまう物を少し内側へずらす、背景の物を主役の頭に重ならない所へ動かす、といった調整を、カメラから見ながら行う。真上から見ると不自然な配置でも、カメラから見て良ければいい。映画のセットや写真の撮影でも、カメラに合わせて物の位置をずらすのは普通のことだ。</p>
   <figure class="fig" aria-label="三分割法で主役を交点に置いた画面と、真上から見た物の配置">
     <svg viewBox="0 0 720 270" role="img">
-      <rect x="40" y="20" width="400" height="225" fill="#F2F2F2" stroke="#000" stroke-width="2"/>
+      <rect x="40" y="20" width="400" height="225" fill="#F2F2F2"/>
       <rect x="40" y="170" width="400" height="75" fill="#D9D9D9"/>
       <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="173.3" y1="20" x2="173.3" y2="245"/><line x1="306.7" y1="20" x2="306.7" y2="245"/><line x1="40" y1="95" x2="440" y2="95"/><line x1="40" y1="170" x2="440" y2="170"/></g>
       <ellipse cx="306.7" cy="171" rx="34" ry="6" fill="#000" opacity=".25"/>
       <path d="M286.7,170 L286.7,120 Q306.7,82 326.7,120 L326.7,170 Z" fill="#32006A"/>
       <circle cx="306.7" cy="95" r="17" fill="#32006A"/>
       <rect x="80" y="130" width="40" height="40" fill="#9F86BC"/>
-      <path d="M190,95 L276,95" stroke="#BFBF00" stroke-width="3"/><polygon points="276,89 288,95 276,101" fill="#BFBF00"/>
-      <text x="238" y="86" font-size="12" text-anchor="middle" style="fill:#5C5C5C">視線の先に余白</text>
+      <path d="M284,95 L198,95" stroke="#BFBF00" stroke-width="3"/><polygon points="198,89 186,95 198,101" fill="#BFBF00"/>
+      <text x="235" y="84" font-size="12" text-anchor="middle" style="fill:#5C5C5C">視線の先に余白</text>
+      <rect x="40" y="20" width="400" height="225" fill="none" stroke="#000" stroke-width="2"/>
       <text x="240" y="264" font-size="13" text-anchor="middle">カメラから見た画面</text>
       <rect x="500" y="40" width="190" height="190" fill="#F2F2F2" stroke="#000" stroke-width="2"/>
-      <polygon points="595,215 545,95 645,95" fill="#00BFBF" opacity=".25"/>
+      <polygon points="595,215 530,55 660,55" fill="#00BFBF" opacity=".25"/>
       <rect x="585" y="205" width="20" height="18" fill="#000"/>
-      <circle cx="610" cy="110" r="10" fill="#32006A"/>
-      <rect x="548" y="150" width="14" height="14" fill="#9F86BC"/>
-      <rect x="556" y="58" width="14" height="14" fill="none" stroke="#9F86BC" stroke-width="2" stroke-dasharray="3 2"/>
-      <path d="M563,74 L556,146" stroke="#9F86BC" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <circle cx="612" cy="115" r="10" fill="#32006A"/>
+      <rect x="524" y="148" width="14" height="14" fill="none" stroke="#9F86BC" stroke-width="2" stroke-dasharray="3 2"/>
+      <rect x="562" y="112" width="14" height="14" fill="#9F86BC"/>
+      <path d="M539,147 L559,127" stroke="#9F86BC" stroke-width="1.5" stroke-dasharray="3 2"/><polygon points="555,125 563,123 561,131" fill="#9F86BC"/>
       <text x="595" y="252" font-size="13" text-anchor="middle">真上から見た配置</text>
       <text x="595" y="34" font-size="12" text-anchor="middle" style="fill:#5C5C5C">箱を画面に入る位置へ動かした</text>
     </svg>
@@ -6064,14 +6067,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-7">
-  <p>レンダリングは、3DCGの空間を画像として書き出す工程だ。それまでの作業は、すべてこの書き出しのためにある。画質を上げるほど時間がかかるので、どこで手を打つかの判断が要る。この章では、2つの計算の仕方、画質と時間の釣り合い、時間の見積もり方、色の見え方の設定、書き出す形式、パスの分け方までを見ていく。</p>
+  <p>レンダリングは、3DCGの空間を画像として書き出す工程だ。それまでの作業はすべてこの書き出しのためにある。画質を上げるほど時間がかかるので、見た目と時間のどこで手を打つかの判断が要る。</p>
 
   <h2>2つの計算の仕方</h2>
   <p>レンダリングの計算の仕方は、大きく2つある（図1）。1つはラスタライズで、カメラから見た面に色を塗っていき、影や反射は近道の計算でそれらしく作る。ゲームと同じ考え方で、とても速い。Blenderでは EEVEE がこれに当たる。もう1つはパストレーシングで、光がライトから出て物に当たり、跳ね返って別の物を照らす、という通り道を、何度も追いかけて計算する。影や映り込み、物から物へ回り込む光が正確に出るが、時間がかかる。Blenderでは Cycles がこれに当たる。</p>
   <figure class="fig" aria-label="ラスタライズとパストレーシングの違い。左は面に色を塗るだけ、右は光の跳ね返りを追いかける">
     <svg viewBox="0 0 720 250" role="img">
-      <rect x="20" y="20" width="320" height="190" fill="#F2F2F2" stroke="#000" stroke-width="1.5"/>
-      <rect x="380" y="20" width="320" height="190" fill="#F2F2F2" stroke="#000" stroke-width="1.5"/>
+      <rect x="20" y="20" width="320" height="190" fill="#F2F2F2"/>
+      <rect x="380" y="20" width="320" height="190" fill="#F2F2F2"/>
       <g fill="#9F86BC"><rect x="200" y="120" width="80" height="80"/><rect x="560" y="120" width="80" height="80"/></g>
       <rect x="20" y="200" width="320" height="10" fill="#D9D9D9"/><rect x="380" y="200" width="320" height="10" fill="#D9D9D9"/>
       <g fill="#000"><rect x="40" y="90" width="24" height="18"/><rect x="400" y="90" width="24" height="18"/></g>
@@ -6082,6 +6085,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="130" y="44" font-size="11" text-anchor="middle" style="fill:#5C5C5C">面に色を塗り、影や反射は近道で作る</text>
       <circle cx="630" cy="50" r="10" fill="#BFBF00"/>
       <g fill="none" stroke="#32006A" stroke-width="2"><polyline points="424,96 560,150 470,200 630,58"/><polyline points="424,102 520,200 600,120 630,58"/><polyline points="424,106 460,200 380,140"/></g>
+      <g fill="none" stroke="#000" stroke-width="1.5"><rect x="20" y="20" width="320" height="190"/><rect x="380" y="20" width="320" height="190"/></g>
       <text x="540" y="236" font-size="13" text-anchor="middle">パストレーシング（Cyclesなど）</text>
       <text x="540" y="44" font-size="11" text-anchor="middle" style="fill:#5C5C5C">光の通り道を、跳ね返りまで追いかける</text>
     </svg>
@@ -6125,7 +6129,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-8">
-  <p>コンポジットは、書き出した画を重ねて仕上げる、3DCGの最後の工程だ。レンダーをそのまま完成にすることもできるが、パスを重ねて調整し、カメラで撮ったような手触りを足すと、画の印象は大きく変わる。考え方は合成編（<a href="#composite-4">6.4</a>、<a href="#composite-5">6.5</a>）で扱っているので、この章では3DCGの作業の流れに絞って見ていく。</p>
+  <p>コンポジットは、書き出した画を重ねて仕上げる、3DCGの最後の工程だ。レンダーをそのまま完成にすることもできるが、パスを重ねて調整し、カメラで撮ったような手触りを足すと、画の印象は大きく変わる。合成の基本は合成編（<a href="#composite-4">6.4</a>、<a href="#composite-5">6.5</a>）に譲り、3DCGの作業の流れに沿って整理する。</p>
 
   <h2>パスを重ねる流れ</h2>
   <p>書き出したレンダーパスを、合成ソフトで重ねて画を仕上げる。BlenderのコンポジターやAfter Effects、DaVinci ResolveのFusionなどを使う。流れは、パスを重ねて直す、カメラらしさを足す、全体の色を仕上げる、の3段に分けると整理しやすい（図1）。光や反射のパスは足し、影のパスは掛け合わせて重ねる。考え方は合成編の<a href="#composite-4">「レンダーパス合成」</a>で扱っている。</p>
@@ -7591,13 +7595,14 @@ route();
   var z=document.createElement("div");z.className="zoom";z.hidden=true;z.setAttribute("role","dialog");z.setAttribute("aria-modal","true");z.setAttribute("aria-label","図の拡大表示");
   z.innerHTML='<img alt=""><p class="zl"></p><button class="zx" type="button" aria-label="閉じる">×</button><button class="zp" type="button" aria-label="前の画像">‹</button><button class="zn" type="button" aria-label="次の画像">›</button>';
   document.body.appendChild(z);
-  var zi=z.querySelector("img"),zl=z.querySelector(".zl"),zp=z.querySelector(".zp"),zn=z.querySelector(".zn"),list=[],idx=0;
+  var zi=z.querySelector("img"),zl=z.querySelector(".zl"),zp=z.querySelector(".zp"),zn=z.querySelector(".zn"),list=[],idx=0,prev=null;
   function show(k){idx=(k+list.length)%list.length;var im=list[idx];zi.src=im.currentSrc||im.src;var lb=im.parentNode.querySelector(".lb");zl.textContent=(lb?lb.textContent:"")+(list.length>1?"（"+(idx+1)+"／"+list.length+"）":"");zp.hidden=zn.hidden=list.length<2}
-  function open(im){list=[].slice.call(im.closest(".shots").querySelectorAll(".shot img"));z.hidden=false;show(list.indexOf(im));document.documentElement.style.overflow="hidden";z.querySelector(".zx").focus()}
-  function close(){z.hidden=true;zi.src="";document.documentElement.style.overflow=""}
+  function open(im){prev=document.activeElement;list=[].slice.call(im.closest(".shots").querySelectorAll(".shot img"));z.hidden=false;show(list.indexOf(im));document.documentElement.style.overflow="hidden";z.querySelector(".zx").focus()}
+  function close(){if(z.hidden)return;z.hidden=true;zi.src="";document.documentElement.style.overflow="";if(prev&&prev.focus)prev.focus();prev=null}
   document.addEventListener("click",function(e){var im=e.target.closest&&e.target.closest(".fig.render .shot img");if(im){e.preventDefault();open(im)}});
   z.addEventListener("click",function(e){if(e.target===zp){show(idx-1)}else if(e.target===zn){show(idx+1)}else{close()}});
-  document.addEventListener("keydown",function(e){if(z.hidden)return;if(e.key==="Escape")close();else if(e.key==="ArrowLeft")show(idx-1);else if(e.key==="ArrowRight")show(idx+1)});
+  document.addEventListener("keydown",function(e){if(z.hidden)return;if(e.key==="Escape")close();else if(list.length>1&&e.key==="ArrowLeft")show(idx-1);else if(list.length>1&&e.key==="ArrowRight")show(idx+1)});
+  window.addEventListener("hashchange",close);
 })();
 </script>
 </body>
