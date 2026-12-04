@@ -3,7 +3,7 @@
 サイトでの置き場所：リポジトリの img/blender/（プロジェクトファイルも同じ img/blender/）。
 候補リスト：リサーチ/Blender図_候補.md　一覧の確認用：プレビュー/Blender図_優先度A.png
 
-- 元の .blend とPNGは、うーぱるぱるのPCの Documents\MovieQuest_Blender にある（standard_scene.blend にシーン Scene / Outdoor / Catcher / Ngon / Materials）。
+- 元の .blend とPNGは、うーぱるぱるのPCにある（standard_scene.blend にシーン Scene / Outdoor / Catcher / Ngon / Materials）。
 - Blender 5.3、Cycles（OptiX、RTX 5070）。表示変換はAgX。#13・#14のパスはEXRから自前で合成（Standard相当のsRGB変換、足すと完成画に戻ることを確認済み）。
 
 ## 使った素材（どちらもCC0、クレジット表記の義務なし）
@@ -34,11 +34,11 @@
 - 51_dof_f0_1 / f1：F値の比較（8G.6。2026-12-05に50_dof_*から撮り直し。うーぱるぱるのファイル timelapse_MV.blend、シーン03_Chorus、フレーム1066、18mm。48・49_dof_f*と50_dof_f16は削除）
 - 45_eevee / 45_cycles：EEVEEとCycles（8G.7、標準シーン）
 - 44_standard / 44_agx：ビュー変換の比較（8G.7）
-- 47_comp_step1〜4：素のレンダー→色を整える→ストリーク→ブルーム（8G.8。うーぱるぱるのファイル D:\blender　ファイル\backroom1.blend のコンポジットを途中で切って書き出した。4が完成形。46_step1〜4は差し替えで削除）
-- 元データは standard_scene.blend のシーン Smudge、DOF、Bevel（新規）と Scene、Outdoor。書き出しのPNGは Documents\MovieQuest_Blender\out。
+- 47_comp_step1〜4：素のレンダー→色を整える→ストリーク→ブルーム（8G.8。うーぱるぱるのファイル backroom1.blend のコンポジットを途中で切って書き出した。4が完成形。46_step1〜4は差し替えで削除）
+- 元データは standard_scene.blend のシーン Smudge、DOF、Bevel（新規）と Scene、Outdoor。書き出しのPNGもうーぱるぱるのPCにある。
 
 ## 2026-12-05 撮り直し（古い画像がブラウザに残らないよう別名で書き出し、旧ファイルは削除）
-.blend はどれも上書き保存していない。変更は撮影用に一時的に入れただけ（バックグラウンドのBlenderで開いて設定を変え、そのまま書き出して閉じた）。書き出しのPNGと合成前のEXRは Documents\MovieQuest_Blender\out\refix_20261205。WebPはffmpeg（libwebp）で、横長はquality 85、縦長（02b・03b）は92。
+.blend はどれも上書き保存していない。変更は撮影用に一時的に入れただけ（バックグラウンドのBlenderで開いて設定を変え、そのまま書き出して閉じた）。書き出しのPNGと合成前のEXRはうーぱるぱるのPCにある。WebPはffmpeg（libwebp）で、横長はquality 85、縦長（02b・03b）は92。
 - 13b_* / 14b_*（6.4）：standard_scene.blend のシーン Scene。立方体（Box）の6面が Shade Smooth だったので Shade Flat にした。法線パスで面ごとに色がそろい、AOの立方体の下に出ていたアーチ状の影も消えた。ほかは同じ手順（Cycles 256サンプル、1600×900、マルチレイヤーEXRから自前で合成：拡散＝(直接＋間接)×色、光沢も同様、AOと発光はsRGB変換、法線は×0.5＋0.5をそのまま、深度は旧図と同じ一次式 1.3705−0.3436×距離、IDは物体インデックスに旧図と同じ色を割り当て）。
 - 03b_*（2.5）：シーン Scene、カメラ Camera（レンズ71mm、X回転84.4°、720×900、128サンプル）。PassProps（立方体・球・リング）は非表示。背景板の色を0.05に下げてワールドを0にし、キー（左前、エリア0.4m・32W）、フィル（右前、エリア1m・5W）は3枚共通。リムは胸像の後ろ左右に2灯（エリア0.3m、右350W・左250W）を置き、ライトリンクで胸像（Collection）だけを照らすようにした（背景板や床に光が回らないので、肩と頭の輪郭だけが明るくなる）。
 - 02b_hard（2.5）：同じカメラで、左前の点光源（半径0.01m、400W）＋ワールド0.15。02_softは旧版のまま。
