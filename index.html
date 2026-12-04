@@ -5756,7 +5756,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 
   <h2>詰まりやすい所</h2>
   <p>面の向きが裏返っている、同じ位置に頂点や面が重なっている、といった形の乱れは、後の工程で表示やレンダリングの不具合になりやすい。Blenderなら、面の表と裏を青と赤で色分けする表示で裏返りを見つけ、近すぎる頂点をまとめる機能で重なりを消せる。作業の区切りごとに確かめておく。</p>
-  <p>角が鋭すぎて作り物っぽく見えることも多い。現実の物の角は、机でもスマホでも、ほとんどが少しだけ丸い。角を少し丸めると、そこに光が当たって細いハイライトが出て、形が締まって見える。</p>
+  <p>角が鋭すぎて作り物っぽく見えることも多い。現実の物の角は、机でもスマホでも、ほとんどが少しだけ丸い。角を少し丸めると、そこに光が当たって細いハイライトが出て、形が締まって見える（図4）。</p>
+  <figure class="fig render" aria-label="角が鋭い箱と、角を少し丸めた箱の比較">
+    <div class="shots c1"><div class="shot"><img src="img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">左は角が鋭いまま、右は角を少し丸めた</span></div></div>
+    <figcaption><span class="no">図4</span>左は角が鋭いままの箱、右は角をわずかに丸めた（ベベル）箱。同じ光でも、右は角に細いハイライトが出て、形の輪郭がはっきりする。</figcaption>
+  </figure>
 </template>
 
 <template id="body-cg-3">
@@ -5821,7 +5825,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>展開図の上で、面の大きさの比率が立体と違っていると、画像が伸びたり縮んだりして貼られる。開いたら、市松模様のテスト用の画像を貼り、マス目がどこも同じ大きさの正方形に見えるかを確かめる。</p>
 
   <h2>むらと汚れ</h2>
-  <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。よく触る所はすり減ってつやが出て、くぼみには汚れやほこりがたまり、角は擦れて色が薄くなる。<strong>3DCGの物が作り物っぽく見えるときは、色より先に、つやのむらを足してみるとよい。</strong>ラフネスに薄い汚れや指紋の模様を混ぜるだけで、映り込みが場所ごとに変わり、ぐっと本物に近づく。</p>
+  <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。よく触る所はすり減ってつやが出て、くぼみには汚れやほこりがたまり、角は擦れて色が薄くなる。<strong>3DCGの物が作り物っぽく見えるときは、色より先に、つやのむらを足してみるとよい。</strong>ラフネスに薄い汚れや指紋の模様を混ぜるだけで（図4）、映り込みが場所ごとに変わり、ぐっと本物に近づく。</p>
+  <figure class="fig render" aria-label="つやが均一な黒い板と、つやにむらを足した黒い板の比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">つやが均一</span></div><div class="shot"><img src="img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">ラフネスにむらを足した</span></div></div>
+    <figcaption><span class="no">図4</span>同じ黒い板に、上から四角い照明を映り込ませた。右はラフネスに薄いむら（指紋や拭き跡のような模様）を混ぜただけで、色は変えていない。映り込みの中にむらが浮かび、触られてきた物らしく見える。</figcaption>
+  </figure>
   <p>むらは、やりすぎると汚い物に見える。何年使われた物なのか、どんな場所に置いてある物なのか、という物の来歴を決めてから付けると、どこを汚すべきかが自然に決まる。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/-gVHgBqI4fQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="マテリアルの超基本！設定と使い方【Blender初心者】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -5987,7 +5995,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>光の色も決める。たとえば、キーライトを夕日のような暖かい色に、フィルライトを空のような青みがかった色にすると、明るい所と影の所で色の差が生まれ、画に奥行きが出る。色温度の考え方は<a href="#prep-3">1.3</a>で扱っている。</p>
 
   <h2>空気を足す</h2>
-  <p>3DCGの空間は、初期のままだと完全に澄んだ真空のようなものだ。現実には、遠くの物ほどかすんで見え、窓から差し込む光は空気中のほこりで筋になって見える。空間に薄い霧（ボリューム）を足すと、遠くの物が少し白っぽくなって奥行きが出て、光の筋も見えるようになる。ただし計算が重くなるので、書き出しの時間（<a href="#cg-7">8G.7</a>）と相談して使う。</p>
+  <p>3DCGの空間は、初期のままだと完全に澄んだ真空のようなものだ。現実には、遠くの物ほどかすんで見え、窓から差し込む光は空気中のほこりで筋になって見える。空間に薄い霧（ボリューム）を足すと、遠くの物が少し白っぽくなって奥行きが出て（図1）、光の筋も見えるようになる。ただし計算が重くなるので、書き出しの時間（<a href="#cg-7">8G.7</a>）と相談して使う。</p>
+  <figure class="fig render" aria-label="霧のない屋外と、薄い霧を足した屋外の比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/41_nofog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">霧なし</span></div><div class="shot"><img src="img/blender/41_fog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">薄い霧を足した</span></div></div>
+    <figcaption><span class="no">図1</span>右は空間に薄い霧（ボリューム）を足した。遠くの山ほど白くかすみ、手前の像、中ほどの木、奥の山の距離の差がはっきりする。手前の物がほとんど変わらない程度の薄さにしている。</figcaption>
+  </figure>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/89nAvFhGcbc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】一撃でクオリティを爆上げする ライティングのテクニック７選！【徹底解説】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <figcaption><span class="no">動画1</span>【Blender】一撃でクオリティを爆上げする ライティングのテクニック７選！【徹底解説】（めねが | Blender解説）。三点照明、光と影の柔らかさ、ハイライトの入れ方、HDRI、模様を映すGoboライト、特定の物だけを照らすライトリンキング、書き出した後にライトごとに調整できるライトグループまで、7つの技をBlenderで実演している。<a class="yt" href="https://www.youtube.com/watch?v=89nAvFhGcbc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
@@ -5998,16 +6010,20 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>実写の撮影の前に、3DCGでこのカメラの位置とレンズを試しておく使い方もある（プリビズ、<a href="#cg-1">8G.1</a>）。3DCGのカメラにも、実際のカメラと同じセンサーの大きさと焦点距離を設定できるので、3DCGで決めた画をそのまま撮影の目安にできる。</p>
   <figure class="fig render" aria-label="像の大きさをそろえて、焦点距離18mm、50mm、135mmで撮ったレンダー3枚">
     <div class="shots c3 wide"><div class="shot"><img src="img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
-    <figcaption><span class="no">図1</span>像の大きさがそろうように、カメラの距離を変えて撮った。18mmの広角では奥の木と山が小さく遠くに見え、135mmの望遠では大きく迫って見える。50mmは、その間の見慣れた見え方になる。</figcaption>
+    <figcaption><span class="no">図2</span>像の大きさがそろうように、カメラの距離を変えて撮った。18mmの広角では奥の木と山が小さく遠くに見え、135mmの望遠では大きく迫って見える。50mmは、その間の見慣れた見え方になる。</figcaption>
   </figure>
 
   <h2>ボケ（被写界深度）</h2>
-  <p>3DCGのカメラは、初期のままだと手前から奥まで全部にピントが合う。現実のカメラでは、ピントを合わせた距離から離れるほどボケる。ピントの合う範囲を被写界深度と呼び、F値（絞り）が小さいほど、焦点距離が長いほど、被写体に近いほど、狭くなる。見せたい物にピントを合わせ、手前と奥を少しぼかすと、視線が自然に見せたい物へ向かう。</p>
+  <p>3DCGのカメラは、初期のままだと手前から奥まで全部にピントが合う。現実のカメラでは、ピントを合わせた距離から離れるほどボケる。ピントの合う範囲を被写界深度と呼び、F値（絞り）が小さいほど、焦点距離が長いほど、被写体に近いほど、狭くなる。見せたい物にピントを合わせ、手前と奥を少しぼかすと、視線が自然に見せたい物へ向かう（図3）。</p>
+  <figure class="fig render" aria-label="F値を1.4、4、16に変えて撮った同じ場面">
+    <div class="shots c3 wide"><div class="shot"><img src="img/blender/42_f1_4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F1.4</span></div><div class="shot"><img src="img/blender/42_f4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F4</span></div><div class="shot"><img src="img/blender/42_f16.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">F16</span></div></div>
+    <figcaption><span class="no">図3</span>紫の円柱にピントを合わせ、F値だけを変えて撮った（焦点距離85mm）。F1.4では手前と奥の円柱が大きくぼけ、F16ではほとんど全部にピントが合う。床の市松模様を見ると、ピントの位置から離れるほどぼけていくのが分かる。</figcaption>
+  </figure>
   <p>ボケの量は、物の大きさで変わる。小さな物にぐっと寄ると大きくボケるので、物の大きさを現実に合わせておく（<a href="#cg-2">8G.2</a>）。大きさがでたらめだと、F値をそれらしく設定しても、ミニチュアのような不自然なボケ方になる。</p>
 
   <h2>構図の型（三分割法など）</h2>
   <p>カメラの画面の中で、主役をどこに置くかを決める。画面を縦横に3等分する線を引き、その線や交点に主役を置く三分割法は、置き場所の目安になる（<a href="#visual-1">2.1</a>）。人物や動く物の前、つまり向いている方向や進む方向には余白を空ける。地平線や床の端は、画面の真ん中を避けて、上か下の線に合わせると落ち着く。</p>
-  <p>3DCGでは、カメラを動かすだけでなく、物の配置そのものを構図に合わせて動かせる（図2）。画面の端で切れてしまう物を少し内側へずらす、背景の物を主役の頭に重ならない所へ動かす、といった調整を、カメラから見ながら行う。真上から見ると不自然な配置でも、カメラから見て良ければいい。映画のセットや写真の撮影でも、カメラに合わせて物の位置をずらすのは普通のことだ。</p>
+  <p>3DCGでは、カメラを動かすだけでなく、物の配置そのものを構図に合わせて動かせる（図4）。画面の端で切れてしまう物を少し内側へずらす、背景の物を主役の頭に重ならない所へ動かす、といった調整を、カメラから見ながら行う。真上から見ると不自然な配置でも、カメラから見て良ければいい。映画のセットや写真の撮影でも、カメラに合わせて物の位置をずらすのは普通のことだ。</p>
   <figure class="fig" aria-label="三分割法で主役を交点に置いた画面と、真上から見た物の配置">
     <svg viewBox="0 0 720 270" role="img">
       <rect x="40" y="20" width="400" height="225" fill="#F2F2F2" stroke="#000" stroke-width="2"/>
@@ -6030,7 +6046,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
       <text x="595" y="252" font-size="13" text-anchor="middle">真上から見た配置</text>
       <text x="595" y="34" font-size="12" text-anchor="middle" style="fill:#5C5C5C">箱を画面に入る位置へ動かした</text>
     </svg>
-    <figcaption><span class="no">図2</span>左はカメラから見た画面。主役（紫の人形）の頭を右上の交点に、床の端を下の線に合わせ、視線の先に余白を空けた。右は真上から見た配置。左の箱は、画面に入るよう、カメラに合わせて位置をずらした（点線が元の位置）。</figcaption>
+    <figcaption><span class="no">図4</span>左はカメラから見た画面。主役（紫の人形）の頭を右上の交点に、床の端を下の線に合わせ、視線の先に余白を空けた。右は真上から見た配置。左の箱は、画面に入るよう、カメラに合わせて位置をずらした（点線が元の位置）。</figcaption>
   </figure>
 
   <h2>詰まりやすい所</h2>
@@ -6062,13 +6078,17 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
     </svg>
     <figcaption><span class="no">図1</span>左のラスタライズは、カメラから見える面に色を塗り、影は光から見た近道の計算で付ける。右のパストレーシングは、カメラから出した線が物に当たって跳ね返り、光にたどり着くまでを追いかける。これを1つの画素について何本も繰り返す。</figcaption>
   </figure>
-  <p>アニメーションの確認や、輪郭線を付けたセルルック、シンプルな形のモーショングラフィックスなどは、EEVEEで十分なことが多い。ガラスや水、金属の映り込み、部屋の中に回り込む柔らかい光が大事な画は、Cyclesの方が本物らしくなる。迷ったら、同じ場面を両方で1枚ずつ書き出し、時間と見た目を比べて決める。</p>
+  <p>アニメーションの確認や、輪郭線を付けたセルルック、シンプルな形のモーショングラフィックスなどは、EEVEEで十分なことが多い。ガラスや水、金属の映り込み、部屋の中に回り込む柔らかい光が大事な画は、Cyclesの方が本物らしくなる。迷ったら、同じ場面を両方で1枚ずつ書き出し、時間と見た目を比べて決める（図2）。</p>
+  <figure class="fig render" aria-label="同じ場面をEEVEEとCyclesで書き出した比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/45_eevee.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">EEVEE（0.3秒）</span></div><div class="shot"><img src="img/blender/45_cycles.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Cycles（3.4秒）</span></div></div>
+    <figcaption><span class="no">図2</span>同じ場面を、左はEEVEE、右はCyclesで書き出した。秒数は家庭用のパソコン（GPUはRTX 5070）で1200×675の1枚にかかった時間（EEVEEは2回目。1回目は準備の計算を含めて1.4秒）。EEVEEは初期の設定のままで、金属の球に周りの物が映り込まず、光る輪が下の箱を照らす光も出ていない。Cyclesでは球に像や箱が映り込み、輪の光が箱の上を青白く照らしている。EEVEEでも、設定でレイトレーシングを使うと映り込みはかなり近づく。</figcaption>
+  </figure>
 
   <h2>画質と時間の釣り合い</h2>
   <p>画質を上げるほど、1枚にかかる時間は長くなる。映像では1秒に何十枚も書き出すので、1枚の時間の差が全体では大きな差になる。パストレーシングでは、1つの画素について光の通り道を何本追いかけるか（サンプル数）が、画質と時間を大きく左右する。サンプル数、解像度、光の跳ね返りの回数などを、見た目が許せる範囲で下げて、時間との釣り合いを取る。</p>
   <figure class="fig render" aria-label="同じ場面をサンプル数を変えて書き出した4枚の比較">
     <div class="shots c2"><div class="shot"><img src="img/blender/32_samples_16_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル（0.7秒）</span></div><div class="shot"><img src="img/blender/32_samples_128_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">128サンプル（2.6秒）</span></div><div class="shot"><img src="img/blender/32_samples_1024_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">1024サンプル（18.2秒）</span></div><div class="shot"><img src="img/blender/32_samples_16_denoise_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル＋デノイズ（2.7秒）</span></div></div>
-    <figcaption><span class="no">図2</span>同じ場面を、サンプル数だけ変えて書き出した画の一部。秒数は、家庭用のパソコン（GPUはRTX 5070）で1600×900の1枚にかかった時間。サンプル数が少ないほど粒状のノイズが残り、多いほどきれいになるが、時間が延びる。ノイズを消す処理（デノイズ）を使うと、少ないサンプル数でもかなりきれいになる。</figcaption>
+    <figcaption><span class="no">図3</span>同じ場面を、サンプル数だけ変えて書き出した画の一部。秒数は、家庭用のパソコン（GPUはRTX 5070）で1600×900の1枚にかかった時間。サンプル数が少ないほど粒状のノイズが残り、多いほどきれいになるが、時間が延びる。ノイズを消す処理（デノイズ）を使うと、少ないサンプル数でもかなりきれいになる。</figcaption>
   </figure>
   <p>ノイズを消す処理（デノイズ）はとても強力で、サンプル数を大きく減らせる。ただしアニメーションでは、1枚ずつ消し方が少しずつ違うため、細かい所がちらついて見えることがある。止めた1枚だけでなく、動かして確かめる。</p>
 
@@ -6077,7 +6097,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>本番の前には、解像度を半分にし、サンプル数を下げて、全体を一度書き出して通して見る。動きのおかしな所や、光が抜けている場面は、ここで見つけて直す。気になる一部分だけを書き出す機能（範囲を指定したレンダー）を使うと、確かめる時間をさらに減らせる。</p>
 
   <h2>色の見え方を決める</h2>
-  <p>3DCGの中では、太陽の光も電球の光も、実際の明るさの差に近い値で計算されている。その幅の広い明るさを、画面で見られる範囲に収める設定がビュー変換だ。Blenderでは4.0から、AgXが新しく作ったファイルの標準になった。明るい所の色が、実際のカメラのように白へ向かって自然に飛ぶのが特徴だ。古い標準のままだと、明るい所の色がどぎつく、べたっと塗りつぶされたように見えることがある。色を調整し始める前に、どの設定で見ているかを確かめておく。</p>
+  <p>3DCGの中では、太陽の光も電球の光も、実際の明るさの差に近い値で計算されている。その幅の広い明るさを、画面で見られる範囲に収める設定がビュー変換だ。Blenderでは4.0から、AgXが新しく作ったファイルの標準になった。明るい所の色が、実際のカメラのように白へ向かって自然に飛ぶのが特徴だ。古い標準のままだと、明るい所の色がどぎつく、べたっと塗りつぶされたように見えることがある（図4）。色を調整し始める前に、どの設定で見ているかを確かめておく。</p>
+  <figure class="fig render" aria-label="同じ場面をビュー変換StandardとAgXで書き出した比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/44_standard.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Standard</span></div><div class="shot"><img src="img/blender/44_agx.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">AgX</span></div></div>
+    <figcaption><span class="no">図4</span>明るさを1段上げ、輪を強い青で光らせた場面を、ビュー変換だけ変えて書き出した。左のStandardでは、青い輪が水色に色が変わり、像の明るい面が白く平らに飛んでいる。右のAgXでは、輪が実際のカメラのように白へ向かい、像の陰影も残っている。</figcaption>
+  </figure>
 
   <h2>連番画像で書き出す</h2>
   <p>長いアニメーションは、動画ファイルで直接書き出すより、1枚ずつの画像（連番画像）で書き出す方がいい。途中でパソコンが止まっても、続きの番号から再開できる。直したい場面だけを書き出し直すこともできる。動画には、最後に編集ソフトでまとめる（<a href="#cg-8">8G.8</a>）。</p>
@@ -6117,7 +6141,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>パスに分けておくと、反射だけを強める、特定の物の色だけを変える、といった調整を、レンダリングをやり直さずにできる。IDのパスで物を選び、その物だけを少し明るくして視線を集める、といった使い方もできる。1枚に何十分もかかる場面ほど、合成で直せる幅を残しておく価値は大きい。</p>
 
   <h2>カメラらしさを足す</h2>
-  <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
+  <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>図2は、その様子を段階で見せたものだ。ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
+  <figure class="fig render" aria-label="素のレンダーに、グロー、ビネットと色収差、グレインを順に足した4段階">
+    <div class="shots c2"><div class="shot"><img src="img/blender/46_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="img/blender/46_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 グローを足す</span></div><div class="shot"><img src="img/blender/46_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 ビネットと色収差を足す</span></div><div class="shot"><img src="img/blender/46_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 グレインを足す</span></div></div>
+    <figcaption><span class="no">図2</span><a href="#cg-7">8G.7</a>の図2（Cycles）の画に、書き出した後の加工でカメラの癖を1つずつ足した。2では光る輪の周りがにじみ、3では画面の端が暗くなって視線が中央に寄り、4では細かい粒で質感が出る。違いが分かるよう、4の粒は少し強めにしている。</figcaption>
+  </figure>
   <p>ただし、足しすぎると、今度は効果ばかりが目立つ。1つずつ足し、足すたびに外した状態と見比べて、なくても気にならない効果は外す。仕上げの考え方とやりすぎの見分け方は、合成編の<a href="#composite-5">「仕上げ」</a>で扱っている。</p>
 
   <h2>実写と合わせる</h2>
