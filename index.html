@@ -77,14 +77,12 @@ p,li{text-wrap:pretty}
 .phead .gp{margin:0 0 10px;font-size:.92rem}.phead .gp a{color:inherit}
 .part .desc{margin:0 0 14px;color:var(--gray);font-size:.95rem}
 .chl{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.chl a{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.chl a{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:2px 14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .chl .n{color:var(--gray);font-size:.88rem}
 .chl .t{font-size:1.04rem}
 .chl .s{color:var(--gray);font-size:.88rem;font-weight:400;margin-left:.6em}
-.chl .st{font-size:.8rem;color:var(--gray);white-space:nowrap}
 .chl a.draft .t{color:var(--gray)}
 .chl a:hover .t{text-decoration:underline}
-.chl a.pub .st{color:var(--ink)}
 .results{padding-top:48px}
 .results h2{font-family:var(--display);font-size:1.4rem;margin:0 0 12px}
 .empty{color:var(--gray)}
@@ -248,7 +246,6 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   .bars{height:52vh}
   .bar .ct{font-size:.68rem}
   .chl a{grid-template-columns:2.8em minmax(0,1fr)}
-  .chl .st{grid-column:2}
   .chl .s{display:block;margin-left:0}
   .tr li,.gl div{grid-template-columns:1fr}
   .top .where{display:none}
@@ -442,8 +439,8 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>光やレンズの比較など、一部の図は3DCGソフトのBlenderでレンダリングした画像だ。胸像と木の3Dモデル、背景の光（HDRI）には、Poly Havenで配られているCC0（作者が権利を手放し、誰でも自由に使える）の素材を使った。</p>
   <p>例に出す動画はYouTubeのもので、ページの中で再生する。図にも動画にも「図1」「動画1」のような番号を付けていて、本文からはこの番号で指す。動画がうまく表示されないときは、ページを再読み込みすると直ることが多い。</p>
 
-  <h2>「要確認」と出典</h2>
-  <p>歴史や人物についての事実は、調べて裏付けを取ってから書いている。まだ裏付けが取れていない所には「要確認」と書いて、そのことが分かるようにしている。</p>
+  <h2>出典</h2>
+  <p>歴史や人物についての事実は、調べて裏付けを取ってから書いている。</p>
   <p>「よく言われる」「一般に」といった誰の言葉か分からない言い方は避け、他人の考えを紹介するときは誰の言葉かを本文に書いている。出典のない部分は、このサイト自身の見解として読んでほしい。</p>
 </template>
 
@@ -6878,7 +6875,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 <script>
 var PARTS = [
  {id:"intro",name:"序論",desc:"映像とは何かを定義し、このサイトの立場と読み方を決める。",start:0,articles:[
-  {id:"intro-0",pub:true,body:"body-intro-0",mins:3,n:"0.0",title:"凡例",sub:"このサイトの読み方",summary:"このサイトの作りと、本文を読むときの約束ごと。編と章の番号の読み方、用語の吹き出し、図と動画、「要確認」と出典の扱い。",outline:["編と章の作り","用語の吹き出し","図と動画","「要確認」と出典"],further:["intro-1","intro-5","intro-3"]},
+  {id:"intro-0",pub:true,body:"body-intro-0",mins:3,n:"0.0",title:"凡例",sub:"このサイトの読み方",summary:"このサイトの作りと、本文を読むときの約束ごと。編と章の番号の読み方、用語の吹き出し、図と動画、出典の扱い。",outline:["編と章の作り","用語の吹き出し","図と動画","出典"],further:["intro-1","intro-5","intro-3"]},
   {id:"intro-1",n:"0.1",title:"映像とは何か",sub:"静止画の連続から、意図の設計へ",pub:true,body:"body-intro-1",mins:7,summary:"映像は静止画の連続である、という仕組みの定義から出発する。「どこで止めてもいい絵になる」という物差しとその限界を経て、このサイトの中心となる定義にたどり着く。",further:["visual-1","motion-1","intro-3"]},
   {id:"intro-2a",pub:true,body:"body-intro-2a",mins:3,n:"0.2a",title:"映像の歴史（通史）前半",sub:"フィルムの時代",summary:"映画の誕生から、編集とモンタージュの発見、サイレントの完成、音と初期アニメまで。全体をつかむための通史で、手法ごとの歴史は各編で掘り下げる。",outline:["映像の誕生：カメラ固定・ワンショットの時代","編集とモンタージュの発見","サイレントの完成：チャップリン","トーキーと音同期アニメ：ミッキー","カラーの普及まで"]},
   {id:"intro-2b",pub:true,body:"body-intro-2b",mins:3,n:"0.2b",title:"映像の歴史（通史）後半",sub:"デジタルとネットの時代",summary:"テレビとビデオの大衆化、CGとデジタル編集、ネット動画、スマホと縦型ショートまで。個人の作り手が多いジャンルの源流をたどる。",outline:["テレビとビデオの大衆化","CGとデジタル編集：個人でも作れる時代へ","ネット動画の誕生：YouTube、ニコニコ","スマホと縦型ショートの流行"]},
@@ -7322,7 +7319,7 @@ PARTS.forEach(function(p,pi){
 var firstHome=true;
 
 function chRow(a){
-  return '<li><a class="'+(a.pub?"pub":"draft")+'" href="#'+a.id+'"><span class="n">'+a.num+'</span><span class="t">'+esc(a.title)+'<span class="s">'+esc(a.sub)+'</span></span><span class="st">'+(a.tk?"叩き台":a.pub?"本文あり":"章立てのみ")+'</span></a></li>';
+  return '<li><a class="'+(a.pub?"pub":"draft")+'" href="#'+a.id+'"><span class="n">'+a.num+'</span><span class="t">'+esc(a.title)+'<span class="s">'+esc(a.sub)+'</span></span></a></li>';
 }
 function partList(p){
   if(!p.groups)return '<ul class="chl">'+p.articles.map(chRow).join("")+'</ul>';
@@ -7334,7 +7331,7 @@ function topBar(a,p,cp){
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
   return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span></div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
 }
-var FOOT='<footer><div class="wrap">'+FLAT.length+'章のうち '+FLAT.filter(function(a){return a.pub}).length+'章に本文あり'+(FLAT.filter(function(a){return a.tk}).length?'（うち'+FLAT.filter(function(a){return a.tk}).length+'章は叩き台。要点と流れだけを先に書いたもので、順次書き直す）':'')+'。</div></footer>';
+var FOOT='<footer><div class="wrap">MovieNote　作るための映像論</div></footer>';
 
 function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+'ジャンル':p.articles.length+'章')+'</span></a>'}).join("");
@@ -7371,7 +7368,7 @@ function viewArticle(a){
   var p=a.part,pv=FLAT[a.i-1],nx=FLAT[a.i+1];
   var h=topBar(a,p)+'<main class="wrap" style="--c:'+p.c+';--hl:color-mix(in srgb,'+p.c+(p.ci=="#fff"?' 20%':p.id=="intro"?' 75%':' 40%')+',#fff)'+'"><header class="ahead"><p class="pn"><span class="sw" style="background:'+p.c+'"></span><a href="#'+p.id+'">'+esc(p.label)+'</a>'+(a.group?'<a href="#'+a.group.id+'">'+esc(a.group.title)+'</a>':'')+'<span>'+a.num+'</span></p>'+
    '<h1>'+esc(a.title)+'</h1><p class="sub">'+esc(a.sub)+'</p><p class="sum">'+esc(a.summary)+'</p>'+
-   '<p class="meta">'+(a.pub?'<b>'+(a.tk?'叩き台':'本文あり')+'</b>　読むのに約'+a.mins+'分':'章立てのみ。本文は執筆中')+'</p></header>';
+   '<p class="meta">'+(a.pub?'読むのに約'+a.mins+'分':'章立てのみ。本文は執筆中')+'</p></header>';
   if(a.pub){
     h+='<div class="cols"><article class="body" id="body"></article><aside class="toc" id="toc"></aside>';
     if(a.further)h+='<section class="more"><h2>続けて読む</h2><ul class="chl">'+a.further.map(function(id){return chRow(BY[id])}).join("")+'</ul></section>';
