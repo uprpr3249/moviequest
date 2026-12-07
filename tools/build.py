@@ -296,9 +296,9 @@ for pid in ROUTES:
                   '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/></url>' % url("en", pid))
 sm.append("</urlset>")
 write("sitemap.xml", "\n".join(sm) + "\n", written)
-# Not open to search engines yet. When going public: remove the noindex meta from
-# src/index.html and switch ROBOTS_OPEN to True (see 設計メモ「マルチページ化」).
-ROBOTS_OPEN = False
+# Open to search engines since 2026-12-07. To close again: add the noindex meta to
+# src/index.html and set ROBOTS_OPEN to False (see 設計メモ「マルチページ化」).
+ROBOTS_OPEN = True
 robots = ("User-agent: *\nAllow: /\n" if ROBOTS_OPEN else "User-agent: *\nDisallow: /\n") + "\nSitemap: %s/sitemap.xml\n" % SITE
 write("robots.txt", robots, written)
 
