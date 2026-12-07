@@ -1,0 +1,176 @@
+{
+ "translated": true,
+ "articles": {
+  "intro-0": {
+   "summary": "How this site is organized and the conventions used in the text: chapter numbers, term pop-ups, figures and videos, and sources.",
+   "outline": [
+    "Parts and chapters",
+    "Term pop-ups",
+    "Figures and videos",
+    "Sources"
+   ]
+  },
+  "intro-1": {
+   "summary": "We start from the mechanical definition: video is a sequence of still images. Through the yardstick \"it looks good wherever you pause it\" and that yardstick's limits, we arrive at this site's central definition."
+  },
+  "intro-2a": {
+   "summary": "From the birth of cinema through the discovery of editing and montage, the mature silent film, and the arrival of sound and early animation. An overview to get the big picture; the history of each technique is covered in its own part.",
+   "outline": [
+    "The birth of film: fixed camera, single shot",
+    "The discovery of editing and montage",
+    "The silent film matures: Chaplin",
+    "Talkies and synchronized cartoons: Mickey",
+    "Toward color"
+   ]
+  },
+  "intro-2b": {
+   "summary": "Television and home video, CG and digital editing, online video, smartphones and vertical shorts. Tracing the roots of the genres where many solo creators work today.",
+   "outline": [
+    "Television and video reach every home",
+    "CG and digital editing: anyone can make it",
+    "Online video arrives: YouTube and Niconico",
+    "Smartphones and vertical shorts"
+   ]
+  },
+  "intro-3": {
+   "summary": "This site does not impose rules; it uses its central definition as a yardstick. For contrast, we look at three examples of thinking in rules: continuity editing, Walter Murch's rule of six, and Dogme 95, and then decide how to live with rules.",
+   "outline": [
+    "Where this site stands: the definition as a yardstick",
+    "Example 1: the rules of continuity editing",
+    "Example 2: Walter Murch's rule of six",
+    "Example 3: Dogme 95",
+    "How to live with rules"
+   ]
+  },
+  "intro-4": {
+   "summary": "Every video looks the way it does for a reason. Theory puts those reasons into words. Knowing the reasons and the vocabulary lets you use them in your own work, imagine more of what you could make, and read other people's work logically.",
+   "outline": [
+    "Every video has reasons behind it",
+    "Once you know why, you can use it",
+    "Without the words, it is hard to imagine what you could make",
+    "Reading other people's work logically",
+    "Does theory dull your instincts?"
+   ]
+  },
+  "intro-5": {
+   "summary": "You can also skip the theory and open only the articles you need while you make things. Either way, there is no need to read everything in order. Start where you are stuck and stop after one article. The site is split into parts and chapters so you carry less at once and go at your own pace.",
+   "outline": [
+    "Making without studying is a valid choice",
+    "You don't have to understand everything at once",
+    "Start where you are stuck",
+    "Stop after one article",
+    "Using the troubleshooting index"
+   ]
+  },
+  "intro-6": {
+   "summary": "What you read only sticks once you try it in your next piece. You don't need to read everything; once you know the chapters your genre needs, you can stop. Suggested reading orders by genre, reading backwards from the Genres part, and what lies outside theory.",
+   "outline": [
+    "Read, then make",
+    "You don't have to read it all",
+    "Suggested reading orders by genre",
+    "Working backwards from the Genres part",
+    "Outside video theory"
+   ]
+  },
+  "intro-7": {
+   "summary": "Making a video involves two stages of output: picturing it in your head, and shaping it with tools. Detail is lost at each stage, so if the picture in your head is rough, the result will be underwhelming however good the tools are. The author's own view on how to raise both kinds of output.",
+   "outline": [
+    "Output comes in two stages",
+    "Resolution drops at each stage",
+    "Raising the output from your head",
+    "Raising the output from your tools",
+    "Just one way of looking at it"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "t": "sequence of still images",
+   "a": [
+    "sequence of stills"
+   ],
+   "d": "A way of describing how video works. Switching still pictures (frames) quickly makes them appear to move.",
+   "l": "intro-1"
+  },
+  {
+   "t": "what you want to captivate with",
+   "d": "The core of a video: what you most want the audience to see and feel. In a good video, every element is designed with this in mind.",
+   "l": "intro-1"
+  },
+  {
+   "t": "180-degree rule",
+   "img": "tipfig-r180",
+   "d": "A continuity editing rule: film two people in conversation from only one side of the imaginary line (the axis of action) that connects them.",
+   "l": "intro-3"
+  },
+  {
+   "t": "30-degree rule",
+   "img": "tipfig-r30",
+   "d": "A continuity editing rule: when cutting between two shots of the same subject, move the camera by at least 30 degrees.",
+   "l": "intro-3"
+  },
+  {
+   "t": "axis of action",
+   "a": [
+    "imaginary line"
+   ],
+   "img": "tipfig-r180",
+   "d": "An imaginary line connecting, for example, two people in conversation. Filming from across it makes their left and right appear to swap.",
+   "l": "intro-3"
+  },
+  {
+   "t": "continuity editing",
+   "a": [
+    "Continuity editing"
+   ],
+   "d": "An approach to editing that hides the joins, so that time and space seem continuous even when the shot changes.",
+   "l": "intro-3"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-r180": [
+   [
+    ">想定線<",
+    ">The line<"
+   ],
+   [
+    ">線のこちら側からだけ撮る<",
+    ">Shoot only from this side<"
+   ],
+   [
+    ">越えると左右が逆<",
+    ">Sides swap<"
+   ],
+   [
+    "aria-label=\"2人を結ぶ想定線の片側からだけ撮る180度ルールを上から見た図\"",
+    "aria-label=\"The 180-degree rule seen from above: shoot from only one side of the line connecting two people\""
+   ]
+  ],
+  "tipfig-r30": [
+   [
+    ">カメラ1<",
+    ">Camera 1<"
+   ],
+   [
+    ">カメラ2<",
+    ">Camera 2<"
+   ],
+   [
+    ">カメラ3 ×<",
+    ">Camera 3 ×<"
+   ],
+   [
+    ">薄い赤の範囲（30度未満）に<",
+    ">Moving only within the pale red (under 30°)<"
+   ],
+   [
+    ">動かしても、画が飛んで見える<",
+    ">makes the picture seem to jump<"
+   ],
+   [
+    "aria-label=\"カメラ1から次のカットに移るとき、30度以上動かしたカメラ2は別のカットに見え、少ししか動かさないカメラ3は画が飛んで見える図\"",
+    "aria-label=\"Cutting from camera 1: camera 2, moved 30 degrees or more, reads as a new shot, while camera 3, barely moved, looks like a jump\""
+   ]
+  ]
+ }
+}

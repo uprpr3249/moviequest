@@ -1,0 +1,43 @@
+{
+ "translated": false,
+ "articles": {},
+ "glossary": [
+  {
+   "t": "easing",
+   "a": [
+    "Easing"
+   ],
+   "img": "tipfig-easing",
+   "d": "How a movement speeds up and slows down. Changes in speed express weight and momentum.",
+   "l": "motion-2"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-easing": [
+   [
+    ">等速<",
+    ">Constant speed<"
+   ],
+   [
+    ">加速→減速<",
+    ">Speed up → slow down<"
+   ],
+   [
+    ">加速（イン）<",
+    ">Accelerate (ease in)<"
+   ],
+   [
+    ">減速（アウト）<",
+    ">Decelerate (ease out)<"
+   ],
+   [
+    ">点は1コマごとの位置。間隔が広いほど速い<",
+    ">Dots are positions per frame; wider gaps mean faster<"
+   ],
+   [
+    "aria-label=\"等速と、加速して減速する動きのコマごとの位置の図\"",
+    "aria-label=\"Frame-by-frame positions of constant motion and of motion that speeds up then slows down\""
+   ]
+  ]
+ }
+}

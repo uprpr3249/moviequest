@@ -1,113 +1,424 @@
 {
- "translated_parts": ["intro"],
  "parts": {
-  "intro": {"name":"Introduction","desc":"Defines what video is, and sets out this site's stance and how to read it."},
-  "prep": {"name":"Preparation","desc":"The background knowledge and basic vocabulary the rest of the site builds on."},
-  "visual": {"name":"Image","desc":"Composition, design, color, type and light. Making frames that hold up when paused."},
-  "motion": {"name":"Motion","desc":"Movement, easing and camera work. The pleasure only moving images can give."},
-  "sound": {"name":"Sound","desc":"Timing, density and mood. Sound can rewrite even a video's genre."},
-  "edit": {"name":"Editing","desc":"Designing time cut by cut. Joining shots creates meaning and tempo."},
-  "composite": {"name":"Compositing","desc":"Stacking layers, building images from materials, and finishing them."},
-  "structure": {"name":"Structure","desc":"Designing time across a whole piece. What to show, and in what order."},
-  "genres": {"name":"Genres","desc":"How the six basic elements change shape in each genre. Each genre is split into what it captivates with and the steps of making it."}
+  "intro": {
+   "name": "Introduction",
+   "desc": "Defines what video is, and sets out this site's stance and how to read it."
+  },
+  "prep": {
+   "name": "Preparation",
+   "desc": "The background knowledge and basic vocabulary the rest of the site builds on."
+  },
+  "visual": {
+   "name": "Image",
+   "desc": "Composition, design, color, type and light. Making frames that hold up when paused."
+  },
+  "motion": {
+   "name": "Motion",
+   "desc": "Movement, easing and camera work. The pleasure only moving images can give."
+  },
+  "sound": {
+   "name": "Sound",
+   "desc": "Timing, density and mood. Sound can rewrite even a video's genre."
+  },
+  "edit": {
+   "name": "Editing",
+   "desc": "Designing time cut by cut. Joining shots creates meaning and tempo."
+  },
+  "composite": {
+   "name": "Compositing",
+   "desc": "Stacking layers, building images from materials, and finishing them."
+  },
+  "structure": {
+   "name": "Structure",
+   "desc": "Designing time across a whole piece. What to show, and in what order."
+  },
+  "genres": {
+   "name": "Genres",
+   "desc": "How the six basic elements change shape in each genre. Each genre is split into what it captivates with and the steps of making it."
+  }
  },
  "groups": {
-  "genre-vlog": {"title":"Vlog","sub":"Filming everyday life","summary":"A genre built on composition, location sound and editing tempo that never gets boring. Other vlogs and photography make good references."},
-  "genre-moji": {"title":"Lyric videos (moji PV)","sub":"Text becomes graphics","summary":"Lyric motion videos where typography itself is the picture."},
-  "genre-mg": {"title":"Motion graphics","sub":"Built on style frames","summary":"Animated design, built from still style frames and driven by easing and music."},
-  "genre-yukkuri": {"title":"Yukkuri commentary","sub":"Organizing with voice and subtitles","summary":"Japanese commentary and explainer videos voiced by text-to-speech characters."},
-  "genre-mad": {"title":"Oto-MAD","sub":"Sound takes the lead","summary":"Japanese remix videos that turn clips of speech and sound into music."},
-  "genre-cut": {"title":"Clips","sub":"Re-cutting the context","summary":"Short highlight clips cut from streams and long videos."},
-  "genre-3dcg": {"title":"3DCG","sub":"You decide everything","summary":"3D computer graphics, where every shape, material, light and camera is your choice."}
+  "genre-vlog": {
+   "title": "Vlog",
+   "sub": "Filming everyday life",
+   "summary": "A genre built on composition, location sound and editing tempo that never gets boring. Other vlogs and photography make good references."
+  },
+  "genre-moji": {
+   "title": "Lyric videos (moji PV)",
+   "sub": "Text becomes graphics",
+   "summary": "Lyric motion videos where typography itself is the picture."
+  },
+  "genre-mg": {
+   "title": "Motion graphics",
+   "sub": "Built on style frames",
+   "summary": "Animated design, built from still style frames and driven by easing and music."
+  },
+  "genre-yukkuri": {
+   "title": "Yukkuri commentary",
+   "sub": "Organizing with voice and subtitles",
+   "summary": "Japanese commentary and explainer videos voiced by text-to-speech characters."
+  },
+  "genre-mad": {
+   "title": "Oto-MAD",
+   "sub": "Sound takes the lead",
+   "summary": "Japanese remix videos that turn clips of speech and sound into music."
+  },
+  "genre-cut": {
+   "title": "Clips",
+   "sub": "Re-cutting the context",
+   "summary": "Short highlight clips cut from streams and long videos."
+  },
+  "genre-3dcg": {
+   "title": "3DCG",
+   "sub": "You decide everything",
+   "summary": "3D computer graphics, where every shape, material, light and camera is your choice."
+  }
  },
  "articles": {
-  "intro-0": {"title":"Legend","sub":"How to read this site","summary":"How this site is organized and the conventions used in the text: chapter numbers, term pop-ups, figures and videos, and sources.","outline":["Parts and chapters","Term pop-ups","Figures and videos","Sources"]},
-  "intro-1": {"title":"What is video?","sub":"From a sequence of stills to designed intent","summary":"We start from the mechanical definition: video is a sequence of still images. Through the yardstick \"it looks good wherever you pause it\" and that yardstick's limits, we arrive at this site's central definition."},
-  "intro-2a": {"title":"A history of moving images, part 1","sub":"The age of film","summary":"From the birth of cinema through the discovery of editing and montage, the mature silent film, and the arrival of sound and early animation. An overview to get the big picture; the history of each technique is covered in its own part.","outline":["The birth of film: fixed camera, single shot","The discovery of editing and montage","The silent film matures: Chaplin","Talkies and synchronized cartoons: Mickey","Toward color"]},
-  "intro-2b": {"title":"A history of moving images, part 2","sub":"The age of digital and the internet","summary":"Television and home video, CG and digital editing, online video, smartphones and vertical shorts. Tracing the roots of the genres where many solo creators work today.","outline":["Television and video reach every home","CG and digital editing: anyone can make it","Online video arrives: YouTube and Niconico","Smartphones and vertical shorts"]},
-  "intro-3": {"title":"Schools of video theory","sub":"Where this site stands","summary":"This site does not impose rules; it uses its central definition as a yardstick. For contrast, we look at three examples of thinking in rules: continuity editing, Walter Murch's rule of six, and Dogme 95, and then decide how to live with rules.","outline":["Where this site stands: the definition as a yardstick","Example 1: the rules of continuity editing","Example 2: Walter Murch's rule of six","Example 3: Dogme 95","How to live with rules"]},
-  "intro-4": {"title":"Why learn video theory","sub":"Learning to read why a video looks the way it does","summary":"Every video looks the way it does for a reason. Theory puts those reasons into words. Knowing the reasons and the vocabulary lets you use them in your own work, imagine more of what you could make, and read other people's work logically.","outline":["Every video has reasons behind it","Once you know why, you can use it","Without the words, it is hard to imagine what you could make","Reading other people's work logically","Does theory dull your instincts?"]},
-  "intro-5": {"title":"Whether to study, and how","sub":"Start wherever you are stuck","summary":"You can also skip the theory and open only the articles you need while you make things. Either way, there is no need to read everything in order. Start where you are stuck and stop after one article. The site is split into parts and chapters so you carry less at once and go at your own pace.","outline":["Making without studying is a valid choice","You don't have to understand everything at once","Start where you are stuck","Stop after one article","Using the troubleshooting index"]},
-  "intro-6": {"title":"Setting goals and a plan","sub":"Read, then make; you don't have to read it all","summary":"What you read only sticks once you try it in your next piece. You don't need to read everything; once you know the chapters your genre needs, you can stop. Suggested reading orders by genre, reading backwards from the Genres part, and what lies outside theory.","outline":["Read, then make","You don't have to read it all","Suggested reading orders by genre","Working backwards from the Genres part","Outside video theory"]},
-  "intro-7": {"title":"Output from your head, output from your tools","sub":"Raising the resolution of the image in your head","summary":"Making a video involves two stages of output: picturing it in your head, and shaping it with tools. Detail is lost at each stage, so if the picture in your head is rough, the result will be underwhelming however good the tools are. The author's own view on how to raise both kinds of output.","outline":["Output comes in two stages","Resolution drops at each stage","Raising the output from your head","Raising the output from your tools","Just one way of looking at it"]},
-
-  "prep-1": {"title":"Frames and fps","sub":"The smallest unit of time in video"},
-  "prep-2": {"title":"Resolution and aspect ratio","sub":"The size and shape of the frame"},
-  "prep-3": {"title":"Color and light basics","sub":"Ground rules for the Image and Compositing parts"},
-  "prep-4": {"title":"Sound basics","sub":"Words for talking about sound"},
-  "prep-5": {"title":"Software and equipment","sub":"An overview of the tools"},
-  "visual-1": {"title":"Composition","sub":"How to make frames that hold up when paused"},
-  "visual-2": {"title":"Design and style frames","sub":"The still image before it moves"},
-  "visual-3": {"title":"Color","sub":"Palettes and what colors do"},
-  "visual-4": {"title":"Text and typography","sub":"Including how fast it can be read"},
-  "visual-5": {"title":"Light and lighting","sub":"Creating depth and atmosphere"},
-  "motion-1": {"title":"Designing motion","sub":"Why it feels good even though it breaks when paused"},
-  "motion-2": {"title":"Easing","sub":"Designing speed"},
-  "motion-3": {"title":"Camera work","sub":"Why the camera moves"},
-  "motion-4": {"title":"History: the principles of motion","sub":"From early animation"},
-  "sound-1": {"title":"Sound changes how a video is read","sub":"The meteor and slapstick experiment"},
-  "sound-2": {"title":"Timing and hitting the beat","sub":"Landing on the beat, and missing it"},
-  "sound-3": {"title":"How much sound carries","sub":"Designing for clarity"},
-  "sound-4": {"title":"Mood and silence","sub":"The time when nothing plays"},
-  "sound-5": {"title":"History: talkies and synchronized sound","sub":"The moment sound arrived"},
-  "edit-1": {"title":"Cuts and transitions","sub":"Where to cut, and how to join"},
-  "edit-2": {"title":"Montage","sub":"Meaning from juxtaposition"},
-  "edit-3": {"title":"Building tempo","sub":"What boredom really is"},
-  "edit-4": {"title":"History: the discovery of editing","sub":"From the single shot to montage"},
-  "composite-1": {"title":"Compositing","sub":"Thinking of the image in layers"},
-  "composite-2": {"title":"Masks and keying","sub":"Cutting out and fitting in"},
-  "composite-3": {"title":"Tracking","sub":"Following the motion"},
-  "composite-4": {"title":"Compositing render passes","sub":"Finishing 3DCG in compositing"},
-  "composite-5": {"title":"Finishing","sub":"Glow, blur and color correction"},
-  "composite-6": {"title":"History: trick photography","sub":"From Méliès"},
-  "structure-1": {"title":"Deciding what to captivate with","sub":"Where structure starts"},
-  "structure-2": {"title":"The hook","sub":"The first few seconds"},
-  "structure-3": {"title":"Kishōtenketsu and pacing information","sub":"Order changes what is interesting"},
-  "structure-4": {"title":"Bringing it to a punchline","sub":"Designing the landing"},
-  "vlog-1": {"title":"What a vlog captivates with","sub":"An overview of the genre"},
-  "vlog-2": {"title":"Planning and usable footage","sub":"What to go out and shoot"},
-  "vlog-3": {"title":"Shooting: handheld and B-roll","sub":"Capturing the material that links scenes"},
-  "vlog-4": {"title":"Location sound and narration","sub":"Conveying the air through sound"},
-  "vlog-5": {"title":"Editing: keeping everyday life from getting boring","sub":"Tempo and jump cuts"},
-  "vlog-6": {"title":"Color and finishing","sub":"Unifying the mood of the piece"},
-  "moji-1": {"title":"What a lyric video captivates with","sub":"An overview of the genre"},
-  "moji-2": {"title":"Listening closely and planning the structure","sub":"What to show where"},
-  "moji-3": {"title":"Typefaces and layout","sub":"Frames you can pause and read"},
-  "moji-4": {"title":"Lyric timing","sub":"Showing text at a readable speed"},
-  "moji-5": {"title":"Animating text","sub":"How it enters and leaves"},
-  "moji-6": {"title":"Backgrounds and finishing","sub":"Making the text stand out"},
-  "mg-1": {"title":"What motion graphics captivate with","sub":"An overview of the genre"},
-  "mg-2": {"title":"Storyboards and style frames","sub":"Choose the music, then the stills before animating"},
-  "mg-3": {"title":"Building assets","sub":"Setting them up to animate easily"},
-  "mg-4": {"title":"Adding motion","sub":"Easing and timing"},
-  "mg-5": {"title":"Transitions","sub":"Motion that links scenes"},
-  "mg-6": {"title":"Sound and finishing","sub":"Syncing to sound and exporting"},
-  "yukkuri-1": {"title":"What yukkuri commentary captivates with","sub":"An overview of the genre"},
-  "yukkuri-2": {"title":"Writing the script","sub":"Organizing information through dialogue"},
-  "yukkuri-3": {"title":"Adjusting the voices","sub":"Making speech easy to follow"},
-  "yukkuri-4": {"title":"Character art and screen layout","sub":"What goes where"},
-  "yukkuri-5": {"title":"Subtitles and captions","sub":"Text that gets read"},
-  "yukkuri-6": {"title":"Recording and editing footage","sub":"Building the main screen"},
-  "mad-1": {"title":"What oto-MAD captivates with","sub":"An overview of the genre"},
-  "mad-2": {"title":"Choosing sources and a song","sub":"The combination decides the piece"},
-  "mad-3": {"title":"Slicing sounds and tuning the pitch","sub":"Turning source clips into instruments"},
-  "mad-4": {"title":"Cutting picture to sound","sub":"Syncing sound and image"},
-  "mad-5": {"title":"Mixing and finishing","sub":"Making it listenable as music"},
-  "mad-6": {"title":"Sources and rights","sub":"What to check before you post"},
-  "cut-1": {"title":"What clips captivate with","sub":"An overview of the genre"},
-  "cut-2": {"title":"Finding the highlights","sub":"Which part to clip"},
-  "cut-3": {"title":"Re-cutting the context","sub":"Conveying the setup quickly"},
-  "cut-4": {"title":"Captions and sound effects","sub":"Pointing out where the laughs are"},
-  "cut-5": {"title":"Titles and thumbnails","sub":"Getting people to click"},
-  "cut-6": {"title":"Sources and rights","sub":"What to check before you post"},
-  "cg-1": {"title":"What 3DCG captivates with","sub":"An overview of the genre"},
-  "cg-2": {"title":"Modeling","sub":"Making shapes"},
-  "cg-3": {"title":"Materials and textures","sub":"Deciding the surface"},
-  "cg-4": {"title":"Rigging","sub":"Building the controls for movement"},
-  "cg-5": {"title":"Animation","sub":"Weight and satisfying motion"},
-  "cg-6": {"title":"Lighting and camera","sub":"Lighting what you want to show"},
-  "cg-7": {"title":"Rendering","sub":"Writing it out as images"},
-  "cg-8": {"title":"Compositing","sub":"Finishing in compositing"}
+  "intro-0": {
+   "title": "Legend",
+   "sub": "How to read this site"
+  },
+  "intro-1": {
+   "title": "What is video?",
+   "sub": "From a sequence of stills to designed intent"
+  },
+  "intro-2a": {
+   "title": "A history of moving images, part 1",
+   "sub": "The age of film"
+  },
+  "intro-2b": {
+   "title": "A history of moving images, part 2",
+   "sub": "The age of digital and the internet"
+  },
+  "intro-3": {
+   "title": "Schools of video theory",
+   "sub": "Where this site stands"
+  },
+  "intro-4": {
+   "title": "Why learn video theory",
+   "sub": "Learning to read why a video looks the way it does"
+  },
+  "intro-5": {
+   "title": "Whether to study, and how",
+   "sub": "Start wherever you are stuck"
+  },
+  "intro-6": {
+   "title": "Setting goals and a plan",
+   "sub": "Read, then make; you don't have to read it all"
+  },
+  "intro-7": {
+   "title": "Output from your head, output from your tools",
+   "sub": "Raising the resolution of the image in your head"
+  },
+  "prep-1": {
+   "title": "Frames and fps",
+   "sub": "The smallest unit of time in video"
+  },
+  "prep-2": {
+   "title": "Resolution and aspect ratio",
+   "sub": "The size and shape of the frame"
+  },
+  "prep-3": {
+   "title": "Color and light basics",
+   "sub": "Ground rules for the Image and Compositing parts"
+  },
+  "prep-4": {
+   "title": "Sound basics",
+   "sub": "Words for talking about sound"
+  },
+  "prep-5": {
+   "title": "Software and equipment",
+   "sub": "An overview of the tools"
+  },
+  "visual-1": {
+   "title": "Composition",
+   "sub": "How to make frames that hold up when paused"
+  },
+  "visual-2": {
+   "title": "Design and style frames",
+   "sub": "The still image before it moves"
+  },
+  "visual-3": {
+   "title": "Color",
+   "sub": "Palettes and what colors do"
+  },
+  "visual-4": {
+   "title": "Text and typography",
+   "sub": "Including how fast it can be read"
+  },
+  "visual-5": {
+   "title": "Light and lighting",
+   "sub": "Creating depth and atmosphere"
+  },
+  "motion-1": {
+   "title": "Designing motion",
+   "sub": "Why it feels good even though it breaks when paused"
+  },
+  "motion-2": {
+   "title": "Easing",
+   "sub": "Designing speed"
+  },
+  "motion-3": {
+   "title": "Camera work",
+   "sub": "Why the camera moves"
+  },
+  "motion-4": {
+   "title": "History: the principles of motion",
+   "sub": "From early animation"
+  },
+  "sound-1": {
+   "title": "Sound changes how a video is read",
+   "sub": "The meteor and slapstick experiment"
+  },
+  "sound-2": {
+   "title": "Timing and hitting the beat",
+   "sub": "Landing on the beat, and missing it"
+  },
+  "sound-3": {
+   "title": "How much sound carries",
+   "sub": "Designing for clarity"
+  },
+  "sound-4": {
+   "title": "Mood and silence",
+   "sub": "The time when nothing plays"
+  },
+  "sound-5": {
+   "title": "History: talkies and synchronized sound",
+   "sub": "The moment sound arrived"
+  },
+  "edit-1": {
+   "title": "Cuts and transitions",
+   "sub": "Where to cut, and how to join"
+  },
+  "edit-2": {
+   "title": "Montage",
+   "sub": "Meaning from juxtaposition"
+  },
+  "edit-3": {
+   "title": "Building tempo",
+   "sub": "What boredom really is"
+  },
+  "edit-4": {
+   "title": "History: the discovery of editing",
+   "sub": "From the single shot to montage"
+  },
+  "composite-1": {
+   "title": "Compositing",
+   "sub": "Thinking of the image in layers"
+  },
+  "composite-2": {
+   "title": "Masks and keying",
+   "sub": "Cutting out and fitting in"
+  },
+  "composite-3": {
+   "title": "Tracking",
+   "sub": "Following the motion"
+  },
+  "composite-4": {
+   "title": "Compositing render passes",
+   "sub": "Finishing 3DCG in compositing"
+  },
+  "composite-5": {
+   "title": "Finishing",
+   "sub": "Glow, blur and color correction"
+  },
+  "composite-6": {
+   "title": "History: trick photography",
+   "sub": "From Méliès"
+  },
+  "structure-1": {
+   "title": "Deciding what to captivate with",
+   "sub": "Where structure starts"
+  },
+  "structure-2": {
+   "title": "The hook",
+   "sub": "The first few seconds"
+  },
+  "structure-3": {
+   "title": "Kishōtenketsu and pacing information",
+   "sub": "Order changes what is interesting"
+  },
+  "structure-4": {
+   "title": "Bringing it to a punchline",
+   "sub": "Designing the landing"
+  },
+  "vlog-1": {
+   "title": "What a vlog captivates with",
+   "sub": "An overview of the genre"
+  },
+  "vlog-2": {
+   "title": "Planning and usable footage",
+   "sub": "What to go out and shoot"
+  },
+  "vlog-3": {
+   "title": "Shooting: handheld and B-roll",
+   "sub": "Capturing the material that links scenes"
+  },
+  "vlog-4": {
+   "title": "Location sound and narration",
+   "sub": "Conveying the air through sound"
+  },
+  "vlog-5": {
+   "title": "Editing: keeping everyday life from getting boring",
+   "sub": "Tempo and jump cuts"
+  },
+  "vlog-6": {
+   "title": "Color and finishing",
+   "sub": "Unifying the mood of the piece"
+  },
+  "moji-1": {
+   "title": "What a lyric video captivates with",
+   "sub": "An overview of the genre"
+  },
+  "moji-2": {
+   "title": "Listening closely and planning the structure",
+   "sub": "What to show where"
+  },
+  "moji-3": {
+   "title": "Typefaces and layout",
+   "sub": "Frames you can pause and read"
+  },
+  "moji-4": {
+   "title": "Lyric timing",
+   "sub": "Showing text at a readable speed"
+  },
+  "moji-5": {
+   "title": "Animating text",
+   "sub": "How it enters and leaves"
+  },
+  "moji-6": {
+   "title": "Backgrounds and finishing",
+   "sub": "Making the text stand out"
+  },
+  "mg-1": {
+   "title": "What motion graphics captivate with",
+   "sub": "An overview of the genre"
+  },
+  "mg-2": {
+   "title": "Storyboards and style frames",
+   "sub": "Choose the music, then the stills before animating"
+  },
+  "mg-3": {
+   "title": "Building assets",
+   "sub": "Setting them up to animate easily"
+  },
+  "mg-4": {
+   "title": "Adding motion",
+   "sub": "Easing and timing"
+  },
+  "mg-5": {
+   "title": "Transitions",
+   "sub": "Motion that links scenes"
+  },
+  "mg-6": {
+   "title": "Sound and finishing",
+   "sub": "Syncing to sound and exporting"
+  },
+  "yukkuri-1": {
+   "title": "What yukkuri commentary captivates with",
+   "sub": "An overview of the genre"
+  },
+  "yukkuri-2": {
+   "title": "Writing the script",
+   "sub": "Organizing information through dialogue"
+  },
+  "yukkuri-3": {
+   "title": "Adjusting the voices",
+   "sub": "Making speech easy to follow"
+  },
+  "yukkuri-4": {
+   "title": "Character art and screen layout",
+   "sub": "What goes where"
+  },
+  "yukkuri-5": {
+   "title": "Subtitles and captions",
+   "sub": "Text that gets read"
+  },
+  "yukkuri-6": {
+   "title": "Recording and editing footage",
+   "sub": "Building the main screen"
+  },
+  "mad-1": {
+   "title": "What oto-MAD captivates with",
+   "sub": "An overview of the genre"
+  },
+  "mad-2": {
+   "title": "Choosing sources and a song",
+   "sub": "The combination decides the piece"
+  },
+  "mad-3": {
+   "title": "Slicing sounds and tuning the pitch",
+   "sub": "Turning source clips into instruments"
+  },
+  "mad-4": {
+   "title": "Cutting picture to sound",
+   "sub": "Syncing sound and image"
+  },
+  "mad-5": {
+   "title": "Mixing and finishing",
+   "sub": "Making it listenable as music"
+  },
+  "mad-6": {
+   "title": "Sources and rights",
+   "sub": "What to check before you post"
+  },
+  "cut-1": {
+   "title": "What clips captivate with",
+   "sub": "An overview of the genre"
+  },
+  "cut-2": {
+   "title": "Finding the highlights",
+   "sub": "Which part to clip"
+  },
+  "cut-3": {
+   "title": "Re-cutting the context",
+   "sub": "Conveying the setup quickly"
+  },
+  "cut-4": {
+   "title": "Captions and sound effects",
+   "sub": "Pointing out where the laughs are"
+  },
+  "cut-5": {
+   "title": "Titles and thumbnails",
+   "sub": "Getting people to click"
+  },
+  "cut-6": {
+   "title": "Sources and rights",
+   "sub": "What to check before you post"
+  },
+  "cg-1": {
+   "title": "What 3DCG captivates with",
+   "sub": "An overview of the genre"
+  },
+  "cg-2": {
+   "title": "Modeling",
+   "sub": "Making shapes"
+  },
+  "cg-3": {
+   "title": "Materials and textures",
+   "sub": "Deciding the surface"
+  },
+  "cg-4": {
+   "title": "Rigging",
+   "sub": "Building the controls for movement"
+  },
+  "cg-5": {
+   "title": "Animation",
+   "sub": "Weight and satisfying motion"
+  },
+  "cg-6": {
+   "title": "Lighting and camera",
+   "sub": "Lighting what you want to show"
+  },
+  "cg-7": {
+   "title": "Rendering",
+   "sub": "Writing it out as images"
+  },
+  "cg-8": {
+   "title": "Compositing",
+   "sub": "Finishing in compositing"
+  }
  },
  "troubles": [
   "It looks cheap, somehow",

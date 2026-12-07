@@ -1,0 +1,51 @@
+{
+ "translated": false,
+ "articles": {},
+ "glossary": [
+  {
+   "t": "rule of thirds",
+   "img": "tipfig-thirds",
+   "d": "A compositional guideline: place the subject along the lines, or at the intersections, that divide the frame into thirds both ways.",
+   "l": "visual-1"
+  },
+  {
+   "t": "lead room",
+   "a": [
+    "looking room"
+   ],
+   "img": "tipfig-leadroom",
+   "d": "Space left in front of where a person is looking or moving. Also called looking room.",
+   "l": "visual-1"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-thirds": [
+   [
+    ">三分割法<",
+    ">Rule of thirds<"
+   ],
+   [
+    ">日の丸構図<",
+    ">Centered<"
+   ],
+   [
+    "aria-label=\"線の交点に置く三分割法と、真ん中に置く日の丸構図の図\"",
+    "aria-label=\"The rule of thirds, placing the subject on an intersection, and a centered composition\""
+   ]
+  ],
+  "tipfig-leadroom": [
+   [
+    ">顔が向いている側の空間<",
+    ">Space on the side they face<"
+   ],
+   [
+    ">（リードルーム）<",
+    ">(lead room)<"
+   ],
+   [
+    "aria-label=\"人物の顔が向いている側に空間を空ける図\"",
+    "aria-label=\"Leaving space on the side a person is facing\""
+   ]
+  ]
+ }
+}

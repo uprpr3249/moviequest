@@ -1,0 +1,33 @@
+{
+ "translated": false,
+ "articles": {},
+ "glossary": [
+  {
+   "t": "fps",
+   "d": "Frames per second: how many frames are shown each second. It affects both smoothness and texture of motion.",
+   "l": "prep-1"
+  },
+  {
+   "t": "resolution",
+   "d": "How many dots (pixels) wide and tall each frame is. 1920×1080 is Full HD; 3840×2160 is 4K.",
+   "l": "prep-2"
+  },
+  {
+   "t": "aspect ratio",
+   "a": [
+    "aspect ratios"
+   ],
+   "img": "tipfig-aspect",
+   "d": "The ratio of a frame's width to its height, such as 16:9, 4:3 or vertical 9:16. It is a precondition for composition.",
+   "l": "prep-2"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-aspect": [
+   [
+    "aria-label=\"高さをそろえた16:9、4:3、9:16の画面\"",
+    "aria-label=\"16:9, 4:3 and 9:16 frames at the same height\""
+   ]
+  ]
+ }
+}

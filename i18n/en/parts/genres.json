@@ -1,0 +1,32 @@
+{
+ "translated": false,
+ "articles": {},
+ "glossary": [
+  {
+   "t": "on-screen text",
+   "d": "Text overlaid on the picture (telop in Japanese), used to make speech readable or to add emphasis.",
+   "l": "cut-4"
+  },
+  {
+   "t": "Pinterest",
+   "d": "A service for collecting and browsing images such as posters, logos, diagrams and color palettes. Saved images can be organized into boards.",
+   "l": "mg-1",
+   "u": "https://www.pinterest.com/",
+   "un": "Pinterest"
+  },
+  {
+   "t": "HDRI",
+   "d": "An image that contains lighting information from all around. In 3DCG it is used to light the whole scene.",
+   "l": "cg-6"
+  },
+  {
+   "t": "rendered",
+   "a": [
+    "rendering"
+   ],
+   "d": "Rendering: the step of writing a 3DCG scene out as images.",
+   "l": "cg-7"
+  }
+ ],
+ "tipfigs": {}
+}
