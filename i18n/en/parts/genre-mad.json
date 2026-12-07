@@ -1,0 +1,139 @@
+{
+ "translated": false,
+ "articles": {
+  "mad-1": {
+   "summary": "How the genre grew, from MAD tapes through the 2channel and Flash era, oto-MAD on Niconico, YTPMV on YouTube, and collabs; three ways of making it (layering over the original, no original audio, making the source sing); the key elements (sound, choosing sources, timing); the production flow; suitable tools (REAPER, AviUtl); and an exercise playing one bar with a source voice.",
+   "outline": [
+    "Where oto-MAD came from",
+    "What oto-MAD captivates with",
+    "Key elements: sound, choosing sources, timing",
+    "The production flow",
+    "Suitable tools",
+    "What to use as reference",
+    "Try it: play one bar with a source voice"
+   ]
+  },
+  "mad-2": {
+   "summary": "Gathering usable sounds from sources and sorting them into roles such as percussion, melody and bass; judging the match with a song by pitch, speed and content; writing out the song's structure; and deciding whether to use the original recording.",
+   "outline": [
+    "Gathering source sounds",
+    "How well it matches the song",
+    "Writing out the song's structure",
+    "Using the original recording, or not",
+    "Where people get stuck"
+   ]
+  },
+  "mad-3": {
+   "summary": "Cutting sounds with attention to the start and the fade; how semitones relate to frequency; shifting pitch while keeping formants; lining up sources to a melody entered in MIDI, and samplers; making a voice sing; and fitting sounds to the rhythm grid.",
+   "outline": [
+    "Cutting usable sounds",
+    "Tuning the pitch",
+    "Entering the melody in MIDI and lining sounds up",
+    "Making a voice sing",
+    "Fitting the rhythm",
+    "Where people get stuck"
+   ]
+  },
+  "mad-4": {
+   "summary": "Lining up sound starts and picture changes to the frame; effects such as flips, repeats and zooms; building the effects with the song; and copying sound positions from REAPER to the picture.",
+   "outline": [
+    "Cutting sound and picture together",
+    "Flips, repeats and zooms",
+    "Building with the song",
+    "Copying sound positions to the picture",
+    "Where people get stuck"
+   ]
+  },
+  "mad-5": {
+   "summary": "Choosing the lead and balancing volume; matching tone with EQ, reverb and compression; giving each sound its own frequency range; clipping and limiters; platform loudness; and checking the result in different listening setups.",
+   "outline": [
+    "Volume balance",
+    "Matching the tone",
+    "Giving each sound its own frequency range",
+    "Clipping and platform loudness",
+    "Export and check",
+    "Where people get stuck"
+   ]
+  },
+  "mad-6": {
+   "summary": "The rights layered in one oto-MAD (source, song, recording, people in the source); adaptation and the right to integrity; platform blanket licenses and Niconico's licensed masters; YouTube's Content ID; rights holders' guidelines; consideration for the people used; and preparing your own sources.",
+   "outline": [
+    "Rights basics",
+    "Knowing how platforms work",
+    "Reading rights holders' guidelines",
+    "Consideration for the people you use",
+    "Preparing your own sources",
+    "Deciding when you're unsure"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "t": "YTPMV",
+   "d": "Short for YouTube Poop Music Video: videos, originally on YouTube outside Japan, that line up source sounds to fit a song. The form appeared around 2007.",
+   "l": "mad-1"
+  },
+  {
+   "t": "collab",
+   "a": [
+    "collabs"
+   ],
+   "d": "A work where many creators split a song or medley into parts, make one part each, and combine them into one video. Common in oto-MAD.",
+   "l": "mad-1"
+  },
+  {
+   "t": "human-powered Vocaloid",
+   "d": "Cutting a source voice into single syllables and lining them up so it sounds as if the person is singing the lyrics.",
+   "l": "mad-3"
+  },
+  {
+   "t": "no original audio",
+   "d": "An oto-MAD that doesn't use the original song's recording, rebuilding the melody and accompaniment from source sounds.",
+   "l": "mad-2"
+  },
+  {
+   "t": "MIDI",
+   "d": "A data format that records each note's pitch, length and position. It isn't the sound itself, but information about which note to play when.",
+   "l": "mad-3"
+  },
+  {
+   "t": "formant",
+   "a": [
+    "formants"
+   ],
+   "d": "Peaks of resonance in a voice, set by the shape of the mouth and throat, that give a voice its character. Moving them along with the pitch changes the voice's character.",
+   "l": "mad-3"
+  },
+  {
+   "t": "sampler",
+   "d": "A feature or instrument that assigns a recorded sound to keys and plays it at the pitch of the key you press.",
+   "l": "mad-3"
+  },
+  {
+   "t": "reverb",
+   "d": "An effect that adds reflections to a sound, as if it were playing in a room or hall.",
+   "l": "mad-5"
+  },
+  {
+   "t": "compressor",
+   "d": "An effect that holds down loud sounds to narrow the difference in loudness, so quiet sounds are less likely to get buried.",
+   "l": "mad-5"
+  },
+  {
+   "t": "limiter",
+   "d": "An effect that holds sound below a set level. Applied last to prevent clipping.",
+   "l": "mad-5"
+  },
+  {
+   "t": "adaptation",
+   "d": "Making a new work by altering an existing one. Under Japanese copyright law, it needs the rights holder's permission.",
+   "l": "mad-6"
+  },
+  {
+   "t": "Content ID",
+   "d": "YouTube's system that automatically matches uploaded videos against video and audio registered by rights holders. On a match, the video is blocked, monetized for the rights holder, or tracked.",
+   "l": "mad-6"
+  }
+ ],
+ "tipfigs": {}
+}

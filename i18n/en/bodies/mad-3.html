@@ -1,0 +1,55 @@
+
+  <p>Making the sound for oto-MAD means cutting sounds out of the source and lining them up to fit the pitch and rhythm of the song's melody. Whether the source voice plays satisfyingly as an instrument is decided in this step. Let's go through how to cut sounds, how to tune the pitch, how to line them up with MIDI, how to make a voice sing, and how to fit the rhythm.</p>
+
+  <h2>Cutting usable sounds</h2>
+  <p>Cut the sounds you'll use in the song out of the source as short clips. <strong>Cut the start just before the sound begins</strong> (Fig. 1). If extra silence or breath is left before the start, the sound will seem late even when placed on the beat. If you cut the end while the wave is still sounding, you get a small click, so fade it out over a few milliseconds.</p>
+  <figure class="fig" aria-label="Where to cut a sound from the source waveform: just before the sound starts, with a short fade at the end. Cutting in the middle of a sound causes a click">
+    <!--SVG 1 | 音の頭の直前で切る=>Cut just before the start | 終わりに短いフェード=>Short fade at the end | 音の途中で切るとプツッと鳴る=>Cut mid-sound and it clicks | 黒い線が声の波形。紫の範囲が切り出す音=>Black line: voice waveform. Purple area: the sound you cut-->
+    <figcaption><span class="no">Fig. 1</span>Where to cut a sound. Cutting the start just before the sound begins makes the attack line up when you place it on the beat. Cutting the end while the wave is still sounding causes a small noise, so fade it out briefly.</figcaption>
+  </figure>
+  <p>If the same word appears many times in the source, choose the clearest one. Avoid places where background music or another voice overlaps. Naming the cut sounds by word or role and keeping them in one place speeds up the arranging.</p>
+
+  <h2>Tuning the pitch</h2>
+  <p>Change the pitch of the cut voice to match the song's melody. Pitch is set in semitones: raising one semitone multiplies the frequency by about 1.06, and raising twelve (one octave) doubles it (Fig. 2). Most DAWs let you set "up or down by so many semitones" for each cut sound.</p>
+  <figure class="fig" aria-label="Frequency ratios when raising pitch by semitones: about 1.06 times for one, about 1.5 times for seven, and twice for twelve">
+    <!--SVG 2 | 1倍=>1× | 約1.06倍=>≈1.06× | 約1.5倍=>≈1.5× | 2倍=>2× | 上げる半音の数。棒の高さは、元の音に対する周波数の比=>Semitones raised. Bar height: frequency ratio to the original-->
+    <figcaption><span class="no">Fig. 2</span>How pitch changes by semitone. One semitone multiplies the frequency by about 1.06; seven semitones gives about 1.5 (a perfect fifth); twelve gives 2 (an octave). Purple is the original pitch and the octave above; cyan is the fifth.</figcaption>
+  </figure>
+  <p>Unlike singing, a speaking voice wavers in pitch. Use the vowel where you hear the pitch most clearly (the held part of the "a" in "aah") as your reference, and raise or lower it until that pitch matches the melody note. If you can't tell the reference pitch, play it with the accompaniment and move it a semitone at a time to find where it blends best.</p>
+  <p>The more you shift the pitch, the more the voice's character changes. A voice has peaks of resonance set by the shape of the mouth and throat (formants). If they move along with the pitch, raising makes it sound like a child and lowering makes it sound muffled. Many DAW pitch-shift features have a setting that keeps the formants as they were. <strong>Assigning the voice to a melody close to its original pitch sounds the most natural.</strong></p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"How to make oto-MAD that anyone can do: audio basics (fitting sounds, making it sing, making synths)" (Rukushia). The creator explains on their own screen how to fit sounds, make a voice sing, and build instrument sounds from a source voice. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=eTeRPYFK1TE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Entering the melody in MIDI and lining sounds up</h2>
+  <p>Once the melody gets long, fitting each note by ear is hard work. So a common method is to enter the song's melody first as MIDI (data recording each note's pitch, length and position), then line up the source voice to match the position and pitch of those notes (Fig. 3). Transcribing a melody by ear takes time, but once entered, it's easy to put a different source on the same melody.</p>
+  <figure class="fig" aria-label="A piano roll with cut source voices lined up to the position and pitch of MIDI notes">
+    <!--SVG 3 | ソ=>G | ファ=>F | ミ=>E | レ=>D | ド=>C | 1拍目=>Beat 1 | 2拍目=>Beat 2 | 3拍目=>Beat 3 | 4拍目=>Beat 4 | 縦が音の高さ、横が時間。紫の四角1つが、高さを合わせた素材の声1つ=>Vertical: pitch. Horizontal: time. Each purple block is one tuned source voice-->
+    <figcaption><span class="no">Fig. 3</span>Fitting source voices to a melody entered in MIDI. Put the start of the voice at the note's position and tune it to the note's pitch. If the voice is shorter than the note, stretch it; if longer, cut it.</figcaption>
+  </figure>
+  <p>You can also make the source voice playable at different pitches. Load the voice into your DAW's sampler (a feature that assigns a sound to keys and plays it) and it sounds at the pitch of whatever key you press. Beyond the melody, you can play chords and accompaniment phrases with the source voice, so this is used to build the accompaniment in works that don't use the original recording.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"Tutorial: making oto-MAD with REAPER and MIDI" (Neon). How to line up source sounds to entered MIDI notes in REAPER. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=580M51jzwa8" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Making a voice sing</h2>
+  <p>In human-powered Vocaloid, you cut the source voice into single syllables and rearrange them into the syllables of the lyrics. If the lyrics need "ki," "ra," "ki," "ra," find a "ki" and a "ra" in the source and cut each out. If you can't find the same syllable, take the consonant and vowel from different words and join them (for example, combining the consonant at the start of "ki" with the vowel "a" to make "ka").</p>
+  <p>After lining them up, fit each syllable's pitch and length to the melody. For held notes, lengthen the syllable by repeating a bit of the middle of the vowel or using a stretch feature. Getting it to sound like natural singing takes patience, but when it works, it sounds as if the person in the source is really singing.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 3</span>"[Oto-MAD explainer] How to do human-powered Vocaloid" (Hatogaya). How to cut a source voice into single syllables, line them up and make it sing the lyrics. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=pp74u_4Ic3g" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 4</span>"[Tutorial] A relatively easy way to make it sing [REAPER, Vocal Shifter]" (Ayane). Combining REAPER with pitch-editing software to cut down the work of making a voice sing. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=m-hN8OUZUSk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Fitting the rhythm</h2>
+  <p>Line up the tuned sounds on the song's beats. If you set your DAW's BPM to match the song, you can snap the start of each sound to the beat or 16th-note marks (the <span class="noterm">grid</span>). In oto-MAD the picture is later fitted to these sound positions, so if the starts line up here, the picture work lines up too. Converting beats into frames was covered in <a href="#sound-2">4.2</a>.</p>
+  <p>Putting everything exactly on the <span class="noterm">grid</span> can sound mechanical. Use it selectively: snap sounds used for percussion to the marks, and nudge voices used for melody slightly earlier or later so the words sound natural.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Even when you think you've tuned it, it can sound slightly off next to the song. Listen to each note with the accompaniment and fix only the ones that sound off. If semitone steps don't fit, use a setting that lets you move it in cents (hundredths of a semitone).</p>
+  <p>The source voice may be too fast or too slow to fit the note's length. Stretching or squeezing it with a time-stretch feature smears the voice where you overdo it. In that case, it's quicker to find another place in the source where the same word has a better length.</p>
