@@ -1,0 +1,59 @@
+
+  <h2>Motion is born between frames</h2>
+  <p>As we said in <a href="#intro-1">0.1</a>, video is a sequence of still images. In the Image part we looked at what makes each picture good. From here on we turn to the space between pictures: what changes, and by how much, from one frame to the next. Even with the same drawings in sequence, how you handle the change can make the motion heavy or light, pleasing or awkward.</p>
+  <p>In 0.1 we also mentioned frames that look broken when paused yet feel good in motion. They feel that way because the pleasure lies less in any single picture than in the change between frames. Let's start with how to build that change.</p>
+
+  <h2>Think of motion in three parts</h2>
+  <p>Motion is easier to think about when you split it into these three parts.</p>
+  <ol>
+    <li>Change in speed: where it speeds up, where it slows down, where it stops. Covered in detail in the next chapter, "<a href="#motion-2">Easing</a>."</li>
+    <li>Direction and path: which way it heads, and what line it traces as it moves.</li>
+    <li>Timing: how many frames the move takes, and what it moves together with or after.</li>
+  </ol>
+  <p>When a movement feels awkward, look for which of the three is off, and you'll find what to fix more easily.</p>
+
+  <h2>Paths follow arcs</h2>
+  <p>Whether swinging an arm, turning a head or throwing a ball, nearly every movement of a living thing or a thrown object traces an arc, because of joints and gravity. Move something along a straight line between two points and it tends to look like a machine. The twelve principles of animation count arcs as one of the principles (the twelve principles are listed in "<a href="#motion-4">History: the principles of motion</a>").</p>
+  <figure class="fig" aria-label="The path of a ball between the same two points, frame by frame: on the left in a straight line, on the right along an arc">
+    <!--SVG 1 | 直線：まっすぐ結ぶ=>Straight: a direct line | 弧：曲線を描く=>Arc: a curved path-->
+    <figcaption><span class="no">Fig. 1</span>The fainter the ball, the earlier the frame. With the same start and end points, an arc gives the natural feel of a thrown object or a swinging hand. A straight line feels like a machine moving on a rail.</figcaption>
+  </figure>
+  <p>When you want a mechanical or orderly feel, as when text slides in from the edge of the screen or shapes rearrange themselves along a grid, choose straight lines. <strong>Choose between straight lines and arcs according to the impression you want.</strong></p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>7. Arcs - 12 Principles of Animation (AlanBeckerTutorials). A short animation showing the difference between movement along an arc and movement in a straight line.<a class="yt" href="https://www.youtube.com/watch?v=I1_tZ9LhJD4" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Anticipation and follow-through</h2>
+  <p>Before throwing a ball, you draw your arm back. After you stop, your hair and clothes keep swaying for a moment. The wind-up before a movement is called anticipation, and the aftermath after it stops is called follow-through.</p>
+  <p>Anticipation lets viewers sense a split second early what's about to happen, so they're less likely to miss the movement. The longer the wind-up, the stronger and faster the following movement feels. Follow-through gives objects a sense of weight and softness, and lets a movement settle instead of cutting off abruptly.</p>
+  <figure class="fig" aria-label="Frame-by-frame positions of a square that backs up slightly to the left before moving right, moves far to the right, overshoots where it stops, and comes back">
+    <!--SVG 2 | 予備動作（溜め）=>Anticipation (wind-up) | 本体の動き=>Main movement | 行き過ぎて戻る=>Overshoot and return-->
+    <figcaption><span class="no">Fig. 2</span>The square backs up to the left once before moving right (anticipation), then goes a little past where it stops and comes back (overshoot, covered in the next chapter, often used together with follow-through as the aftermath of stopping). The outlined square is where it was before it started moving. A few frames of each are enough to read.</figcaption>
+  </figure>
+  <p>Within a single object, staggering when each part stops makes it look even softer. When a person runs and stops, their body stops but their hair and arms stop a little later. In motion graphics, too, if the text inside a square, or a line attached to it, stops a few frames after the square itself, the whole reads as one object with weight.</p>
+
+  <h2>Give motion one subject</h2>
+  <p>In <a href="#visual-1">2.1</a> we said to choose one subject per frame. The same goes for motion. The eye is drawn to what moves more than to what stays still. If many things move at once, viewers don't know where to look.</p>
+  <p>When bringing on many elements, decide the order and stagger their starts slightly. <strong>The order of the stagger becomes the order in which you want them seen.</strong></p>
+  <figure class="fig" aria-label="An animated figure comparing three bars appearing at once with three bars appearing one after another">
+    <!--SVG 3 | 同時に出る=>All at once | 少しずつずらす=>Staggered-->
+    <figcaption><span class="no">Fig. 3</span>On the left all three appear at once, so there's no cue about which to look at first. On the right they appear from the top down, so the eye is led from top to bottom. If you have reduced motion turned on, only the final arrangement is shown.</figcaption>
+  </figure>
+  <p>Time spent still is part of motion too. If everything keeps moving, it's hard to tell which movement matters. Leave a little time with nothing moving before and after an important movement, and it stands out.</p>
+
+  <h2>The role of frames that break when paused</h2>
+  <p>To show fast movement, animation sometimes inserts a single blurred or extremely stretched drawing. Paused, it looks broken; in the flow, it reads as speed. With a live-action camera, too, if the subject moves while the shutter is open, its path is recorded as blur. Motion graphics and 3DCG have motion blur, which adds this blur by calculation.</p>
+  <figure class="fig" aria-label="A row of frames of a ball moving left to right, where only the fastest frame in the middle is stretched out sideways">
+    <!--SVG 4 | 一番速いコマだけ、引き伸ばした形にする=>Stretch only the fastest frame-->
+    <figcaption><span class="no">Fig. 4</span>Pause on this frame alone and it doesn't look like a ball. Seen in sequence with the frames around it, it reads as the speed of a big, instant movement.</figcaption>
+  </figure>
+  <p>The point is that the distortion isn't an accident: it's placed deliberately to convey speed. As we said in 0.1, even a broken frame carries clear intent.</p>
+
+  <h2>In live action, decide the motion before you shoot</h2>
+  <p>In live action and vlogs, it's hard to remake the subject's movement afterwards. So decide the movement before you shoot. Which side does the person enter from, which way do they walk, and where do they stop? Do they walk from the foreground into the distance, or across the frame? Do they come in from outside the frame, or are they in it from the start?</p>
+  <p>Even with the same "walking," entering from the edge and stopping in the center tells the viewer they've arrived. Crossing the frame and exiting on the other side looks like one scene on the way somewhere. Deciding the direction of movement and where it stops is how you design motion in live action. Movement of the camera itself is covered in 3.3, "<a href="#motion-3">Camera work</a>."</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"Works on a phone too! 5 shooting techniques to get closer to cinematic footage" (JEMMA's style.). In Japanese. An example of deciding how the subject and camera will move before shooting.<a class="yt" href="https://www.youtube.com/watch?v=myEGCd7r3OM" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>

@@ -1,6 +1,56 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "motion-1": {
+   "summary": "The pleasure of motion comes from change between frames. Thinking about motion in three parts (change in speed, direction and path, timing), plus arcs, anticipation and follow-through, the subject of motion, frames that break when paused, and deciding motion before shooting live action.",
+   "outline": [
+    "Motion is born between frames",
+    "Think of motion in three parts",
+    "Paths follow arcs",
+    "Anticipation and follow-through",
+    "Give motion one subject",
+    "The role of frames that break when paused",
+    "In live action, decide the motion before you shoot"
+   ]
+  },
+  "motion-2": {
+   "summary": "Constant-speed motion tends to look mechanical. How to add acceleration and deceleration, how to read value and speed graphs, the difference between heavy, light and bouncy, duration and distribution as two dials, and easing and speed ramps in live action.",
+   "outline": [
+    "Constant speed tends to look mechanical",
+    "What to call acceleration and deceleration",
+    "Reading speed from graphs",
+    "Heavy, light, bouncy",
+    "Duration and distribution are separate dials",
+    "Easing in live action",
+    "Rely only on presets and everything looks the same"
+   ]
+  },
+  "motion-3": {
+   "summary": "From the strength of a static shot to the kinds of movement (pan, dolly, truck and more), the difference between a zoom and a dolly and the dolly zoom, three reasons the camera moves, designing shake, easing for the camera, and the pitfalls of virtual cameras.",
+   "outline": [
+    "The strength of a locked-off shot",
+    "Types of camera movement",
+    "A zoom and a dolly look different",
+    "Why the camera moves",
+    "Shake can be designed too",
+    "Camera movement has easing too",
+    "Virtual cameras are too free"
+   ]
+  },
+  "motion-4": {
+   "summary": "From Muybridge's sequential photographs to Gertie the Dinosaur, Disney's in-house classes, the limited animation of Astro Boy, the book of twelve principles, their application to 3DCG, and easing equations. Includes a list of the twelve principles of animation.",
+   "outline": [
+    "Breaking motion down (1878)",
+    "Techniques for moving drawings begin (1914)",
+    "Learning motion on the job (1930s)",
+    "Leaving things out becomes design (1963)",
+    "Twelve principles in a book (1981)",
+    "Into the computer (1987)",
+    "Easing gets names (2000s)",
+    "Principles are reasons put into words"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "easing",
@@ -10,6 +60,153 @@
    "img": "tipfig-easing",
    "d": "How a movement speeds up and slows down. Changes in speed express weight and momentum.",
    "l": "motion-2"
+  },
+  {
+   "t": "anticipation",
+   "a": [
+    "Anticipation"
+   ],
+   "img": "tipfig-antic",
+   "d": "The wind-up before a movement, like drawing your arm back before throwing a ball.",
+   "l": "motion-1"
+  },
+  {
+   "t": "follow-through",
+   "a": [
+    "Follow-through"
+   ],
+   "img": "tipfig-antic",
+   "d": "The aftermath that remains after a movement stops, like hair or clothes swaying a moment later.",
+   "l": "motion-1"
+  },
+  {
+   "t": "motion blur",
+   "d": "An effect that leaves a blurred trail of fast movement, making motion look smoother.",
+   "l": "motion-1"
+  },
+  {
+   "t": "arcs",
+   "a": [
+    "arc",
+    "Arcs"
+   ],
+   "img": "tipfig-arc",
+   "d": "The curved paths traced by the movements of living things and thrown objects. They look more natural than straight lines. One of the twelve principles.",
+   "l": "motion-1"
+  },
+  {
+   "t": "ease in",
+   "d": "Starting from rest and gradually accelerating. Some software uses the term the other way around.",
+   "l": "motion-2"
+  },
+  {
+   "t": "ease out",
+   "d": "Gradually decelerating to a stop. Some software uses the term the other way around.",
+   "l": "motion-2"
+  },
+  {
+   "t": "keyframes",
+   "a": [
+    "keyframe"
+   ],
+   "img": "tipfig-keyframe",
+   "d": "Points that record position, size and so on at a given moment. The software interpolates the motion in between.",
+   "l": "motion-2"
+  },
+  {
+   "t": "overshoot",
+   "img": "tipfig-overshoot",
+   "d": "Motion that goes past its stopping point once and comes back. Gives a springy bounce or a sense of energy.",
+   "l": "motion-2"
+  },
+  {
+   "t": "speed ramp",
+   "d": "Changing playback speed within a single shot, such as going from fast to slow motion.",
+   "l": "motion-2"
+  },
+  {
+   "t": "Pan",
+   "a": [
+    "pan"
+   ],
+   "img": "tipfig-camturn",
+   "d": "Turning the camera left or right.",
+   "l": "motion-3"
+  },
+  {
+   "t": "Tilt",
+   "a": [
+    "tilt"
+   ],
+   "img": "tipfig-camturn",
+   "d": "Turning the camera up or down.",
+   "l": "motion-3"
+  },
+  {
+   "t": "Dolly",
+   "a": [
+    "dolly"
+   ],
+   "img": "tipfig-cammove",
+   "d": "Moving the camera itself forward or back. Unlike a zoom, it changes the spatial relationship between subject and background.",
+   "l": "motion-3"
+  },
+  {
+   "t": "Truck",
+   "img": "tipfig-cammove",
+   "d": "Moving the camera itself sideways. Usage varies, and some sets call forward and back movement tracking.",
+   "l": "motion-3"
+  },
+  {
+   "t": "Crane",
+   "img": "tipfig-cammove",
+   "d": "Moving the camera itself up or down.",
+   "l": "motion-3"
+  },
+  {
+   "t": "Zoom",
+   "d": "Narrowing or widening what's in frame with the lens, without moving the camera. The background grows by the same proportion.",
+   "l": "motion-3"
+  },
+  {
+   "t": "dolly zoom",
+   "img": "tipfig-dollyzoom",
+   "d": "Moving the camera forward or back while zooming the opposite way, so only the background stretches or shrinks while the subject stays the same size. Known from Vertigo (1958).",
+   "l": "motion-3"
+  },
+  {
+   "t": "gimbal",
+   "d": "A stand that cancels the shake of a handheld camera with motors.",
+   "l": "motion-3"
+  },
+  {
+   "t": "twelve principles of animation",
+   "a": [
+    "twelve principles"
+   ],
+   "d": "The motion techniques of Disney's animators, organized into twelve principles. Introduced in The Illusion of Life (1981).",
+   "l": "motion-4"
+  },
+  {
+   "t": "limited animation",
+   "d": "A labor-saving way of making animation with fewer drawings, reused drawings and only parts of the image moving. In Japan it was adopted in earnest with Astro Boy (1963).",
+   "l": "motion-4"
+  },
+  {
+   "t": "bank system",
+   "d": "Keeping a stock of animation such as walking or flying and reusing it many times. Used on Astro Boy.",
+   "l": "motion-4"
+  },
+  {
+   "t": "Staging",
+   "d": "Arranging poses and placement so what you want to show comes across at a glance. One of the twelve principles.",
+   "l": "motion-4"
+  },
+  {
+   "t": "Squash and stretch",
+   "img": "tipfig-squash",
+   "d": "Deforming objects by squashing and stretching them to convey softness or momentum. One of the twelve principles.",
+   "l": "motion-4"
   }
  ],
  "tipfigs": {
@@ -37,6 +234,142 @@
    [
     "aria-label=\"等速と、加速して減速する動きのコマごとの位置の図\"",
     "aria-label=\"Frame-by-frame positions of constant motion and of motion that speeds up then slows down\""
+   ]
+  ],
+  "tipfig-antic": [
+   [
+    ">時間<",
+    ">Time<"
+   ],
+   [
+    ">位置<",
+    ">Position<"
+   ],
+   [
+    ">予備動作（溜め）<",
+    ">Anticipation<"
+   ],
+   [
+    ">止まり際の余韻<",
+    ">Settling after the stop<"
+   ],
+   [
+    "aria-label=\"動く前に一度逆へ下がり、止まった後に少し行き過ぎて戻る動きのグラフ\"",
+    "aria-label=\"A graph of motion that backs up once before moving, then goes slightly past and returns after stopping\""
+   ]
+  ],
+  "tipfig-keyframe": [
+   [
+    ">位置A<",
+    ">Position A<"
+   ],
+   [
+    ">位置B<",
+    ">Position B<"
+   ],
+   [
+    ">ひし形が記録した時点（キーフレーム）<",
+    ">Diamonds: recorded moments (keyframes)<"
+   ],
+   [
+    ">間の点はソフトが計算する<",
+    ">The software calculates the points between<"
+   ],
+   [
+    "aria-label=\"タイムライン上の2つのキーフレームと、その間をソフトが埋める図\"",
+    "aria-label=\"Two keyframes on a timeline, with the software filling in between\""
+   ]
+  ],
+  "tipfig-camturn": [
+   [
+    ">パン（真上から）<",
+    ">Pan (from above)<"
+   ],
+   [
+    ">チルト（横から）<",
+    ">Tilt (from the side)<"
+   ],
+   [
+    "aria-label=\"カメラの位置はそのままで左右に振るパンと、上下に振るチルトの図\"",
+    "aria-label=\"A pan turns the camera left and right, a tilt turns it up and down, without moving its position\""
+   ]
+  ],
+  "tipfig-cammove": [
+   [
+    ">ドリー（前後）<",
+    ">Dolly (forward/back)<"
+   ],
+   [
+    ">横移動<",
+    ">Truck<"
+   ],
+   [
+    ">真上から見た図。クレーンは、これを上下に動かす<",
+    ">Seen from above. A crane moves up and down<"
+   ],
+   [
+    "aria-label=\"カメラごと前後に動くドリーと、横に動く横移動の図\"",
+    "aria-label=\"A dolly moves the camera forward and back; a truck moves it sideways\""
+   ]
+  ],
+  "tipfig-arc": [
+   [
+    ">投げた物は弧を描いて動く<",
+    ">Thrown objects move in arcs<"
+   ],
+   [
+    "aria-label=\"投げた玉が弧を描いて動く様子の図\"",
+    "aria-label=\"A thrown ball moving along an arc\""
+   ]
+  ],
+  "tipfig-overshoot": [
+   [
+    ">時間<",
+    ">Time<"
+   ],
+   [
+    ">位置<",
+    ">Position<"
+   ],
+   [
+    ">止まる位置<",
+    ">Stop position<"
+   ],
+   [
+    ">行き過ぎて戻る<",
+    ">Goes past and returns<"
+   ],
+   [
+    "aria-label=\"止まる位置を一度行き過ぎてから戻る動きのグラフ\"",
+    "aria-label=\"A graph of motion that goes past its stopping point once and comes back\""
+   ]
+  ],
+  "tipfig-dollyzoom": [
+   [
+    ">近くから広角<",
+    ">Close, wide-angle<"
+   ],
+   [
+    ">遠くから望遠<",
+    ">Far, telephoto<"
+   ]
+  ],
+  "tipfig-squash": [
+   [
+    ">止まった形<",
+    ">At rest<"
+   ],
+   [
+    ">落ちる間は伸びる<",
+    ">Stretches as it falls<"
+   ],
+   [
+    ">当たると潰れる<",
+    ">Squashes on impact<"
+   ],
+   [
+    "aria-label=\"落ちるボールが伸び、床に当たって潰れる様子の図\"",
+    "aria-label=\"A falling ball stretching, then squashing as it hits the floor\""
    ]
   ]
  }

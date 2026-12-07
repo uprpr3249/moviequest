@@ -1,0 +1,51 @@
+  <h2>Constant speed tends to look mechanical</h2>
+  <p>Real objects don't suddenly start moving at top speed or suddenly stop. Push a cup across a table and it starts slowly, speeds up, then slows with friction and stops. Adding acceleration at the start of a movement and deceleration before it stops is called easing.</p>
+  <p>A familiar example is your phone screen. Flick a list with your finger and it keeps sliding after you let go, gradually slowing to a stop. Because it slows down instead of stopping dead, the list feels like an object with weight that received the motion of your hand. If the flicked list ran at constant speed and then stopped dead, it would feel somewhat mechanical, and less like something you were touching.</p>
+  <p>Motion at constant speed, with no acceleration or deceleration, moves the same distance every frame. As in the top row of Fig. 1, the gaps between the balls are all equal. This kind of motion tends to feel mechanical and stiff, like a conveyor belt or an escalator.</p>
+  <figure class="fig" aria-label="In the top row the balls are evenly spaced; in the bottom row the gaps are tight at both ends and wide in the middle">
+    <!--SVG 1 | 等速：どのコマでも同じ距離だけ進む=>Constant speed: same distance every frame | 加速と減速：両端で間隔が詰まり、真ん中で開く=>Accelerate and decelerate: tight at the ends, wide in the middle-->
+    <figcaption><span class="no">Fig. 1</span>Both cover the same distance in nine frames. The wider the gap between balls, the farther it moves in one frame, which means the faster it is. The bottom row starts slowly, is fastest in the middle, and stops slowly.</figcaption>
+  </figure>
+  <p>When you want a mechanical feel or a steady rhythm, like the second hand of a clock, a continuously scrolling caption or a globe spinning at constant speed, choose constant speed on purpose.</p>
+
+  <h2>What to call acceleration and deceleration</h2>
+  <p>Starting a movement with a gradual speed-up and ending it with a gradual slow-down are called ease in and ease out. However, which one is called "in" can be reversed depending on the software or the book. In one place "ease in" means the start of a movement; in another it means the end.</p>
+  <p>To avoid confusion, this site writes "accelerate" and "decelerate" wherever possible. When talking with people or looking at software settings, too, the reliable approach is to check the actual motion rather than going by the words.</p>
+
+  <h2>Reading speed from graphs</h2>
+  <p>Most software for making motion has a view that shows motion as a graph. There are two main kinds. One is the value graph, with time on the horizontal axis and position on the vertical axis. The other is the speed graph, with time on the horizontal axis and speed on the vertical axis.</p>
+  <figure class="fig" aria-label="A value graph on the left and a speed graph on the right. Constant motion is a diagonal straight line in the value graph and a flat line in the speed graph. Motion with acceleration and deceleration is an S-curve in the value graph and a hill in the speed graph">
+    <!--SVG 2 | 位置=>Position | 時間=>Time | 速さ=>Speed | 値のグラフ=>Value graph | 速度のグラフ=>Speed graph-->
+    <figcaption><span class="no">Fig. 2</span>Gray is constant speed; green is motion with acceleration and deceleration. In the value graph, the steeper the line, the faster the motion. In the speed graph, the higher the line, the faster the motion. The green motion is fastest in the middle.</figcaption>
+  </figure>
+  <p>The value graph makes it easy to read where something moves from and to. The speed graph makes it easy to read where it's fastest and how long it spends slowing down. Either way, what you're checking is the change in speed.</p>
+  <p>If you add easing only with the presets your software provides, every movement tends to feel similar. Once you can read from the graph where the peak of speed is, and whether its shape is sharp or gentle, you can shape motion the way you intend.</p>
+
+  <h2>Heavy, light, bouncy</h2>
+  <p>Even when moving the same distance in the same time, the easing changes how heavy or energetic an object feels. The four balls in Fig. 3 all move the same distance in the same time; only the easing differs.</p>
+  <figure class="fig" aria-label="An animated figure of four balls moving right the same distance in the same time. From the top: constant speed, a slow start and sudden stop, a quick start and slow stop, and an overshoot past the stopping point and back">
+    <!--SVG 3 | 等速=>Constant | 重い=>Heavy | 軽い=>Light | 弾む=>Bouncy-->
+    <figcaption><span class="no">Fig. 3</span>The dotted line is where they stop. "Heavy" starts slowly and stops suddenly with its momentum. "Light" shoots off quickly and floats to a stop. "Bouncy" goes past the stopping point once and comes back. If you have reduced motion turned on, only the final positions are shown.</figcaption>
+  </figure>
+  <p>Heavy things take force to move, so they start slowly. Light things shoot off with little force and are slowed gently by the air. Motion that goes past its stopping point and comes back is called overshoot, and it gives a springy bounce or a sense of energy. On some phones, too, swiping to the very end of a list makes it go a little too far and then pull back. That's also overshoot, using a bounce to tell you you've reached the end. Letting it swing back and forth a few times before settling makes it look even bouncier.</p>
+  <p>Depending on what you want to captivate with, you'll choose different easing even for the same shape. Do you want to set down a weighty title, or pop in a light icon? <strong>Decide, for each element that appears on screen, what kind of weight you want it to have before you animate it, and you'll hesitate less.</strong></p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Add contrast to your animation (1): easing" (Dekiru Net). In Japanese. A screen-recorded walkthrough of adding acceleration and deceleration to motion.<a class="yt" href="https://www.youtube.com/watch?v=X_1CEdQ-M_s" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Duration and distribution are separate dials</h2>
+  <p>Two dials decide the impression of a movement. One is duration: how many frames the movement takes. The other is easing: how speed is distributed within that time.</p>
+  <p>With the same easing, a movement over 12 frames looks crisp and one over 48 frames looks leisurely. Conversely, with the same 24 frames, changing the easing changes the weight. <strong>When a movement doesn't feel right, think separately about which dial is off, and it's easier to fix.</strong> If the movement is too long, tweaking only the easing won't make the sluggishness go away.</p>
+
+  <h2>Easing in live action</h2>
+  <p>The idea of easing applies directly when you move the camera in live action. When panning on a tripod, starting and stopping abruptly makes the image jolt, but starting slowly and stopping slowly looks smooth. Camera movement is covered in <a href="#motion-3">3.3</a>.</p>
+  <p>You can also change playback speed in editing. Changing speed within a single shot, from fast to slow motion or from slow motion to fast, is called a speed ramp. In vlogs and sports videos it's used to slow down only the moment of a jump while speeding up what comes before and after. This, too, is easing itself: how to distribute speed over time.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"Adjusting speed: how to do a speed ramp" (PowerDirector Japan). In Japanese. Examples and steps for changing playback speed within live-action footage.<a class="yt" href="https://www.youtube.com/watch?v=KNFHcXoSIlE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Rely only on presets and everything looks the same</h2>
+  <p>Software often has a one-click function for adding acceleration and deceleration, or a list of named easing curves. They're handy for adding motion quickly, but apply the same one to every movement and every element looks like it has the same weight and personality.</p>
+  <p>Use the presets as a starting point, think about "what kind of weight does this object have?" for each element, and change the position and shape of the peak in the graph. What calculations the named easing curves use, and where they spread from, is touched on in "<a href="#motion-4">History: the principles of motion</a>."</p>

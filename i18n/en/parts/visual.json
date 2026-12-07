@@ -1,6 +1,66 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "visual-1": {
+   "summary": "What to place where in the frame. Covers where the eye goes first, the subject and negative space, and lines and depth that carry the eye, and treats patterns as starting points. Also introduces a way to read a paused frame.",
+   "outline": [
+    "Where the eye goes first",
+    "Choose one subject",
+    "Negative space and subject size",
+    "Lines and depth",
+    "Working with patterns",
+    "Example: pause and read"
+   ]
+  },
+  "visual-2": {
+   "summary": "A style frame is a finished still image made before anything moves. Why you settle the look in a still image first, genres such as generative art that don't, the four principles of design, hierarchy, Z, F and N layouts, consistent textures, and the process.",
+   "outline": [
+    "What is a style frame?",
+    "Why settle it in a still image first?",
+    "Some genres don't decide the picture first",
+    "The four principles of design",
+    "Hierarchy: what to show first",
+    "Reading-order patterns: Z, F and N",
+    "Keep shapes and textures consistent",
+    "The process"
+   ]
+  },
+  "visual-3": {
+   "summary": "Thinking about color through three roles: drawing the eye, separating information and setting the mood. Color scheme patterns, brightness differences that matter before color, care when separating information by color, sites for finding schemes, and designing color across a whole piece with a color script.",
+   "outline": [
+    "Three roles of color",
+    "Color scheme patterns: analogous, complementary, accent",
+    "Brightness difference before color",
+    "Separating information with color",
+    "Sites for finding and trying color schemes",
+    "Designing color across a whole piece",
+    "Example: count the colors"
+   ]
+  },
+  "visual-4": {
+   "summary": "Thinking of text in video as text to read and text to look at. The character of typefaces; size, spacing and placement; creating contrast with the background; display time long enough to read; title design; and font licenses.",
+   "outline": [
+    "Text to read and text to look at",
+    "The character of typefaces",
+    "Size, letter spacing, line spacing and placement",
+    "Creating contrast with the background",
+    "Display time: can it be read in time?",
+    "Title design as a profession",
+    "Font licenses"
+   ]
+  },
+  "visual-5": {
+   "summary": "Light decides where the eye goes, the sense of volume, and the atmosphere. Hard and soft light, three-point lighting with high key and low key, what you can do without equipment, the same thinking in 3DCG, and creating time and mood with the color of light.",
+   "outline": [
+    "The eye goes to the brightest spot",
+    "Hard light and soft light",
+    "Three-point lighting and lighting ratios",
+    "What you can do without equipment",
+    "The same thinking applies in 3DCG",
+    "Creating time and mood with the color of light"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "rule of thirds",
@@ -16,6 +76,222 @@
    "img": "tipfig-leadroom",
    "d": "Space left in front of where a person is looking or moving. Also called looking room.",
    "l": "visual-1"
+  },
+  {
+   "t": "negative space",
+   "d": "The empty area around the subject in the frame. How you place it changes the impression.",
+   "l": "visual-1"
+  },
+  {
+   "t": "centered composition",
+   "a": [
+    "centered"
+   ],
+   "img": "tipfig-thirds",
+   "d": "A composition that places the subject in the middle of the frame. It brings out frontal strength or the beauty of symmetry.",
+   "l": "visual-1"
+  },
+  {
+   "t": "visual guidance",
+   "a": [
+    "leading lines"
+   ],
+   "d": "Creating a path for the viewer's eye with lines, differences in brightness and other elements in the frame. Using lines in particular is called leading lines.",
+   "l": "visual-1"
+  },
+  {
+   "t": "style frame",
+   "a": [
+    "style frames",
+    "Style frames",
+    "A style frame"
+   ],
+   "d": "In motion graphics, a finished still image made before anything moves.",
+   "l": "visual-2"
+  },
+  {
+   "t": "storyboard",
+   "a": [
+    "A storyboard"
+   ],
+   "d": "A plan of a video's flow, drawn as simple pictures and notes for each scene. It decides what happens in what order.",
+   "l": "visual-2"
+  },
+  {
+   "t": "four principles of design",
+   "d": "Proximity, alignment, repetition and contrast, as set out in Robin Williams's The Non-Designer's Design Book.",
+   "l": "visual-2"
+  },
+  {
+   "t": "hierarchy",
+   "d": "The order in which elements on screen are meant to be seen. The thing you most want to show is made strongest, and the rest progressively weaker.",
+   "l": "visual-2"
+  },
+  {
+   "t": "p5.js",
+   "d": "A free library for drawing pictures and motion with code in the browser. You can try it right away in a browser-based editor.",
+   "l": "visual-2",
+   "u": "https://p5js.org/",
+   "un": "p5.js website"
+  },
+  {
+   "t": "generative art",
+   "d": "A genre that generates shapes and motion with a program, from rules you set and random numbers. A different image appears every time it runs.",
+   "l": "visual-2"
+  },
+  {
+   "t": "live coding",
+   "d": "A way of performing where you rewrite code in front of an audience, changing visuals or sound on the spot.",
+   "l": "visual-2"
+  },
+  {
+   "t": "Z pattern",
+   "img": "tipfig-readorder",
+   "d": "A layout pattern that assumes the eye moves top left, top right, bottom left, bottom right, like the letter Z. Suits screens with few elements.",
+   "l": "visual-2"
+  },
+  {
+   "t": "F pattern",
+   "img": "tipfig-readorder",
+   "d": "A layout pattern matching an eye that runs down the left edge and reads to the right here and there. Suits text-heavy screens.",
+   "l": "visual-2"
+  },
+  {
+   "t": "N pattern",
+   "img": "tipfig-readorder",
+   "d": "A layout pattern for vertical text, as in Japanese: the eye reads down from the top right, then moves to the next column on the left.",
+   "l": "visual-2"
+  },
+  {
+   "t": "color wheel",
+   "img": "tipfig-huewheel",
+   "d": "Hues arranged in a circle. Neighboring colors are analogous; opposite colors are complementary.",
+   "l": "visual-3"
+  },
+  {
+   "t": "analogous",
+   "img": "tipfig-huewheel",
+   "d": "Colors close to each other on the color wheel. Together they give a calm sense of unity.",
+   "l": "visual-3"
+  },
+  {
+   "t": "complementary",
+   "img": "tipfig-huewheel",
+   "d": "A pair of colors opposite each other on the color wheel. Combining them creates strong contrast.",
+   "l": "visual-3"
+  },
+  {
+   "t": "accent color",
+   "a": [
+    "An accent color"
+   ],
+   "d": "A single standout color added to a piece otherwise built from few colors.",
+   "l": "visual-3"
+  },
+  {
+   "t": "color script",
+   "a": [
+    "A color script"
+   ],
+   "d": "Small paintings of the color and light in each scene of a piece, lined up in a row. Used to decide the flow of color across a whole piece in advance.",
+   "l": "visual-3"
+  },
+  {
+   "t": "Mincho",
+   "d": "A Japanese typeface style with thick verticals, thin horizontals and traces of the brush, comparable to serif. Tends to feel calm and storylike.",
+   "l": "visual-4"
+  },
+  {
+   "t": "Gothic",
+   "d": "A Japanese typeface style with nearly even line weights, comparable to sans-serif. Suits subtitles and explanations that need to be clear.",
+   "l": "visual-4"
+  },
+  {
+   "t": "letter spacing",
+   "d": "The space between letters. Tighter feels compact; wider feels quiet.",
+   "l": "visual-4"
+  },
+  {
+   "t": "safe area",
+   "img": "tipfig-safearea",
+   "d": "A rough guide to where important text and subjects should go, set in from the edges of the frame. Things near the edge are easily cut off or covered.",
+   "l": "visual-4"
+  },
+  {
+   "t": "hard light",
+   "a": [
+    "Hard light"
+   ],
+   "img": "tipfig-hardsoft",
+   "d": "Light from a small source, with crisp shadow edges. Like direct sunlight on a clear day.",
+   "l": "visual-5"
+  },
+  {
+   "t": "soft light",
+   "a": [
+    "Soft light"
+   ],
+   "img": "tipfig-hardsoft",
+   "d": "Light from a large surface, with gradual shadow edges. Like an overcast sky or a window behind a curtain.",
+   "l": "visual-5"
+  },
+  {
+   "t": "three-point lighting",
+   "a": [
+    "Three-point lighting"
+   ],
+   "img": "tipfig-3point",
+   "d": "The basic lighting setup built from a key light (the main light), a fill light (softens shadows) and a rim light (brings out the outline).",
+   "l": "visual-5"
+  },
+  {
+   "t": "key light",
+   "img": "tipfig-3point",
+   "d": "The main light in a setup. It decides the subject's form and brightness.",
+   "l": "visual-5"
+  },
+  {
+   "t": "fill light",
+   "img": "tipfig-3point",
+   "d": "A weaker light from the side opposite the key light. It softens how dark the shadows are.",
+   "l": "visual-5"
+  },
+  {
+   "t": "rim light",
+   "img": "tipfig-3point",
+   "d": "A light from behind the subject that makes its outline glow and lifts it off the background.",
+   "l": "visual-5"
+  },
+  {
+   "t": "high-key",
+   "a": [
+    "high key",
+    "High key"
+   ],
+   "img": "tipfig-keytone",
+   "d": "Lighting with faint shadows where the whole frame is bright. Tends to feel light, clean or cheerful.",
+   "l": "visual-5"
+  },
+  {
+   "t": "low-key",
+   "a": [
+    "low key",
+    "Low key"
+   ],
+   "img": "tipfig-keytone",
+   "d": "Lighting that leaves much of the frame dark. Tends to bring tension or an air of secrecy.",
+   "l": "visual-5"
+  },
+  {
+   "t": "reflector",
+   "d": "A board that bounces light back onto the subject, standing in for a fill light. White paper or a board works too.",
+   "l": "visual-5"
+  },
+  {
+   "t": "backlight",
+   "img": "tipfig-lightdir",
+   "d": "Light from behind the subject. The outline glows and the subject stands out from the background.",
+   "l": "visual-5"
   }
  ],
  "tipfigs": {
@@ -45,6 +321,108 @@
    [
     "aria-label=\"人物の顔が向いている側に空間を空ける図\"",
     "aria-label=\"Leaving space on the side a person is facing\""
+   ]
+  ],
+  "tipfig-huewheel": [
+   [
+    ">向かい合う色＝補色<",
+    ">Opposite = complementary<"
+   ],
+   [
+    ">（黒い線の両端）<",
+    ">(ends of the black line)<"
+   ],
+   [
+    ">近い色＝同系色<",
+    ">Neighbors = analogous<"
+   ],
+   [
+    ">（右下の弧の範囲）<",
+    ">(the arc at lower right)<"
+   ],
+   [
+    "aria-label=\"色相環の上で向かい合う補色と、近くの同系色を示した図\"",
+    "aria-label=\"Complementary colors opposite each other on the color wheel, and analogous colors close together\""
+   ]
+  ],
+  "tipfig-readorder": [
+   [
+    ">Z型<",
+    ">Z<"
+   ],
+   [
+    ">F型<",
+    ">F<"
+   ],
+   [
+    ">N型<",
+    ">N<"
+   ],
+   [
+    "aria-label=\"Z型、F型、N型の目の動く順番の図\"",
+    "aria-label=\"The order the eye moves in the Z, F and N patterns\""
+   ]
+  ],
+  "tipfig-safearea": [
+   [
+    ">大事な文字はこの内側に<",
+    ">Keep important text inside<"
+   ],
+   [
+    ">端から少し内側に取った範囲（目安）<",
+    ">An area set in from the edges (rough guide)<"
+   ],
+   [
+    "aria-label=\"画面の端から内側に余裕を取ったセーフエリアの図\"",
+    "aria-label=\"A safe area set in from the edges of the frame\""
+   ]
+  ],
+  "tipfig-3point": [
+   [
+    ">キーだけ<",
+    ">Key only<"
+   ],
+   [
+    ">＋フィル<",
+    ">+ fill<"
+   ],
+   [
+    ">＋リム<",
+    ">+ rim<"
+   ]
+  ],
+  "tipfig-hardsoft": [
+   [
+    ">硬い光<",
+    ">Hard light<"
+   ],
+   [
+    ">柔らかい光<",
+    ">Soft light<"
+   ]
+  ],
+  "tipfig-keytone": [
+   [
+    ">ハイキー<",
+    ">High key<"
+   ],
+   [
+    ">ローキー<",
+    ">Low key<"
+   ]
+  ],
+  "tipfig-lightdir": [
+   [
+    ">順光<",
+    ">Front<"
+   ],
+   [
+    ">サイド光<",
+    ">Side<"
+   ],
+   [
+    ">逆光<",
+    ">Back<"
    ]
   ]
  }
