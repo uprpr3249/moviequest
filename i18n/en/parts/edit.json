@@ -1,6 +1,56 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "edit-1": {
+   "summary": "Guidelines for where to cut (when the shot has been read, mid-movement, at a break in thought), kinds of transitions and the signals they send, continuity editing that hides the join (match on action, eyeline match, the 180- and 30-degree rules), jump cuts and match cuts that show the join, and reviewing a cut with Murch's six criteria.",
+   "outline": [
+    "What does a cut cut?",
+    "Where to cut",
+    "Kinds of transitions",
+    "Hiding the join",
+    "Showing the join",
+    "Looking at one cut with Murch's six criteria",
+    "Try it: cut the same footage two ways"
+   ]
+  },
+  "edit-2": {
+   "summary": "The Kuleshov effect and the research that tested it, how order creates meaning, Eisenstein's montage of collision and his analogy with Chinese characters, contrast and association, the Japanese sense of \"montage\" (compressing time), and the link to clips and oto-MAD.",
+   "outline": [
+    "The same face, different feelings",
+    "How order creates meaning",
+    "Collision creates new ideas",
+    "Contrast and association",
+    "\"Montage\" in Japanese: compressing time",
+    "Links to kirinuki clips and oto-MAD",
+    "Try it: put three shots before the same face"
+   ]
+  },
+  "edit-3": {
+   "summary": "Balancing shot length against information, how average shot length in films fell from about 10 seconds to under 4, placing pauses and rhythm, sound and tempo, deciding what to cut, tempo by genre, and measuring the shot lengths of a video you love.",
+   "outline": [
+    "What boredom really is: length versus information",
+    "Film shots have been getting shorter",
+    "Leaving a pause (ma)",
+    "Sound creates tempo",
+    "Deciding what to cut",
+    "Tempo by genre",
+    "Try it: measure the shot lengths of a video you love"
+   ]
+  },
+  "edit-4": {
+   "summary": "From the single-shot era through the Brighton School's shot changes, Porter's The Great Train Robbery, Griffith's cross-cutting, Soviet montage, Godard's jump cuts, MTV and fast editing, to digital non-linear editing.",
+   "outline": [
+    "The single-shot era (1895–)",
+    "Switching shots (around 1900)",
+    "Telling stories by joining shots (1903–)",
+    "Building tension by alternating (1909–1915)",
+    "Creating meaning by juxtaposition (late 1910s–1920s)",
+    "Breaking the pattern (1960)",
+    "Editing speeds up (1980s–)",
+    "Toward an age when anyone can edit digitally (1990s–)"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "jump cut",
@@ -31,6 +81,80 @@
   {
    "t": "non-linear editing",
    "d": "Editing on a computer, where footage can be re-cut and rearranged anywhere, any number of times, without damaging the source.",
+   "l": "edit-4"
+  },
+  {
+   "t": "montage",
+   "a": [
+    "Montage"
+   ],
+   "d": "The idea in editing that placing shots side by side creates a meaning that was in none of the individual shots.",
+   "l": "edit-2"
+  },
+  {
+   "t": "dissolve",
+   "a": [
+    "dissolves"
+   ],
+   "d": "A transition where the previous shot fades out as the next one appears. It tends to signal that time has passed or a section has ended.",
+   "l": "edit-1"
+  },
+  {
+   "t": "match cut",
+   "d": "Joining shots through similar shapes or movements.",
+   "l": "edit-1"
+  },
+  {
+   "t": "match on action",
+   "d": "Switching shots in the middle of a movement so the join is hard to notice.",
+   "l": "edit-1"
+  },
+  {
+   "t": "Kuleshov effect",
+   "d": "The phenomenon where the same shot of a face seems to show different feelings depending on the shots placed around it.",
+   "l": "edit-2"
+  },
+  {
+   "t": "straight cut",
+   "d": "A transition that switches directly to the next shot with no effect. Almost all transitions in today's films are straight cuts.",
+   "l": "edit-1"
+  },
+  {
+   "t": "eyeline match",
+   "d": "Following a shot of a person looking at something with a shot of what they see. The two feel like the same place and time.",
+   "l": "edit-1"
+  },
+  {
+   "t": "shot/reverse shot",
+   "d": "Alternating between two people in conversation, with the directions they face matched.",
+   "l": "edit-1"
+  },
+  {
+   "t": "intellectual montage",
+   "d": "Montage that makes shots collide to produce an idea found in neither. Eisenstein's term.",
+   "l": "edit-2"
+  },
+  {
+   "t": "montage sequence",
+   "d": "Stacking short shots to compress training, the passing of time and so on. In Japanese this is often simply called \"montage.\"",
+   "l": "edit-2"
+  },
+  {
+   "t": "average shot length",
+   "d": "The running time of a work divided by its number of shots: the average length of one shot.",
+   "l": "edit-3"
+  },
+  {
+   "t": "Brighton School",
+   "d": "Filmmakers around Brighton, England, who experimented with switching shots around 1900.",
+   "l": "edit-4"
+  },
+  {
+   "t": "French New Wave",
+   "a": [
+    "Nouvelle Vague"
+   ],
+   "d": "A new wave of films by young French directors from the late 1950s into the 1960s, known for pattern-breaking techniques such as the jump cut.",
    "l": "edit-4"
   }
  ],

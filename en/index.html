@@ -968,19 +968,317 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-edit-1">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#edit-1" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Editing looks like the work of lining up footage you shot, but what it actually decides most often is "where do I cut?" Let's start with how to choose where to cut, and how to join one shot to the next.</p>
+
+  <h2>What does a cut cut?</h2>
+  <p>"Cut" has two meanings. One is a continuous stretch of footage from the moment the camera starts rolling until it stops (also called a shot). The other is the act of cutting that footage in the edit. <strong>Cutting in the edit means choosing which time in the footage to show, and trimming away the time you won't show.</strong></p>
+  <figure class="fig" aria-label="A strip of footage. Only a section in the middle is chosen and used; the parts before and after are discarded. The chosen section has in and out marks at its start and end">
+    <svg viewBox="0 0 720 200" role="img">
+      <rect x="30" y="60" width="660" height="50" fill="#D9D9D9"/>
+      <rect x="250" y="60" width="230" height="50" fill="#BF0000"/>
+      <g stroke="#000" stroke-width="2"><line x1="250" y1="40" x2="250" y2="130"/><line x1="480" y1="40" x2="480" y2="130"/></g>
+      <g font-size="15" text-anchor="middle"><text x="250" y="30">In</text><text x="480" y="30">Out</text><text x="365" y="91" style="fill:#fff">Time you show</text><text x="140" y="91">Discard</text><text x="585" y="91">Discard</text></g>
+      <g font-size="14" style="fill:#5C5C5C"><text x="30" y="160">The footage you shot (from starting the camera to stopping it)</text><text x="30" y="182">Time →</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Choosing the time to show from one piece of footage. Where it comes in and where it goes out: those two points are everything a single cut decides.</figcaption>
+  </figure>
+  <p>Even with the same footage, what comes across changes with the in and out points. Show a surprised face from just before the expression changes and you get "the moment of surprise"; show it from after the change is complete and you get "a surprised person." The out point works the same way: cut right after a laugh and it feels light; hold until the laugh fades and it becomes a lingering moment.</p>
+
+  <h2>Where to cut</h2>
+  <p>There are a few common guidelines for deciding where to cut.</p>
+  <p>The first is the point where the viewer has finished reading the shot. Whether it is the words on a sign, a person's expression or the sweep of a landscape, once what the shot is there to show has come across, you can move on. Cut before it has been read and nobody knows what was in it; let it run long after and the viewer feels kept waiting. Length is covered in detail in <a href="#edit-3">5.3</a>.</p>
+  <p>The second is in the middle of a movement. If you switch shots somewhere between the start and end of a movement, such as reaching out a hand, turning around or standing up, the viewer's eyes are following the motion and they barely notice the change (the match on action, covered below).</p>
+  <p>The third is where a feeling or thought changes. Film editor Walter Murch observed that people tend to blink at the moment a thought reaches a break, and concluded that a cut should sit where a thought breaks off, like a blink (from his book <i>In the Blink of an Eye</i>, as summarized by PremiumBeat). The moment a speaker finishes and attention moves to the listener's reaction is also a moment when a break arrives in the viewer's head.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/PKYeClvvlTw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Book Every Editor Has to Read — Walter Murch and In the Blink of an Eye" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"The Book Every Editor Has to Read — Walter Murch and In the Blink of an Eye" (StudioBinder). Introduces the key points of Murch's book with examples.<a class="yt" href="https://www.youtube.com/watch?v=PKYeClvvlTw" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Kinds of transitions</h2>
+  <p>There are several ways to join one shot to the next. The most common is the straight cut, which simply switches to the next shot. One study found that in today's films almost all transitions (about 99%) take this form (Cutting et al., 2011).</p>
+  <p>Others include the dissolve, where the previous shot fades out as the next one appears; the fade, which puts black or white in between; and the wipe, where the next shot pushes in from the edge of the frame. There is also the match cut, which joins shots with similar shapes or movements; the jump cut, where time skips while the framing stays the same; and the J-cut and L-cut, where only the sound runs ahead of or behind the picture.</p>
+  <figure class="fig" aria-label="Five kinds of transitions, each shown as a picture strip above a sound strip. In the straight cut, picture and sound switch at the same point. In the dissolve, the pictures overlap. The fade puts black in between. In the J-cut the next sound starts early. In the L-cut the previous sound runs on">
+    <svg viewBox="0 0 720 400" role="img">
+      <g font-size="15"><text x="0" y="45">Straight</text><text x="0" y="120">Dissolve</text><text x="0" y="195">Fade</text><text x="0" y="270">J-cut</text><text x="0" y="345">L-cut</text></g>
+      <g font-size="12" style="fill:#5C5C5C"><text x="660" y="32">Picture</text><text x="660" y="56">Sound</text></g>
+      <rect x="130" y="22" width="250" height="16" fill="#BF0000"/><rect x="380" y="22" width="250" height="16" fill="#5C5C5C"/>
+      <rect x="130" y="44" width="250" height="16" fill="#BF0000" opacity=".45"/><rect x="380" y="44" width="250" height="16" fill="#5C5C5C" opacity=".45"/>
+      <defs><linearGradient id="e1g" x1="0" x2="1"><stop offset="0" stop-color="#BF0000"/><stop offset="1" stop-color="#5C5C5C"/></linearGradient></defs>
+      <rect x="130" y="97" width="210" height="16" fill="#BF0000"/><rect x="340" y="97" width="80" height="16" fill="url(#e1g)"/><rect x="420" y="97" width="210" height="16" fill="#5C5C5C"/>
+      <rect x="130" y="119" width="250" height="16" fill="#BF0000" opacity=".45"/><rect x="380" y="119" width="250" height="16" fill="#5C5C5C" opacity=".45"/>
+      <rect x="130" y="172" width="220" height="16" fill="#BF0000"/><rect x="350" y="172" width="60" height="16" fill="#000"/><rect x="410" y="172" width="220" height="16" fill="#5C5C5C"/>
+      <rect x="130" y="194" width="220" height="16" fill="#BF0000" opacity=".45"/><rect x="410" y="194" width="220" height="16" fill="#5C5C5C" opacity=".45"/>
+      <rect x="130" y="247" width="250" height="16" fill="#BF0000"/><rect x="380" y="247" width="250" height="16" fill="#5C5C5C"/>
+      <rect x="130" y="269" width="170" height="16" fill="#BF0000" opacity=".45"/><rect x="300" y="269" width="330" height="16" fill="#5C5C5C" opacity=".45"/>
+      <rect x="130" y="322" width="250" height="16" fill="#BF0000"/><rect x="380" y="322" width="250" height="16" fill="#5C5C5C"/>
+      <rect x="130" y="344" width="330" height="16" fill="#BF0000" opacity=".45"/><rect x="460" y="344" width="170" height="16" fill="#5C5C5C" opacity=".45"/>
+      <g stroke="#000" stroke-width="1" stroke-dasharray="4 4"><line x1="380" y1="14" x2="380" y2="368"/></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="130" y="392">Red: previous shot · Gray: next shot · Dotted line: where the picture changes</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Kinds of transitions, shown with an upper strip (picture) and lower strip (sound). In a J-cut the next scene's sound is heard first; in an L-cut the previous scene's sound remains after the change. The names come from the strips looking like the letters J and L.</figcaption>
+  </figure>
+  <p>Every transition sends a signal to the viewer. Dissolves and fades tend to be read as breaks: time has passed, the scene has changed. J-cuts and L-cuts carry sound across the scene change, ahead of or after the picture, so the flow doesn't break even though the shot does. In a conversation, if the voice carries on while the picture moves from the speaker to the listener, the viewer doesn't lose the thread. Because they carry a signal, using dissolves heavily for no reason makes breaks appear where there are none.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/Du6a9pYcTik?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="動画のつなぎを理解する" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"Understanding video transitions [cut editing] [transitions]" (bird and insect). Explains how to think about cuts and transitions. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=Du6a9pYcTik" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Hiding the join</h2>
+  <p>Making time and space seem to continue unbroken even when the shot changes is called continuity editing. It is the approach introduced in <a href="#intro-3">0.3</a> as an example of thinking in patterns and rules, and it has several concrete techniques.</p>
+  <p>The first is the match on action. In a wide shot, a person reaches for a doorknob, and partway through the movement, as the hand arrives at the knob, you cut to a close-up of the hand. The viewer's eyes are following the hand, so the continuing movement leaves a stronger impression than the change in shot size.</p>
+  <figure class="fig" aria-label="Left: in a wide shot, a person reaches for a door. Right: in a close-up, the hand reaches the doorknob. The cut comes in the middle of the movement">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="20" y="20" width="300" height="170" fill="none" stroke="#000" stroke-width="2"/>
+      <rect x="230" y="40" width="70" height="150" fill="#D9D9D9"/><circle cx="245" cy="120" r="6" fill="#000"/>
+      <circle cx="120" cy="70" r="16" fill="#000"/><rect x="104" y="90" width="32" height="70" fill="#000"/>
+      <line x1="136" y1="105" x2="215" y2="118" stroke="#BF0000" stroke-width="8" stroke-linecap="round"/>
+      <defs><clipPath id="e1f3"><rect x="400" y="20" width="300" height="170"/></clipPath></defs>
+      <rect x="400" y="20" width="300" height="170" fill="none" stroke="#000" stroke-width="2"/>
+      <rect x="560" y="20" width="140" height="170" fill="#D9D9D9"/><circle cx="600" cy="105" r="18" fill="#000"/>
+      <line x1="395" y1="120" x2="570" y2="108" stroke="#BF0000" stroke-width="26" stroke-linecap="round" clip-path="url(#e1f3)"/>
+      <g stroke="#BF0000" stroke-width="3" fill="#BF0000"><line x1="335" y1="105" x2="380" y2="105"/><polygon points="380,97 394,105 380,113"/></g>
+      <g font-size="15" text-anchor="middle"><text x="170" y="215">Starts reaching out (wide)</text><text x="550" y="215">Hand arrives (close-up)</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>Match on action. The cut from wide to close-up comes in the middle of the reaching movement. Because the movement continues, the change is hard to notice.</figcaption>
+  </figure>
+  <p>The second is the eyeline match. After a shot of a person looking at something off screen, you show what they are looking at. The viewer naturally links the two ("this person is looking at that"), so the two shots feel like the same place and the same moment. In a conversation, shot/reverse shot, which alternates between speaker and listener, also works by matching the direction of their gazes.</p>
+  <p>The third is the 180-degree rule and 30-degree rule introduced in 0.3. The 180-degree rule means filming from only one side of the line connecting two people, so that left and right on screen never swap. The 30-degree rule means that when you show the same subject in consecutive shots, you change the camera angle by at least 30 degrees. If the change is small, the picture stays almost the same but shifts slightly, and the join looks like a skip. Change the angle a lot, or clearly change the shot size, as in wide to close-up, and the next shot reads naturally as a separate shot.</p>
+  <figure class="fig" aria-label="Seen from above. Around a person in the center, a camera position moved only slightly from camera 1 is marked wrong; a position moved by 30 degrees or more is marked right">
+    <svg viewBox="0 0 720 300" role="img">
+      <circle cx="360" cy="70" r="22" fill="#000"/>
+      <g stroke="#D9D9D9" stroke-width="2"><line x1="360" y1="70" x2="360" y2="260"/><line x1="360" y1="70" x2="250" y2="245"/><line x1="360" y1="70" x2="430" y2="255"/></g>
+      <path d="M360 200 A130 130 0 0 1 296 183" fill="none" stroke="#BF0000" stroke-width="2"/>
+      <text x="200" y="210" font-size="14" style="fill:#BF0000">30° or more</text>
+      <g transform="translate(360,265) rotate(-90)"><rect x="-16" y="-11" width="32" height="22" fill="#000"/><polygon points="16,-7 28,-12 28,12 16,7" fill="#000"/></g>
+      <text x="360" y="296" font-size="14" text-anchor="middle">Camera 1</text>
+      <g transform="translate(248,250) rotate(-58)"><rect x="-16" y="-11" width="32" height="22" fill="#000"/><polygon points="16,-7 28,-12 28,12 16,7" fill="#000"/></g>
+      <text x="170" y="290" font-size="14">Camera 2: OK</text>
+      <g transform="translate(432,262) rotate(-110)"><rect x="-16" y="-11" width="32" height="22" fill="#fff" stroke="#BF0000" stroke-width="2"/><polygon points="16,-7 28,-12 28,12 16,7" fill="#fff" stroke="#BF0000" stroke-width="2"/></g>
+      <text x="455" y="290" font-size="14" style="fill:#BF0000">Camera 3: ✕ angle too small</text>
+    </svg>
+    <figcaption><span class="no">Fig. 4</span>The 30-degree rule from above. Moving from camera 1 to the next shot, a move of 30 degrees or more, like camera 2, reads as a separate shot. A small move, like camera 3, tends to look as if the picture skipped.</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/FVR8zz8ci2k?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="6 Ways to Edit Any Scene" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 3</span>"6 Ways to Edit Any Scene — Essential Film &amp; Video Editing Techniques Explained" (StudioBinder). Explains eyeline matches, cross-cutting, eye trace, J-cuts and L-cuts, match on action and more, using scenes from films.<a class="yt" href="https://www.youtube.com/watch?v=FVR8zz8ci2k" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Showing the join</h2>
+  <p>The opposite approach, making the join clearly visible, also exists. The classic example is the jump cut. Skip ahead in time while keeping the same framing, and the picture seems to jump. Continuity editing long treated it as something to avoid, but Jean-Luc Godard used it boldly in a narrative film, <i>Breathless</i> (1960), and after that it became a deliberate choice (<a href="#edit-4">5.4</a>).</p>
+  <p>In online video, the jump cut is a perfectly ordinary transition. Cut out a speaker's hesitations and pauses and tighten it up, and only the talk moves forward while the framing stays put, which creates tempo. Vlogs often join the uneventful time spent traveling with short jump cuts to show time passing. Here, showing the joins rather than hiding them brings momentum and a handmade feel.</p>
+  <p>The match cut is another transition that shows the join for the viewer's enjoyment. Match shapes or movements, such as a round clock to a round moon or a spinning coin to a spinning tire, and the pictures seem connected even though place and time have jumped. Transitions in motion graphics and lyric videos (moji PV) where one shape turns into the next scene use the same idea.</p>
+  <p><strong>Hide the join where you want the viewer absorbed in the story; show it where you want tempo or playfulness.</strong> Choose according to what the scene is for.</p>
+
+  <h2>Looking at one cut with Murch's six criteria</h2>
+  <p>Murch's six criteria from 0.3 also work as a checklist when reviewing a single cut. In order of weight: emotion (51%), story (23%), rhythm (10%), eye-trace (7%), the two-dimensional plane of the screen (5%), and three-dimensional space (4%). Murch himself wrote that these numbers are "somewhat tongue in cheek, but not completely."</p>
+  <p>When you are unsure about a cut, check from the top. Does the viewer feel what you want them to feel at that moment? Does the story move forward? Does the rhythm feel good? Do the eyes go where you want them to look? Are left, right and space clear? Murch says that even if a cut breaks the bottom two, that is, the rules of continuity editing, he will favor it as long as emotion and story at the top are satisfied.</p>
+
+  <h2>Try it: cut the same footage two ways</h2>
+  <p>Act out "opening a door and entering a room" twice in the same way, once filmed from a wide position and once from a close-up position. Fix your phone in place and shoot once from each spot, and you can do it on your own. For the first version, use a match on action that cuts in the middle of the movement. For the second, cut after the door has fully opened and a short pause has passed. The footage is the same, but the first should flow smoothly while the second puts a strong break on "they're in."</p>
 </template>
 
 <template id="body-edit-2">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#edit-2" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>The same shot can seem to mean different things depending on what comes before and after it. This idea, that putting shots side by side creates meaning, is called montage. It is one of the most important mechanisms in editing.</p>
+
+  <h2>The same face, different feelings</h2>
+  <p>Between the late 1910s and the early 1920s, the Soviet filmmaker Lev Kuleshov is said to have carried out an experiment like this. He took a shot of the actor Ivan Mosjoukine's face, showing no particular expression, and combined it in turn with a shot of a bowl of soup, a girl lying in a coffin, and a woman reclining on a divan. The audience, the story goes, read hunger in the face after the soup, grief after the coffin and desire after the woman, even though the face was the same each time, and they praised the actor's performance.</p>
+  <figure class="fig" aria-label="Three rows, each with the same expressionless face shot, preceded by a shot of soup, a coffin, or a woman on a divan. To the right: hunger, grief, desire">
+    <svg viewBox="0 0 720 330" role="img">
+      <g font-size="15">
+        <rect x="40" y="20" width="150" height="85" fill="#D9D9D9"/><ellipse cx="115" cy="70" rx="45" ry="16" fill="#fff" stroke="#000" stroke-width="2"/><path d="M85 52 q5 -10 0 -20 M115 52 q5 -10 0 -20 M145 52 q5 -10 0 -20" fill="none" stroke="#5C5C5C" stroke-width="2"/>
+        <rect x="40" y="122" width="150" height="85" fill="#D9D9D9"/><rect x="60" y="150" width="110" height="34" fill="#000"/><circle cx="80" cy="167" r="8" fill="#fff"/>
+        <rect x="40" y="224" width="150" height="85" fill="#D9D9D9"/><path d="M60 290 h110 v-22 h-110 z" fill="#5C5C5C"/><circle cx="85" cy="255" r="10" fill="#000"/><path d="M95 262 q40 -6 60 6" stroke="#000" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <g fill="#000"><text x="210" y="70">+</text><text x="210" y="172">+</text><text x="210" y="274">+</text></g>
+        <g><rect x="250" y="20" width="150" height="85" fill="#D9D9D9"/><rect x="250" y="122" width="150" height="85" fill="#D9D9D9"/><rect x="250" y="224" width="150" height="85" fill="#D9D9D9"/></g>
+        <g fill="#000"><circle cx="325" cy="62" r="24"/><circle cx="325" cy="164" r="24"/><circle cx="325" cy="266" r="24"/><rect x="300" y="88" width="50" height="17"/><rect x="300" y="190" width="50" height="17"/><rect x="300" y="292" width="50" height="17"/></g>
+        <g fill="#fff"><circle cx="316" cy="58" r="3"/><circle cx="334" cy="58" r="3"/><circle cx="316" cy="160" r="3"/><circle cx="334" cy="160" r="3"/><circle cx="316" cy="262" r="3"/><circle cx="334" cy="262" r="3"/></g>
+        <g stroke="#fff" stroke-width="2"><line x1="317" y1="72" x2="333" y2="72"/><line x1="317" y1="174" x2="333" y2="174"/><line x1="317" y1="276" x2="333" y2="276"/></g>
+        <g fill="#BF0000"><text x="430" y="70">→ Looks hungry</text><text x="430" y="172">→ Looks grieving</text><text x="430" y="274">→ Looks full of desire</text></g>
+      </g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The Kuleshov effect. The three face shots on the right are identical. What comes before them changes the feeling the face seems to show.</figcaption>
+  </figure>
+  <p>This phenomenon is called the Kuleshov effect. The details of the experiment, however, are unclear. It is said to have been made not from newly shot footage but by splicing together fragments of old film that happened to be at hand, and the accounts of it don't all agree. Kuleshov's student Vsevolod Pudovkin wrote down the audience's reaction in 1929 and later claimed to have taken part in the experiment himself (according to the English Wikipedia article "Kuleshov effect").</p>
+  <p>Later researchers tried to test whether the effect is real. A 1992 replication found no effect, but a 2016 experiment confirmed that expressionless faces were rated as showing feelings in line with the surrounding footage (ibid.). Today researchers broadly accept that surrounding context does affect how a face is read.</p>
+  <p>Alfred Hitchcock also explained the effect in his own words in a television interview: the same smile of his can make him look like a kindly old man or a dirty old man, just by changing the shot placed before it.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/96xx383lpiI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Hitchcock Explains the Kuleshov Effect" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Hitchcock Explains the Kuleshov Effect to Fletcher Markle. 1964" (MediaFilmProfessor). Hitchcock explains the Kuleshov effect using his own face. About one minute.<a class="yt" href="https://www.youtube.com/watch?v=96xx383lpiI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>How order creates meaning</h2>
+  <p>Why does this happen? Because viewers assume that shots placed side by side are related, and fill in that relationship themselves. If soup follows a face, they link the two ("this person is looking at soup") and read it as "someone looking at soup must be hungry." "Hunger" appears nowhere in either shot. It is born between the two shots, in the viewer's head.</p>
+  <p>In <a href="#sound-1">4.1</a> we saw that a sound and an image that occur at the same moment are bound together as a single event, even if they are unrelated. Montage is easiest to understand as the same thing happening across time. <strong>People try to read things shown one after another as related.</strong></p>
+
+  <h2>Collision creates new ideas</h2>
+  <p>Another Soviet director, Sergei Eisenstein, pushed this idea further. Two shots, he thought, are better colliding than joining smoothly, and from the collision comes an idea that was in neither shot (according to the biography in Senses of Cinema).</p>
+  <p>Eisenstein compared this to Chinese characters. In his 1929 essay "The Cinematographic Principle and the Ideogram," he pointed out that combining two characters that depict objects produces a character expressing an action or feeling that could not be drawn as a picture. Mouth and dog make "bark"; mouth and bird make "sing"; door and ear make "listen"; knife and heart make "sorrow." Each part is a picture of a thing, but combined they can express something without form, an action or a feeling. Combining shots, he said, works the same way.</p>
+  <figure class="fig" aria-label="Mouth plus dog makes bark, mouth plus bird makes sing, door plus ear makes listen. Combining characters for objects makes a character for an action">
+    <svg viewBox="0 0 720 260" role="img">
+      <g font-size="44" text-anchor="middle" lang="ja">
+        <text x="70" y="70">&#21475;</text><text x="130" y="70" font-size="28">+</text><text x="190" y="70">&#29356;</text><text x="250" y="70" font-size="28">=</text><text x="310" y="70" style="fill:#BF0000">&#21536;</text>
+        <text x="70" y="175">&#21475;</text><text x="130" y="175" font-size="28">+</text><text x="190" y="175">&#40165;</text><text x="250" y="175" font-size="28">=</text><text x="310" y="175" style="fill:#BF0000">&#40180;</text>
+        <text x="440" y="70">&#38272;</text><text x="500" y="70" font-size="28">+</text><text x="560" y="70">&#32819;</text><text x="620" y="70" font-size="28">=</text><text x="680" y="70" style="fill:#BF0000">&#32862;</text>
+      </g>
+      <g font-size="13" text-anchor="middle" style="fill:#5C5C5C">
+        <text x="70" y="96">mouth</text><text x="190" y="96">dog</text><text x="310" y="96" style="fill:#BF0000">bark</text>
+        <text x="70" y="201">mouth</text><text x="190" y="201">bird</text><text x="310" y="201" style="fill:#BF0000">sing</text>
+        <text x="440" y="96">door</text><text x="560" y="96">ear</text><text x="680" y="96" style="fill:#BF0000">listen</text>
+      </g>
+      <g font-size="14" style="fill:#5C5C5C"><text x="400" y="145">Put two pictures of things (shots) together</text><text x="400" y="167">and an "action" appears that is in neither.</text><text x="400" y="211">Eisenstein, "The Cinematographic</text><text x="400" y="229">Principle and the Ideogram" (1929)</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Eisenstein's analogy. As an account of how the characters actually formed, it is not always accurate, but his point was that combining two things creates a meaning found in neither.</figcaption>
+  </figure>
+  <p>Eisenstein also classified methods of montage, such as cutting by shot length, cutting by rhythm, and joining by tone of brightness or shape. The one that pushes an idea most strongly he called intellectual montage (according to Videomaker's explainer). The example usually cited is the final scene of his film <i>Strike</i>. It alternates between workers being crushed and cattle being slaughtered in an abattoir, confronting the viewer, without words, with the idea that people are being killed like livestock.</p>
+
+  <h2>Contrast and association</h2>
+  <p>For video making today, it helps to think of montage in two broad kinds.</p>
+  <p>One is contrast. Put an empty plate after a lavish dinner table, or an empty after-school classroom after a lively one, and placing different things side by side brings out a difference you couldn't see in either alone.</p>
+  <p>The other is association. Place related or similar things side by side to evoke another meaning. Show a clock's hands and then an anxious face, and time running out comes across; show falling petals and then a parting, and a feeling of ending is layered on top.</p>
+
+  <h2>"Montage" in Japanese: compressing time</h2>
+  <p>In Japanese, "montage" often refers to a different technique: stacking short shots one after another to compress a long stretch of time, such as a period of training, several days of a trip, or the changing seasons. In English this is called a montage sequence, and the training scenes in boxing films are well known examples.</p>
+  <p>In this technique each shot is short and the details of events are left out. Instead, a single piece of music plays throughout, and the order of the shots conveys only the flow: "getting better," "time passing." Summing up a day's events to background music in a vlog is close to this use.</p>
+
+  <h2>Links to kirinuki clips and oto-MAD</h2>
+  <p>Clips (kirinuki) pick parts out of a long stream or video and rearrange them to create new highlights. Oto-MAD rearranges the voices and images in source material to fit a piece of music, creating meanings or laughs different from the original. Both apply montage: creating meaning through order.</p>
+  <p>This power also works the other way. Cutting away what came before and after, or rearranging, can make an original statement appear to mean something it didn't say. The same thing that made one face look hungry or grieving in the Kuleshov effect happens with real people's words. How clips handle context is covered in <a href="#cut-3">8F.3</a>, and source material and rights in <a href="#cut-6">8F.6</a> and <a href="#mad-6">8E.6</a>.</p>
+
+  <h2>Try it: put three shots before the same face</h2>
+  <p>Film your own neutral face for about five seconds, without making any expression. Before it, place three shots you filmed yourself (for example, a cake, a rainy window and a phone notification), one at a time, to make three short videos. After a little while, watch the three in a row and write down what each one makes the person seem to feel. The face is the same, but the words you write should change.</p>
 </template>
 
-<template id="body-edit-3">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#edit-3" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-edit-3">  <p>When a video "somehow feels long," the cause is not just its running time. A three-minute video can feel long while a ten-minute one is over in no time, because their tempo differs. From here, let's look at where tempo comes from.</p>
+
+  <h2>What boredom really is: length versus information</h2>
+  <p>Much boredom comes from a mismatch between how long a shot runs and how much information it contains. If a shot continues after the viewer has finished reading what's on screen, they feel kept waiting. If it moves on before they have finished, they are left behind without knowing what happened.</p>
+  <figure class="fig" aria-label="For three shots, the time needed to read the information compared with the length of the shot. Too long and the viewer waits; too short and they can't finish reading">
+    <svg viewBox="0 0 720 260" role="img">
+      <g font-size="15"><text x="0" y="55">Too long</text><text x="0" y="135">Just right</text><text x="0" y="215">Too short</text></g>
+      <g fill="#D9D9D9"><rect x="140" y="35" width="480" height="30"/><rect x="140" y="115" width="250" height="30"/><rect x="140" y="195" width="140" height="30"/></g>
+      <g fill="#BF0000"><rect x="140" y="35" width="240" height="30"/><rect x="140" y="115" width="240" height="30"/><rect x="140" y="195" width="140" height="30"/></g>
+      <rect x="280" y="195" width="100" height="30" fill="none" stroke="#BF0000" stroke-width="2" stroke-dasharray="5 4"/>
+      <g font-size="13"><text x="390" y="56" style="fill:#5C5C5C">← Waiting after reading is done</text><text x="392" y="136" style="fill:#5C5C5C">← Moves on just after reading</text><text x="392" y="216" style="fill:#BF0000">← Moves on before reading is done</text></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="140" y="252">Red: time to read the shot’s information · Gray: length of the shot</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Whether a shot is long or short depends on how long it takes to read its information. Seconds alone don't decide it.</figcaption>
+  </figure>
+  <p>Give shots with a lot of information, such as captions full of text or wide shots with many people in them, more time. Give shots with little information, such as a close-up of an expression or a one-word reaction, less. <strong>Moving on when the viewer has finished reading is a useful guideline.</strong> First-time viewers take longer to read than you do. As the maker, you already know what's in each shot, so when you watch your own work you inevitably tend to cut too short.</p>
+
+  <h2>Film shots have been getting shorter</h2>
+  <p>The average length of a shot is called the average shot length. When film researchers measured 160 American films from 1935 to 2010, they found that the average shot length had fallen from about 10 seconds in the 1930s and 40s to under 4 seconds after 2000 (Cutting et al., 2011).</p>
+  <figure class="fig" aria-label="Average shot lengths compared. About 10 seconds in the 1930s and 40s, under 4 seconds after 2000. The longest film measured, The Seven Year Itch, at 26.2 seconds; the shortest, Rocky IV, at 2.2 seconds">
+    <svg viewBox="0 0 720 276" role="img">
+      <g font-size="15"><text x="0" y="45">1930s–40s</text><text x="0" y="105">2000 onward</text><text x="0" y="175" style="fill:#5C5C5C"><tspan font-style="italic">Seven Year Itch</tspan></text><text x="0" y="235" style="fill:#5C5C5C"><tspan font-style="italic">Rocky IV</tspan></text></g>
+      <rect x="170" y="27" width="200" height="26" fill="#BF0000"/><text x="380" y="46" font-size="15">About 10 s</text>
+      <rect x="170" y="87" width="76" height="26" fill="#BF0000"/><text x="256" y="106" font-size="15">Under 4 s</text>
+      <rect x="170" y="157" width="524" height="26" fill="#BFBFBF"/><text x="560" y="176" font-size="15">26.2 s (1955)</text>
+      <rect x="170" y="217" width="44" height="26" fill="#BFBFBF"/><text x="224" y="236" font-size="15">2.2 s (1985)</text>
+      <line x1="0" y1="135" x2="700" y2="135" stroke="#D9D9D9"/>
+      <g font-size="12" style="fill:#5C5C5C"><text x="0" y="266">The bottom two are the longest and shortest of the 160 films studied</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Average shot length in American films. Based on figures from Cutting, Brunick and DeLong, "How act structure sculpts shot lengths and shot transitions in Hollywood film" (2011).</figcaption>
+  </figure>
+  <p>Another 2011 paper by Cutting and colleagues ("Quicker, faster, darker") found that the share of shots with a moving camera actually fell over the same period. Films came to feel busier not because the camera moved more, but because shots got shorter and showed more movement within them. Another commonly cited reason is that more and more viewers grew up on TV commercials, music videos and then online video, and have become used to fast editing (<a href="#edit-4">5.4</a>).</p>
+  <p>That doesn't mean shorter is better. <i>The Seven Year Itch</i> (1955), for example, has an average shot length of 26.2 seconds and lets the actors' conversations play out in long takes. Making shots longer or shorter is a choice each work makes for itself.</p>
+
+  <h2>Leaving a pause (ma)</h2>
+  <p>If you keep switching shots at a fast pace the whole time, viewers get tired and can no longer tell what matters. Deliberately leaving a slightly longer pause after an important line, before a surprise or just before a punchline makes that moment stand out. In Japanese this pause is called <i>ma</i>.</p>
+  <figure class="fig" aria-label="A strip of shot lengths. After a run of short shots, a long pause just before the punchline makes it stand out">
+    <svg viewBox="0 0 720 170" role="img">
+      <g fill="#BF0000"><rect x="20" y="50" width="50" height="40"/><rect x="74" y="50" width="40" height="40"/><rect x="118" y="50" width="55" height="40"/><rect x="177" y="50" width="38" height="40"/><rect x="219" y="50" width="45" height="40"/><rect x="268" y="50" width="36" height="40"/></g>
+      <rect x="308" y="50" width="200" height="40" fill="#D9D9D9"/>
+      <rect x="512" y="50" width="90" height="40" fill="#000"/>
+      <g font-size="14" text-anchor="middle"><text x="160" y="35">Rapid run of short shots</text><text x="408" y="35">Pause</text><text x="557" y="35">Punchline</text></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="20" y="125">A long pause after a fast stretch draws the eye to the next shot.</text><text x="20" y="150">Time →</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>An example of placing a pause. Viewers' attention goes to where the pace changes.</figcaption>
+  </figure>
+  <p>Rhythm comes from the difference between fast and slow parts. Tempo is richer when the pace changes from scene to scene than when everything is chopped at the same speed. "Rhythm," the third of Murch's six criteria, is also about how shot lengths are arranged.</p>
+  <p>The relationship between pauses and tempo is especially clear in comedy editing. Director Edgar Wright's films are known for making jokes out of the cutting itself.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/3FOzD4Sfgag?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Edgar Wright - How to Do Visual Comedy" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Edgar Wright - How to Do Visual Comedy" (Every Frame a Painting). Analyzes how framing, camera movement, cutting and sound are used to create comedy.<a class="yt" href="https://www.youtube.com/watch?v=3FOzD4Sfgag" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Sound creates tempo</h2>
+  <p>Sound plays a big part in tempo too. Cut on the beats of the background music and the shot lengths ride the rhythm of the song (<a href="#sound-2">4.2</a>). The speed of dialogue or narration is also part of tempo: put long shots under fast narration and it feels as if the sound is in a hurry while the picture stands still.</p>
+  <p>J-cuts and L-cuts, which bring sound in early or carry it over (<a href="#edit-1">5.1</a>), also affect tempo. Bring in the next scene's sound a little early and the viewer's mind moves ahead first, so the scene change feels faster. Let the previous scene's sound linger and it feels slower by the length of that afterglow.</p>
+
+  <h2>Deciding what to cut</h2>
+  <p><strong>The surest way to improve tempo is to cut.</strong> Look for stretches with no new information for the viewer, such as hesitations, repeated explanations, or traveling to get somewhere, and shorten them or boldly remove them. Tightening pauses with jump cuts is part of this work.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/A2RYo1xNSA4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="How Pro Editors Use Jump Cuts" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"How Pro Editors Use Jump Cuts" (Inside The Edit). Explains how to build rhythm when tightening pauses with jump cuts, and what to watch for when using them in conversation.<a class="yt" href="https://www.youtube.com/watch?v=A2RYo1xNSA4" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <p>The hard part is cutting shots you worked hard to get, or shots you love. The person who shot them remembers how tough or fun it was, and wants to keep them in longer. But the viewer knows nothing of that. Ask yourself, "Would the story still come across without this shot?" and "Would the shots around it be stronger without it?" If it still comes across when cut, the shot can go.</p>
+  <p>There are also ways to avoid cutting too much. Leave it overnight and watch again, or have someone who hasn't seen it watch and tell you where they looked away and where they got lost. Your own sense alone has a hard time escaping the maker's point of view.</p>
+
+  <h2>Tempo by genre</h2>
+  <p>The right tempo differs by genre. With clips (kirinuki) and vertical shorts, viewers decide in the first few seconds whether to swipe away, so a fast tempo with tight pauses often suits them. In yukkuri commentary, the tempo of the scripted dialogue becomes the tempo of the video. Vlogs sometimes work better leaving time to savor the scenery and atmosphere. In oto-MAD and lyric videos, the song sets the tempo.</p>
+  <p>Even within a genre, each creator's tempo differs, and that is often part of what makes their work theirs.</p>
+
+  <h2>Try it: measure the shot lengths of a video you love</h2>
+  <p>Pick a video you like and count how many times the shot changes in the first minute. Divide 60 seconds by the number of shots (number of changes + 1) and you get the average shot length for that minute. Then count the first minute of your own work the same way. If the numbers are far apart, the reason something feels "somehow long" or "somehow busy" may show up there. While counting, also note where the fast and slow parts are.</p>
 </template>
 
-<template id="body-edit-4">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#edit-4" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-edit-4">  <p>When film was born, the idea of editing did not yet exist. The discoveries that joining shots can tell a story and that placing them side by side creates meaning built up gradually over roughly the first 30 years of cinema. Let's follow that process, and the changes in editing that came after, along a timeline.</p>
+  <figure class="fig" aria-label="A timeline from 1895 to the 1990s: the Lumières, Grandma's Reading Glass, The Great Train Robbery, The Birth of a Nation, Battleship Potemkin, Breathless, MTV, digital editing">
+    <svg viewBox="0 0 720 230" role="img">
+      <line x1="30" y1="110" x2="700" y2="110" stroke="#000" stroke-width="2"/>
+      <g fill="#BF0000"><circle cx="50" cy="110" r="7"/><circle cx="120" cy="110" r="7"/><circle cx="190" cy="110" r="7"/><circle cx="260" cy="110" r="7"/><circle cx="330" cy="110" r="7"/><circle cx="460" cy="110" r="7"/><circle cx="570" cy="110" r="7"/><circle cx="670" cy="110" r="7"/></g>
+      <g stroke="#BF0000" stroke-width="1.5"><line x1="50" y1="103" x2="50" y2="78"/><line x1="190" y1="103" x2="190" y2="78"/><line x1="330" y1="103" x2="330" y2="78"/><line x1="570" y1="103" x2="570" y2="78"/><line x1="120" y1="117" x2="120" y2="142"/><line x1="260" y1="117" x2="260" y2="142"/><line x1="460" y1="117" x2="460" y2="142"/><line x1="670" y1="117" x2="670" y2="142"/></g>
+      <g font-size="13" text-anchor="middle">
+        <text x="50" y="36">1895</text><text x="10" y="54" text-anchor="start">Single</text><text x="10" y="70" text-anchor="start">shots</text>
+        <text x="190" y="36">1903</text><text x="190" y="54" font-style="italic">The Great Train</text><text x="190" y="70" font-style="italic">Robbery</text>
+        <text x="330" y="36">1925</text><text x="330" y="54" font-style="italic">Battleship</text><text x="330" y="70" font-style="italic">Potemkin</text>
+        <text x="570" y="36">1981</text><text x="570" y="62">MTV launches</text>
+        <text x="120" y="162">1900</text><text x="120" y="180">Magnifier</text><text x="120" y="196">close-ups</text>
+        <text x="260" y="162">1915</text><text x="260" y="180" font-style="italic">The Birth</text><text x="260" y="196" font-style="italic">of a Nation</text>
+        <text x="460" y="162">1960</text><text x="460" y="180" font-style="italic">Breathless</text>
+        <text x="670" y="162">1990s</text><text x="670" y="180">Digital</text><text x="670" y="196">editing</text>
+      </g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="395" y="104" text-anchor="middle">(gap omitted)</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>In the first 30 years or so, the basics of editing, joining shots and placing them to create meaning, were all in place. The later history is about how those basics were broken and sped up.</figcaption>
+  </figure>
+
+  <h2>The single-shot era (1895–)</h2>
+  <p>Around 1895, when the Lumière brothers held paid screenings in Paris, most films fixed the camera and recorded a single event, such as people leaving a factory or a train arriving at a station, in one shot (<a href="#intro-2a">0.2a</a>). Each film lasted about a minute with no change of shot, and "editing" meant little more than arranging the reels for a screening.</p>
+
+  <h2>Switching shots (around 1900)</h2>
+  <p>Around 1900, filmmakers around the English seaside town of Brighton began experimenting with switching shots within a single film. They are sometimes grouped together as the Brighton School.</p>
+  <p>In <i>Grandma's Reading Glass</i> (1900), a boy looks at a newspaper, a watch and a cat through a magnifying glass. In between come large close-ups of what he sees through the glass, shot with a round black mask in front of the camera. It is considered one of the earliest films to switch between a medium shot and a close-up of what a character is looking at (according to the English Wikipedia article "Grandma's Reading Glass"). It has long been credited to G. A. Smith, though some attribute it to another filmmaker.</p>
+  <p>Around the same time, James Williamson, in <i>Stop Thief!</i> and <i>Fire!</i> (both 1901), had characters leave one shot and enter the next, carrying an action continuously across several shots. It was one of the first ways of showing that the same event continues even when the shot changes (according to the English Wikipedia article "James Williamson (film pioneer)").</p>
+
+  <h2>Telling stories by joining shots (1903–)</h2>
+  <p>In the United States, Edwin S. Porter made <i>Life of an American Fireman</i> and <i>The Great Train Robbery</i> in 1903. <i>The Great Train Robbery</i>, about 12 minutes long in 20 shots and using up to 10 locations, showed the robbery, the chase and the shootout without a break. It even includes a close-up of a bandit firing his gun at the camera (according to the English Wikipedia article "Edwin S. Porter").</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/VRwiwXgN7n0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Great Train Robbery (1903)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"The Great Train Robbery (1903) - Remastered HD 1080P" (Classic Cinema HD). The whole of <i>The Great Train Robbery</i>, about 12 minutes; the same video as in 0.2a. Shots from different places are joined in the order of events.<a class="yt" href="https://www.youtube.com/watch?v=VRwiwXgN7n0" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <p><i>Life of an American Fireman</i> has an interesting postscript. Its final rescue scene, which alternates between inside and outside the burning house, was long thought to be the first example of cutting back and forth between locations. Later research, however, showed that the alternating version was re-edited long after release. In the version released in 1903, the rescue was shown in full from inside the house and then shown again from outside (according to the English Wikipedia article "Life of an American Fireman"). The very idea of showing simultaneous events by alternating shots was not yet taken for granted.</p>
+
+  <h2>Building tension by alternating (1909–1915)</h2>
+  <p>D. W. Griffith repeatedly used cross-cutting, alternating between events happening at the same time in different places, within his stories. In <i>The Cricket on the Hearth</i> (1909) he is said to have used the technique following the way Dickens's novel runs two stories in parallel (according to the English Wikipedia article "D. W. Griffith"). Alternate between pursuer and pursued, or between the rescuers and the people in danger, switch faster and faster, and the viewer's tension rises. Today's action films still use exactly this pattern.</p>
+  <p>Griffith's techniques became widely known through <i>The Birth of a Nation</i> (1915). The film, however, portrayed African Americans in a racist way and depicted the white supremacist Ku Klux Klan as heroes, and it was fiercely condemned from the time of its release (ibid.). Griffith also did not invent these techniques first, and some regard his reputation as "the father of film technique" as exaggerated (according to the Encyclopaedia Britannica article "History of the motion picture").</p>
+
+  <h2>Creating meaning by juxtaposition (late 1910s–1920s)</h2>
+  <p>In the Soviet Union after the Russian Revolution, young filmmakers studied editing as theory. They ran experiment after experiment re-joining the film they had on hand. Kuleshov's experiment, introduced in <a href="#edit-2">5.2</a>, was one of these, said to show that the same face looks like it feels different things depending on the shot placed next to it.</p>
+  <p>Eisenstein put forward, in both films and writing, a montage that makes shots collide to generate new ideas. The workers and cattle in <i>Strike</i> and the Odessa Steps sequence in <i>Battleship Potemkin</i> (1925) are well known. In the Odessa Steps, he carefully built up the lengths and directions of movement of shots, such as the crowd fleeing down the steps, the advancing soldiers' boots and a baby carriage tumbling down, to show the horror of a massacre.</p>
+  <p>In Hollywood at the same time, the continuity editing introduced in <a href="#intro-3">0.3</a> and <a href="#edit-1">5.1</a> was hardening into a pattern shared by most films. The Hollywood pattern, which hides the joins to draw viewers into the story, and Soviet montage, which makes the joins collide to make viewers think, are still often described as the two poles of editing.</p>
+
+  <h2>Breaking the pattern (1960)</h2>
+  <p>In 1960, Jean-Luc Godard's first feature, <i>Breathless</i>, was released. A well-known scene keeps a woman in a car framed from behind while the shot jumps again and again. The film used jump cuts, which continuity editing had treated as something to avoid, boldly within a narrative film. Before release it was rumored to be "the worst film of the year," yet it became a hit seen by more than two million people in France (according to the English Wikipedia article "Breathless (1960 film)"). According to people involved, these jump cuts were not planned at the shoot or in the early stages of editing (ibid.).</p>
+  <p>The film became one of the defining works of the French New Wave (Nouvelle Vague), a new wave of young French directors, and is still often cited as a clear example of deliberately breaking a pattern as a form of expression.</p>
+
+  <h2>Editing speeds up (1980s–)</h2>
+  <p>On August 1, 1981, the music cable channel MTV began broadcasting in the United States (according to history.com). Music video editing, stacking short shots one after another in time with a song, reached a mass audience through MTV. Directors from commercials and music videos began making films, and films with fast, music-video-like editing appeared, such as <i>Flashdance</i> (1983) (according to CineMontage, "Cut and Run").</p>
+  <p>Fast editing was not invented by MTV, though. It has been pointed out that the Beatles' films of the 1960s, and film trailers even earlier, already used fast cutting (ibid.). As we saw in <a href="#edit-3">5.3</a>, the average shot length in films has been getting gradually shorter ever since the 1930s. It is probably best to think of MTV as one of the triggers that made that trend suddenly visible.</p>
+
+  <h2>Toward an age when anyone can edit digitally (1990s–)</h2>
+  <p>In the film era, editing meant physically cutting film and taping it back together. In the videotape era, footage was dubbed in order from the start onto a single tape, so even fixing one shot in the middle was a lot of work. Computer-based editing systems appeared at the end of the 1980s and spread rapidly through film and television in the 1990s (according to the English Wikipedia article "Non-linear editing"). Without damaging the original footage, you can re-cut and rearrange anywhere, as many times as you like. This way of editing is called non-linear editing.</p>
+  <p>As computers grew more powerful, the same work became possible on personal computers and even phones. The editing that is now normal in individual creators' videos, such as jump cuts in online video, clips (kirinuki), oto-MAD and the fast tempo of vertical shorts, spread out of these changes in tools. <strong>Even though the tools have changed from film to smartphones, the basics of putting together where to cut, what to place next to what, and how long to show it have not changed.</strong></p>
 </template>
 <template id="body-composite-1">
   <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-1" hreflang="ja">Read it in Japanese</a>.</p>
@@ -1935,10 +2233,10 @@ var PARTS = [
   {id:"sound-5",pub:true,body:"body-sound-5",mins:6,title:"History: talkies and synchronized sound",sub:"The moment sound arrived",summary:"",further:["intro-2a","motion-4","edit-4"]}
  ]},
  {id:"edit",name:"Editing",desc:"Designing time cut by cut. Joining shots creates meaning and tempo.",articles:[
-  {id:"edit-1",pub:true,body:"body-edit-1",mins:8,title:"Cuts and transitions",sub:"Where to cut, and how to join",summary:"",further:["intro-3","edit-3","sound-2"]},
-  {id:"edit-2",pub:true,body:"body-edit-2",mins:7,title:"Montage",sub:"Meaning from juxtaposition",summary:"",further:["sound-1","cut-3","mad-1"]},
-  {id:"edit-3",pub:true,body:"body-edit-3",mins:7,title:"Building tempo",sub:"What boredom really is",summary:"",further:["sound-2","vlog-5","structure-2"]},
-  {id:"edit-4",pub:true,body:"body-edit-4",mins:8,title:"History: the discovery of editing",sub:"From the single shot to montage",summary:"",further:["intro-2a","sound-5","motion-4"]}
+  {id:"edit-1",pub:true,body:"body-edit-1",mins:8,title:"Cuts and transitions",sub:"Where to cut, and how to join",summary:"Guidelines for where to cut (when the shot has been read, mid-movement, at a break in thought), kinds of transitions and the signals they send, continuity editing that hides the join (match on action, eyeline match, the 180- and 30-degree rules), jump cuts and match cuts that show the join, and reviewing a cut with Murch's six criteria.",outline:["What does a cut cut?", "Where to cut", "Kinds of transitions", "Hiding the join", "Showing the join", "Looking at one cut with Murch's six criteria", "Try it: cut the same footage two ways"],further:["intro-3","edit-3","sound-2"]},
+  {id:"edit-2",pub:true,body:"body-edit-2",mins:7,title:"Montage",sub:"Meaning from juxtaposition",summary:"The Kuleshov effect and the research that tested it, how order creates meaning, Eisenstein's montage of collision and his analogy with Chinese characters, contrast and association, the Japanese sense of \"montage\" (compressing time), and the link to clips and oto-MAD.",outline:["The same face, different feelings", "How order creates meaning", "Collision creates new ideas", "Contrast and association", "\"Montage\" in Japanese: compressing time", "Links to kirinuki clips and oto-MAD", "Try it: put three shots before the same face"],further:["sound-1","cut-3","mad-1"]},
+  {id:"edit-3",pub:true,body:"body-edit-3",mins:7,title:"Building tempo",sub:"What boredom really is",summary:"Balancing shot length against information, how average shot length in films fell from about 10 seconds to under 4, placing pauses and rhythm, sound and tempo, deciding what to cut, tempo by genre, and measuring the shot lengths of a video you love.",outline:["What boredom really is: length versus information", "Film shots have been getting shorter", "Leaving a pause (ma)", "Sound creates tempo", "Deciding what to cut", "Tempo by genre", "Try it: measure the shot lengths of a video you love"],further:["sound-2","vlog-5","structure-2"]},
+  {id:"edit-4",pub:true,body:"body-edit-4",mins:8,title:"History: the discovery of editing",sub:"From the single shot to montage",summary:"From the single-shot era through the Brighton School's shot changes, Porter's The Great Train Robbery, Griffith's cross-cutting, Soviet montage, Godard's jump cuts, MTV and fast editing, to digital non-linear editing.",outline:["The single-shot era (1895–)", "Switching shots (around 1900)", "Telling stories by joining shots (1903–)", "Building tension by alternating (1909–1915)", "Creating meaning by juxtaposition (late 1910s–1920s)", "Breaking the pattern (1960)", "Editing speeds up (1980s–)", "Toward an age when anyone can edit digitally (1990s–)"],further:["intro-2a","sound-5","motion-4"]}
  ]},
  {id:"composite",name:"Compositing",desc:"Stacking layers, building images from materials, and finishing them.",articles:[
   {id:"composite-1",pub:true,body:"body-composite-1",mins:7,title:"Compositing",sub:"Thinking of the image in layers",summary:"",further:["prep-3","composite-2","moji-6"]},
@@ -2066,6 +2364,19 @@ var GLOSSARY=[
  {"t": "L-cut", "img": "tipfig-jlcut", "d": "A transition where the sound of the previous scene continues after the picture has changed.", "l": "edit-1"},
  {"t": "cross-cutting", "img": "tipfig-crosscut", "d": "Editing that alternates between events happening at the same time in different places.", "l": "edit-4"},
  {"t": "non-linear editing", "d": "Editing on a computer, where footage can be re-cut and rearranged anywhere, any number of times, without damaging the source.", "l": "edit-4"},
+ {"t": "montage", "a": ["Montage"], "d": "The idea in editing that placing shots side by side creates a meaning that was in none of the individual shots.", "l": "edit-2"},
+ {"t": "dissolve", "a": ["dissolves"], "d": "A transition where the previous shot fades out as the next one appears. It tends to signal that time has passed or a section has ended.", "l": "edit-1"},
+ {"t": "match cut", "d": "Joining shots through similar shapes or movements.", "l": "edit-1"},
+ {"t": "match on action", "d": "Switching shots in the middle of a movement so the join is hard to notice.", "l": "edit-1"},
+ {"t": "Kuleshov effect", "d": "The phenomenon where the same shot of a face seems to show different feelings depending on the shots placed around it.", "l": "edit-2"},
+ {"t": "straight cut", "d": "A transition that switches directly to the next shot with no effect. Almost all transitions in today's films are straight cuts.", "l": "edit-1"},
+ {"t": "eyeline match", "d": "Following a shot of a person looking at something with a shot of what they see. The two feel like the same place and time.", "l": "edit-1"},
+ {"t": "shot/reverse shot", "d": "Alternating between two people in conversation, with the directions they face matched.", "l": "edit-1"},
+ {"t": "intellectual montage", "d": "Montage that makes shots collide to produce an idea found in neither. Eisenstein's term.", "l": "edit-2"},
+ {"t": "montage sequence", "d": "Stacking short shots to compress training, the passing of time and so on. In Japanese this is often simply called \"montage.\"", "l": "edit-2"},
+ {"t": "average shot length", "d": "The running time of a work divided by its number of shots: the average length of one shot.", "l": "edit-3"},
+ {"t": "Brighton School", "d": "Filmmakers around Brighton, England, who experimented with switching shots around 1900.", "l": "edit-4"},
+ {"t": "French New Wave", "a": ["Nouvelle Vague"], "d": "A new wave of films by young French directors from the late 1950s into the 1960s, known for pattern-breaking techniques such as the jump cut.", "l": "edit-4"},
  {"t": "hook", "d": "Something at the very start that grabs the audience's attention.", "l": "structure-2"},
  {"t": "on-screen text", "d": "Text overlaid on the picture (telop in Japanese), used to make speech readable or to add emphasis.", "l": "cut-4"},
  {"t": "Pinterest", "d": "A service for collecting and browsing images such as posters, logos, diagrams and color palettes. Saved images can be organized into boards.", "l": "mg-1", "u": "https://www.pinterest.com/", "un": "Pinterest"},
