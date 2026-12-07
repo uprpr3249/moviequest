@@ -1,0 +1,42 @@
+  <h2>Sound is vibration in the air</h2>
+  <p>Sound is made of trembling air. When a speaker or a throat pushes and pulls the air, the shaking travels as a wave to your ears. Drawing that shaking with time across and the size of the movement up and down gives a waveform. The jagged shapes on the audio tracks in editing software are these waveforms.</p>
+  <p>A waveform shows two of the basic properties of sound. The size of the movement corresponds to volume, and how fine it is corresponds to pitch.</p>
+  <figure class="fig" aria-label="Two waves of different size and two waves of different fineness side by side">
+    <!--SVG 1 | 揺れの大きさ＝音量=>Size of movement = volume | 揺れの細かさ＝音の高さ=>Fineness = pitch | 大きい音=>Loud | 小さい音=>Quiet | 低い音=>Low | 高い音=>High-->
+    <figcaption><span class="no">Fig. 1</span>On the left, the fineness is the same and only the size of the movement differs. On the right, the size is the same and only the number of oscillations in the same time differs.</figcaption>
+  </figure>
+
+  <h2>Volume and decibels</h2>
+  <p>Loudness is expressed in decibels (dB). The level meters in editing software usually treat 0dB as the ceiling and show negative numbers below it. Like -6dB or -12dB, the smaller the number, the quieter the sound.</p>
+  <p>0dB is the ceiling of what can be recorded digitally. Sound louder than that is recorded with its peaks chopped off at the ceiling. This is called clipping. <strong>Clipped sound sounds harsh and distorted, and lowering the volume afterwards won't restore it.</strong></p>
+  <figure class="fig" aria-label="A wave that stays within the 0dB lines, and a wave that exceeds 0dB with its peaks cut flat">
+    <!--SVG 2 | 収まっている=>Within the limit | クリップしている=>Clipping | 頭が平らに切られ、割れて聞こえる=>Peaks cut flat; sounds distorted-->
+    <figcaption><span class="no">Fig. 2</span>The dotted lines at top and bottom are the limit of what can be recorded (0dB). A wave swings both up and down, so there is a ceiling on both sides. The wave on the right has the part above the ceiling cut off, squashing its shape square.</figcaption>
+  </figure>
+  <p>Decibel numbers don't add up as simply as ordinary sums. Raising by 6dB roughly doubles the size of the wave's movement. A small change on the meter can be a big difference to the ear. When adjusting volume, check by ear as well as by the numbers. Loudness standards for different platforms are covered in <a href="#sound-3">4.3</a>.</p>
+
+  <h2>Pitch and frequency</h2>
+  <p>Pitch is decided by how many times per second the air vibrates: the frequency, in Hz (hertz). The smaller the number, the lower the sound; the larger, the higher. Human hearing is said to range from about 20Hz to 20000Hz (20kHz), and with age the high end becomes harder to hear first.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>20 Hz - 20 kHz Audio Frequency Sweep (Test Tones). A test tone that rises from 20Hz to 20kHz over 60 seconds. You can check where you start and stop hearing it. Turn the volume down before playing.<a class="yt" href="https://www.youtube.com/watch?v=3ilvfaM8HdY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <p>The main components of the human voice sit between a few hundred and a few thousand Hz. When music and voice overlap and the voice is hard to hear, both are often colliding in this range. An equalizer (EQ) is a tool for raising or lowering volume band by band; you might use it to lower slightly just the band of the music that collides with the voice. How to decide which band to give to which sound is covered in "How much sound carries" in the Sound part.</p>
+
+  <h2>Timbre and harmonics</h2>
+  <p>Even at the same pitch and the same loudness, you can tell a piano, a voice and a guitar apart. This difference is called timbre.</p>
+  <p>The sound of instruments and voices is made of a wave at the basic pitch with finer waves at two, three, four times that frequency, and so on, layered on top. These layered waves are called harmonics. Which harmonics are mixed in and how much changes the shape of the waveform, and so changes the timbre.</p>
+  <figure class="fig" aria-label="A smooth single wave and a bumpy wave with harmonics layered on, at the same pitch">
+    <!--SVG 3 | 倍音のない音=>No harmonics | 倍音が重なった音=>With harmonics-->
+    <figcaption><span class="no">Fig. 3</span>Both oscillate the same number of times, so they sound like the same pitch. Their shapes differ, so their timbre sounds different.</figcaption>
+  </figure>
+  <p>The reason oto-MAD can treat voices from source clips like instruments is that each voice has its own timbre. When choosing sound effects, too, look beyond loudness and pitch at whether the timbre matches the texture of the picture.</p>
+
+  <h2>Sound has "times per second" too</h2>
+  <p>For video, fps decided how many frames are recorded per second. Digital sound likewise decides how many times per second the height of the wave is measured and recorded. This is called the sample rate.</p>
+  <figure class="fig" aria-label="Dots at regular intervals on a smooth wave, joined by a stepped line that represents the recorded sound">
+    <!--SVG 4 | 灰色の線が元の音、点が記録した瞬間。実際には1秒に約4万8000回測るので、ずっと細かい。=>Gray: original sound. Dots: moments recorded (really ~48,000 a second).-->
+    <figcaption><span class="no">Fig. 4</span>Just like video frames, sound is a sequence of records sliced at regular intervals.</figcaption>
+  </figure>
+  <p>For sound in video, 48,000 times a second (48kHz) is the usual standard. Music CDs are 44.1kHz. Most software matches sample rates automatically even if your materials differ, but for video work, keeping everything at 48kHz avoids confusion.</p>
+  <p>Video ticks off each second in fps, sound in its sample rate, each at a different fineness. Matching picture and sound means adjusting with these two timelines laid on top of each other.</p>

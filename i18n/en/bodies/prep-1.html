@@ -1,0 +1,34 @@
+  <h2>What is a frame?</h2>
+  <p>In 0.1 we said that video is a sequence of still images. Each of those still images is called a frame. When slightly different pictures are switched quickly, the human eye sees connected motion. Time in video is built from these frames stacked one after another.</p>
+  <figure class="fig" aria-label="A ball moving from left to right, split into six frames laid side by side">
+    <!--SVG 1-->
+    <figcaption><span class="no">Fig. 1</span>Frame by frame, each is a still picture in which the ball's position differs only slightly. Switch them quickly and the ball seems to fly in an arc.</figcaption>
+  </figure>
+  <p>When editors talk about "shifting by one frame," they mean moving by one smallest unit of time in video. As you refine where cuts fall and how they line up with sound, the last adjustments come down to single frames.</p>
+
+  <h2>24, 30 and 60</h2>
+  <p>How many frames are shown each second is expressed in fps (frames per second). Common figures are 24fps for film, about 30fps for television in Japan and North America, and 60fps for video that prioritizes smoothness.</p>
+  <p>Film's 24fps became standard in the late 1920s, when films with sound (talkies) spread. Earlier silent films were often shot at around 16–18fps, and projection speeds are said to have varied. To record sound on film and play it along with the picture, the speed had to be fixed. 24fps was chosen as the minimum speed that reproduced sound cleanly without using too much film.</p>
+  <p>There is a historical reason, too, why television runs at 29.97fps rather than exactly 30. When the United States moved from black-and-white to color broadcasting in 1953, the frame rate was lowered very slightly from 30fps so that the color signal could be added without interfering with the existing picture and sound. Japan used the same system, which is why 29.97 still appears in video settings today.</p>
+  <p>Many of these numbers were set for technical reasons. Yet over years of use, the numbers themselves have come to carry a look.</p>
+
+  <h2>Smoothness and texture are different things</h2>
+  <p>The higher the fps, the smoother the motion. But smoother isn't always better. Many people feel that 24fps footage looks like cinema. Put the same material at 60fps and it can look raw, like home video or a live TV broadcast.</p>
+  <p>The difference came out clearly with the 2012 film <i>The Hobbit: An Unexpected Journey</i>. It was shot at 48fps, double the usual 24fps for film, and some theaters projected it at 48fps. The motion became smoother, but many critics were negative, and one review compared it to "an '80s home video." The common reading was that the added smoothness exposed how artificial the sets and costumes were.</p>
+  <p>For video where you want to follow motion precisely, such as game streams or sports, the smoothness of 60fps suits. If you want a cinematic feel, many people choose 24fps. <strong>Fps is a setting that affects not just image quality but the texture of the work.</strong></p>
+
+  <h2>Animating "on twos"</h2>
+  <p>In Japanese animation, within 24fps, animators decide how many frames each drawing is held for. A new drawing every frame is animating on ones; holding each drawing for two frames is on twos; for three frames, on threes (<i lang="ja">koma-uchi</i> in Japanese). On twos means 12 drawings per second.</p>
+  <figure class="fig" aria-label="One second at 24fps as 24 cells, with colors showing where a new drawing comes in on ones, twos and threes">
+    <!--SVG 2 | 1秒（24コマ）=>1 second (24 frames) | 1コマ打ち=>On ones | 2コマ打ち=>On twos | 3コマ打ち=>On threes | 24枚=>24 | 12枚=>12 | 8枚=>8-->
+    <figcaption><span class="no">Fig. 2</span>Each yellow cell is one drawing. The time is the same one second, but the number of drawings changes: 24, 12 or 8.</figcaption>
+  </figure>
+  <p>Animating on twos or threes doesn't only save drawing work; it is also used as a device to change the texture of motion. Fast movement goes on ones for smoothness, and a key pose goes on threes to look crisp, mixing them within one piece. Deliberately dropping frames in motion graphics or 3DCG to get a hand-drawn feel comes from the same idea. Designing motion is covered in the Motion part.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Comparing animation on ones, twos, threes and mixed 1–3" (Studio Nananahoshi). The same motion animated with different holds, side by side, including an example that mixes them. In Japanese, but the comparison is visual.<a class="yt" href="https://www.youtube.com/watch?v=R3hmanT7qvk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Pick one fps before you start</h2>
+  <p>If footage with different frame rates gets mixed partway through, motion tends to stutter or drift out of sync with the sound. Decide before you start whether you are making it at 24, 30 or 60fps. If you are unsure, decide from where the video will be shown and what texture you want.</p>
+  <p>Keep the chosen fps consistent from shooting and asset creation through editing and export. When you use footage at a different fps, do it knowingly and choose how to convert it.</p>

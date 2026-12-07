@@ -1,10 +1,70 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "prep-1": {
+   "summary": "Video keeps time by how many still images (frames) it shows per second. Where 24, 30 and 60fps come from, why smoothness and texture are different things, animating on twos in anime, and why to decide the fps before you start.",
+   "outline": [
+    "What is a frame?",
+    "24, 30 and 60",
+    "Smoothness and texture are different things",
+    "Animating \"on twos\"",
+    "Pick one fps before you start"
+   ]
+  },
+  "prep-2": {
+   "summary": "Resolution and pixels, and the compression that affects image quality. The ratios 16:9, 4:3, 2.39:1, 1:1 and 9:16 and what each suggests. Vertical video assumes areas covered by app overlays.",
+   "outline": [
+    "Resolution and pixels",
+    "Image quality isn't just resolution",
+    "Kinds of aspect ratio",
+    "What a ratio suggests",
+    "Assumptions of vertical video",
+    "Decide before you start"
+   ]
+  },
+  "prep-3": {
+   "summary": "Hue, brightness and saturation, for talking about color in words. The three primary colors of light that make screen colors. How shadows change with light direction, color temperature for the color of light, and white balance to match it.",
+   "outline": [
+    "The three attributes of color",
+    "Screen colors are made of the three primary colors of light",
+    "Light direction and shadows",
+    "Color temperature and white balance"
+   ]
+  },
+  "prep-4": {
+   "summary": "Sound is vibration in the air: the size of the movement is volume and its fineness is pitch. Decibels and the 0dB ceiling, frequency and the range of the voice, the harmonics that decide timbre, and the sample rate, sound's equivalent of fps.",
+   "outline": [
+    "Sound is vibration in the air",
+    "Volume and decibels",
+    "Pitch and frequency",
+    "Timbre and harmonics",
+    "Sound has \"times per second\" too"
+   ]
+  },
+  "prep-5": {
+   "summary": "Sorting video tools by role: editing, compositing, 3DCG, design and drawing, and sound. How materials flow to export, and what to decide before equipment. This site doesn't cover how to operate software.",
+   "outline": [
+    "Sort tools by role",
+    "How materials flow to export",
+    "What to decide before equipment",
+    "Learn the operations outside this site"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "fps",
    "d": "Frames per second: how many frames are shown each second. It affects both smoothness and texture of motion.",
+   "l": "prep-1"
+  },
+  {
+   "t": "on twos",
+   "a": [
+    "on ones",
+    "on threes"
+   ],
+   "img": "tipfig-komauchi",
+   "d": "In animation, how many frames each drawing is held for. On twos at 24fps means 12 drawings per second.",
    "l": "prep-1"
   },
   {
@@ -13,13 +73,141 @@
    "l": "prep-2"
   },
   {
+   "t": "pixels",
+   "a": [
+    "pixel"
+   ],
+   "d": "The small dots that make up the screen. Resolution says how many pixels wide and tall a frame is.",
+   "l": "prep-2"
+  },
+  {
+   "t": "bitrate",
+   "d": "How much information a video uses per second. When it is low, fine patterns and fast motion tend to break up into blocks.",
+   "l": "prep-2"
+  },
+  {
    "t": "aspect ratio",
    "a": [
-    "aspect ratios"
+    "aspect ratios",
+    "Aspect ratio"
    ],
    "img": "tipfig-aspect",
    "d": "The ratio of a frame's width to its height, such as 16:9, 4:3 or vertical 9:16. It is a precondition for composition.",
    "l": "prep-2"
+  },
+  {
+   "t": "CinemaScope",
+   "img": "tipfig-letterbox",
+   "d": "A wide screen ratio of around 2.39:1 used in film.",
+   "l": "prep-2"
+  },
+  {
+   "t": "letterboxing",
+   "a": [
+    "letterbox"
+   ],
+   "img": "tipfig-letterbox",
+   "d": "Adding black bands above and below the picture to make it look like a wider ratio.",
+   "l": "prep-2"
+  },
+  {
+   "t": "hue",
+   "a": [
+    "Hue"
+   ],
+   "img": "tipfig-huewheel",
+   "d": "The kind of color, such as red, blue or green. Together with brightness and saturation, one of the three attributes of color.",
+   "l": "prep-3"
+  },
+  {
+   "t": "brightness",
+   "d": "How light or dark a color is.",
+   "l": "prep-3"
+  },
+  {
+   "t": "saturation",
+   "d": "How vivid a color is. Lower it and the color approaches gray.",
+   "l": "prep-3"
+  },
+  {
+   "t": "three primary colors of light",
+   "img": "tipfig-rgb",
+   "d": "Red, green and blue light. Mixing them makes it brighter, and all three together make white. Screen colors are built from these.",
+   "l": "prep-3"
+  },
+  {
+   "t": "front light",
+   "img": "tipfig-lightdir",
+   "d": "Light coming from the viewer's or camera's side. Few shadows; the shape looks clear and flat.",
+   "l": "prep-3"
+  },
+  {
+   "t": "side light",
+   "img": "tipfig-lightdir",
+   "d": "Light from the side of the subject. It splits into bright and dark faces and brings out depth strongly.",
+   "l": "prep-3"
+  },
+  {
+   "t": "color temperature",
+   "img": "tipfig-colortemp",
+   "d": "The color of light expressed in kelvin (K). Lower numbers lean orange, higher ones blue.",
+   "l": "prep-3"
+  },
+  {
+   "t": "white balance",
+   "img": "tipfig-colortemp",
+   "d": "The camera setting that makes white record as white, matching the color temperature of the light.",
+   "l": "prep-3"
+  },
+  {
+   "t": "waveform",
+   "a": [
+    "waveforms"
+   ],
+   "img": "tipfig-wave",
+   "d": "A drawing of sound's vibration with time across and the size of the movement up and down.",
+   "l": "prep-4"
+  },
+  {
+   "t": "decibels",
+   "a": [
+    "dB",
+    "decibel"
+   ],
+   "d": "The unit for loudness. In editing software 0dB is the ceiling; above it, sound distorts.",
+   "l": "prep-4"
+  },
+  {
+   "t": "frequency",
+   "img": "tipfig-freq",
+   "d": "How many times per second the air vibrates, which decides pitch. Measured in Hz; larger numbers are higher sounds.",
+   "l": "prep-4"
+  },
+  {
+   "t": "equalizer",
+   "a": [
+    "EQ"
+   ],
+   "d": "A tool for raising or lowering volume in each frequency band.",
+   "l": "prep-4"
+  },
+  {
+   "t": "timbre",
+   "img": "tipfig-harmonic",
+   "d": "The difference that lets you tell a piano from a voice even at the same pitch and loudness.",
+   "l": "prep-4"
+  },
+  {
+   "t": "harmonics",
+   "img": "tipfig-harmonic",
+   "d": "Finer waves at two, three times… the basic pitch. Which harmonics are mixed in, and how much, decides the timbre.",
+   "l": "prep-4"
+  },
+  {
+   "t": "sample rate",
+   "img": "tipfig-samplerate",
+   "d": "How many times per second digital sound is measured and recorded. 48kHz is common for sound in video.",
+   "l": "prep-4"
   }
  ],
  "tipfigs": {
@@ -27,6 +215,190 @@
    [
     "aria-label=\"高さをそろえた16:9、4:3、9:16の画面\"",
     "aria-label=\"16:9, 4:3 and 9:16 frames at the same height\""
+   ]
+  ],
+  "tipfig-komauchi": [
+   [
+    ">1コマ打ち<",
+    ">On ones<"
+   ],
+   [
+    ">2コマ打ち<",
+    ">On twos<"
+   ],
+   [
+    ">3コマ打ち<",
+    ">On threes<"
+   ],
+   [
+    ">同じ0.5秒（12コマ）で、絵の枚数が12・6・4枚<",
+    ">Same 0.5 s (12 frames): 12, 6 or 4 drawings<"
+   ],
+   [
+    "aria-label=\"1コマ打ち、2コマ打ち、3コマ打ちで絵の枚数が変わる図\"",
+    "aria-label=\"The number of drawings changes on ones, twos and threes\""
+   ]
+  ],
+  "tipfig-letterbox": [
+   [
+    ">黒い帯<",
+    ">Black band<"
+   ],
+   [
+    ">16:9の中に<",
+    ">2.39:1 picture<"
+   ],
+   [
+    ">2.39:1の画<",
+    ">inside 16:9<"
+   ],
+   [
+    "aria-label=\"16:9の画面の上下に黒い帯を入れて横長に見せる図\"",
+    "aria-label=\"Black bands above and below a 16:9 frame make it look wider\""
+   ]
+  ],
+  "tipfig-huewheel": [
+   [
+    ">向かい合う色＝補色<",
+    ">Opposite = complementary<"
+   ],
+   [
+    ">（黒い線の両端）<",
+    ">(ends of the black line)<"
+   ],
+   [
+    ">近い色＝同系色<",
+    ">Neighbors = analogous<"
+   ],
+   [
+    ">（右下の弧の範囲）<",
+    ">(arc at lower right)<"
+   ],
+   [
+    "aria-label=\"色相環の上で向かい合う補色と、近くの同系色を示した図\"",
+    "aria-label=\"Complementary colors opposite each other on the color wheel, and analogous colors nearby\""
+   ]
+  ],
+  "tipfig-colortemp": [
+   [
+    ">ろうそく<",
+    ">Candle<"
+   ],
+   [
+    ">電球<",
+    ">Light bulb<"
+   ],
+   [
+    ">昼の日光<",
+    ">Daylight<"
+   ],
+   [
+    ">曇り・日陰<",
+    ">Overcast, shade<"
+   ],
+   [
+    ">数字が低いほどオレンジ、高いほど青<",
+    ">Lower is more orange, higher more blue<"
+   ],
+   [
+    "aria-label=\"色温度の数字と光の色の目安の図\"",
+    "aria-label=\"Color temperature numbers and typical colors of light\""
+   ]
+  ],
+  "tipfig-freq": [
+   [
+    ">低い音<",
+    ">Low<"
+   ],
+   [
+    ">高い音<",
+    ">High<"
+   ],
+   [
+    ">同じ時間に震える回数（周波数）が違う<",
+    ">Different number of vibrations (frequency) in the same time<"
+   ],
+   [
+    "aria-label=\"低い音と高い音で、同じ時間に揺れる回数が違う図\"",
+    "aria-label=\"Low and high sounds vibrate a different number of times in the same time\""
+   ]
+  ],
+  "tipfig-harmonic": [
+   [
+    ">基本の波<",
+    ">Basic wave<"
+   ],
+   [
+    ">2倍・3倍の波<",
+    ">Waves at 2× and 3×<"
+   ],
+   [
+    ">重なった波<",
+    ">Combined wave<"
+   ],
+   [
+    "aria-label=\"基本の波に倍音が重なって波の形が変わる図\"",
+    "aria-label=\"Harmonics layered on a basic wave change its shape\""
+   ]
+  ],
+  "tipfig-rgb": [
+   [
+    ">赤<",
+    ">Red<"
+   ],
+   [
+    ">緑<",
+    ">Green<"
+   ],
+   [
+    ">青<",
+    ">Blue<"
+   ],
+   [
+    ">中心は白<",
+    ">White center<"
+   ],
+   [
+    "aria-label=\"赤・緑・青の光を重ねると明るくなり、中心が白になる図\"",
+    "aria-label=\"Red, green and blue light get brighter where they overlap, with white at the center\""
+   ]
+  ],
+  "tipfig-lightdir": [
+   [
+    ">順光<",
+    ">Front<"
+   ],
+   [
+    ">サイド光<",
+    ">Side<"
+   ],
+   [
+    ">逆光<",
+    ">Back<"
+   ]
+  ],
+  "tipfig-wave": [
+   [
+    ">時間<",
+    ">Time<"
+   ],
+   [
+    ">揺れの大きさ<",
+    ">Size of movement<"
+   ],
+   [
+    "aria-label=\"横が時間、縦が揺れの大きさの波形の図\"",
+    "aria-label=\"A waveform with time across and size of movement up and down\""
+   ]
+  ],
+  "tipfig-samplerate": [
+   [
+    ">決まった間隔で波の高さを測って記録する<",
+    ">Measure and record the wave's height at fixed intervals<"
+   ],
+   [
+    "aria-label=\"音の波を一定の間隔で測って点として記録する図\"",
+    "aria-label=\"A sound wave measured at regular intervals and recorded as dots\""
    ]
   ]
  }
