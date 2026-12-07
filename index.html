@@ -259,10 +259,14 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 .zoom button:hover{background:rgba(255,255,255,.25)}
 .zoom .zx{top:12px;right:12px}.zoom .zp{left:12px;top:50%;margin-top:-22px}.zoom .zn{right:12px;top:50%;margin-top:-22px}
 .zoom button[hidden]{display:none}
+.lang{position:fixed;right:14px;bottom:14px;z-index:40;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:8px 12px;text-decoration:none}
+.lang:hover,.lang:focus-visible{background:var(--ink);color:var(--paper)}
+@media (max-width:899px){.lang{position:static;display:block;width:max-content;margin:0 auto 28px}}
 </style>
 </head>
 <body>
 <div id="app"></div>
+<a class="lang" href="en/" hreflang="en" onclick="this.href='en/'+location.hash">English</a>
 <template id="body-intro-1">
   <h2>映像は静止画の連続</h2>
   <p>まずは仕組みの話から。映像は、静止画の連続でできている。フィルムのコマや動画ファイルのフレーム、パラパラ漫画のページなど、形は違っても、止まった絵を高速で切り替えることで動いて見える点は同じだ。パラパラ漫画も1枚1枚はただの絵なのに、めくる速さが上がった瞬間にキャラクターが走り出す。止まった絵の集まりが時間の中で動きに変わるのが、映像の基本的な仕組みだ。</p>

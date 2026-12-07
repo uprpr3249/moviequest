@@ -1,0 +1,174 @@
+[
+[
+"<html lang=\"ja\">",
+"<html lang=\"en\">"
+],
+[
+"<title>MovieNote — 作るための映像論</title>",
+"<title>MovieNote — Video theory for makers</title>"
+],
+[
+"p.label=pi===0?\"序論\":\"第\"+pi+\"編 \"+p.name",
+"p.label=pi===0?\"Introduction\":\"Part \"+pi+\": \"+p.name"
+],
+[
+"+'ジャンル':",
+"+' genres':"
+],
+[
+".length+'章')",
+".length+' chapters')"
+],
+[
+"aria-label=\"全章\"",
+"aria-label=\"All chapters\""
+],
+[
+"aria-label=\"編を選ぶ\"",
+"aria-label=\"Choose a part\""
+],
+[
+"aria-label=\"編\"",
+"aria-label=\"Parts\""
+],
+[
+"MovieNote　作るための映像論",
+"MovieNote — Video theory for makers"
+],
+[
+"<span class=\"sub\">作るための映像論</span>",
+"<span class=\"sub\">Video theory for makers</span>"
+],
+[
+"<p>映像を作る人が、作りながら読むための理論書。全ての映像に共通する基礎を編に分け、最後にジャンルごとの応用へ進む。順番に読まなくていい。詰まった所から開いて、1章読んだら閉じていい。</p>",
+"<p>A theory book for people who make video, to read while making. The basics common to all video are divided into parts, ending with how they apply in each genre. You don’t have to read in order: open it wherever you are stuck, and close it after one chapter.</p>"
+],
+[
+"placeholder=\"章を検索：構図、音ハメ、3DCG\" aria-label=\"章を検索\"",
+"placeholder=\"Search: composition, easing, 3DCG\" aria-label=\"Search chapters\""
+],
+[
+"<a href=\"#troubles\">困りごとから探す</a><a href=\"#glossary\">用語索引</a>",
+"<a href=\"#troubles\">Find by problem</a><a href=\"#glossary\">Glossary</a>"
+],
+[
+"hits.length+\"章が該当\":\"該当する章はない\"",
+"hits.length+(hits.length===1?\" chapter found\":\" chapters found\"):\"No matching chapters\""
+],
+[
+"<p class=\"empty\">別の言葉で探すか、<a href=\"#troubles\">困りごとから探す</a>。</p>",
+"<p class=\"empty\">Try other words, or <a href=\"#troubles\">find by problem</a>.</p>"
+],
+[
+"<p class=\"k\">このサイトの定義</p><blockquote>良い映像は、どの要素にも「何を魅せたいか」の意図が設計されている。</blockquote><p class=\"src\"><a href=\"#intro-1\">0.1「映像とは何か」で、この定義にたどり着くまでを読む</a></p>",
+"<p class=\"k\">This site’s definition</p><blockquote>In a good video, every element is designed with intent: what do you want to captivate with?</blockquote><p class=\"src\"><a href=\"#intro-1\">Read how we arrive at this definition in 0.1, \"What is video?\"</a></p>"
+],
+[
+"'読むのに約'+a.mins+'分'",
+"'About '+a.mins+' min read'"
+],
+[
+"'章立てのみ。本文は執筆中'",
+"'Outline only. Text in progress'"
+],
+[
+"<h2>続けて読む</h2>",
+"<h2>Read next</h2>"
+],
+[
+"<p class=\"note\">章立てと概要から、読みたい内容の当たりを付けられる。</p>",
+"<p class=\"note\">Use the outlines and summaries to find what you want to read.</p>"
+],
+[
+"aria-label=\"前後の章\"",
+"aria-label=\"Previous and next chapters\""
+],
+[
+"<small>前の章　",
+"<small>Previous: "
+],
+[
+"<small>次の章　",
+"<small>Next: "
+],
+[
+"\"この章は叩き台。要点と流れだけを先に書いた短い本文で、内容は今後見直す。\"",
+"\"This chapter is a draft: a short text with only the main points and flow, to be revised.\""
+],
+[
+"aria-label=\"この章の目次\"><p class=\"lab\">この章の目次</p>",
+"aria-label=\"In this chapter\"><p class=\"lab\">In this chapter</p>"
+],
+[
+"aria-label=\"再生\"",
+"aria-label=\"Play\""
+],
+[
+"aria-label=\"再生位置\"",
+"aria-label=\"Position\""
+],
+[
+"aria-label=\"消音\"",
+"aria-label=\"Mute\""
+],
+[
+"aria-label=\"音量\"",
+"aria-label=\"Volume\""
+],
+[
+"aria-label=\"全画面\"",
+"aria-label=\"Full screen\""
+],
+[
+"\"消音を解除\"",
+"\"Unmute\""
+],
+[
+"\"消音\"",
+"\"Mute\""
+],
+[
+"\"一時停止\"",
+"\"Pause\""
+],
+[
+"\"再生\"",
+"\"Play\""
+],
+[
+"w+\"：用語の説明\"",
+"w+\": definition\""
+],
+[
+"'\">'+a.num+' '+esc(a.title)+'で詳しく</a>'",
+"'\">More in '+a.num+' '+esc(a.title)+'</a>'"
+],
+[
+"<h1>困りごとから探す</h1><p>理論の順番ではなく、作品で詰まっている症状から章を引く。</p>",
+"<h1>Find by problem</h1><p>Look up chapters by the symptom you are stuck on, rather than in theory order.</p>"
+],
+[
+"<h1>用語索引</h1><p>章の中で使う言葉の、最小限の定義。章の順に並べている。本文の中で点線の下線が付いた言葉は、カーソルを合わせる（スマホでは押す）と、ここと同じ説明が出る。</p>",
+"<h1>Glossary</h1><p>Minimal definitions of the words used in the chapters, in chapter order. In the text, hovering over a word with a dotted underline (tapping it on a phone) shows the same explanation as here. Terms are added here as chapters are translated.</p>"
+],
+[
+"\"図の拡大表示\"",
+"\"Enlarged figure\""
+],
+[
+"aria-label=\"閉じる\"",
+"aria-label=\"Close\""
+],
+[
+"aria-label=\"前の画像\"",
+"aria-label=\"Previous image\""
+],
+[
+"aria-label=\"次の画像\"",
+"aria-label=\"Next image\""
+],
+[
+"--body:\"BIZ UDPGothic\",\"Hiragino Sans\",\"Yu Gothic\",sans-serif;",
+"--body:-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"BIZ UDPGothic\",sans-serif;"
+]
+]
