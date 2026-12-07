@@ -259,11 +259,16 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 .zoom button:hover{background:rgba(255,255,255,.25)}
 .zoom .zx{top:12px;right:12px}.zoom .zp{left:12px;top:50%;margin-top:-22px}.zoom .zn{right:12px;top:50%;margin-top:-22px}
 .zoom button[hidden]{display:none}
-.lang{flex:none;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:6px 10px;text-decoration:none;white-space:nowrap}
-.lang:hover,.lang:focus-visible{background:var(--ink);color:var(--paper)}
+.lang{flex:none;display:inline-flex;border:2px solid var(--ink);font:700 12px/1 var(--body);letter-spacing:.04em;white-space:nowrap}
+.lang a{display:block;padding:6px 9px;color:var(--ink);background:var(--paper);text-decoration:none}
+.lang a.on{background:var(--ink);color:var(--paper);cursor:default}
+.lang a:not(.on):hover,.lang a:not(.on):focus-visible{background:var(--shade)}
 .top .home{margin-right:auto}
 .top .row .where{margin-left:0}
-.band .tools a.lang{border-bottom:2px solid var(--paper);border-color:var(--paper);background:transparent;color:var(--paper)}
+.band .tools .lang{border-color:var(--paper)}
+.band .tools .lang a{border:0;background:transparent;color:var(--paper);font-size:12px}
+.band .tools .lang a.on{background:var(--paper);color:var(--ink)}
+.band .tools .lang a:not(.on):hover{background:#333}
 </style>
 </head>
 <body>
@@ -7302,9 +7307,38 @@ var GLOSSARY=[
 </script>
 <script>
 (function(){
-var LANG={href:"en/",hl:"en",label:"English"};
-function langLink(){return '<a class="lang" href="'+LANG.href+'" hreflang="'+LANG.hl+'" lang="'+LANG.hl+'">'+LANG.label+'</a>'}
-document.addEventListener("click",function(e){var l=e.target.closest&&e.target.closest("a.lang");if(l)l.href=LANG.href+location.hash});
+var LANG={cur:"ja",other:"en/"};
+function langLink(){
+  var ja=LANG.cur==="ja";
+  function one(code,label){var on=LANG.cur===code;return '<a href="'+(on?'#':LANG.other)+'" data-l="'+code+'" hreflang="'+code+'" lang="'+code+'"'+(on?' class="on" aria-current="true"':'')+'>'+label+'</a>'}
+  return '<span class="lang" role="group" aria-label="Language">'+one("ja","JP")+one("en","EN")+'</span>'}
+/* JP / EN：同じ章の、同じ節の同じあたりを開く */
+function langPos(){
+  var top=80,h=[].slice.call(document.querySelectorAll("#body h2")),y=window.scrollY;
+  if(!h.length){var m=document.documentElement.scrollHeight-innerHeight;return {r:m>0?y/m:0}}
+  var i=-1;h.forEach(function(x,k){if(x.getBoundingClientRect().top<=top)i=k});
+  var a=i<0?document.getElementById("body"):h[i],b=h[i+1];
+  var at=a.getBoundingClientRect().top,bt=b?b.getBoundingClientRect().top:document.getElementById("body").getBoundingClientRect().bottom;
+  return {i:i,f:bt>at?Math.min(1,Math.max(0,(top-at)/(bt-at))):0}
+}
+function langRestore(){
+  var v;try{v=JSON.parse(sessionStorage.getItem("mqLang")||"null");sessionStorage.removeItem("mqLang")}catch(e){}
+  if(!v||v.h!==location.hash||Date.now()-v.t>20000)return;
+  setTimeout(function(){
+    var top=80,h=[].slice.call(document.querySelectorAll("#body h2")),bd=document.getElementById("body");
+    if(v.r!=null||!bd){window.scrollTo(0,(v.r||0)*(document.documentElement.scrollHeight-innerHeight));return}
+    var a=v.i<0?bd:h[v.i];if(!a)return;var b=h[v.i+1];
+    var at=a.getBoundingClientRect().top+scrollY,bt=b?b.getBoundingClientRect().top+scrollY:bd.getBoundingClientRect().bottom+scrollY;
+    window.scrollTo(0,at+v.f*(bt-at)-top);
+  },60);
+}
+document.addEventListener("click",function(e){
+  var l=e.target.closest&&e.target.closest(".lang a");if(!l)return;
+  if(l.classList.contains("on")){e.preventDefault();return}
+  try{var p=langPos();p.h=location.hash;p.t=Date.now();sessionStorage.setItem("mqLang",JSON.stringify(p))}catch(err){}
+  l.href=LANG.other+location.hash;
+});
+window.addEventListener("load",langRestore);
 var COLORS={intro:["#BFBFBF","#000"],prep:["#BFBF00","#000"],visual:["#00BFBF","#000"],motion:["#00BF00","#000"],
   sound:["#BF00BF","#fff"],edit:["#BF0000","#fff"],composite:["#0000BF","#fff"],structure:["#00214C","#fff"],genres:["#32006A","#fff"]};
 var app=document.getElementById("app");

@@ -119,9 +119,9 @@ for a, b in ui:
     s = s.replace(a, b)
 
 # 5. language switch and asset paths
-old = 'var LANG={href:"en/",hl:"en",label:"English"};'
+old = 'var LANG={cur:"ja",other:"en/"};'
 if old not in s: errors.append("language switch not found")
-s = s.replace(old, 'var LANG={href:"../",hl:"ja",label:"日本語"};')
+s = s.replace(old, 'var LANG={cur:"en",other:"../"};')
 for attr in ("src", "href", "poster"):
     s = s.replace(attr + '="img/', attr + '="../img/')
 
