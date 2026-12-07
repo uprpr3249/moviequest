@@ -86,9 +86,11 @@ for line in parts.split("\n"):
         elif i in meta["articles"]:
             a = meta["articles"][i]
             for k, v in a.items(): line = setkey(line, k, v)
+            # Untranslated parts: hide the Japanese summary and outline, unless this
+            # chapter already has its own English ones (genres are translated per genre).
             if cur_part[0] not in translated:
-                line = setkey(line, "summary", "")
-                line = setkey(line, "outline", None)
+                if "summary" not in a: line = setkey(line, "summary", "")
+                if "outline" not in a: line = setkey(line, "outline", None)
         else:
             errors.append("no English meta for " + i)
     out.append(line)
