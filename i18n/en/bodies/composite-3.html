@@ -1,0 +1,43 @@
+  <p>Put text over handheld footage and the footage shakes while the text stays still, looking like a sticker on the screen. <strong>Text looks attached to the ground or a wall when it moves the same way as the things in the footage.</strong> The technique of reading motion in footage and making another material follow it is called tracking. Let's look in turn at what tracking different numbers of points tells you, how to read the camera's movement along with the space, and how to shoot footage that is easy to track.</p>
+
+  <h2>It looks attached because the motion matches</h2>
+  <p>The basis of tracking is choosing a distinct point in the footage (the corner of a pattern, a small mark, the edge of a letter and so on) and having the software follow where that point moves in each frame. Apply the motion it reads to text or an image, and it moves as if attached to that point.</p>
+  <p>The motion you can read changes with how many points you track.</p>
+  <figure class="fig" aria-label="Comparing one-, two- and four-point tracking. One point gives position only; two points give position, rotation and scale; four points give even the shape of a tilted surface">
+    <!--SVG 1 | 1点：位置=>1 point: position | 2点：＋回転・大きさ=>2 points: + rotation, scale | 4点：＋傾いた面の形=>4 points: + tilted plane | 薄い四角＝最初のコマ=>Pale box: first frame | 画面のはめ込み、看板の差し替え=>Screen inserts, sign replacement-->
+    <figcaption><span class="no">Fig. 1</span>Track one point and you get position; track two and you also get rotation and scale. Track four and you get even the shape of a tilted board, so you can insert other footage into a phone screen or a sign.</figcaption>
+  </figure>
+  <p>If you just want text floating above a person's head, one point is enough. If the camera pushes in or tilts, track two points to match scale and rotation as well. To insert other footage into a poster on a wall or a phone screen, track the four corners. Tracking with four points is sometimes called corner pinning.</p>
+
+  <h2>Tracking whole surfaces: planar tracking</h2>
+  <p>When the four corners leave the frame or are hidden by fingers, point tracking breaks off. So there is a method that tracks the whole pattern of a flat surface instead of points. This is planar tracking. As long as part of the surface is visible it keeps tracking, so it suits replacing things on flat objects such as screens, signs, tabletops and floors.</p>
+  <p>When a hand or person passes in front of the surface, exclude that part from what is tracked with a mask (<a href="#composite-2">6.2</a>). Also cut the replacement footage out in the shape of the hand when you layer it, so it appears behind the hand in front.</p>
+
+  <h2>Reading the camera's movement through space</h2>
+  <p>From the movement of many points, you can also calculate how the camera that shot the footage moved, along with the space itself. This is camera tracking (match moving). Once you know the camera's position and direction in every frame, you can move a virtual 3DCG camera the same way, so you can composite 3DCG objects and 3D text as if placed in the live-action space: text standing on the ground, a character on a desk, a sign floating over a street.</p>
+  <p>Camera tracking can read space because of parallax. When the camera moves sideways, near things appear to move a lot and far things only a little. From this difference in movement, the software calculates how far away each point is.</p>
+  <figure class="fig" aria-label="When the camera moves sideways, a near point appears to move a lot and a far point only a little">
+    <!--SVG 2 | カメラが横に動く=>The camera moves sideways | 手前の点：画面の中で大きく動く=>Near point: moves a lot on screen | 奥の点：画面の中で少ししか動かない=>Far point: moves only a little on screen-->
+    <figcaption><span class="no">Fig. 2</span>When the camera's position changes, the direction to near and far things changes by different amounts. This difference is parallax, and camera tracking calculates depth from it.</figcaption>
+  </figure>
+  <p>That's why distances to objects can't be calculated from footage where the camera only pans left and right on a tripod. The camera's position doesn't change, so near and far things appear to move the same way. Tracking software manuals also say that pans, tilts and zooms alone can't reveal space; the camera has to actually move from place to place (according to the SynthEyes manual, "Shooting Requirements"). <strong>For scenes where you plan to place 3DCG, shoot with the camera itself moving, for example while walking.</strong></p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX [motion tracking] [beginners welcome]." The process from reading a live-action camera's movement to placing 3DCG. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Shooting footage that's easy to track</h2>
+  <p>Whether tracking works is largely decided at the shooting stage. The manual mentioned above lists: easy-to-track features should be clearly visible, those features should not all lie on the same plane, and light reflections should not be used as tracking points. Reflections slide across an object's surface as the camera moves, so they don't act as points attached to the object.</p>
+  <p>Areas with no pattern, such as a plain white wall or a blue sky, have no points to track. When you want to composite onto such places, sticking small crosses of tape on them gives the tracker something to follow. These marks are called tracking markers. Removing them later takes work, so keep them small and put them where they are easy to erase.</p>
+  <p>There are a few other things to watch for when shooting. The less motion blur, the clearer the points, so shoot somewhere as bright as possible. Don't zoom during a shot; when lens changes mix with camera movement, the calculation tends to go off. If you plan to match 3DCG, noting the focal length you shot at will make things easier later.</p>
+
+  <h2>Removing shake, adding shake</h2>
+  <p>Apply the motion read by tracking to the footage in reverse, and the shake stops. This is stabilization. Because the whole frame is shifted to hold a point still, the edges of the frame get cut off. You hide them by enlarging a little, which costs a little image quality. The shakier the footage, the more you have to enlarge.</p>
+  <p>Conversely, you sometimes add shake. Add slight handheld-style shake to motion graphics or 3DCG and it gains the raw feel of filmed footage. You can also apply shake read by tracking from live-action footage directly. Designing shake was covered in <a href="#motion-3">3.3</a>.</p>
+
+  <h2>If it slips, check by eye and fix</h2>
+  <p>Tracking errors show up in two ways. One is the material gradually sliding. The other is the material jittering. In both cases, stepping through frame by frame and checking whether the tracked point is in the right place will find the cause. It usually breaks down in frames where the tracked point left the frame, was hidden by something, or disappeared into motion blur.</p>
+  <p>Fix the position by hand in the frames that broke. Leave the parts that track automatically to the software, and have a person fix only the parts that broke. Finally, play it back and check by eye whether the attached material appears to move with the background.</p>
+
+  <h2>Try it: stand text on a desk</h2>
+  <p>Put a notebook on a desk, hold your phone and film the notebook while walking slowly sideways. Track the corners of the notebook and attach your name on top of it. If you can try camera tracking, also try having it read the space from footage of the same desk shot only panning left and right on a tripod. Compared with the footage shot while walking, the role of parallax becomes clear.</p>

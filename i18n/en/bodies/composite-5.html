@@ -1,0 +1,47 @@
+  <p>Once you've stacked, cut out and motion-matched your materials, the last step is to work on the frame as a whole. Matching colors and adding glow, blur and grain to pull separate materials together into a single image is called finishing. Finishing effects tend to make a video feel better the more you apply, so let's also cover what each effect is for and how to tell when it's too much.</p>
+
+  <h2>The order for matching color</h2>
+  <p>Color adjustment is easier to navigate if you think of it in three stages.</p>
+  <figure class="fig" aria-label="The three stages of color adjustment. 1: color correction, returning each material to correct color. 2: matching color between shots and materials. 3: color grading, creating the work's mood">
+    <!--SVG 1 | 1 正しく戻す=>1 Correct | 2 そろえる=>2 Match | 3 雰囲気を作る=>3 Set the mood | 白を白に、黒を黒に=>True whites and blacks | （カラーコレクション）=>(color correction) | カットや素材の間で=>Match brightness and | 明るさと色を合わせる=>color across shots | 作品の色の方向を決める=>Decide the work’s colors | （カラーグレーディング）=>(color grading) | 左から順に進める。3を先にやると、1と2のずれが見えにくくなる=>Work left to right. Doing 3 first hides mismatches in 1 and 2-->
+    <figcaption><span class="no">Fig. 1</span>The three stages of color adjustment. First return each material to a correct state, then match the materials to each other, and finally decide the overall direction of color.</figcaption>
+  </figure>
+  <p>The first is color correction, returning each material to correct color. Fix brightness and color casts so that white things come out white and black things black. The idea of white balance was covered in <a href="#prep-3">1.3</a>. The second is matching brightness and color between shots and materials. If skin color changes every time the shot changes within the same scene, viewers feel as if the scene has changed. The work in <a href="#composite-1">6.1</a> of matching composited material to its background also belongs here.</p>
+  <p>The third is color grading, which creates the work's mood: warm and bright for a summer memory, drained and cold for a tense scene. What colors to choose connects to the roles of color in <a href="#visual-3">2.3</a>. If you reverse this order and apply mood colors from the start, mismatches between materials hide inside the color and become harder to fix later.</p>
+
+  <h2>Light bleed: glow</h2>
+  <p>Glow is an effect that adds a bleed of light around bright areas. It makes neon, screen light and strong light sources look as if they are really shining. Real camera lenses also record bleeding around strong light.</p>
+  <figure class="fig" aria-label="How glow is made. Take only the bright parts of the original, blur them, and add them back onto the original">
+    <!--SVG 2 | 元の画=>Original | 明るい所だけ=>Bright parts only | ぼかす=>Blur | 元の画に足す=>Add to original-->
+    <figcaption><span class="no">Fig. 2</span>How glow works. Extract only the bright parts, blur them, and add them back onto the original with Add or Screen. Tint the blurred light and you can create the color of the light.</figcaption>
+  </figure>
+  <p>Once you understand the mechanism, you also understand the controls: above what brightness counts as light, how widely to blur, how strongly to add. If it washes faintly over the whole frame, the video looks whitish and fuzzy, so set the extraction threshold high enough that the effect appears only where you want things to shine.</p>
+
+  <h2>Blur</h2>
+  <p>Blur softens the image. It has three main roles. The first is creating depth. Blur the background and the distance to the in-focus subject is felt, drawing the eye to the subject (the discussion of gaze in <a href="#visual-1">2.1</a>). The second is expressing speed. Give fast-moving things motion blur (smearing in the direction of movement) and the motion looks smooth and its speed comes across. The third is reducing information. Blur the background when you want text read, and the text becomes easier to read.</p>
+  <p>Match blur to the depth of what you place. The farther something is in front of or behind the focus distance, the more it blurs. With the depth pass from <a href="#composite-4">6.4</a>, you can add distance-matched blur to 3DCG afterwards too.</p>
+
+  <h2>Grain, darkened edges and lens quirks</h2>
+  <p>Grain is an effect that adds the graininess of film or a camera. Apply the same grain to the whole frame and materials made separately hold together as if shot with the same camera. You could call it matching the "grain" point from <a href="#composite-1">6.1</a> across everything at the end.</p>
+  <p>A vignette slightly darkens the edges of the frame. It gives a feel of shooting with an old lens, and draws the eye toward the brighter center.</p>
+  <p>Other effects imitate the quirks of real lenses, such as chromatic aberration, where colors shift slightly at the edges of the frame, and the streaks of light (lens flare) when strong light enters the frame. 3DCG images never pass through a lens, so they can look too smooth and perfect. Adding just a little lens character gives them the feel of footage shot with a camera.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"LENS IMPERFECTIONS FOR REALISM IN COMPOSITING." About adding lens quirks such as chromatic aberration and vignetting in compositing to make images feel shot.<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What is it for?</h2>
+  <p>Finishing effects stay on course if you can put into words why you apply them. The reasons sort broadly into three.</p>
+  <p>The first is to draw the eye. Brighten around the subject, blur the background and darken the edges, and the eye goes naturally to the subject. The second is to unify texture. Apply grain and color across everything to pull separate materials into one work. The third is to create atmosphere. Glow, the direction of color and the coarseness of grain decide the work's era, temperature and mood.</p>
+  <p><strong>An effect that fits none of these three is an effect whose reason hasn't been decided yet.</strong> Take it off and compare; if you don't miss it, leave it off.</p>
+
+  <h2>Telling when it's too much</h2>
+  <p>While you work, your eyes get used to finishing effects and you keep wanting to make them stronger. It helps to have a few ways to check.</p>
+  <p>The first is to turn all effects off and compare. <strong>Check whether turning them on makes what you want to captivate with easier to see.</strong> If it doesn't, the effects have become the star. The second is to leave it for a while. Watching after a night's rest resets your accustomed eyes and makes overuse easier to spot. The third is to watch on a different screen. The screen you worked on and the screens viewers use, such as phones, show brightness and color differently. After exporting, watch it once on a phone.</p>
+  <p>Also keep in mind the image quality after uploading. Video sites compress footage to a small amount of data. Fine grain and smooth dark gradients tend to break up under compression into blocky noise. For work with heavy grain, it's reassuring to do a test upload and check how it breaks down.</p>
+
+  <h2>Finishing by genre</h2>
+  <p>What finishing centers on changes with the genre. In vlogs, it centers on matching color between scenes and creating the atmosphere of travel or daily life with color (<a href="#vlog-6">8A.6</a>). In lyric videos (moji PV) and motion graphics, paper or noise textures are often applied across everything to unify text, shapes and background into a single frame (<a href="#moji-6">8B.6</a>, <a href="#mg-6">8C.6</a>). In 3DCG, blur, glow and lens quirks are often added to give the feel of something shot with a camera (<a href="#cg-8">8G.8</a>).</p>
+
+  <h2>Try it: remove effects one at a time</h2>
+  <p>Take one scene from your own work with finishing effects applied. Turn the effects off one at a time and write down whether each is there for gaze, texture or atmosphere. If you find an effect that fits none of these, check whether the scene is better without it.</p>

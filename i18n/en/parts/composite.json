@@ -1,6 +1,389 @@
 {
- "translated": false,
- "articles": {},
- "glossary": [],
- "tipfigs": {}
+ "translated": true,
+ "articles": {
+  "composite-1": {
+   "summary": "Stacking layers from back to front, alpha channels that hold transparency, lightening and darkening blend modes, six reasons a composite looks pasted on (light direction and shadows, brightness range, color cast, focus, grain, motion), and compositing to blend in versus compositing to show.",
+   "outline": [
+    "Layers stack from back to front",
+    "Materials with transparency: the alpha channel",
+    "Blend modes: lightening and darkening",
+    "Six reasons a composite looks pasted on",
+    "Compositing to blend in, compositing to show",
+    "Try it: put an object from one photo into another"
+   ]
+  },
+  "composite-2": {
+   "summary": "Masks as black-and-white stencils and feather, rotoscoping by drawing, chroma and luminance keys that extract by color or brightness, choosing green or blue, how much the shoot decides, and edge handling such as spill suppression and light wrap.",
+   "outline": [
+    "A mask is a black-and-white stencil",
+    "Cutting by drawing: rotoscoping",
+    "Extracting by color or brightness: keying",
+    "Green or blue?",
+    "A clean key is mostly decided at the shoot",
+    "Edge handling decides how natural it looks",
+    "Try it: make material with black paper"
+   ]
+  },
+  "composite-3": {
+   "summary": "What tracking one, two or four points tells you, planar tracking of whole surfaces, camera tracking that reads space from parallax, shooting footage that's easy to track, stabilizing and adding shake, and fixing slips.",
+   "outline": [
+    "It looks attached because the motion matches",
+    "Tracking whole surfaces: planar tracking",
+    "Reading the camera's movement through space",
+    "Shooting footage that's easy to track",
+    "Removing shake, adding shake",
+    "If it slips, check by eye and fix",
+    "Try it: stand text on a desk"
+   ]
+  },
+  "composite-4": {
+   "summary": "Render passes that split a 3DCG image by type of light, why light is added and shadow multiplied and what linear values are, depth, normal and ID passes, what passes can and can't fix, shadows when placing 3DCG into live action, and how finely to split.",
+   "outline": [
+    "Splitting one image by type of light",
+    "Add light, multiply shadow",
+    "Passes that aren't color: depth, normal, ID",
+    "What passes can fix, and what they can't",
+    "Placing 3DCG into live action",
+    "How finely to split",
+    "Try it: boost only the reflections"
+   ]
+  },
+  "composite-5": {
+   "summary": "Three stages of matching color (correction, matching, grading), how glow works, the three roles of blur, grain, vignettes and lens quirks, what each effect is for, telling when it's too much, and finishing by genre.",
+   "outline": [
+    "The order for matching color",
+    "Light bleed: glow",
+    "Blur",
+    "Grain, darkened edges and lens quirks",
+    "What is it for?",
+    "Telling when it's too much",
+    "Finishing by genre",
+    "Try it: remove effects one at a time"
+   ]
+  },
+  "composite-6": {
+   "summary": "From the stop trick that predates Méliès, Méliès's multiple exposures, matte compositing and the glass shot, King Kong and the optical printer, blue and sodium-yellow backdrops, Godzilla's tokusatsu, and digital compositing, to filming with LED walls today.",
+   "outline": [
+    "Stop and swap (1895–)",
+    "Exposing one strip of film many times (1896–1902)",
+    "Putting another image where something was hidden (1903–1910s)",
+    "Cutting out moving things (1920s–1930s)",
+    "Keying with colored backdrops (1940–1960s)",
+    "Japanese tokusatsu (1954)",
+    "Compositing inside the computer (late 1970s–1990s)",
+    "Compositing on set today (2019–)",
+    "Ideas that haven't changed"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "t": "compositing",
+   "a": [
+    "Compositing"
+   ],
+   "d": "Layering several materials (layers) into a single image. Also refers to the whole process.",
+   "l": "composite-1"
+  },
+  {
+   "t": "render pass",
+   "a": [
+    "render passes"
+   ],
+   "img": "tipfig-passes",
+   "d": "In 3DCG, an image exported for one element such as color, shadow or reflection, so each can be adjusted separately in compositing.",
+   "l": "composite-4"
+  },
+  {
+   "t": "layer",
+   "a": [
+    "layers"
+   ],
+   "d": "A level that makes up the frame. Keeping each material on its own layer lets you move or adjust it separately.",
+   "l": "composite-1"
+  },
+  {
+   "t": "blend mode",
+   "a": [
+    "blend modes",
+    "Blend modes"
+   ],
+   "d": "How an upper layer is mixed into the layers below, such as Screen (lightens) or Multiply (darkens).",
+   "l": "composite-1"
+  },
+  {
+   "t": "mask",
+   "a": [
+    "masks"
+   ],
+   "img": "tipfig-alpha",
+   "d": "A stencil that decides which parts of a layer are shown and which are hidden.",
+   "l": "composite-2"
+  },
+  {
+   "t": "keying",
+   "d": "Cutting out material automatically using color or brightness as the cue.",
+   "l": "composite-2"
+  },
+  {
+   "t": "chroma keying",
+   "a": [
+    "chroma key"
+   ],
+   "d": "Cutting out by removing only the color of a green or blue backdrop.",
+   "l": "composite-2"
+  },
+  {
+   "t": "rotoscoping",
+   "d": "Redrawing the shape of a mask frame by frame to follow a moving subject.",
+   "l": "composite-2"
+  },
+  {
+   "t": "tracking",
+   "d": "Technology that reads motion in footage and makes another material follow it.",
+   "l": "composite-3"
+  },
+  {
+   "t": "camera tracking",
+   "a": [
+    "match moving"
+   ],
+   "d": "Calculating the movement of the camera that shot the footage, along with the space, from the movement of many points.",
+   "l": "composite-3"
+  },
+  {
+   "t": "glow",
+   "a": [
+    "Glow"
+   ],
+   "d": "An effect that adds a bleed of light around bright areas.",
+   "l": "composite-5"
+  },
+  {
+   "t": "color correction",
+   "d": "Adjusting a material's color and brightness back to a correct state, and making them consistent.",
+   "l": "composite-5"
+  },
+  {
+   "t": "color grading",
+   "d": "Adjusting the overall direction of color to suit the mood of the work.",
+   "l": "composite-5"
+  },
+  {
+   "t": "stop trick",
+   "d": "A trick shot where the camera is stopped and objects swapped, so things seem to change in an instant.",
+   "l": "composite-6"
+  },
+  {
+   "t": "double exposure",
+   "d": "Exposing the same film twice so that images are layered.",
+   "l": "composite-6"
+  },
+  {
+   "t": "alpha channel",
+   "img": "tipfig-alpha",
+   "d": "A value given to each point of an image saying how opaque it is. White is opaque, black is transparent.",
+   "l": "composite-1"
+  },
+  {
+   "t": "luminance keying",
+   "a": [
+    "luminance key"
+   ],
+   "d": "Cutting out using brightness as the cue, removing only dark (or bright) areas.",
+   "l": "composite-2"
+  },
+  {
+   "t": "feather",
+   "img": "tipfig-feather",
+   "d": "How much the edge of a mask is blurred. The larger it is, the more softly the border melts away.",
+   "l": "composite-2"
+  },
+  {
+   "t": "spill",
+   "d": "A color cast where the backdrop's color bounces onto the edges of the subject.",
+   "l": "composite-2"
+  },
+  {
+   "t": "light wrap",
+   "d": "Bleeding a little of the destination background's brightness into the edges of cut-out material.",
+   "l": "composite-2"
+  },
+  {
+   "t": "planar tracking",
+   "d": "Tracking the whole pattern of a flat surface instead of points. Suited to replacing screens and signs.",
+   "l": "composite-3"
+  },
+  {
+   "t": "parallax",
+   "img": "tipfig-parallax",
+   "d": "When the camera's position changes, near things appear to move a lot and far things only a little.",
+   "l": "composite-3"
+  },
+  {
+   "t": "tracking markers",
+   "d": "Small marks stuck on the set during shooting to give the tracker something to follow.",
+   "l": "composite-3"
+  },
+  {
+   "t": "stabilization",
+   "d": "Stopping shake in footage by applying the shake that was read in reverse.",
+   "l": "composite-3"
+  },
+  {
+   "t": "ID pass",
+   "a": [
+    "Cryptomatte"
+   ],
+   "img": "tipfig-idmask",
+   "d": "In 3DCG, a pass that paints each object or material a different color, so one can be selected in compositing.",
+   "l": "composite-4"
+  },
+  {
+   "t": "depth pass",
+   "img": "tipfig-depth",
+   "d": "A pass recording distance from the camera as brightness. Fog or blur can be added afterwards.",
+   "l": "composite-4"
+  },
+  {
+   "t": "grain",
+   "a": [
+    "Grain"
+   ],
+   "d": "The graininess of film or a camera. Adding it across everything helps materials blend.",
+   "l": "composite-5"
+  },
+  {
+   "t": "vignette",
+   "img": "tipfig-vignette",
+   "d": "An effect that slightly darkens the edges of the frame, drawing the eye toward the center.",
+   "l": "composite-5"
+  },
+  {
+   "t": "chromatic aberration",
+   "d": "A lens quirk where colors shift slightly, especially at the edges of the frame.",
+   "l": "composite-5"
+  },
+  {
+   "t": "glass shot",
+   "d": "A method of setting a pane of glass between the camera and the scenery, painting in part of the scenery, and recording it in one take.",
+   "l": "composite-6"
+  },
+  {
+   "t": "traveling matte",
+   "a": [
+    "traveling mattes"
+   ],
+   "d": "A stencil that changes every frame to match the shape of a moving subject, used to layer a moving person over another background.",
+   "l": "composite-6"
+  },
+  {
+   "t": "optical printer",
+   "d": "A machine combining a projector and a camera to print several strips of film together.",
+   "l": "composite-6"
+  },
+  {
+   "t": "multiple exposure",
+   "d": "Exposing a single strip of film many times so that images are layered.",
+   "l": "composite-6"
+  },
+  {
+   "t": "virtual production",
+   "d": "Showing 3DCG backgrounds on LED screens and filming them together with the action in front of the camera.",
+   "l": "composite-6"
+  },
+  {
+   "t": "OpenEXR",
+   "d": "An image format that keeps brightness information without clipping. It can hold several render passes in one file.",
+   "l": "composite-4"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-passes": [
+   [
+    "<figcaption>拡散</figcaption>",
+    "<figcaption>Diffuse</figcaption>"
+   ],
+   [
+    "<figcaption>反射</figcaption>",
+    "<figcaption>Glossy</figcaption>"
+   ],
+   [
+    "<figcaption>足した画</figcaption>",
+    "<figcaption>Added together</figcaption>"
+   ]
+  ],
+  "tipfig-alpha": [
+   [
+    ">色<",
+    ">Color<"
+   ],
+   [
+    ">白＝見せる・黒＝隠す<",
+    ">White shows, black hides<"
+   ],
+   [
+    ">結果<",
+    ">Result<"
+   ],
+   [
+    "aria-label=\"色の画像に、白は見せて黒は隠す白黒の情報を合わせると、白い所だけが残る図\"",
+    "aria-label=\"Combining a color image with black-and-white information, where white shows and black hides, leaves only the white areas\""
+   ]
+  ],
+  "tipfig-feather": [
+   [
+    ">フェザー 0<",
+    ">Feather 0<"
+   ],
+   [
+    ">フェザー 大<",
+    ">Feather high<"
+   ],
+   [
+    "aria-label=\"マスクの縁をぼかさない場合と、大きくぼかした場合の図\"",
+    "aria-label=\"A mask edge with no blur and with heavy blur\""
+   ]
+  ],
+  "tipfig-parallax": [
+   [
+    ">カメラが横に動くと、近い物ほど大きく動いて見える<",
+    ">When the camera moves sideways, nearer things seem to move more<"
+   ],
+   [
+    ">遠い物<",
+    ">Far<"
+   ],
+   [
+    ">近い物<",
+    ">Near<"
+   ],
+   [
+    ">カメラが動く<",
+    ">Camera moves<"
+   ],
+   [
+    "aria-label=\"カメラが動くと近い物は大きく、遠い物は小さく動いて見える視差の図\"",
+    "aria-label=\"Parallax: when the camera moves, near things appear to move a lot and far things a little\""
+   ]
+  ],
+  "tipfig-idmask": [
+   [
+    "<figcaption>IDマスク（物ごとに色分け）</figcaption>",
+    "<figcaption>ID pass (a color per object)</figcaption>"
+   ]
+  ],
+  "tipfig-depth": [
+   [
+    "<figcaption>深度パス（近いほど白い）</figcaption>",
+    "<figcaption>Depth pass (nearer is whiter)</figcaption>"
+   ]
+  ],
+  "tipfig-vignette": [
+   [
+    "aria-label=\"画面の周りを少し暗くするビネットの図\"",
+    "aria-label=\"A vignette slightly darkening the edges of the frame\""
+   ]
+  ]
+ }
 }

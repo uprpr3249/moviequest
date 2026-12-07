@@ -1,0 +1,53 @@
+  <p>Compositing may make you think of green screens and movie VFX, but putting subtitles over footage, layering light effects on a photo and placing a character portrait in the corner of a game screen are all compositing too. Building one image by stacking several materials is called compositing. Let's start with the basics of layering, used in every genre, and the reasons a composited element looks pasted on.</p>
+
+  <h2>Layers stack from back to front</h2>
+  <p>In compositing, each material is kept as a separate layer and the layers are stacked from back to front. Front layers cover the layers behind them. Which material goes where in the order decides what is in front of what.</p>
+  <figure class="fig" aria-label="Four layers, background, person, light and text, spread out at an angle. On the right, the finished image with all four stacked">
+    <!--SVG 1 | 背景=>BG | 人物=>Person | 光=>Light | 文字=>Text | 奥 ←――――→ 手前=>Back ←――――→ Front | 重ねた画=>Stacked image-->
+    <figcaption><span class="no">Fig. 1</span>One image kept as four layers: background, person, light and text. Kept separate, they can be fixed later, for example moving only the text or weakening only the light.</figcaption>
+  </figure>
+  <p>Pause a video you like and try to work out how many layers it seems to be made of; this trains your eye for compositing. Once you can see it in parts, a person on top of a background, light above that, text at the very front, it becomes easier to decide, in your own work, what to keep as one layer and where to split.</p>
+
+  <h2>Materials with transparency: the alpha channel</h2>
+  <p>Each point (pixel) in an image normally expresses its color with three values: red, green and blue. Materials used in compositing sometimes carry a fourth value: how opaque the pixel is. This is the alpha channel. It's easiest to think of white as opaque, black as transparent and gray as semi-transparent. Images with transparent backgrounds and video materials with transparent areas carry this fourth value.</p>
+  <figure class="fig" aria-label="Left: a color image. Center: black-and-white alpha. Right: the result over a background. Only the white part of the alpha remains, and the gray edge is semi-transparent">
+    <!--SVG 2 | ＋=>+ | ＝=>= | 色（赤・緑・青）=>Color (R, G, B) | アルファ（白＝見える）=>Alpha (white = visible) | 重ねた結果=>Result-->
+    <figcaption><span class="no">Fig. 2</span>Separate from the color, there is black-and-white information saying where to show. In the result on the right, only the inside of the white circle in the alpha remains, and the background shows slightly through the gray edge.</figcaption>
+  </figure>
+  <p>The idea of alpha is the same as the masks covered in the next chapter; the only difference is whether it is built into the material from the start or made later when compositing. Watch out when exporting. Some common video formats cannot hold transparency. If material you exported as transparent comes out with a black or white background, check the format.</p>
+
+  <h2>Blend modes: lightening and darkening</h2>
+  <p>Blend modes decide how an upper layer is mixed into the layer below. The basic "Normal" mode covers the lower image with the upper one. Other modes calculate from the brightness of the upper and lower layers to mix them.</p>
+  <p>The mechanics are easier to grasp if you express brightness as a number from 0 (black) to 1 (white). "Multiply" is multiplication: mix 0.5 with 0.5 and you get 0.25, which is darker. Multiplying by white (1) changes nothing; multiplying by black (0) gives black. "Screen" is the reverse calculation: 0.5 and 0.5 give 0.75, which is lighter. Layering black changes nothing; layering white gives white. "Add" is simple addition: 0.5 plus 0.5 is 1, pure white.</p>
+  <figure class="fig" aria-label="Bars comparing the result of layering brightness 0.5 over brightness 0.5. Normal is 0.5, Multiply 0.25, Screen 0.75, Add 1.0">
+    <!--SVG 3 | 1（白）=>1 | 0（黒）=>0 | 通常=>Normal | 乗算=>Multiply | スクリーン=>Screen | 加算=>Add-->
+    <figcaption><span class="no">Fig. 3</span>Layering 0.5 over 0.5. Multiply darkens; Screen and Add lighten. Add blows out to white quickly, so it is often used for strong light.</figcaption>
+  </figure>
+  <p>This arithmetic tells you where each mode is useful. Material with flames or particles of light on a black background, layered with Screen or Add, loses its black and leaves only the light. Paper textures, or line art drawn on paper and scanned, layered with Multiply, lose their white and leave only the lines or grime. Modes such as "Overlay" make light areas lighter and dark areas darker, and are often used to lay a texture over an image.</p>
+  <p>There are many blend mode names, and they differ a little from software to software. Rather than memorizing them all, check what happens to white and black in each mode. Does white disappear, or black? Once you know that, you can guess which materials it suits.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"AviUtl course 52: Layer blending: what are Add, Multiply and Screen?" Shows the differences between blend modes in video editing software by actually layering materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Six reasons a composite looks pasted on</h2>
+  <p><strong>When a composited element looks pasted on, something usually doesn't match between the material and the background.</strong> The points to compare narrow down to these six.</p>
+  <figure class="fig" aria-label="A table of six reasons a composite looks pasted on: light direction and shadows, brightness range, color cast, focus, grain, motion">
+    <!--SVG 4 | 1 光の向きと影=>1 Light and shadow | 2 明るさの幅=>2 Brightness range | 3 色味=>3 Color cast | 4 ボケ=>4 Focus | 5 粒子=>5 Grain | 6 動き=>6 Motion | 光が同じ側から来ているか=>Does light come from | 足元に影があるか=>the same side? Shadows below? | 一番暗い所と一番明るい所が=>Are the darkest and lightest | 背景と同じくらいか=>areas like the background’s? | 白い物が同じ色に=>Do white objects come out | 写っているか=>the same color? | ピントの合い方、=>Is the focus and the | 輪郭のくっきり具合が同じか=>sharpness of edges the same? | ざらつき（ノイズ）が=>Is the graininess (noise) | 同じくらいか=>about the same? | 揺れ方とブレ方が=>Do shake and motion blur | 背景と同じか=>match the background?-->
+    <figcaption><span class="no">Fig. 4</span>If it looks pasted on, compare these six one by one. Even one being off is enough for the eye to sense something wrong.</figcaption>
+  </figure>
+  <p>The first is light direction and shadows. In the background the sun comes from the left, but the person you placed is lit from the right. An object that should be sitting on a desk has no shadow beneath it. Light and shadow direction is hard to fix afterwards, so match it at the shooting or material-choosing stage. The vocabulary of light was covered in <a href="#prep-3">1.3</a> and <a href="#visual-5">2.5</a>.</p>
+  <p>The second is brightness range. The darkest part of the background is almost black, but the darkest part of the placed material floats at gray. When this happens, only the material looks washed out, as if it were standing in fog. Match the material's darkest and lightest parts to the background's and it blends in dramatically. Switching the screen to black and white for a moment lets you compare brightness without being distracted by color.</p>
+  <p>The third is color cast. In an evening background, even a white shirt comes out a little orange. If only the material keeps its daytime white, it looks like it's somewhere else. Check whether white and gray objects lean toward the same color as the background.</p>
+  <p>The fourth is focus. If the background is blurred but the material placed in front has crisp edges, it looks like a paper cutout. Conversely, a blurred material on a crisp background also stands out. Match the focus to the depth where it's placed.</p>
+  <p>The fifth is grain. Shooting in the dark with a phone makes the picture grainy, while 3DCG and image materials are perfectly smooth. Put smooth material on a grainy background and only that part looks different in quality. Adding about as much noise to the material as the background has makes it look more like it was shot with the same camera.</p>
+  <p>The sixth is motion. Put perfectly still text over handheld, shaking footage and the text looks stuck to the screen. To move it with the background's shake, use tracking, covered in <a href="#composite-3">6.3</a>. Give fast-moving things motion blur as well.</p>
+  <p>When fixing, it's easiest to go in the order motion, brightness range, color cast, focus, grain. If position and blur don't match, the composite slips; if brightness is off, no amount of color matching will stop it looking pasted on. Grain comes last because any transforming or blurring applied after it would break up the grain too. Match light direction and shadows before compositing if you can.</p>
+
+  <h2>Compositing to blend in, compositing to show</h2>
+  <p>Everything so far is about making a composited element look as if it is really there. In live-action VFX, or when placing 3DCG into live action, the goal is for nobody to notice the compositing.</p>
+  <p>There is also the opposite approach of deliberately showing the compositing. In collages in lyric videos (moji PV) and motion graphics, cutouts with white outlines, frames that keep a deliberate paper texture, and character portraits in yukkuri commentary, the material standing out is itself part of the look. The six points above can also serve as a yardstick for choosing what to match and what to deliberately leave off. For example, even if the light directions are all different, applying the same grain to every material makes the disparate materials hold together as one piece.</p>
+  <p><strong>Decide which you are aiming for first.</strong> If you haven't decided whether you want to blend in or deliberately show, the viewer can't tell whether you made it stand out on purpose or failed to blend it in.</p>
+
+  <h2>Try it: put an object from one photo into another</h2>
+  <p>Take a photo of a desk with your phone. From a photo taken somewhere else, cut out one object such as a mug and place it on the desk photo. At first it will almost certainly look pasted on. Then check the six points from the top, one at a time, saving the image each time you fix one. At the end, compare it side by side with the first version, and it will be clear which points were off. Next time, you can match those at the shooting stage.</p>

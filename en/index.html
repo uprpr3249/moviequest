@@ -2381,28 +2381,469 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>In the film era, editing meant physically cutting film and taping it back together. In the videotape era, footage was dubbed in order from the start onto a single tape, so even fixing one shot in the middle was a lot of work. Computer-based editing systems appeared at the end of the 1980s and spread rapidly through film and television in the 1990s (according to the English Wikipedia article "Non-linear editing"). Without damaging the original footage, you can re-cut and rearrange anywhere, as many times as you like. This way of editing is called non-linear editing.</p>
   <p>As computers grew more powerful, the same work became possible on personal computers and even phones. The editing that is now normal in individual creators' videos, such as jump cuts in online video, clips (kirinuki), oto-MAD and the fast tempo of vertical shorts, spread out of these changes in tools. <strong>Even though the tools have changed from film to smartphones, the basics of putting together where to cut, what to place next to what, and how long to show it have not changed.</strong></p>
 </template>
-<template id="body-composite-1">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-1" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-1">  <p>Compositing may make you think of green screens and movie VFX, but putting subtitles over footage, layering light effects on a photo and placing a character portrait in the corner of a game screen are all compositing too. Building one image by stacking several materials is called compositing. Let's start with the basics of layering, used in every genre, and the reasons a composited element looks pasted on.</p>
+
+  <h2>Layers stack from back to front</h2>
+  <p>In compositing, each material is kept as a separate layer and the layers are stacked from back to front. Front layers cover the layers behind them. Which material goes where in the order decides what is in front of what.</p>
+  <figure class="fig" aria-label="Four layers, background, person, light and text, spread out at an angle. On the right, the finished image with all four stacked">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2">
+        <polygon points="40,60 200,30 200,170 40,200" fill="#D9D9D9"/>
+        <polygon points="100,70 260,40 260,180 100,210" fill="none"/>
+        <polygon points="160,80 320,50 320,190 160,220" fill="none"/>
+        <polygon points="220,90 380,60 380,200 220,230" fill="none"/>
+      </g>
+      <circle cx="185" cy="105" r="13" fill="#000"/><rect x="172" y="120" width="26" height="55" fill="#000"/>
+      <circle cx="285" cy="95" r="22" fill="#0000BF" opacity=".35"/>
+      <rect x="250" y="175" width="100" height="14" fill="#0000BF"/>
+      <g font-size="13" style="fill:#5C5C5C" text-anchor="middle"><text x="120" y="245">BG</text><text x="180" y="245">Person</text><text x="240" y="245">Light</text><text x="300" y="245">Text</text></g>
+      <text x="200" y="20" font-size="13" style="fill:#5C5C5C" text-anchor="middle">Back ←――――→ Front</text>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="400" y1="130" x2="450" y2="130"/><polygon points="450,122 464,130 450,138"/></g>
+      <rect x="480" y="50" width="220" height="150" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <circle cx="590" cy="95" r="15" fill="#000"/><rect x="575" y="112" width="30" height="88" fill="#000"/>
+      <circle cx="635" cy="85" r="26" fill="#0000BF" opacity=".35"/>
+      <rect x="520" y="170" width="140" height="16" fill="#0000BF"/>
+      <text x="590" y="225" font-size="14" text-anchor="middle">Stacked image</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>One image kept as four layers: background, person, light and text. Kept separate, they can be fixed later, for example moving only the text or weakening only the light.</figcaption>
+  </figure>
+  <p>Pause a video you like and try to work out how many layers it seems to be made of; this trains your eye for compositing. Once you can see it in parts, a person on top of a background, light above that, text at the very front, it becomes easier to decide, in your own work, what to keep as one layer and where to split.</p>
+
+  <h2>Materials with transparency: the alpha channel</h2>
+  <p>Each point (pixel) in an image normally expresses its color with three values: red, green and blue. Materials used in compositing sometimes carry a fourth value: how opaque the pixel is. This is the alpha channel. It's easiest to think of white as opaque, black as transparent and gray as semi-transparent. Images with transparent backgrounds and video materials with transparent areas carry this fourth value.</p>
+  <figure class="fig" aria-label="Left: a color image. Center: black-and-white alpha. Right: the result over a background. Only the white part of the alpha remains, and the gray edge is semi-transparent">
+    <svg viewBox="0 0 720 220" role="img">
+      <rect x="20" y="30" width="180" height="140" fill="#0000BF"/>
+      <circle cx="110" cy="100" r="52" fill="#BFBF00"/>
+      <rect x="270" y="30" width="180" height="140" fill="#000"/>
+      <defs><radialGradient id="c1a"><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
+      <circle cx="360" cy="100" r="52" fill="url(#c1a)"/>
+      <rect x="520" y="30" width="180" height="140" fill="#D9D9D9"/>
+      <g fill="#fff"><rect x="520" y="30" width="45" height="35"/><rect x="610" y="30" width="45" height="35"/><rect x="565" y="65" width="45" height="35"/><rect x="655" y="65" width="45" height="35"/><rect x="520" y="100" width="45" height="35"/><rect x="610" y="100" width="45" height="35"/><rect x="565" y="135" width="45" height="35"/><rect x="655" y="135" width="45" height="35"/></g>
+      <defs><radialGradient id="c1b"><stop offset=".75" stop-color="#BFBF00"/><stop offset="1" stop-color="#BFBF00" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="610" cy="100" r="52" fill="url(#c1b)"/>
+      <g font-size="22" text-anchor="middle"><text x="235" y="108">+</text><text x="485" y="108">=</text></g>
+      <g font-size="14" text-anchor="middle"><text x="110" y="200">Color (R, G, B)</text><text x="360" y="200">Alpha (white = visible)</text><text x="610" y="200">Result</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Separate from the color, there is black-and-white information saying where to show. In the result on the right, only the inside of the white circle in the alpha remains, and the background shows slightly through the gray edge.</figcaption>
+  </figure>
+  <p>The idea of alpha is the same as the masks covered in the next chapter; the only difference is whether it is built into the material from the start or made later when compositing. Watch out when exporting. Some common video formats cannot hold transparency. If material you exported as transparent comes out with a black or white background, check the format.</p>
+
+  <h2>Blend modes: lightening and darkening</h2>
+  <p>Blend modes decide how an upper layer is mixed into the layer below. The basic "Normal" mode covers the lower image with the upper one. Other modes calculate from the brightness of the upper and lower layers to mix them.</p>
+  <p>The mechanics are easier to grasp if you express brightness as a number from 0 (black) to 1 (white). "Multiply" is multiplication: mix 0.5 with 0.5 and you get 0.25, which is darker. Multiplying by white (1) changes nothing; multiplying by black (0) gives black. "Screen" is the reverse calculation: 0.5 and 0.5 give 0.75, which is lighter. Layering black changes nothing; layering white gives white. "Add" is simple addition: 0.5 plus 0.5 is 1, pure white.</p>
+  <figure class="fig" aria-label="Bars comparing the result of layering brightness 0.5 over brightness 0.5. Normal is 0.5, Multiply 0.25, Screen 0.75, Add 1.0">
+    <svg viewBox="0 0 720 250" role="img">
+      <line x1="60" y1="200" x2="690" y2="200" stroke="#000" stroke-width="2"/>
+      <line x1="60" y1="40" x2="690" y2="40" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+      <line x1="60" y1="120" x2="690" y2="120" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+      <g font-size="13" style="fill:#5C5C5C" text-anchor="end"><text x="52" y="44">1</text><text x="52" y="124">0.5</text><text x="52" y="204">0</text></g>
+      <rect x="100" y="120" width="90" height="80" fill="#5C5C5C"/>
+      <rect x="250" y="160" width="90" height="40" fill="#0000BF"/>
+      <rect x="400" y="80" width="90" height="120" fill="#0000BF" opacity=".55"/>
+      <rect x="550" y="40" width="90" height="160" fill="#0000BF" opacity=".3"/>
+      <g font-size="15" text-anchor="middle"><text x="145" y="225">Normal</text><text x="295" y="225">Multiply</text><text x="445" y="225">Screen</text><text x="595" y="225">Add</text></g>
+      <g font-size="14" text-anchor="middle"><text x="145" y="112">0.5</text><text x="295" y="152">0.25</text><text x="445" y="72">0.75</text><text x="595" y="32">1.0</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>Layering 0.5 over 0.5. Multiply darkens; Screen and Add lighten. Add blows out to white quickly, so it is often used for strong light.</figcaption>
+  </figure>
+  <p>This arithmetic tells you where each mode is useful. Material with flames or particles of light on a black background, layered with Screen or Add, loses its black and leaves only the light. Paper textures, or line art drawn on paper and scanned, layered with Multiply, lose their white and leave only the lines or grime. Modes such as "Overlay" make light areas lighter and dark areas darker, and are often used to lay a texture over an image.</p>
+  <p>There are many blend mode names, and they differ a little from software to software. Rather than memorizing them all, check what happens to white and black in each mode. Does white disappear, or black? Once you know that, you can guess which materials it suits.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ft1qRy8hTe0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="レイヤー結合 加算とか乗算とかスクリーンとかって何？" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"AviUtl course 52: Layer blending: what are Add, Multiply and Screen?" Shows the differences between blend modes in video editing software by actually layering materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Six reasons a composite looks pasted on</h2>
+  <p><strong>When a composited element looks pasted on, something usually doesn't match between the material and the background.</strong> The points to compare narrow down to these six.</p>
+  <figure class="fig" aria-label="A table of six reasons a composite looks pasted on: light direction and shadows, brightness range, color cast, focus, grain, motion">
+    <svg viewBox="0 0 720 270" role="img">
+      <g stroke="#000" stroke-width="1.5" fill="none">
+        <rect x="20" y="20" width="220" height="110"/><rect x="250" y="20" width="220" height="110"/><rect x="480" y="20" width="220" height="110"/>
+        <rect x="20" y="140" width="220" height="110"/><rect x="250" y="140" width="220" height="110"/><rect x="480" y="140" width="220" height="110"/>
+      </g>
+      <g font-size="17" style="fill:#0000BF"><text x="36" y="52">1 Light and shadow</text><text x="266" y="52">2 Brightness range</text><text x="496" y="52">3 Color cast</text><text x="36" y="172">4 Focus</text><text x="266" y="172">5 Grain</text><text x="496" y="172">6 Motion</text></g>
+      <g font-size="13">
+        <text x="36" y="80">Does light come from</text><text x="36" y="102">the same side? Shadows below?</text>
+        <text x="266" y="80">Are the darkest and lightest</text><text x="266" y="102">areas like the background’s?</text>
+        <text x="496" y="80">Do white objects come out</text><text x="496" y="102">the same color?</text>
+        <text x="36" y="200">Is the focus and the</text><text x="36" y="222">sharpness of edges the same?</text>
+        <text x="266" y="200">Is the graininess (noise)</text><text x="266" y="222">about the same?</text>
+        <text x="496" y="200">Do shake and motion blur</text><text x="496" y="222">match the background?</text>
+      </g>
+    </svg>
+    <figcaption><span class="no">Fig. 4</span>If it looks pasted on, compare these six one by one. Even one being off is enough for the eye to sense something wrong.</figcaption>
+  </figure>
+  <p>The first is light direction and shadows. In the background the sun comes from the left, but the person you placed is lit from the right. An object that should be sitting on a desk has no shadow beneath it. Light and shadow direction is hard to fix afterwards, so match it at the shooting or material-choosing stage. The vocabulary of light was covered in <a href="#prep-3">1.3</a> and <a href="#visual-5">2.5</a>.</p>
+  <p>The second is brightness range. The darkest part of the background is almost black, but the darkest part of the placed material floats at gray. When this happens, only the material looks washed out, as if it were standing in fog. Match the material's darkest and lightest parts to the background's and it blends in dramatically. Switching the screen to black and white for a moment lets you compare brightness without being distracted by color.</p>
+  <p>The third is color cast. In an evening background, even a white shirt comes out a little orange. If only the material keeps its daytime white, it looks like it's somewhere else. Check whether white and gray objects lean toward the same color as the background.</p>
+  <p>The fourth is focus. If the background is blurred but the material placed in front has crisp edges, it looks like a paper cutout. Conversely, a blurred material on a crisp background also stands out. Match the focus to the depth where it's placed.</p>
+  <p>The fifth is grain. Shooting in the dark with a phone makes the picture grainy, while 3DCG and image materials are perfectly smooth. Put smooth material on a grainy background and only that part looks different in quality. Adding about as much noise to the material as the background has makes it look more like it was shot with the same camera.</p>
+  <p>The sixth is motion. Put perfectly still text over handheld, shaking footage and the text looks stuck to the screen. To move it with the background's shake, use tracking, covered in <a href="#composite-3">6.3</a>. Give fast-moving things motion blur as well.</p>
+  <p>When fixing, it's easiest to go in the order motion, brightness range, color cast, focus, grain. If position and blur don't match, the composite slips; if brightness is off, no amount of color matching will stop it looking pasted on. Grain comes last because any transforming or blurring applied after it would break up the grain too. Match light direction and shadows before compositing if you can.</p>
+
+  <h2>Compositing to blend in, compositing to show</h2>
+  <p>Everything so far is about making a composited element look as if it is really there. In live-action VFX, or when placing 3DCG into live action, the goal is for nobody to notice the compositing.</p>
+  <p>There is also the opposite approach of deliberately showing the compositing. In collages in lyric videos (moji PV) and motion graphics, cutouts with white outlines, frames that keep a deliberate paper texture, and character portraits in yukkuri commentary, the material standing out is itself part of the look. The six points above can also serve as a yardstick for choosing what to match and what to deliberately leave off. For example, even if the light directions are all different, applying the same grain to every material makes the disparate materials hold together as one piece.</p>
+  <p><strong>Decide which you are aiming for first.</strong> If you haven't decided whether you want to blend in or deliberately show, the viewer can't tell whether you made it stand out on purpose or failed to blend it in.</p>
+
+  <h2>Try it: put an object from one photo into another</h2>
+  <p>Take a photo of a desk with your phone. From a photo taken somewhere else, cut out one object such as a mug and place it on the desk photo. At first it will almost certainly look pasted on. Then check the six points from the top, one at a time, saving the image each time you fix one. At the end, compare it side by side with the first version, and it will be clear which points were off. Next time, you can match those at the shooting stage.</p>
 </template>
 
-<template id="body-composite-2">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-2" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-2">  <p>Much compositing begins by removing the parts of a material you don't need. Keeping only a person and erasing the background, showing footage only inside the shapes of letters, replacing just the sky with a different sky: masks and keying are the techniques for deciding what to keep and what to remove. Let's look in turn at cutting by shape, extracting by color or brightness, and making the cut edges look natural.</p>
+
+  <h2>A mask is a black-and-white stencil</h2>
+  <p>A mask is a stencil that decides which parts of a layer are shown and which are hidden. As with the alpha channel in <a href="#composite-1">6.1</a>, white areas are shown, black areas are hidden, and gray areas are semi-transparent.</p>
+  <figure class="fig" aria-label="Left: the source image. Center: a black-and-white mask. Right: the result cut out with the mask. Blurring the edge of the mask softens the edge of the result too">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="20" y="30" width="180" height="140" fill="#0000BF"/>
+      <g fill="#BFBF00"><circle cx="80" cy="80" r="16"/><circle cx="150" cy="120" r="22"/><circle cx="60" cy="145" r="10"/><circle cx="170" cy="55" r="9"/></g>
+      <rect x="270" y="30" width="180" height="140" fill="#000"/>
+      <defs><filter id="c2f"><feGaussianBlur stdDeviation="5"/></filter></defs>
+      <polygon points="320,150 360,55 400,150" fill="#fff" filter="url(#c2f)"/>
+      <rect x="520" y="30" width="180" height="140" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <defs><mask id="c2m"><rect x="520" y="30" width="180" height="140" fill="#000"/><polygon points="570,150 610,55 650,150" fill="#fff" filter="url(#c2f)"/></mask></defs>
+      <g mask="url(#c2m)"><rect x="520" y="30" width="180" height="140" fill="#0000BF"/><circle cx="650" cy="120" r="22" fill="#BFBF00"/></g>
+      <g font-size="22" text-anchor="middle"><text x="235" y="108">+</text><text x="485" y="108">=</text></g>
+      <g font-size="14" text-anchor="middle"><text x="110" y="200">Source</text><text x="360" y="200">Mask (edge blurred)</text><text x="610" y="200">Only the visible part remains</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The source shows only where the mask is white. Blurring the mask's edge (applying feather) softens the cut-out edge too.</figcaption>
+  </figure>
+  <p>Mask shapes can be rectangles, circles or lines you draw by placing points yourself. You can also use the shape of another layer directly as a mask. Use the shapes of letters as a mask and footage shows only inside the letters. The look common in lyric videos (moji PV) and motion graphics, where letters become windows onto footage behind them, works this way.</p>
+  <p>How much the edge of a mask is blurred is called feather. At zero the edge is crisp; turn it up and the edge melts softly away. Use more where you don't want the border to stand out, as when replacing a sky, and less where you want the shape to show, as with letter windows.</p>
+
+  <h2>Cutting by drawing: rotoscoping</h2>
+  <p>To cut out a moving person with a mask, you need to change the mask's shape to follow their movement. You redraw the shape every few frames, let the software fill in between, and fix where it slips. This work is called rotoscoping (roto).</p>
+  <p>The word rotoscope originally named an animation technique. In 1915 the animator Max Fleischer devised it as a way of tracing filmed human movement frame by frame to make drawings. Later, in VFX, it also came to mean making masks by hand for live-action footage. In the original <i>Star Wars</i> trilogy, the positions of the sticks the actors held were traced frame by frame and light was added along those lines to create glowing swords (according to the English Wikipedia article "Rotoscoping").</p>
+  <p>If you follow a person with a single shape, you have to redraw the whole thing every time an arm moves. Split the mask into parts that move differently, such as head, torso and arms, and there is less to fix. It's a good idea to start by splitting off the parts with the biggest movements.</p>
+  <p>Many editing programs and apps can now cut out people and other subjects automatically. It's quick and convenient, but hair, see-through things and areas blurred by fast motion tend to break down. Even after an automatic cut, go through frame by frame and fix broken areas by hand.</p>
+
+  <h2>Extracting by color or brightness: keying</h2>
+  <p>Instead of drawing shapes, you can cut out automatically using color or brightness as the cue. This is keying. Shooting in front of a green or blue backdrop and removing only that color is chroma keying. Removing only the dark (or light) areas, using brightness as the cue, is luminance keying, used for example to extract flames, smoke or splashes shot against a black background.</p>
+  <figure class="fig" aria-label="Left: chroma key, removing only the green from a person in front of a green backdrop. Right: luminance key, removing only the dark areas from flames on a black background">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="20" y="30" width="150" height="130" fill="#00BF00"/>
+      <circle cx="95" cy="75" r="16" fill="#000"/><rect x="78" y="93" width="34" height="67" fill="#000"/>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="180" y1="95" x2="210" y2="95"/><polygon points="210,88 222,95 210,102"/></g>
+      <rect x="230" y="30" width="150" height="130" fill="#D9D9D9"/>
+      <circle cx="305" cy="75" r="16" fill="#000"/><rect x="288" y="93" width="34" height="67" fill="#000"/>
+      <rect x="390" y="30" width="150" height="130" fill="#000"/>
+      <path d="M465 150 C440 120 450 95 465 60 C470 85 490 100 480 150 Z" fill="#BFBF00"/>
+      <path d="M465 150 C455 130 460 115 468 95 C472 115 480 125 474 150 Z" fill="#fff"/>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="545" y1="95" x2="560" y2="95"/><polygon points="560,88 572,95 560,102"/></g>
+      <rect x="580" y="30" width="130" height="130" fill="#D9D9D9"/>
+      <path d="M645 150 C620 120 630 95 645 60 C650 85 670 100 660 150 Z" fill="#BFBF00"/>
+      <path d="M645 150 C635 130 640 115 648 95 C652 115 660 125 654 150 Z" fill="#fff"/>
+      <g font-size="14" text-anchor="middle"><text x="200" y="190">Chroma key: remove only green</text><text x="550" y="190">Luminance key: remove dark areas</text></g>
+      <g font-size="12" style="fill:#5C5C5C" text-anchor="middle"><text x="200" y="212">Gray: the replacement background</text><text x="550" y="212">(brighter areas remain more solid)</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Chroma keys extract by a set color; luminance keys by brightness. Flames and smoke have semi-transparent edges, so extracting by brightness keeps the thin parts thin and they layer naturally.</figcaption>
+  </figure>
+
+  <h2>Green or blue?</h2>
+  <p>Green and blue are used for backdrops because they are far from human skin tones and easy to separate. In the film era blue was mainly used: it was furthest from skin tones, and in the Technicolor process of the time, which shot on three separate strips of film, the strip assigned to blue had the finest grain. As digital cameras spread, green came into wider use. Many camera sensors have twice as many points receiving green as red or blue, so green records brightly and cleanly even in little light. Another reason given is that costumes and props rarely contain green (according to Lensrentals, "A Brief History of Chromakeying").</p>
+  <figure class="fig" aria-label="The color arrangement of a camera sensor as a 4-by-4 grid. Of the 16 squares, 8 are green and 4 each are red and blue">
+    <svg viewBox="0 0 720 220" role="img">
+      <g stroke="#fff" stroke-width="2">
+        <rect x="240" y="20" width="40" height="40" fill="#00BF00"/><rect x="280" y="20" width="40" height="40" fill="#BF0000"/><rect x="320" y="20" width="40" height="40" fill="#00BF00"/><rect x="360" y="20" width="40" height="40" fill="#BF0000"/>
+        <rect x="240" y="60" width="40" height="40" fill="#0000BF"/><rect x="280" y="60" width="40" height="40" fill="#00BF00"/><rect x="320" y="60" width="40" height="40" fill="#0000BF"/><rect x="360" y="60" width="40" height="40" fill="#00BF00"/>
+        <rect x="240" y="100" width="40" height="40" fill="#00BF00"/><rect x="280" y="100" width="40" height="40" fill="#BF0000"/><rect x="320" y="100" width="40" height="40" fill="#00BF00"/><rect x="360" y="100" width="40" height="40" fill="#BF0000"/>
+        <rect x="240" y="140" width="40" height="40" fill="#0000BF"/><rect x="280" y="140" width="40" height="40" fill="#00BF00"/><rect x="320" y="140" width="40" height="40" fill="#0000BF"/><rect x="360" y="140" width="40" height="40" fill="#00BF00"/>
+      </g>
+      <g font-size="15"><text x="430" y="70">Green: 8</text><text x="430" y="100">Red: 4</text><text x="430" y="130">Blue: 4</text></g>
+      <text x="320" y="208" font-size="13" style="fill:#5C5C5C" text-anchor="middle">Color arrangement of most digital camera sensors (Bayer pattern)</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>There are twice as many points receiving green as red or blue. A green backdrop records brightly even in little light and is easy to key.</figcaption>
+  </figure>
+  <p>Choose based on what you are filming. If clothes or props contain green, use blue; if you are filming blue jeans or blue objects, use green. Blue also suits scenes where you want to keep green things, such as plants. Often, though, the choice comes down to what color of cloth or paper you can get at school or at home. What matters is that nothing you film contains the backdrop color.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/PkrWAZsHO4Q?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blue Screen vs Green Screen - Is one better than the other?" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Blue Screen vs Green Screen - Is one better than the other?" Explains the differences between blue and green backdrops and which to choose when.<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>A clean key is mostly decided at the shoot</h2>
+  <p><strong>How clean a key is is mostly decided at the shooting stage.</strong> There is a limit to how much adjustment afterwards can recover, so check the following before you shoot.</p>
+  <figure class="fig" aria-label="A shooting layout seen from above. A green backdrop at the back, with lights on either side lighting it. The person stands away from the backdrop with their own light in front. The camera is in the foreground">
+    <svg viewBox="0 0 720 280" role="img">
+      <rect x="160" y="24" width="400" height="16" fill="#00BF00"/>
+      <text x="360" y="16" font-size="13" text-anchor="middle" style="fill:#5C5C5C">Green backdrop</text>
+      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="120,74 150,64 150,94"/><polygon points="600,74 570,64 570,94"/></g>
+      <g stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"><line x1="150" y1="76" x2="260" y2="40"/><line x1="570" y1="76" x2="460" y2="40"/></g>
+      <g font-size="13"><text x="40" y="114">Backdrop light</text><text x="580" y="114">Backdrop light</text></g>
+      <circle cx="360" cy="150" r="18" fill="#000"/>
+      <text x="386" y="155" font-size="13">Person</text>
+      <line x1="360" y1="44" x2="360" y2="130" stroke="#0000BF" stroke-width="2"/>
+      <g fill="#0000BF"><polygon points="352,52 360,42 368,52"/><polygon points="352,122 360,132 368,122"/></g>
+      <text x="372" y="92" font-size="13" style="fill:#0000BF">Distance</text>
+      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="250,200 270,180 285,205"/></g>
+      <line x1="272" y1="192" x2="342" y2="158" stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="170" y="228" font-size="13">Light for the person</text>
+      <rect x="345" y="235" width="30" height="20" fill="#000"/><polygon points="352,235 360,222 368,235" fill="#000"/>
+      <text x="390" y="252" font-size="13">Camera</text>
+    </svg>
+    <figcaption><span class="no">Fig. 4</span>Light the backdrop and the person separately, and have the person stand away from the backdrop. The more even the backdrop, the less the person's shadow falls on it, and the less green bounces back onto the person, the easier the key.</figcaption>
+  </figure>
+  <p>First, light the backdrop evenly. If wrinkles or shadows make the brightness patchy, the dark areas won't key out. Stretch cloth as taut as possible. Second, keep the person away from the backdrop. Too close and their shadow falls on it, and the backdrop's green bounces onto them, turning hair and shoulders greenish. Third, keep the backdrop color out of what you film. Green clothes, obviously, but also glasses or shiny objects reflecting the backdrop will key out in those spots. Fourth, reduce motion blur. Blurred areas mix with the backdrop color, become semi-transparent and are hard to key.</p>
+  <p>One more thing: match the direction of the light on the person to the background you'll composite them into. "Light direction and shadows" from <a href="#composite-1">6.1</a> is the hardest thing to fix afterwards.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/LNvof0GZd8E?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="グリーンバックで大切なのは人物ライティング【クロマキー合成】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"What matters with a green screen is lighting the person [chroma key compositing]." About matching the lighting of the person, not just the backdrop, to the destination background. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Edge handling decides how natural it looks</h2>
+  <p><strong>Whether cut-out material looks natural depends heavily on how its outline is handled.</strong> Too crisp an edge looks like a paper cutout; too much blur makes the subject look as if it is melting. Hair and areas blurred by motion are especially hard.</p>
+  <p>Try to handle the hard parts with a single mask and something will break. One approach is to make separate masks, one that keys the core of the body cleanly and one that keys only the edges of the hair softly, and stack them.</p>
+  <p>The color cast where the backdrop's green bounces onto the subject's edges is called spill. After keying, removing the greenish tint left on the edges (spill suppression) makes the outline's color natural.</p>
+  <p>A final finishing touch is light wrap. In reality, light from a bright background wraps slightly around the outline of a person standing in front of it. Bleed a little of the destination background's brightness into the edges of the cut-out material and the subject looks as if standing in the background's light. Each of these makes edges glow or melt if overdone, so add them gradually while comparing with the original.</p>
+
+  <h2>Try it: make material with black paper</h2>
+  <p>Even without a backdrop, you can try a luminance key. In front of black paper or cloth, film white things lit by your phone's light (shapes cut from paper, steam, spilled powder and so on). Key them by brightness and layer them over other footage, and you have your own light or smoke materials. Compare this with layering the material using Screen or Add from <a href="#composite-1">6.1</a>, and see the difference.</p>
 </template>
 
-<template id="body-composite-3">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-3" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-3">  <p>Put text over handheld footage and the footage shakes while the text stays still, looking like a sticker on the screen. <strong>Text looks attached to the ground or a wall when it moves the same way as the things in the footage.</strong> The technique of reading motion in footage and making another material follow it is called tracking. Let's look in turn at what tracking different numbers of points tells you, how to read the camera's movement along with the space, and how to shoot footage that is easy to track.</p>
+
+  <h2>It looks attached because the motion matches</h2>
+  <p>The basis of tracking is choosing a distinct point in the footage (the corner of a pattern, a small mark, the edge of a letter and so on) and having the software follow where that point moves in each frame. Apply the motion it reads to text or an image, and it moves as if attached to that point.</p>
+  <p>The motion you can read changes with how many points you track.</p>
+  <figure class="fig" aria-label="Comparing one-, two- and four-point tracking. One point gives position only; two points give position, rotation and scale; four points give even the shape of a tilted surface">
+    <svg viewBox="0 0 720 250" role="img">
+      <g stroke="#000" stroke-width="1.5" fill="none"><rect x="20" y="20" width="210" height="170"/><rect x="255" y="20" width="210" height="170"/><rect x="490" y="20" width="210" height="170"/></g>
+      <rect x="60" y="80" width="60" height="40" fill="#0000BF" opacity=".25"/>
+      <rect x="130" y="110" width="60" height="40" fill="#0000BF"/>
+      <circle cx="90" cy="100" r="5" fill="#BF0000"/><circle cx="160" cy="130" r="5" fill="#BF0000"/>
+      <line x1="95" y1="103" x2="154" y2="127" stroke="#BF0000" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <rect x="290" y="85" width="70" height="30" fill="#0000BF" opacity=".25"/>
+      <circle cx="290" cy="85" r="5" fill="#BF0000"/><circle cx="360" cy="115" r="5" fill="#BF0000"/>
+      <g transform="rotate(-20 385 125)"><rect x="345" y="105" width="90" height="40" fill="#0000BF"/><circle cx="345" cy="105" r="5" fill="#BF0000"/><circle cx="435" cy="145" r="5" fill="#BF0000"/></g>
+      <polygon points="530,70 660,50 670,160 520,150" fill="#0000BF"/>
+      <g fill="#BF0000"><circle cx="530" cy="70" r="5"/><circle cx="660" cy="50" r="5"/><circle cx="670" cy="160" r="5"/><circle cx="520" cy="150" r="5"/></g>
+      <g font-size="16" text-anchor="middle"><text x="125" y="215">1 point: position</text><text x="360" y="215">2 points: + rotation, scale</text><text x="595" y="215">4 points: + tilted plane</text></g>
+      <g font-size="12" style="fill:#5C5C5C" text-anchor="middle"><text x="125" y="238">Pale box: first frame</text><text x="595" y="238">Screen inserts, sign replacement</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Track one point and you get position; track two and you also get rotation and scale. Track four and you get even the shape of a tilted board, so you can insert other footage into a phone screen or a sign.</figcaption>
+  </figure>
+  <p>If you just want text floating above a person's head, one point is enough. If the camera pushes in or tilts, track two points to match scale and rotation as well. To insert other footage into a poster on a wall or a phone screen, track the four corners. Tracking with four points is sometimes called corner pinning.</p>
+
+  <h2>Tracking whole surfaces: planar tracking</h2>
+  <p>When the four corners leave the frame or are hidden by fingers, point tracking breaks off. So there is a method that tracks the whole pattern of a flat surface instead of points. This is planar tracking. As long as part of the surface is visible it keeps tracking, so it suits replacing things on flat objects such as screens, signs, tabletops and floors.</p>
+  <p>When a hand or person passes in front of the surface, exclude that part from what is tracked with a mask (<a href="#composite-2">6.2</a>). Also cut the replacement footage out in the shape of the hand when you layer it, so it appears behind the hand in front.</p>
+
+  <h2>Reading the camera's movement through space</h2>
+  <p>From the movement of many points, you can also calculate how the camera that shot the footage moved, along with the space itself. This is camera tracking (match moving). Once you know the camera's position and direction in every frame, you can move a virtual 3DCG camera the same way, so you can composite 3DCG objects and 3D text as if placed in the live-action space: text standing on the ground, a character on a desk, a sign floating over a street.</p>
+  <p>Camera tracking can read space because of parallax. When the camera moves sideways, near things appear to move a lot and far things only a little. From this difference in movement, the software calculates how far away each point is.</p>
+  <figure class="fig" aria-label="When the camera moves sideways, a near point appears to move a lot and a far point only a little">
+    <svg viewBox="0 0 720 260" role="img">
+      <g fill="#000"><rect x="220" y="215" width="30" height="20"/><rect x="450" y="215" width="30" height="20"/></g>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="260" y1="225" x2="430" y2="225"/><polygon points="430,218 442,225 430,232"/></g>
+      <text x="350" y="252" font-size="13" text-anchor="middle">The camera moves sideways</text>
+      <circle cx="350" cy="150" r="10" fill="#BF0000"/>
+      <circle cx="350" cy="40" r="10" fill="#5C5C5C"/>
+      <g stroke="#D9D9D9" stroke-width="1.5"><line x1="235" y1="215" x2="350" y2="150"/><line x1="465" y1="215" x2="350" y2="150"/><line x1="235" y1="215" x2="350" y2="40"/><line x1="465" y1="215" x2="350" y2="40"/></g>
+      <g font-size="14"><text x="368" y="155" style="fill:#BF0000">Near point: moves a lot on screen</text><text x="368" y="45" style="fill:#5C5C5C">Far point: moves only a little on screen</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>When the camera's position changes, the direction to near and far things changes by different amounts. This difference is parallax, and camera tracking calculates depth from it.</figcaption>
+  </figure>
+  <p>That's why distances to objects can't be calculated from footage where the camera only pans left and right on a tripod. The camera's position doesn't change, so near and far things appear to move the same way. Tracking software manuals also say that pans, tilts and zooms alone can't reveal space; the camera has to actually move from place to place (according to the SynthEyes manual, "Shooting Requirements"). <strong>For scenes where you plan to place 3DCG, shoot with the camera itself moving, for example while walking.</strong></p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/EtdXy7kDW04?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="初めてのVFX【モーショントラッキング篇】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX [motion tracking] [beginners welcome]." The process from reading a live-action camera's movement to placing 3DCG. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Shooting footage that's easy to track</h2>
+  <p>Whether tracking works is largely decided at the shooting stage. The manual mentioned above lists: easy-to-track features should be clearly visible, those features should not all lie on the same plane, and light reflections should not be used as tracking points. Reflections slide across an object's surface as the camera moves, so they don't act as points attached to the object.</p>
+  <p>Areas with no pattern, such as a plain white wall or a blue sky, have no points to track. When you want to composite onto such places, sticking small crosses of tape on them gives the tracker something to follow. These marks are called tracking markers. Removing them later takes work, so keep them small and put them where they are easy to erase.</p>
+  <p>There are a few other things to watch for when shooting. The less motion blur, the clearer the points, so shoot somewhere as bright as possible. Don't zoom during a shot; when lens changes mix with camera movement, the calculation tends to go off. If you plan to match 3DCG, noting the focal length you shot at will make things easier later.</p>
+
+  <h2>Removing shake, adding shake</h2>
+  <p>Apply the motion read by tracking to the footage in reverse, and the shake stops. This is stabilization. Because the whole frame is shifted to hold a point still, the edges of the frame get cut off. You hide them by enlarging a little, which costs a little image quality. The shakier the footage, the more you have to enlarge.</p>
+  <p>Conversely, you sometimes add shake. Add slight handheld-style shake to motion graphics or 3DCG and it gains the raw feel of filmed footage. You can also apply shake read by tracking from live-action footage directly. Designing shake was covered in <a href="#motion-3">3.3</a>.</p>
+
+  <h2>If it slips, check by eye and fix</h2>
+  <p>Tracking errors show up in two ways. One is the material gradually sliding. The other is the material jittering. In both cases, stepping through frame by frame and checking whether the tracked point is in the right place will find the cause. It usually breaks down in frames where the tracked point left the frame, was hidden by something, or disappeared into motion blur.</p>
+  <p>Fix the position by hand in the frames that broke. Leave the parts that track automatically to the software, and have a person fix only the parts that broke. Finally, play it back and check by eye whether the attached material appears to move with the background.</p>
+
+  <h2>Try it: stand text on a desk</h2>
+  <p>Put a notebook on a desk, hold your phone and film the notebook while walking slowly sideways. Track the corners of the notebook and attach your name on top of it. If you can try camera tracking, also try having it read the space from footage of the same desk shot only panning left and right on a tripod. Compared with the footage shot while walking, the role of parallax becomes clear.</p>
 </template>
 
-<template id="body-composite-4">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-4" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-4">  <p>A 3DCG image can be exported as a single finished picture, or split by type of light or information into many separate images. Each of these separately exported images is called a render pass. From here, let's look at what splitting into passes lets you do, how to stack them to get back the original image, and how to think about placing 3DCG into live action. Specific steps within a 3DCG workflow are covered in the genres part, in <a href="#cg-8">3DCG compositing</a>.</p>
+
+  <h2>Splitting one image by type of light</h2>
+  <p>Light striking a 3DCG object can be divided into types: light scattered widely as the color of the surface (diffuse), reflections that shine on glossy areas, emission where the object itself glows, indirect light that bounces off objects to light their surroundings, and so on. Renderers can export each of these as a separate image.</p>
+  <figure class="fig render" aria-label="Diffuse, glossy and emission passes of the same scene, the result of adding the three, and an occlusion pass">
+    <div class="shots c3"><div class="shot"><img src="../img/blender/13b_diffuse.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Diffuse</span></div><div class="shot"><img src="../img/blender/13b_glossy.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Glossy</span></div><div class="shot"><img src="../img/blender/13b_emission.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Emission</span></div><div class="shot"><img src="../img/blender/13b_sum.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">The three added</span></div><div class="shot"><img src="../img/blender/13b_ao.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Occlusion (AO)</span></div></div>
+    <figcaption><span class="no">Fig. 1</span>The same scene exported by type of light. Adding the diffuse, glossy and emission passes gives the finished image, the fourth. Occlusion (AO) is a pass that darkens corners and contact points, and is multiplied rather than added. Which passes are split out, and what they are called, differs by software.</figcaption>
+  </figure>
+  <p>In many renderers, adding all the light passes together gets you back almost exactly to the finished image. If adding them restores the image, then before adding you can boost just one, or change its color. Boost only the glossy pass a little to bring out the sheen of metal; brighten only the emission to make a neon sign stand out. <strong>Adjustments that would take minutes or hours to re-render can be tried in seconds at the compositing stage.</strong></p>
+
+  <h2>Add light, multiply shadow</h2>
+  <p>Light passes are added because real light adds up. Light something with two lights and the brightness is the sum of both. In terms of the blend modes in <a href="#composite-1">6.1</a>, this is "Add." Passes that reduce light, on the other hand, such as ambient occlusion, which darkens corners and contact points, are combined by multiplication (Multiply). White areas stay the same, and only the dark areas darken.</p>
+  <p>For this addition to work correctly, the image values must be proportional to the amount of light: double the value, double the light. Values like this are called linear. Most images we see every day are recorded in a way suited to the human eye, giving more precision to dark areas, so they are not proportional to the amount of light. Add them as they are and the brightness comes out wrong (according to the OpenEXR documentation, "Scene-Linear Image Representation").</p>
+  <p>That's why passes are often exported as linear values in a format that can record fine numbers. OpenEXR, a format created by ILM in 1999 and released publicly in 2003, can record values with a wide range of brightness and can hold many passes, such as glossy, diffuse and <span class="noterm">transparency</span>, in a single file (according to the English Wikipedia article "OpenEXR").</p>
+
+  <h2>Passes that aren't color: depth, normal, ID</h2>
+  <p>Some passes record information rather than light.</p>
+  <figure class="fig render" aria-label="Depth, normal and ID passes of the same scene">
+    <div class="shots c3"><div class="shot"><img src="../img/blender/14b_depth.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Depth</span></div><div class="shot"><img src="../img/blender/14b_normal.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">Normal</span></div><div class="shot"><img src="../img/blender/14b_id.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ID</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>Information passes of the same scene as Fig. 1. In depth, the closer to the camera, the whiter. Normal records the direction surfaces face as color. ID paints each object a different color so that one can be selected in compositing (the colors in this figure have been repainted for legibility).</figcaption>
+  </figure>
+  <p>The depth pass records distance from the camera as brightness. With it you can, in compositing, make fog thicker with distance, or decide the focus distance afterwards and add blur. The normal pass records which direction an object's surface faces as color, and can be used when you want to change the lighting slightly at the compositing stage.</p>
+  <p>The ID pass paints each object or material a different color. At the compositing stage you can select "just this car" or "just this wall material" and adjust its color or brightness. There is also a system called Cryptomatte that lets you select automatically by object name. Since it saves selection work, it's handy to output an ID pass from the start.</p>
+
+  <h2>What passes can fix, and what they can't</h2>
+  <p>Passes can fix how things already drawn look: brightness, color, the strength of gloss, glow, blur, fog. <strong>They can't fix how the image itself is built: the shapes of objects, the camera position, the direction shadows fall.</strong> To change those, go back to the 3DCG and re-render.</p>
+  <p>Because splitting into passes lets you adjust quickly while watching the overall look, you can also work by not aiming for perfection at the render stage and leaving room to refine in compositing.</p>
+
+  <h2>Placing 3DCG into live action</h2>
+  <p>When placing 3DCG into live-action footage, the six points from <a href="#composite-1">6.1</a> (light direction, brightness range, color cast, focus, grain, motion) apply as they are. Match motion to the live-action camera with camera tracking (<a href="#composite-3">6.3</a>). For light, using an all-around photo taken at the location (an HDRI) as the 3DCG lighting makes it easier to light with the same direction and color as the live action.</p>
+  <p>Easy to overlook are the shadows a 3DCG object casts onto a live-action floor or desk. Without them, the object seems to float in the air. On the 3DCG side, place an invisible board with only the shape of the floor, and export just the shadow falling on it as a separate pass. Multiply that shadow pass onto the live-action floor and the object appears to sit on it.</p>
+  <figure class="fig render" aria-label="A 3DCG bust placed on a live-action background, compared with and without a floor shadow">
+    <div class="shots c2 wide"><div class="shot"><img src="../img/blender/16_no_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">No shadow</span></div><div class="shot"><img src="../img/blender/16_with_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">With shadow</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>A 3DCG bust placed using a live-action photo of a parking lot (an HDRI) for both background and light. On the left there is no shadow on the floor, so the bust seems to float. On the right only the shadow cast on an invisible floor is layered in, so the bust appears to stand on the ground.</figcaption>
+  </figure>
+
+  <h2>How finely to split</h2>
+  <p>The finer you split passes, the more freedom you have to adjust, but files multiply, management gets harder and there are more places to stack them wrongly. Start with three: the finished image, per-object IDs and depth. When you find something you want to adjust but can't reach, add the pass you need at that point.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/UCUXhXKDnWQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CG Compositing Series - 1.2 Categories of Passes" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"CG Compositing Series - 1.2 Categories of Passes." Organizes passes into categories such as light passes, information passes and selection passes.<a class="yt" href="https://www.youtube.com/watch?v=UCUXhXKDnWQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Try it: boost only the reflections</h2>
+  <p>If you make 3DCG, export a scene with one glossy object in it as two images: the finished image and the glossy pass. In compositing, brighten or tint only the glossy pass, and see how far the look changes without re-rendering. If you don't make 3DCG, read this as a guide to the examples in the 3DCG chapters of the genres part.</p>
 </template>
 
-<template id="body-composite-5">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-5" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-5">  <p>Once you've stacked, cut out and motion-matched your materials, the last step is to work on the frame as a whole. Matching colors and adding glow, blur and grain to pull separate materials together into a single image is called finishing. Finishing effects tend to make a video feel better the more you apply, so let's also cover what each effect is for and how to tell when it's too much.</p>
+
+  <h2>The order for matching color</h2>
+  <p>Color adjustment is easier to navigate if you think of it in three stages.</p>
+  <figure class="fig" aria-label="The three stages of color adjustment. 1: color correction, returning each material to correct color. 2: matching color between shots and materials. 3: color grading, creating the work's mood">
+    <svg viewBox="0 0 720 200" role="img">
+      <g stroke="#000" stroke-width="1.5" fill="none"><rect x="20" y="40" width="200" height="100"/><rect x="260" y="40" width="200" height="100"/><rect x="500" y="40" width="200" height="100"/></g>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="225" y1="90" x2="245" y2="90"/><polygon points="245,83 256,90 245,97"/><line x1="465" y1="90" x2="485" y2="90"/><polygon points="485,83 496,90 485,97"/></g>
+      <g font-size="16" style="fill:#0000BF"><text x="36" y="72">1 Correct</text><text x="276" y="72">2 Match</text><text x="516" y="72">3 Set the mood</text></g>
+      <g font-size="13"><text x="36" y="100">True whites and blacks</text><text x="36" y="122">(color correction)</text><text x="276" y="100">Match brightness and</text><text x="276" y="122">color across shots</text><text x="516" y="100">Decide the work’s colors</text><text x="516" y="122">(color grading)</text></g>
+      <text x="360" y="175" font-size="13" style="fill:#5C5C5C" text-anchor="middle">Work left to right. Doing 3 first hides mismatches in 1 and 2</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The three stages of color adjustment. First return each material to a correct state, then match the materials to each other, and finally decide the overall direction of color.</figcaption>
+  </figure>
+  <p>The first is color correction, returning each material to correct color. Fix brightness and color casts so that white things come out white and black things black. The idea of white balance was covered in <a href="#prep-3">1.3</a>. The second is matching brightness and color between shots and materials. If skin color changes every time the shot changes within the same scene, viewers feel as if the scene has changed. The work in <a href="#composite-1">6.1</a> of matching composited material to its background also belongs here.</p>
+  <p>The third is color grading, which creates the work's mood: warm and bright for a summer memory, drained and cold for a tense scene. What colors to choose connects to the roles of color in <a href="#visual-3">2.3</a>. If you reverse this order and apply mood colors from the start, mismatches between materials hide inside the color and become harder to fix later.</p>
+
+  <h2>Light bleed: glow</h2>
+  <p>Glow is an effect that adds a bleed of light around bright areas. It makes neon, screen light and strong light sources look as if they are really shining. Real camera lenses also record bleeding around strong light.</p>
+  <figure class="fig" aria-label="How glow is made. Take only the bright parts of the original, blur them, and add them back onto the original">
+    <svg viewBox="0 0 720 210" role="img">
+      <rect x="20" y="40" width="140" height="100" fill="#262626"/><rect x="60" y="80" width="60" height="12" fill="#fff"/>
+      <rect x="200" y="40" width="140" height="100" fill="#000"/><rect x="240" y="80" width="60" height="12" fill="#fff"/>
+      <defs><filter id="c5f" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+      <rect x="380" y="40" width="140" height="100" fill="#000"/><rect x="420" y="80" width="60" height="12" fill="#0000BF" filter="url(#c5f)"/><rect x="420" y="80" width="60" height="12" fill="#00BFBF" opacity=".6" filter="url(#c5f)"/>
+      <rect x="560" y="40" width="140" height="100" fill="#262626"/><rect x="600" y="80" width="60" height="12" fill="#00BFBF" filter="url(#c5f)"/><rect x="600" y="80" width="60" height="12" fill="#fff"/>
+      <g stroke="#0000BF" stroke-width="2.5" fill="#0000BF"><line x1="165" y1="90" x2="185" y2="90"/><polygon points="185,84 195,90 185,96"/><line x1="345" y1="90" x2="365" y2="90"/><polygon points="365,84 375,90 365,96"/><line x1="525" y1="90" x2="545" y2="90"/><polygon points="545,84 555,90 545,96"/></g>
+      <g font-size="14" text-anchor="middle"><text x="90" y="168">Original</text><text x="270" y="168">Bright parts only</text><text x="450" y="168">Blur</text><text x="630" y="168">Add to original</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>How glow works. Extract only the bright parts, blur them, and add them back onto the original with Add or Screen. Tint the blurred light and you can create the color of the light.</figcaption>
+  </figure>
+  <p>Once you understand the mechanism, you also understand the controls: above what brightness counts as light, how widely to blur, how strongly to add. If it washes faintly over the whole frame, the video looks whitish and fuzzy, so set the extraction threshold high enough that the effect appears only where you want things to shine.</p>
+
+  <h2>Blur</h2>
+  <p>Blur softens the image. It has three main roles. The first is creating depth. Blur the background and the distance to the in-focus subject is felt, drawing the eye to the subject (the discussion of gaze in <a href="#visual-1">2.1</a>). The second is expressing speed. Give fast-moving things motion blur (smearing in the direction of movement) and the motion looks smooth and its speed comes across. The third is reducing information. Blur the background when you want text read, and the text becomes easier to read.</p>
+  <p>Match blur to the depth of what you place. The farther something is in front of or behind the focus distance, the more it blurs. With the depth pass from <a href="#composite-4">6.4</a>, you can add distance-matched blur to 3DCG afterwards too.</p>
+
+  <h2>Grain, darkened edges and lens quirks</h2>
+  <p>Grain is an effect that adds the graininess of film or a camera. Apply the same grain to the whole frame and materials made separately hold together as if shot with the same camera. You could call it matching the "grain" point from <a href="#composite-1">6.1</a> across everything at the end.</p>
+  <p>A vignette slightly darkens the edges of the frame. It gives a feel of shooting with an old lens, and draws the eye toward the brighter center.</p>
+  <p>Other effects imitate the quirks of real lenses, such as chromatic aberration, where colors shift slightly at the edges of the frame, and the streaks of light (lens flare) when strong light enters the frame. 3DCG images never pass through a lens, so they can look too smooth and perfect. Adding just a little lens character gives them the feel of footage shot with a camera.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/iddqgKIsg38?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="LENS IMPERFECTIONS FOR REALISM IN COMPOSITING" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"LENS IMPERFECTIONS FOR REALISM IN COMPOSITING." About adding lens quirks such as chromatic aberration and vignetting in compositing to make images feel shot.<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What is it for?</h2>
+  <p>Finishing effects stay on course if you can put into words why you apply them. The reasons sort broadly into three.</p>
+  <p>The first is to draw the eye. Brighten around the subject, blur the background and darken the edges, and the eye goes naturally to the subject. The second is to unify texture. Apply grain and color across everything to pull separate materials into one work. The third is to create atmosphere. Glow, the direction of color and the coarseness of grain decide the work's era, temperature and mood.</p>
+  <p><strong>An effect that fits none of these three is an effect whose reason hasn't been decided yet.</strong> Take it off and compare; if you don't miss it, leave it off.</p>
+
+  <h2>Telling when it's too much</h2>
+  <p>While you work, your eyes get used to finishing effects and you keep wanting to make them stronger. It helps to have a few ways to check.</p>
+  <p>The first is to turn all effects off and compare. <strong>Check whether turning them on makes what you want to captivate with easier to see.</strong> If it doesn't, the effects have become the star. The second is to leave it for a while. Watching after a night's rest resets your accustomed eyes and makes overuse easier to spot. The third is to watch on a different screen. The screen you worked on and the screens viewers use, such as phones, show brightness and color differently. After exporting, watch it once on a phone.</p>
+  <p>Also keep in mind the image quality after uploading. Video sites compress footage to a small amount of data. Fine grain and smooth dark gradients tend to break up under compression into blocky noise. For work with heavy grain, it's reassuring to do a test upload and check how it breaks down.</p>
+
+  <h2>Finishing by genre</h2>
+  <p>What finishing centers on changes with the genre. In vlogs, it centers on matching color between scenes and creating the atmosphere of travel or daily life with color (<a href="#vlog-6">8A.6</a>). In lyric videos (moji PV) and motion graphics, paper or noise textures are often applied across everything to unify text, shapes and background into a single frame (<a href="#moji-6">8B.6</a>, <a href="#mg-6">8C.6</a>). In 3DCG, blur, glow and lens quirks are often added to give the feel of something shot with a camera (<a href="#cg-8">8G.8</a>).</p>
+
+  <h2>Try it: remove effects one at a time</h2>
+  <p>Take one scene from your own work with finishing effects applied. Turn the effects off one at a time and write down whether each is there for gaze, texture or atmosphere. If you find an effect that fits none of these, check whether the scene is better without it.</p>
 </template>
 
-<template id="body-composite-6">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#composite-6" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-composite-6">  <p>Compositing began not after the computer was invented but right after cinema was born. Stopping the camera to swap objects, exposing a single strip of film many times, hiding part of the frame and adding another image later: let's follow along a timeline how these ideas built up into today's compositing.</p>
+  <figure class="fig" aria-label="A timeline from 1895 to 2019: The Execution of Mary, Queen of Scots, The One-Man Band, the glass shot, King Kong, The Thief of Bagdad, Godzilla, the math of digital compositing, LED walls">
+    <svg viewBox="0 0 720 230" role="img">
+      <line x1="30" y1="110" x2="700" y2="110" stroke="#000" stroke-width="2"/>
+      <g fill="#0000BF"><circle cx="50" cy="110" r="7"/><circle cx="120" cy="110" r="7"/><circle cx="190" cy="110" r="7"/><circle cx="270" cy="110" r="7"/><circle cx="350" cy="110" r="7"/><circle cx="430" cy="110" r="7"/><circle cx="560" cy="110" r="7"/><circle cx="670" cy="110" r="7"/></g>
+      <g stroke="#0000BF" stroke-width="1.5"><line x1="50" y1="103" x2="50" y2="78"/><line x1="190" y1="103" x2="190" y2="78"/><line x1="350" y1="103" x2="350" y2="78"/><line x1="560" y1="103" x2="560" y2="78"/><line x1="120" y1="117" x2="120" y2="142"/><line x1="270" y1="117" x2="270" y2="142"/><line x1="430" y1="117" x2="430" y2="142"/><line x1="670" y1="117" x2="670" y2="142"/></g>
+      <g font-size="13" text-anchor="middle">
+        <text x="50" y="36">1895</text><text x="12" y="54" text-anchor="start">Stop and</text><text x="12" y="70" text-anchor="start">swap</text>
+        <text x="190" y="36">1907</text><text x="190" y="54">Painting</text><text x="190" y="70">on glass</text>
+        <text x="350" y="36">1940</text><text x="350" y="54">Keying on a</text><text x="350" y="70">blue backdrop</text>
+        <text x="560" y="36">1984</text><text x="560" y="54">The math of</text><text x="560" y="70">digital compositing</text>
+        <text x="120" y="162">1900</text><text x="120" y="180">Seven</text><text x="120" y="196">exposures</text>
+        <text x="270" y="162">1933</text><text x="270" y="180" font-style="italic">King Kong</text>
+        <text x="430" y="162">1954</text><text x="430" y="180" font-style="italic">Godzilla</text>
+        <text x="670" y="162">2019</text><text x="670" y="180">Shooting with</text><text x="670" y="196">LED walls</text>
+      </g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Stop, stack, hide, extract. The basic ideas of today's compositing were all in place in the film era. The later history is about those ideas moving into the computer, and then coming back to the shooting stage.</figcaption>
+  </figure>
+
+  <h2>Stop and swap (1895–)</h2>
+  <p>The history of compositing is often said to begin with Georges Méliès in France. Originally a magician who ran a theater, Méliès began making films in May 1896. By his own account, while filming in the street his camera jammed for a moment, and when he looked at the film shot after it restarted, an omnibus seemed to turn into a hearse and women into men. That, he said, gave him the idea for the stop trick: stopping the camera and swapping objects (according to the English Wikipedia article "Georges Méliès"). The only evidence for this story, however, is his own telling, and some say it may be invented (according to Senses of Cinema, "Georges Méliès").</p>
+  <p>What's more, the same trick had been used a year before Méliès. In <i>The Execution of Mary, Queen of Scots</i>, an 18-second film released by the Edison Company in the United States in August 1895, filming was stopped just before the beheading, the actor was replaced with a dummy, and filming resumed. It is considered the first known film to use special effects (according to the English Wikipedia article "The Execution of Mary, Queen of Scots (film)").</p>
+
+  <h2>Exposing one strip of film many times (1896–1902)</h2>
+  <p>Méliès matters to the history of compositing less for whether he invented tricks than for combining them, one after another, into finished works. Between 1896 and 1897 he built a studio with glass walls and ceiling in Montreuil, outside Paris, and shot a great many trick films there.</p>
+  <p>In <i>The Four Troublesome Heads</i> (1898), he rewound film shot against a black background and exposed it several times to create an image of his own heads lined up on a table. Black areas don't register on film, so another image can be layered there. Exposing a single strip of film many times like this is called multiple exposure (double exposure when it's twice). In <i>The One-Man Band</i> (1900), he rewound the film inside the camera six times to create an image of seven Méliès playing side by side. The chairs not yet filmed were kept unexposed by covering the front of the lens (according to the English Wikipedia articles "The Four Troublesome Heads" and "The One-Man Band"). Hiding part of the frame and exposing another image there later is exactly the idea of the masks in <a href="#composite-2">6.2</a>.</p>
+  <p>In May 1902, combining sets, painted backdrops and tricks, he made <i>A Trip to the Moon</i>, famous for the scene of a rocket lodging in the face of the moon.</p>
+
+  <h2>Putting another image where something was hidden (1903–1910s)</h2>
+  <p>In <i>The Great Train Robbery</i> (1903) (<a href="#edit-4">5.4</a>), separately shot footage of a train is set into the window of a scene inside the station. This method, filming with part of the frame hidden and then exposing other footage into the hidden part, is called matte compositing (according to PBS NOVA's special effects timeline).</p>
+  <p>In 1907, Norman Dawn used a glass shot in <i>Missions of California</i>. A pane of glass is set up between the camera and the real scenery, part of the scenery is painted onto the glass, and everything is recorded in a single take. It made it possible to show buildings or parts of landscapes that didn't actually exist by painting them in. Dawn later devised a method of painting part of the glass black to hide it and exposing a painting into it afterwards with another camera, and patented it in 1918 (according to the English Wikipedia article "Norman Dawn"). Because the painting could be added later, it didn't have to be finished on location.</p>
+
+  <h2>Cutting out moving things (1920s–1930s)</h2>
+  <p>Hiding part of a still landscape needs only one shape. The hard part is layering a moving person over a different background. The person's shape changes every frame, so the hiding shape must change every frame too. Moving stencils like this are called traveling mattes.</p>
+  <p><i>King Kong</i> (1933) threw every technique of its time at the screen. Kong was stop-motion, a puppet moved frame by frame by Willis O'Brien and his team, and the jungle scenery was built from multiple layers of paintings on glass. Rear projection, where footage is projected on a screen behind actors performing in front of it, was used even within small sets. For the hardest shots, combining people with separately filmed footage, two methods for making traveling mattes were used: the Dunning process and the Williams process (according to the English Wikipedia article "King Kong (1933 film)"). The Dunning process separated the two by lighting the person in front with yellow light and the background with strong blue light (according to Lensrentals, "A Brief History of Chromakeying").</p>
+  <p>To print many strips of film together onto one, an optical printer, combining a projector and a camera, was used. The first commercially sold model appeared in 1927, and during the Second World War Linwood Dunn designed a mass-produced model for the military's film units that could be delivered as soon as it was ordered (according to the English Wikipedia articles "Optical printer" and "Linwood G. Dunn"). Until digital compositing replaced it, most film compositing was done inside this machine.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/PI86SGgOqlc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="VFX History: Optical Printers" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"VFX History: Optical Printers." How optical printers work, and the steps of compositing in the film era.<a class="yt" href="https://www.youtube.com/watch?v=PI86SGgOqlc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Keying with colored backdrops (1940–1960s)</h2>
+  <p>For <i>The Thief of Bagdad</i> (1940), Larry Butler created a method of separating people filmed against a blue background by difference in color, and used it for compositing. It developed the traveling matte further and is considered the first true chroma key. The film won the Academy Award for special effects (according to the English Wikipedia articles "The Thief of Bagdad (1940 film)" and "Lawrence W. Butler").</p>
+  <p>Later, Petro Vlahos improved blue-screen compositing using color differences for <i>Ben-Hur</i> (1959). Vlahos also worked on Disney films with a method using a backdrop lit by yellow sodium lamps, and in <i>Mary Poppins</i> (1964) live-action people and animation were composited into the same frame (according to the English Wikipedia article "Petro Vlahos"). Sodium's yellow light is a narrow color that falls in a gap between the color layers of color film, so it doesn't register on the film recording the people, only on a second, dedicated film. The method began in Britain in the late 1950s and produced less color spill on edges than blue screens (according to the English Wikipedia article "Sodium vapor process").</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/M0SrjccY95U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Sodium Vapor Process Explained" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"Sodium Vapor Process Explained {Camera Tuesday Ep274}." Explains how people were separated using a yellow backdrop lit by sodium lamps.<a class="yt" href="https://www.youtube.com/watch?v=M0SrjccY95U" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Japanese tokusatsu (1954)</h2>
+  <p>In Japan, Eiji Tsuburaya headed the special effects for <i>Godzilla</i> (1954, directed by Ishirō Honda). Tsuburaya first considered stop-motion, but chose instead to have a person in a monster suit perform on miniature sets. This way of working later came to be called suitmation. The main shoot took 51 days, while the special effects shoot took 71 (according to the English Wikipedia article "Godzilla (1954 film)"). Japanese tokusatsu (special effects filmmaking), combining miniatures, suits and compositing, was handed down from here to monster films and television effects shows.</p>
+
+  <h2>Compositing inside the computer (late 1970s–1990s)</h2>
+  <p>At the end of the 1970s, Alvy Ray Smith and Ed Catmull at the New York Institute of Technology introduced the idea of the alpha channel, which records <span class="noterm">transparency</span> in an image (<a href="#composite-1">6.1</a>). In 1984, Thomas Porter and Tom Duff set out the math for layering images with alpha in their paper "Compositing Digital Images" (according to the English Wikipedia article "Alpha compositing"). The "layering" in today's compositing software is still based on this math.</p>
+  <p>There is no clear answer to which film first used digital compositing. The scene in <i>Young Sherlock Holmes</i> (1985) where a knight in a stained-glass window steps out of it is often cited, but others name different films (according to befores &amp; afters, "VFX firsts: what was the first film to use a digital composite?"). From the end of the 1980s, digital compositing began to replace optical compositing. <i>Who Framed Roger Rabbit</i> (1988) still needed the optical printer for more than 1,000 shots, but by the mid-1990s computer imagery had overtaken it (according to the English Wikipedia article "Optical printer").</p>
+
+  <h2>Compositing on set today (2019–)</h2>
+  <p>As digital compositing became the norm, it became common to shoot in front of green or blue backdrops and composite the background afterwards. Actors had to perform in front of an empty backdrop, imagining scenery they couldn't see.</p>
+  <p>For the series <i>The Mandalorian</i>, which began in 2019, the walls and ceiling of the studio were surrounded with huge LED screens showing 3DCG backgrounds during filming. The backgrounds were rendered live by a game engine, and their perspective changed with the camera's position (according to the English Wikipedia article "StageCraft"). Filming 3DCG backgrounds shown on screens like this, together with the action in front of the camera, is called virtual production. Instead of imagining in front of a backdrop, actors could perform while seeing the scenery. Like the rear projection in <i>King Kong</i>, the idea of projecting the background in front of the camera and filming it together has come back in a new form.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/gUnxzVOs3rk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Virtual Production of The Mandalorian Season One" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 3</span>"The Virtual Production of The Mandalorian Season One." Filming in a studio surrounded by LED walls.<a class="yt" href="https://www.youtube.com/watch?v=gUnxzVOs3rk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Ideas that haven't changed</h2>
+  <p>The tools have changed enormously, from film to computers and then to LED walls, but <strong>the basic ideas of compositing have hardly changed since Méliès's day.</strong> Hide part of the frame and layer another image there, separate by differences in color or brightness, match the light and motion of the materials being combined. Layers, masks, keying and tracking package 130 years of ingenuity into a form anyone can use.</p>
 </template>
 
 <template id="body-structure-1">
@@ -4625,43 +5066,43 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-alpha">
-  <svg viewBox="0 0 360 128" role="img" aria-label="色の画像に、白は見せて黒は隠す白黒の情報を合わせると、白い所だけが残る図">
+  <svg viewBox="0 0 360 128" role="img" aria-label="Combining a color image with black-and-white information, where white shows and black hides, leaves only the white areas">
 <defs><pattern id="tf-chk" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#D9D9D9"/><rect x="6" y="6" width="6" height="6" fill="#D9D9D9"/></pattern><radialGradient id="tf-al"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><radialGradient id="tf-res"><stop offset=".55" stop-color="#0000BF" stop-opacity="1"/><stop offset="1" stop-color="#0000BF" stop-opacity="0"/></radialGradient></defs>
 <rect x="8" y="12" width="96" height="84" fill="#0000BF"/>
 <rect x="132" y="12" width="96" height="84" fill="#000"/><circle cx="180" cy="54" r="36" fill="url(#tf-al)"/>
 <rect x="256" y="12" width="96" height="84" fill="url(#tf-chk)"/><circle cx="304" cy="54" r="36" fill="url(#tf-res)"/>
 <text x="118" y="60" font-size="18" text-anchor="middle">＋</text>
 <text x="242" y="60" font-size="18" text-anchor="middle">＝</text>
-<text x="56" y="118" font-size="12" text-anchor="middle">色</text>
-<text x="180" y="118" font-size="12" text-anchor="middle">白＝見せる・黒＝隠す</text>
-<text x="304" y="118" font-size="12" text-anchor="middle">結果</text>
+<text x="56" y="118" font-size="12" text-anchor="middle">Color</text>
+<text x="180" y="118" font-size="12" text-anchor="middle">White shows, black hides</text>
+<text x="304" y="118" font-size="12" text-anchor="middle">Result</text>
   </svg>
 </template>
 <template id="tipfig-feather">
-  <svg viewBox="0 0 360 136" role="img" aria-label="マスクの縁をぼかさない場合と、大きくぼかした場合の図">
+  <svg viewBox="0 0 360 136" role="img" aria-label="A mask edge with no blur and with heavy blur">
 <defs><filter id="tf-fe" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs>
 <rect x="8" y="10" width="160" height="96" fill="#D9D9D9"/><circle cx="88" cy="58" r="36" fill="#0000BF"/>
 <rect x="192" y="10" width="160" height="96" fill="#D9D9D9"/><circle cx="272" cy="58" r="36" fill="#0000BF" filter="url(#tf-fe)"/>
-<text x="88" y="128" font-size="13" text-anchor="middle">フェザー 0</text>
-<text x="272" y="128" font-size="13" text-anchor="middle">フェザー 大</text>
+<text x="88" y="128" font-size="13" text-anchor="middle">Feather 0</text>
+<text x="272" y="128" font-size="13" text-anchor="middle">Feather high</text>
   </svg>
 </template>
 <template id="tipfig-parallax">
-  <svg viewBox="0 0 360 160" role="img" aria-label="カメラが動くと近い物は大きく、遠い物は小さく動いて見える視差の図">
-<text x="180" y="14" font-size="11" text-anchor="middle" style="fill:#5C5C5C">カメラが横に動くと、近い物ほど大きく動いて見える</text>
+  <svg viewBox="0 0 360 160" role="img" aria-label="Parallax: when the camera moves, near things appear to move a lot and far things a little">
+<text x="180" y="14" font-size="11" text-anchor="middle" style="fill:#5C5C5C">When the camera moves sideways, nearer things seem to move more</text>
 <rect x="250" y="34" width="18" height="18" fill="#8080DF"/>
-<text x="276" y="48" font-size="12" text-anchor="start">遠い物</text>
+<text x="276" y="48" font-size="12" text-anchor="start">Far</text>
 <line x1="246" y1="60" x2="237.0" y2="60.0" stroke="#8080DF" stroke-width="3"/><polygon points="232.0,60.0 240.1,56.1 240.1,63.9" fill="#8080DF"/>
 <rect x="160" y="72" width="26" height="26" fill="#0000BF"/>
-<text x="194" y="90" font-size="12" text-anchor="start">近い物</text>
+<text x="194" y="90" font-size="12" text-anchor="start">Near</text>
 <line x1="156" y1="108" x2="111.0" y2="108.0" stroke="#0000BF" stroke-width="3"/><polygon points="106.0,108.0 114.1,104.1 114.1,111.9" fill="#0000BF"/>
 <g transform="translate(60 128) rotate(-90)"><rect x="-14" y="-10" width="22" height="20" fill="#000"/><polygon points="8,-6 20,-12 20,12 8,6" fill="#000"/></g>
 <line x1="84" y1="146" x2="145.0" y2="146.0" stroke="#5C5C5C" stroke-width="2"/><polygon points="150.0,146.0 141.9,149.9 141.9,142.1" fill="#5C5C5C"/>
-<text x="160" y="150" font-size="11" text-anchor="start" style="fill:#5C5C5C">カメラが動く</text>
+<text x="160" y="150" font-size="11" text-anchor="start" style="fill:#5C5C5C">Camera moves</text>
   </svg>
 </template>
 <template id="tipfig-vignette">
-  <svg viewBox="0 0 360 140" role="img" aria-label="画面の周りを少し暗くするビネットの図">
+  <svg viewBox="0 0 360 140" role="img" aria-label="A vignette slightly darkening the edges of the frame">
 <defs><radialGradient id="tf-vg" cx=".5" cy=".5" r=".72"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient></defs>
 <rect x="60" y="8" width="240" height="124" fill="#BFC8EF"/>
 <circle cx="180" cy="70" r="24" fill="#0000BF"/>
@@ -4677,13 +5118,13 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-depth">
-  <div class="ph"><figure><img src="../img/blender/14b_depth.webp" alt="" loading="lazy" decoding="async"><figcaption>深度パス（近いほど白い）</figcaption></figure></div>
+  <div class="ph"><figure><img src="../img/blender/14b_depth.webp" alt="" loading="lazy" decoding="async"><figcaption>Depth pass (nearer is whiter)</figcaption></figure></div>
 </template>
 <template id="tipfig-idmask">
-  <div class="ph"><figure><img src="../img/blender/14b_id.webp" alt="" loading="lazy" decoding="async"><figcaption>IDマスク（物ごとに色分け）</figcaption></figure></div>
+  <div class="ph"><figure><img src="../img/blender/14b_id.webp" alt="" loading="lazy" decoding="async"><figcaption>ID pass (a color per object)</figcaption></figure></div>
 </template>
 <template id="tipfig-passes">
-  <div class="ph"><figure><img src="../img/blender/13b_diffuse.webp" alt="" loading="lazy" decoding="async"><figcaption>拡散</figcaption></figure><figure><img src="../img/blender/13b_glossy.webp" alt="" loading="lazy" decoding="async"><figcaption>反射</figcaption></figure><figure><img src="../img/blender/13b_sum.webp" alt="" loading="lazy" decoding="async"><figcaption>足した画</figcaption></figure></div>
+  <div class="ph"><figure><img src="../img/blender/13b_diffuse.webp" alt="" loading="lazy" decoding="async"><figcaption>Diffuse</figcaption></figure><figure><img src="../img/blender/13b_glossy.webp" alt="" loading="lazy" decoding="async"><figcaption>Glossy</figcaption></figure><figure><img src="../img/blender/13b_sum.webp" alt="" loading="lazy" decoding="async"><figcaption>Added together</figcaption></figure></div>
 </template>
 <template id="tipfig-lens">
   <div class="ph"><figure><img src="../img/blender/28_lens_18mm.webp" alt="" loading="lazy" decoding="async"><figcaption>18mm</figcaption></figure><figure><img src="../img/blender/28_lens_50mm.webp" alt="" loading="lazy" decoding="async"><figcaption>50mm</figcaption></figure><figure><img src="../img/blender/28_lens_135mm.webp" alt="" loading="lazy" decoding="async"><figcaption>135mm</figcaption></figure></div>
@@ -4780,12 +5221,12 @@ var PARTS = [
   {id:"edit-4",pub:true,body:"body-edit-4",mins:8,title:"History: the discovery of editing",sub:"From the single shot to montage",summary:"From the single-shot era through the Brighton School's shot changes, Porter's The Great Train Robbery, Griffith's cross-cutting, Soviet montage, Godard's jump cuts, MTV and fast editing, to digital non-linear editing.",outline:["The single-shot era (1895–)", "Switching shots (around 1900)", "Telling stories by joining shots (1903–)", "Building tension by alternating (1909–1915)", "Creating meaning by juxtaposition (late 1910s–1920s)", "Breaking the pattern (1960)", "Editing speeds up (1980s–)", "Toward an age when anyone can edit digitally (1990s–)"],further:["intro-2a","sound-5","motion-4"]}
  ]},
  {id:"composite",name:"Compositing",desc:"Stacking layers, building images from materials, and finishing them.",articles:[
-  {id:"composite-1",pub:true,body:"body-composite-1",mins:7,title:"Compositing",sub:"Thinking of the image in layers",summary:"",further:["prep-3","composite-2","moji-6"]},
-  {id:"composite-2",pub:true,body:"body-composite-2",mins:7,title:"Masks and keying",sub:"Cutting out and fitting in",summary:"",further:["composite-1","visual-5","yukkuri-4"]},
-  {id:"composite-3",pub:true,body:"body-composite-3",mins:7,title:"Tracking",sub:"Following the motion",summary:"",further:["motion-3","composite-4","vlog-3"]},
-  {id:"composite-4",pub:true,body:"body-composite-4",mins:7,title:"Compositing render passes",sub:"Finishing 3DCG in compositing",summary:"",further:["cg-7","cg-8","composite-3"]},
-  {id:"composite-5",pub:true,body:"body-composite-5",mins:7,title:"Finishing",sub:"Glow, blur and color correction",summary:"",further:["visual-3","vlog-6","mg-6"]},
-  {id:"composite-6",pub:true,body:"body-composite-6",mins:8,title:"History: trick photography",sub:"From Méliès",summary:"",further:["intro-2a","edit-4","motion-4"]}
+  {id:"composite-1",pub:true,body:"body-composite-1",mins:7,title:"Compositing",sub:"Thinking of the image in layers",summary:"Stacking layers from back to front, alpha channels that hold transparency, lightening and darkening blend modes, six reasons a composite looks pasted on (light direction and shadows, brightness range, color cast, focus, grain, motion), and compositing to blend in versus compositing to show.",outline:["Layers stack from back to front", "Materials with transparency: the alpha channel", "Blend modes: lightening and darkening", "Six reasons a composite looks pasted on", "Compositing to blend in, compositing to show", "Try it: put an object from one photo into another"],further:["prep-3","composite-2","moji-6"]},
+  {id:"composite-2",pub:true,body:"body-composite-2",mins:7,title:"Masks and keying",sub:"Cutting out and fitting in",summary:"Masks as black-and-white stencils and feather, rotoscoping by drawing, chroma and luminance keys that extract by color or brightness, choosing green or blue, how much the shoot decides, and edge handling such as spill suppression and light wrap.",outline:["A mask is a black-and-white stencil", "Cutting by drawing: rotoscoping", "Extracting by color or brightness: keying", "Green or blue?", "A clean key is mostly decided at the shoot", "Edge handling decides how natural it looks", "Try it: make material with black paper"],further:["composite-1","visual-5","yukkuri-4"]},
+  {id:"composite-3",pub:true,body:"body-composite-3",mins:7,title:"Tracking",sub:"Following the motion",summary:"What tracking one, two or four points tells you, planar tracking of whole surfaces, camera tracking that reads space from parallax, shooting footage that's easy to track, stabilizing and adding shake, and fixing slips.",outline:["It looks attached because the motion matches", "Tracking whole surfaces: planar tracking", "Reading the camera's movement through space", "Shooting footage that's easy to track", "Removing shake, adding shake", "If it slips, check by eye and fix", "Try it: stand text on a desk"],further:["motion-3","composite-4","vlog-3"]},
+  {id:"composite-4",pub:true,body:"body-composite-4",mins:7,title:"Compositing render passes",sub:"Finishing 3DCG in compositing",summary:"Render passes that split a 3DCG image by type of light, why light is added and shadow multiplied and what linear values are, depth, normal and ID passes, what passes can and can't fix, shadows when placing 3DCG into live action, and how finely to split.",outline:["Splitting one image by type of light", "Add light, multiply shadow", "Passes that aren't color: depth, normal, ID", "What passes can fix, and what they can't", "Placing 3DCG into live action", "How finely to split", "Try it: boost only the reflections"],further:["cg-7","cg-8","composite-3"]},
+  {id:"composite-5",pub:true,body:"body-composite-5",mins:7,title:"Finishing",sub:"Glow, blur and color correction",summary:"Three stages of matching color (correction, matching, grading), how glow works, the three roles of blur, grain, vignettes and lens quirks, what each effect is for, telling when it's too much, and finishing by genre.",outline:["The order for matching color", "Light bleed: glow", "Blur", "Grain, darkened edges and lens quirks", "What is it for?", "Telling when it's too much", "Finishing by genre", "Try it: remove effects one at a time"],further:["visual-3","vlog-6","mg-6"]},
+  {id:"composite-6",pub:true,body:"body-composite-6",mins:8,title:"History: trick photography",sub:"From Méliès",summary:"From the stop trick that predates Méliès, Méliès's multiple exposures, matte compositing and the glass shot, King Kong and the optical printer, blue and sodium-yellow backdrops, Godzilla's tokusatsu, and digital compositing, to filming with LED walls today.",outline:["Stop and swap (1895–)", "Exposing one strip of film many times (1896–1902)", "Putting another image where something was hidden (1903–1910s)", "Cutting out moving things (1920s–1930s)", "Keying with colored backdrops (1940–1960s)", "Japanese tokusatsu (1954)", "Compositing inside the computer (late 1970s–1990s)", "Compositing on set today (2019–)", "Ideas that haven't changed"],further:["intro-2a","edit-4","motion-4"]}
  ]},
  {id:"structure",name:"Structure",desc:"Designing time across a whole piece. What to show, and in what order.",articles:[
   {id:"structure-1",pub:true,body:"body-structure-1",mins:7,title:"Deciding what to captivate with",sub:"Where structure starts",summary:"",further:["intro-1","visual-2","mg-2"]},
@@ -4988,6 +5429,41 @@ var GLOSSARY=[
  {"t": "average shot length", "d": "The running time of a work divided by its number of shots: the average length of one shot.", "l": "edit-3"},
  {"t": "Brighton School", "d": "Filmmakers around Brighton, England, who experimented with switching shots around 1900.", "l": "edit-4"},
  {"t": "French New Wave", "a": ["Nouvelle Vague"], "d": "A new wave of films by young French directors from the late 1950s into the 1960s, known for pattern-breaking techniques such as the jump cut.", "l": "edit-4"},
+ {"t": "compositing", "a": ["Compositing"], "d": "Layering several materials (layers) into a single image. Also refers to the whole process.", "l": "composite-1"},
+ {"t": "render pass", "a": ["render passes"], "img": "tipfig-passes", "d": "In 3DCG, an image exported for one element such as color, shadow or reflection, so each can be adjusted separately in compositing.", "l": "composite-4"},
+ {"t": "layer", "a": ["layers"], "d": "A level that makes up the frame. Keeping each material on its own layer lets you move or adjust it separately.", "l": "composite-1"},
+ {"t": "blend mode", "a": ["blend modes", "Blend modes"], "d": "How an upper layer is mixed into the layers below, such as Screen (lightens) or Multiply (darkens).", "l": "composite-1"},
+ {"t": "mask", "a": ["masks"], "img": "tipfig-alpha", "d": "A stencil that decides which parts of a layer are shown and which are hidden.", "l": "composite-2"},
+ {"t": "keying", "d": "Cutting out material automatically using color or brightness as the cue.", "l": "composite-2"},
+ {"t": "chroma keying", "a": ["chroma key"], "d": "Cutting out by removing only the color of a green or blue backdrop.", "l": "composite-2"},
+ {"t": "rotoscoping", "d": "Redrawing the shape of a mask frame by frame to follow a moving subject.", "l": "composite-2"},
+ {"t": "tracking", "d": "Technology that reads motion in footage and makes another material follow it.", "l": "composite-3"},
+ {"t": "camera tracking", "a": ["match moving"], "d": "Calculating the movement of the camera that shot the footage, along with the space, from the movement of many points.", "l": "composite-3"},
+ {"t": "glow", "a": ["Glow"], "d": "An effect that adds a bleed of light around bright areas.", "l": "composite-5"},
+ {"t": "color correction", "d": "Adjusting a material's color and brightness back to a correct state, and making them consistent.", "l": "composite-5"},
+ {"t": "color grading", "d": "Adjusting the overall direction of color to suit the mood of the work.", "l": "composite-5"},
+ {"t": "stop trick", "d": "A trick shot where the camera is stopped and objects swapped, so things seem to change in an instant.", "l": "composite-6"},
+ {"t": "double exposure", "d": "Exposing the same film twice so that images are layered.", "l": "composite-6"},
+ {"t": "alpha channel", "img": "tipfig-alpha", "d": "A value given to each point of an image saying how opaque it is. White is opaque, black is transparent.", "l": "composite-1"},
+ {"t": "luminance keying", "a": ["luminance key"], "d": "Cutting out using brightness as the cue, removing only dark (or bright) areas.", "l": "composite-2"},
+ {"t": "feather", "img": "tipfig-feather", "d": "How much the edge of a mask is blurred. The larger it is, the more softly the border melts away.", "l": "composite-2"},
+ {"t": "spill", "d": "A color cast where the backdrop's color bounces onto the edges of the subject.", "l": "composite-2"},
+ {"t": "light wrap", "d": "Bleeding a little of the destination background's brightness into the edges of cut-out material.", "l": "composite-2"},
+ {"t": "planar tracking", "d": "Tracking the whole pattern of a flat surface instead of points. Suited to replacing screens and signs.", "l": "composite-3"},
+ {"t": "parallax", "img": "tipfig-parallax", "d": "When the camera's position changes, near things appear to move a lot and far things only a little.", "l": "composite-3"},
+ {"t": "tracking markers", "d": "Small marks stuck on the set during shooting to give the tracker something to follow.", "l": "composite-3"},
+ {"t": "stabilization", "d": "Stopping shake in footage by applying the shake that was read in reverse.", "l": "composite-3"},
+ {"t": "ID pass", "a": ["Cryptomatte"], "img": "tipfig-idmask", "d": "In 3DCG, a pass that paints each object or material a different color, so one can be selected in compositing.", "l": "composite-4"},
+ {"t": "depth pass", "img": "tipfig-depth", "d": "A pass recording distance from the camera as brightness. Fog or blur can be added afterwards.", "l": "composite-4"},
+ {"t": "grain", "a": ["Grain"], "d": "The graininess of film or a camera. Adding it across everything helps materials blend.", "l": "composite-5"},
+ {"t": "vignette", "img": "tipfig-vignette", "d": "An effect that slightly darkens the edges of the frame, drawing the eye toward the center.", "l": "composite-5"},
+ {"t": "chromatic aberration", "d": "A lens quirk where colors shift slightly, especially at the edges of the frame.", "l": "composite-5"},
+ {"t": "glass shot", "d": "A method of setting a pane of glass between the camera and the scenery, painting in part of the scenery, and recording it in one take.", "l": "composite-6"},
+ {"t": "traveling matte", "a": ["traveling mattes"], "d": "A stencil that changes every frame to match the shape of a moving subject, used to layer a moving person over another background.", "l": "composite-6"},
+ {"t": "optical printer", "d": "A machine combining a projector and a camera to print several strips of film together.", "l": "composite-6"},
+ {"t": "multiple exposure", "d": "Exposing a single strip of film many times so that images are layered.", "l": "composite-6"},
+ {"t": "virtual production", "d": "Showing 3DCG backgrounds on LED screens and filming them together with the action in front of the camera.", "l": "composite-6"},
+ {"t": "OpenEXR", "d": "An image format that keeps brightness information without clipping. It can hold several render passes in one file.", "l": "composite-4"},
  {"t": "hook", "d": "Something at the very start that grabs the audience's attention.", "l": "structure-2"},
  {"t": "on-screen text", "d": "Text overlaid on the picture (telop in Japanese), used to make speech readable or to add emphasis.", "l": "cut-4"},
  {"t": "Pinterest", "d": "A service for collecting and browsing images such as posters, logos, diagrams and color palettes. Saved images can be organized into boards.", "l": "mg-1", "u": "https://www.pinterest.com/", "un": "Pinterest"},
