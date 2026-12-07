@@ -2890,27 +2890,378 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cut-1">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-1" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Clips (kirinuki, <span lang="ja">切り抜き</span>, literally "cutouts") are a genre where you pick the fun moments out of long streams or videos, re-edit them short, and deliver them. They bring the best moments to people who don't have time to watch the whole original. The heart of the work is what you choose from footage that already exists, and how you re-tell the original context. Let's go through, in order, where clips came from, what they captivate with, the key elements, the production flow, suitable tools and what to use as reference.</p>
+
+  <h2>Where clips came from</h2>
+  <p>Editing that collects only the best scenes of long programs has existed for a long time as TV digests and recap episodes. Clips became a genre of their own online once live streaming spread. A single stream often runs one to three hours, which is hard to watch in full afterwards. So videos pulling out just the few fun minutes became an entry point for people who hadn't watched the original.</p>
+  <p>Around 2020–2021, channels clipping what streamers and performers said multiplied rapidly on YouTube. At first they spread in a form close to unauthorized reposting, but eventually streamers began officially approving clips and sharing ad revenue with the people who made them (authorized clips). A 2022 article noted that popular clips ran about 5 to 20 minutes, with some examples watched more than the original stream. In the VTuber world, fans who want to spread the appeal of the performer they support often make clips as volunteers.</p>
+  <p>As clips multiplied, streamers' side began to set rules. COVER Corporation, which runs hololive, published guidelines for clip videos on June 15, 2022, and ANYCOLOR Inc., which runs NIJISANJI, began requiring clip makers to register in advance with its guideline revision of May 23, 2025. Some streamers run their own official clip channels. Clips have become a genre made within the original streamer's rules (<a href="#cut-6">8F.6</a>).</p>
+
+  <h2>What clips captivate with</h2>
+  <p>Clip work divides into two jobs: choosing and re-telling (Fig. 1). Choosing means finding scenes in the long original whose fun still comes across when shortened. Re-telling means filling in the setup, rearranging the order, and adding on-screen text and sound effects so people who didn't watch the original can follow the scene.</p>
+  <figure class="fig" aria-label="The two jobs of clipping: choosing scenes from a long original stream, filling in the setup and rearranging them into a short video">
+    <svg viewBox="0 0 720 220" role="img">
+      <text x="30" y="30" font-size="13">Stream (2 hrs)</text>
+      <rect x="30" y="40" width="660" height="26" fill="#D9D9D9"/>
+      <g fill="#32006A"><rect x="140" y="40" width="26" height="26"/><rect x="330" y="40" width="40" height="26"/><rect x="520" y="40" width="20" height="26"/></g>
+      <g font-size="12" text-anchor="middle"><text x="153" y="84" style="fill:#5C5C5C">Setup</text><text x="350" y="84" style="fill:#5C5C5C">Best moment</text><text x="530" y="84" style="fill:#5C5C5C">Payoff</text></g>
+      <text x="160" y="30" font-size="12" style="fill:#5C5C5C">① Choose: find what still works short (8F.2)</text>
+      <path d="M153,94 C153,130 215,130 215,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M350,94 C350,130 170,120 170,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M530,94 C530,130 278,120 278,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="306" y="173" font-size="12" style="fill:#5C5C5C">② Re-tell: rearrange, add setup (8F.3, 8F.4)</text>
+      <text x="30" y="172" font-size="13">Clip (3 min)</text>
+      <rect x="150" y="155" width="40" height="26" fill="#32006A" opacity=".55"/>
+      <rect x="190" y="155" width="12" height="26" fill="#BFBF00"/>
+      <rect x="202" y="155" width="26" height="26" fill="#32006A"/>
+      <rect x="228" y="155" width="40" height="26" fill="#32006A"/>
+      <rect x="268" y="155" width="20" height="26" fill="#32006A"/>
+      <g font-size="11" text-anchor="middle"><text x="170" y="200" style="fill:#5C5C5C">Teaser</text><text x="196" y="214" style="fill:#5C5C5C">Setup text</text><text x="248" y="200" style="fill:#5C5C5C">Main</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The two jobs of clipping (this site's breakdown). Clips don't always follow the original order; they often show a bit of the highlight first and then go back to the setup.</figcaption>
+  </figure>
+  <p>What viewers enjoy is the original stream's best moment itself. <strong>A clip's job is to deliver the fun that was in the original, in a short time, without dropping any of it.</strong> In terms of the introduction's central definition (<a href="#intro-1">0.1</a>), you first decide what exactly is fun about the scene, then shape the range you choose, how you fill in the setup and how much text you add toward that.</p>
+
+  <h2>Key elements: structure, hook, editing</h2>
+  <p>Of the six elements in the main parts, three carry the most weight in clips (Fig. 2). The first is structure: deciding which scenes to choose and in what order to place them (<a href="#structure-1">7.1</a>). The second is the hook: making people want to keep watching within the first few seconds (<a href="#structure-2">7.2</a>). The third is editing: tightening pauses to create tempo (<a href="#edit-3">5.3</a>). The montage idea that arrangement changes meaning (<a href="#edit-2">5.2</a>) is tied both to what makes clips fun and to what makes them risky.</p>
+  <figure class="fig" aria-label="The weight of the six parts in clips. Editing and structure are large; image (on-screen text) and sound are medium; motion and compositing are small">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">Image (text)</text><text x="120" y="82">Motion</text><text x="120" y="120">Sound</text><text x="120" y="158">Editing</text><text x="120" y="196">Compositing</text><text x="120" y="234">Structure</text></g>
+      <rect x="140" y="26" width="330" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="120" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="270" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="540" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="140" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="500" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="480" y="44">Speech and emphasis text, thumbnail</text><text style="fill:#5C5C5C" x="270" y="82">Zooms, shakes</text><text style="fill:#5C5C5C" x="420" y="120">SFX, even out volume</text><text style="fill:#5C5C5C" x="290" y="196">Overlaying text</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>The weight of each part in clips (this site's estimate, not a measured figure). You don't shoot the picture, so the Image part mainly means on-screen text and thumbnail text.</figcaption>
+  </figure>
+
+  <h2>The production flow</h2>
+  <p>From here we go in this order: finding the highlights (<a href="#cut-2">8F.2</a>) → re-cutting the context (<a href="#cut-3">8F.3</a>) → on-screen text and sound effects (<a href="#cut-4">8F.4</a>) → titles and thumbnails (<a href="#cut-5">8F.5</a>) → sources and rights (<a href="#cut-6">8F.6</a>) (Fig. 3). However, <strong>check the rights first.</strong> If you don't read beforehand whether the streamer allows clips and on what conditions, you may find out after making it that you can't post it.</p>
+  <figure class="fig" aria-label="The clip production flow: read the guidelines, find the highlights, re-cut the context, add text and sound effects, make the title and thumbnail, post">
+    <svg viewBox="0 0 720 170" role="img">
+      <rect x="20" y="50" width="100" height="50" fill="#fff" stroke="#32006A" stroke-width="2"/>
+      <g fill="#32006A"><rect x="140" y="50" width="130" height="50"/><rect x="290" y="50" width="130" height="50"/><rect x="440" y="50" width="130" height="50"/><rect x="590" y="50" width="110" height="50"/></g>
+      <polygon points="124,69 136,75 124,81" fill="#5C5C5C"/><polygon points="274,69 286,75 274,81" fill="#5C5C5C"/><polygon points="424,69 436,75 424,81" fill="#5C5C5C"/><polygon points="574,69 586,75 574,81" fill="#5C5C5C"/>
+      <g font-size="13" text-anchor="middle"><text x="70" y="72">Read the</text><text x="70" y="90">guidelines</text><text style="fill:#fff" x="205" y="80">Find highlights</text><text style="fill:#fff" x="355" y="80">Re-cut context</text><text style="fill:#fff" x="505" y="80">Text &amp; SFX</text><text style="fill:#fff" x="645" y="72">Title &amp;</text><text style="fill:#fff" x="645" y="90">thumbnail</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="70" y="38">8F.6</text><text style="fill:#5C5C5C" x="205" y="38">8F.2</text><text style="fill:#5C5C5C" x="355" y="38">8F.3</text><text style="fill:#5C5C5C" x="505" y="38">8F.4</text><text style="fill:#5C5C5C" x="645" y="38">8F.5</text></g>
+      <path d="M505,104 C505,150 355,150 355,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="349,114 355,102 361,114" fill="#5C5C5C"/>
+      <text x="430" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">If something doesn't come across on a run-through, go back to cutting</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>The clip production flow. The rights chapter (8F.6) is placed last in this genre, but in practice you read it first.</figcaption>
+  </figure>
+
+  <h2>Suitable tools</h2>
+  <p>Clipping centers on finding and cutting the parts you'll use from long footage and adding a lot of speech captions, so editors that handle long footage lightly and let you add text efficiently suit it.</p>
+  <ul>
+    <li><b>Premiere Pro</b>: subscription-based. It can transcribe speech, and you can use the transcript as a draft for captions. Caption styles are easy to save and reuse. It's also widely used professionally.</li>
+    <li><b>DaVinci Resolve</b>: even the free version takes you from cutting to audio adjustment in one app. It makes it easy to put long footage on the timeline and quickly cut out only the parts you use.</li>
+    <li><b>AviUtl</b>: a free video editor distributed by KEN-kun, for Windows only. You can craft caption styles in detail with scripts and plugins.</li>
+  </ul>
+  <p>Some creators add software that automatically makes subtitles from speech (such as Vrew) to draft captions. In any tool, always check automatically transcribed text by eye (<a href="#cut-4">8F.4</a>). The ideas apply in any tool, so it's fine to start with whatever editor you have.</p>
+
+  <h2>What to use as reference</h2>
+  <p>The best reference is other clips and their original streams. When you find a popular clip, watch the same scene in the original stream too and compare where it starts and ends, what was cut and what was added. You can't tell what was cut by watching only the clip, so watching it side by side with the original is the best lesson.</p>
+  <p>The editing of TV variety shows is also a good reference. Choosing the fun parts from long recordings and pointing out the laughs with on-screen text and sound effects is a skill long refined on TV. But TV editing assumes scripts and writers, so copying it directly can add too much for a clip (<a href="#cut-4">8F.4</a>).</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/tVSb_3m5jLo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ワイテルズ切り抜き】きりやんさん編集動画の魅力✨【#くりっぽ】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Wythels clips] The appeal of Kiriyan's edited videos" (WT Maniac Clips, an unofficial Wythels clip channel). An example from an unofficial clip channel. Look at what it keeps and what kind of text it adds. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=tVSb_3m5jLo" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Try it: clip one minute from your own long video</h2>
+  <p>The first exercise is to run once through choosing and re-telling, using material with no rights worries.</p>
+  <ol>
+    <li>Record yourself for about 30 minutes, with audio, talking while playing a game or chatting about a topic you like.</li>
+    <li>While watching the recording, note the times of at least five fun moments (<a href="#cut-2">8F.2</a>).</li>
+    <li>Choose one, decide what setup someone who hasn't seen the recording needs, and cut it to under a minute (<a href="#cut-3">8F.3</a>).</li>
+    <li>Add speech captions, and add emphasis at just one laugh point (<a href="#cut-4">8F.4</a>).</li>
+    <li>Make a title and thumbnail (<a href="#cut-5">8F.5</a>).</li>
+    <li>After a day or so, watch it again as if you'd never seen the recording, and check whether it's clear what makes the scene fun. Also check that nothing makes you look as if you said something you didn't.</li>
+  </ol>
 </template>
 
 <template id="body-cut-2">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-2" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Most of a clip is decided by which scene you choose. However much you work on on-screen text and sound effects, it won't land if the scene itself isn't fun. Let's go through how to pick candidates from a long original, the kinds of highlights, how to tell whether a scene still works when shortened, and how to decide the length.</p>
+
+  <h2>Picking candidates from the original</h2>
+  <p>As you watch the original stream, note the times of scenes you found funny, surprising or moving. Write not just the time but a few words on what happened. Something like "1:12:30 everyone freezes at the penalty-game answer" lets you compare candidates without rewatching. At first pick generously without hesitating, and narrow down later.</p>
+  <p>Besides your own sense, the reactions of people who were watching are clues too (Fig. 1). Where the stream's chat or comments suddenly surge is where many people reacted. On YouTube, some videos show the most replayed parts as peaks above the seek bar (a feature officially introduced in May 2022). But the parts everyone reacted to have often already been chosen by other clips. If you also keep candidates that you found fun but that didn't get much attention, your clip will stand apart.</p>
+  <figure class="fig" aria-label="Clues to highlights: within the stream's timeline, places where the volume of chat and the most-replayed peaks overlap become candidates">
+    <svg viewBox="0 0 720 220" role="img">
+      <text x="30" y="26" font-size="13">Chat volume</text>
+      <path d="M30,90 L80,84 L120,86 L150,60 L170,82 L240,80 L300,78 L330,40 L360,74 L420,80 L480,82 L520,70 L540,84 L600,82 L640,50 L660,80 L690,82" fill="none" stroke="#BF00BF" stroke-width="2"/>
+      <text x="30" y="122" font-size="13">Most replayed</text>
+      <path d="M30,190 L120,188 L150,170 L180,188 L300,186 L330,140 L360,184 L500,186 L520,180 L540,186 L690,188" fill="none" stroke="#00BFBF" stroke-width="2"/>
+      <line x1="30" y1="200" x2="690" y2="200" stroke="#000"/>
+      <g font-size="12" style="fill:#5C5C5C" text-anchor="middle"><text x="30" y="214">0:00</text><text x="690" y="214">2:00:00</text></g>
+      <g fill="#32006A" opacity=".18"><rect x="312" y="30" width="36" height="170"/><rect x="132" y="30" width="36" height="170"/></g>
+      <rect x="622" y="30" width="36" height="170" fill="none" stroke="#32006A" stroke-dasharray="4 3"/>
+      <g font-size="12"><text x="352" y="56" style="fill:#32006A">Both high: strong candidate</text><text x="466" y="120" style="fill:#5C5C5C">Only chat high:</text><text x="466" y="136" style="fill:#5C5C5C">maybe just the mood</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Clues to highlights (a schematic for explanation). High numbers are a rough guide to candidates, not the deciding factor. In the end, watch it yourself and decide by whether it's fun when shortened.</figcaption>
+  </figure>
+
+  <h2>Kinds of highlights</h2>
+  <p>Sorting candidates by what makes them fun makes it easier both to choose and to re-tell. Scenes often chosen for clips include:</p>
+  <ul>
+    <li><b>Laughs</b>: slips of the tongue, unexpected comebacks, surprising failures.</li>
+    <li><b>Surprise</b>: big comebacks in a game, unexpected announcements, coincidences.</li>
+    <li><b>Emotion</b>: moments of real joy, frustration or tears that show the streamer's true self.</li>
+    <li><b>Skill</b>: visible ability such as great play, singing or drawing.</li>
+    <li><b>Talk</b>: a coherent story about their views or experiences.</li>
+    <li><b>Relationships</b>: closeness and banter that show in exchanges with co-stars.</li>
+  </ul>
+  <p>The kind changes what you add when re-telling. For laughs, the timing between setup and payoff matters (<a href="#cut-3">8F.3</a>); for skill, showing where on screen to look matters; for talk, whether the story still holds together with the middle tightened matters.</p>
+
+  <h2>Checking it still works short</h2>
+  <p>Check whether each candidate's fun still comes across when you cut what comes before and after. The guide is how much setup you need to get the fun (Fig. 2). A scene that needs almost no setup becomes a clip as is. Even with a long setup, it's usable if one line of text can fill it in. A scene you can't follow without knowing everything from tens of minutes earlier is hard to clip.</p>
+  <figure class="fig" aria-label="Sorting candidates: very fun with little setup suits clips best; long setup and weak fun doesn't suit them">
+    <svg viewBox="0 0 720 260" role="img">
+      <line x1="140" y1="230" x2="620" y2="230" stroke="#000"/><line x1="140" y1="230" x2="140" y2="20" stroke="#000"/>
+      <polygon points="620,225 632,230 620,235" fill="#000"/><polygon points="135,20 140,8 145,20" fill="#000"/>
+      <text x="630" y="252" font-size="12" text-anchor="end">Setup needed →</text>
+      <text x="130" y="24" font-size="12" text-anchor="end">Fun</text>
+      <rect x="150" y="30" width="225" height="90" fill="#32006A"/>
+      <rect x="385" y="30" width="225" height="90" fill="#32006A" opacity=".72"/>
+      <rect x="150" y="130" width="225" height="90" fill="#D9D9D9"/>
+      <rect x="385" y="130" width="225" height="90" fill="#fff" stroke="#D9D9D9"/>
+      <g font-size="13" text-anchor="middle"><text x="262" y="70" style="fill:#fff">Clip as is</text><text x="262" y="90" font-size="11" style="fill:#fff">Top candidate</text><text x="497" y="70" style="fill:#fff">Use with setup</text><text x="497" y="90" font-size="11" style="fill:#fff">Where 8F.3 helps</text><text x="262" y="172">For a short</text><text x="262" y="190">or a compilation</text><text x="497" y="180" style="fill:#5C5C5C">Skip</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Sorting candidates (this site's breakdown). Scenes in the top right, "use with setup," can shine depending on how you fill in the setup.</figcaption>
+  </figure>
+  <p><strong>When you check, rewatch through the eyes of someone who hasn't seen the original stream.</strong> You know what came before and after, so it feels fun even without the setup. Rewatch after some time has passed, or ask someone who hasn't seen the original to watch it.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/mbTDs3b2DrI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【推し活】切り抜きで推しの登録者数を伸ばす方法！切り抜きの作り方を徹底解説！【Vtuberクエスト】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Supporting your oshi] How to grow your favorite's subscribers with clips: a full guide to making clips [VTuber Quest]" (VTuber Quest). An animation explaining the flow of making VTuber clips, from choosing scenes to posting. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=mbTDs3b2DrI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Deciding the length</h2>
+  <p>Even for the same scene, the length you release it at changes how you cut it. Since October 15, 2024, YouTube has allowed vertical Shorts of up to 3 minutes, but clips often show a single highlight in a few tens of seconds. In horizontal videos, from a few minutes to about 20, you either show one story including its setup, or line up several scenes on the same theme.</p>
+  <p><strong>If in doubt, look for the shortest length that conveys the highlight best.</strong> Each time you add setup, check whether the payoff would be unclear without it, and cut it if it wouldn't. If you want to make a long clip, lining up several highlights gets boring less easily than stretching one scene (<a href="#edit-3">5.3</a>).</p>
+
+  <h2>Where people get stuck</h2>
+  <p>A long original takes a long time just to watch. Cut down your search time by taking notes while watching live, looking first at the chat and most-replayed peaks, or watching at slightly higher speed. But watching faster makes it easy to miss the fun in pauses, so rewatch candidates at normal speed.</p>
+  <p>Another is having too many fun scenes to choose from. Then go back to what you want to captivate with in this video (<a href="#structure-1">7.1</a>). Settle on one thing, such as "this person's airheaded side" or "this event's biggest comeback," and candidates that don't fit can go to another clip.</p>
 </template>
 
 <template id="body-cut-3">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-3" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Most people who watch a clip haven't seen the original stream. To make the scene clear to them too, you keep the setup they need, rearrange the order, and tighten the pauses. At the same time, keep an eye on the risk that how you cut can change the meaning of what someone said.</p>
+
+  <h2>Choosing the setup you need</h2>
+  <p>The setup needed to understand a scene can be sorted into three things: who is talking, what they're doing, and what happened just before (Fig. 1). <strong>Keeping all of it makes the clip long, so choose only what's essential for understanding the payoff.</strong></p>
+  <figure class="fig" aria-label="Three kinds of setup: who, what they're doing, what happened just before. Keep only what the payoff needs">
+    <svg viewBox="0 0 720 200" role="img">
+      <g fill="#fff" stroke="#32006A" stroke-width="2"><rect x="30" y="40" width="180" height="70"/><rect x="230" y="40" width="180" height="70"/><rect x="430" y="40" width="180" height="70"/></g>
+      <g font-size="14" text-anchor="middle"><text x="120" y="70">Who</text><text x="320" y="70">Doing what</text><text x="520" y="70">What just happened</text></g>
+      <g font-size="11" text-anchor="middle" style="fill:#5C5C5C"><text x="120" y="92">Speaker, co-stars</text><text x="320" y="92">Game, event, chat topic</text><text x="520" y="92">Promise, failure, setup line</text></g>
+      <polygon points="618,69 630,75 618,81" fill="#5C5C5C"/>
+      <rect x="640" y="40" width="60" height="70" fill="#32006A"/><text x="670" y="80" font-size="14" text-anchor="middle" style="fill:#fff">Payoff</text>
+      <g font-size="12" style="fill:#5C5C5C"><text x="30" y="140">Ways to convey it</text><text x="30" y="162">· Who: name captions, a caption color per speaker (8F.4)</text><text x="30" y="182">· What / just before: a one-line setup caption, a bit of the original line, a few seconds of flashback</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Three kinds of setup (this site's breakdown). Think about which ones the payoff becomes unclear without, and keep only those.</figcaption>
+  </figure>
+  <p>You can convey setup by keeping the original footage or by filling it in with on-screen text. Keeping the footage conveys it in the person's own words but makes the clip longer. Text is short, but viewers need time to read it. Writing in one line only the setup that leads straight into the payoff, such as "Earlier they said, 'I'll never lose,'" gets you the best of both. The more setup a scene needs, the more you should move what text can handle into text, and use footage where the person's reaction matters.</p>
+
+  <h2>The opening hook</h2>
+  <p>A common approach in clips is to show a little of the funniest moment at the start, then go back to the setup (Fig. 2). Viewers watch the setup while anticipating the payoff, so they're less likely to leave. If you show only up to just before the payoff at the start and save the answer itself for the end, viewers still have a reason to watch to the end. The idea is covered in <a href="#structure-2">7.2</a> in the Structure part.</p>
+  <figure class="fig" aria-label="The opening hook. The original order goes from setup to payoff, but the clip shows a little of just before the payoff first, then goes back to the setup">
+    <svg viewBox="0 0 720 190" role="img">
+      <text x="30" y="34" font-size="13">Original</text>
+      <rect x="130" y="20" width="240" height="24" fill="#D9D9D9"/><rect x="370" y="20" width="160" height="24" fill="#32006A" opacity=".6"/><rect x="530" y="20" width="60" height="24" fill="#32006A"/>
+      <g font-size="12" text-anchor="middle"><text x="250" y="37">Setup</text><text x="450" y="37" style="fill:#fff">Build-up</text><text x="560" y="37" style="fill:#fff">Payoff</text></g>
+      <text x="30" y="114" font-size="13">Clip</text>
+      <rect x="130" y="100" width="70" height="24" fill="#32006A" opacity=".6"/><rect x="200" y="100" width="10" height="24" fill="#BFBF00"/><rect x="210" y="100" width="140" height="24" fill="#D9D9D9"/><rect x="350" y="100" width="130" height="24" fill="#32006A" opacity=".6"/><rect x="480" y="100" width="60" height="24" fill="#32006A"/>
+      <g font-size="12" text-anchor="middle"><text x="165" y="117" style="fill:#fff">Just before</text><text x="280" y="117">Setup (tightened)</text><text x="415" y="117" style="fill:#fff">Build-up</text><text x="510" y="117" style="fill:#fff">Payoff</text></g>
+      <path d="M480,50 C460,80 200,70 170,96" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <g font-size="12" style="fill:#5C5C5C"><text x="130" y="150">Yellow line: a cue that we're going back (fade to black, SFX, "X minutes earlier" text)</text><text x="130" y="170">Don't show the payoff itself at the start; save it for the end</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>How to build an opening hook (a schematic for explanation). The setup is tightened compared with the original, so the whole is shorter than the original scene.</figcaption>
+  </figure>
+  <p>When you go back from the opening to the setup, add a cue that shows the scene has jumped back. Without a break such as a fade to black, a sound effect or text like "10 minutes earlier," viewers will mix up the order of events.</p>
+
+  <h2>Tightening pauses</h2>
+  <p>Cutting silences, hesitations and game loading times in the middle of talk raises the tempo. This creates jump cuts that skip time in the same framing, but in clips they're accepted as a perfectly normal look.</p>
+  <p>Even so, the pause just before a payoff, or the pause where someone freezes after hearing something unexpected, is itself part of the fun. Tighten those too much and the laugh weakens, so decide what to tighten and what to keep by where the fun lies (<a href="#edit-3">5.3</a>). If in doubt, comparing a tightened version with an untightened one makes it clear.</p>
+
+  <h2>Don't change the meaning</h2>
+  <p>Clipping uses the power of montage, where arrangement changes meaning (<a href="#edit-2">5.2</a>), on the words of real people. Just dropping what came before or after can make an original remark look as if it meant something it didn't (Fig. 3). Examples include dropping the lead-in to a joke so it looks serious, dropping the rest of a denial so it looks like agreement, and joining remarks from separate scenes so they look like one reply.</p>
+  <figure class="fig" aria-label="An example of a cut changing meaning: the original remark was a denial, but dropping the rest makes it look like agreement">
+    <svg viewBox="0 0 720 200" role="img">
+      <text x="30" y="34" font-size="13">Original</text>
+      <rect x="130" y="16" width="250" height="28" fill="#32006A"/><rect x="380" y="16" width="300" height="28" fill="#00BFBF"/>
+      <g font-size="13"><text x="140" y="35" style="fill:#fff">"Honestly, I've wanted to quit</text><text x="390" y="35">at times, but now I'm having fun."</text></g>
+      <text x="30" y="104" font-size="13">Cut A</text>
+      <rect x="130" y="86" width="250" height="28" fill="#32006A"/>
+      <text x="140" y="105" font-size="13" style="fill:#fff">"Honestly, I've wanted to quit</text>
+      <text x="390" y="105" font-size="13" style="fill:#BF0000">→ Looks like they want to quit</text>
+      <text x="30" y="164" font-size="13">Cut B</text>
+      <rect x="130" y="146" width="550" height="28" fill="#32006A" opacity=".85"/>
+      <text x="140" y="165" font-size="13" style="fill:#fff">"Honestly, I've wanted to quit at times, but now I'm having fun."</text>
+      <text x="130" y="194" font-size="12" style="fill:#5C5C5C">→ Same meaning as the original. Choose this even if it's longer</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>An example of a cut changing meaning (a made-up example for explanation). Wherever you cut, the audio sounds continuous, so viewers can't tell anything was cut.</figcaption>
+  </figure>
+  <p>Cuts like these mislead viewers and hurt the person speaking. If they damage the person's reputation, they can become a defamation issue, and streamers' guidelines also forbid or remove presentations far from what the person meant (<a href="#cut-6">8F.6</a>). <strong>When you've finished cutting, compare it with the original flow and check whether the person themselves would agree "yes, that's what I meant."</strong></p>
+
+  <h2>Where people get stuck</h2>
+  <p>How much setup to keep is hard for the maker to judge. You know what came before and after, so it feels clear even with the setup cut. The fastest way is to have someone who hasn't seen the original watch it and ask where they got lost.</p>
+  <p>Adding an opening hook can also make it unclear where the main part begins. Keep the opening highlight to a few seconds and add a clear cue for going back. Make it so viewers can roughly predict where in the main part the scene from the hook will come.</p>
 </template>
 
 <template id="body-cut-4">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-4" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>On-screen text and sound effects in clips exist to deliver the fun of the original scene, without losing any of it, to people watching with the sound off and to people who don't know the original. Let's go through the kinds of on-screen text and where to put them, how to add emphasis and sound effects, tips for not overdoing it, and how to handle automatic transcription.</p>
+
+  <h2>Three roles of on-screen text</h2>
+  <p>On-screen text in clips is easier to organize when divided by role into three (Fig. 1). The first is speech captions, which show the spoken words as subtitles. The second is emphasis text, which shows a laugh line or a surprised remark in large type. The third is setup text, which gives explanation needed to understand the scene, such as "Earlier they said they'd never lose" (<a href="#cut-3">8F.3</a>).</p>
+  <figure class="fig" aria-label="Three roles of on-screen text and where to put them: speech captions at the bottom, emphasis text large near the center, setup text small in the top left">
+    <svg viewBox="0 0 720 280" role="img">
+      <rect x="40" y="20" width="400" height="225" fill="#D9D9D9"/>
+      <rect x="160" y="70" width="160" height="150" fill="#fff" opacity=".7"/><text x="240" y="150" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Stream screen</text>
+      <rect x="52" y="30" width="172" height="22" fill="#00214C"/><text x="60" y="46" font-size="12" style="fill:#fff">10 min ago: "I won't lose"</text>
+      <text x="240" y="118" font-size="30" font-weight="bold" text-anchor="middle" style="fill:#BF0000;stroke:#fff;stroke-width:4;paint-order:stroke">I lost</text>
+      <rect x="150" y="214" width="180" height="26" fill="#000" opacity=".6"/><text x="240" y="232" font-size="16" text-anchor="middle" style="fill:#fff">That was practice</text>
+      <g stroke="#5C5C5C" stroke-width="1.2"><line x1="224" y1="41" x2="470" y2="60"/><line x1="290" y1="110" x2="470" y2="130"/><line x1="340" y1="227" x2="470" y2="210"/></g>
+      <g font-size="13"><text x="480" y="56">Setup text</text><text x="480" y="126">Emphasis text</text><text x="480" y="206">Speech captions</text></g>
+      <g font-size="11" style="fill:#5C5C5C"><text x="480" y="74">Small, in a corner. Long enough to read</text><text x="480" y="144">Highlights only. A few per video</text><text x="480" y="224">Bottom center. One color per speaker</text></g>
+      <text x="40" y="268" font-size="12" style="fill:#5C5C5C">Decide positions so text doesn't overlap names or the chat already on the stream screen</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>An example of the three roles of on-screen text and their positions (a made-up example for explanation). Deciding a position for each role lets viewers instantly tell which text is which kind of information.</figcaption>
+  </figure>
+
+  <h2>Speech captions</h2>
+  <p>Speech captions let people watching with the sound off follow the content, and make fast talk and overlapping voices easy to catch. Clips are often skimmed on phones with the sound off, so speech captions are close to essential.</p>
+  <p>Changing color for each speaker shows at once who said what. If a streamer has an image color, matching it helps people remember. Keep each caption to one or two lines, broken at natural breaks in meaning. Switching to the next caption in the middle of a sentence is hard to read. Show the caption at the same time as the voice, and leave it up a little after the voice ends. Readability is covered in <a href="#visual-4">2.4</a> in the Image part, and making text that holds up against the background is covered under outlines in <a href="#yukkuri-5">8D.5</a>.</p>
+  <p>The basic rule is to transcribe what was said as is, but writing out every "um" and "uh" makes it hard to read. You may tidy it as long as the meaning doesn't change, but don't add words that weren't said or make the wording stronger. Changing what someone said in a caption is the same as changing the meaning with a cut (<a href="#cut-3">8F.3</a>).</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/YaJjRdmXFl4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="テロップ・効果音・出し方をジャンルごとに解説！｜動画編集テクニック" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"On-screen text, sound effects and how to show them, by genre | Video editing techniques" (Takafumi, who makes videos in Premiere). A video editor compares and explains how text and sound effects are added in genres such as variety and game commentary. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=YaJjRdmXFl4" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Emphasis and sound effects</h2>
+  <p>Emphasize highlights by showing a laugh line in large text, adding a sound effect at a moment of surprise, or zooming in slightly. This is a common technique on TV variety shows, signaling to viewers, "this is the funny part."</p>
+  <p>Time sound effects to the moment text appears or to breaks between remarks. Sounds that don't fit the mood of the scene, or loud sounds that cover the voices, get in the way instead. Keep sound effects a bit quieter than the speech, at a level that won't tire the ears even when heard many times (<a href="#sound-3">4.3</a>). Use sound effects and music with clear terms of use (<a href="#cut-6">8F.6</a>).</p>
+
+  <h2>Don't overdo it</h2>
+  <p>The more text and sound effects you add, the livelier it gets, but too many bury the fun of the original scene. If you emphasize every remark, nobody can tell where the highlight is. Deciding on a limit of a few emphases per video sharpens your eye for choosing.</p>
+  <p>Where the streamer's reaction or expression is itself the fun part, adding nothing can come across better. If emphasis text hides their face, you've erased the best moment yourself. <strong>Before adding anything, check whether the original scene alone already gets the fun across.</strong></p>
+
+  <h2>Using automatic transcription</h2>
+  <p>Typing every speech caption by hand is a lot of work. Editors and subtitle software have features that automatically transcribe speech into text, which you can use as a draft for captions. But automatic transcription easily gets people's names, game terms and in-jokes between streamers wrong. It also tends to drop remarks where voices overlap or within laughter. <strong>Always check the finished captions by eye while listening to the voices.</strong></p>
+  <p>Mistakes in names and terms bother the people themselves and their fans. Keeping a list of names and terms that come up often, so you can search and fix them all at once, speeds things up.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Captions alone can take up most of the work time for a video. First create and save a caption style (typeface, color, size, outline) for each role, then call it up each time. Consistent styles also give your channel a unified feel.</p>
+  <p>Another problem is text overlapping names or the chat already on the stream screen. Each streamer's screen layout is different, so for each stream you clip, check first where there's free space for text.</p>
 </template>
 
 <template id="body-cut-5">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-5" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>A clip only gets watched once someone chooses it from a list. Many clips are often made from the same stream, and if the title and thumbnail don't convey what's inside, nobody opens it. Let's go through how to make titles and thumbnails that get found, and why being honest about the content matters.</p>
+
+  <h2>Writing the title</h2>
+  <p>Put words in the title that show at a glance whose scene it is and what kind of scene. Lists often show only the first part of a title, so put the words you most want to convey first. With three things in place, the streamer's name, what they're doing and what happened, even people who don't know the original can picture the content.</p>
+  <p>Also make it clear in the title or description that it's a clip. Some streamers' guidelines require you to put "clip" in the title or to write the original stream's URL and title in the description (<a href="#cut-6">8F.6</a>). Don't hide that it's a clip, not least so it isn't mistaken for an official video.</p>
+
+  <h2>Making the thumbnail</h2>
+  <p>Make the thumbnail so its content is clear even when shown small in a phone list (Fig. 1). The usual approach is to choose a frame with a big facial expression and add a few words in large type. Give the text strong brightness contrast with the background and use an outline or similar so the background doesn't swallow it. Once made, shrink it to the size it actually appears on a phone and check whether the text is readable and whether it's clear who is doing what. Composition and color are covered in <a href="#visual-1">2.1</a> and <a href="#visual-3">2.3</a> in the Image part.</p>
+  <figure class="fig" aria-label="How thumbnails look when shown small. A thumbnail with lots of small text is unreadable when shrunk; one with a big expression and a few words stays readable">
+    <svg viewBox="0 0 720 235" role="img">
+      <text x="30" y="24" font-size="13">Lots of small text</text>
+      <rect x="30" y="34" width="220" height="124" fill="#D9D9D9"/>
+      <circle cx="218" cy="128" r="22" fill="#fff" stroke="#5C5C5C"/>
+      <g font-size="12"><text x="40" y="58">Something unbelievable happened</text><text x="40" y="76">on stream and everyone froze,</text><text x="40" y="94">leading to a shocking twist...</text></g>
+      <rect x="262" y="76" width="72" height="40" fill="#D9D9D9"/>
+      <circle cx="326" cy="108" r="7" fill="#fff" stroke="#5C5C5C"/>
+      <g fill="#5C5C5C"><rect x="266" y="82" width="40" height="2"/><rect x="266" y="87" width="42" height="2"/><rect x="266" y="92" width="30" height="2"/></g>
+      <text x="262" y="134" font-size="11" style="fill:#BF0000">Unreadable small</text>
+      <text x="370" y="24" font-size="13">Big expression, few words</text>
+      <rect x="370" y="34" width="220" height="124" fill="#00214C"/>
+      <circle cx="530" cy="96" r="48" fill="#fff"/>
+      <g fill="#00214C"><circle cx="514" cy="86" r="5"/><circle cx="546" cy="86" r="5"/><ellipse cx="530" cy="114" rx="10" ry="12"/></g>
+      <text x="380" y="88" font-size="30" font-weight="bold" style="fill:#BFBF00;stroke:#000;stroke-width:2;paint-order:stroke">Froze</text>
+      <rect x="602" y="76" width="72" height="40" fill="#00214C"/>
+      <circle cx="654" cy="96" r="16" fill="#fff"/>
+      <g fill="#00214C"><circle cx="649" cy="93" r="1.6"/><circle cx="659" cy="93" r="1.6"/><ellipse cx="654" cy="102" rx="3" ry="4"/></g>
+      <text x="605" y="92" font-size="10" font-weight="bold" style="fill:#BFBF00">Froze</text>
+      <text x="602" y="134" font-size="11" style="fill:#007A00">Clear even small</text>
+      <text x="30" y="200" font-size="12" style="fill:#5C5C5C">Big box: size while working. Small box beside it: roughly the size in a phone list</text>
+      <text x="30" y="220" font-size="12" style="fill:#5C5C5C">Don't explain everything in text; let the expression and a few words suggest the scene</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>How thumbnails look when shrunk (a made-up example for explanation). Text you can read on a big screen while working may be unreadable at list size.</figcaption>
+  </figure>
+  <p>Give the title and the thumbnail separate jobs. Writing the same words in both reduces how much you can convey. Combine them, for example: the thumbnail conveys the emotion with an expression and a few words, and the title conveys the fact of who did what.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/rZ_Zn4D4pOk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【クリックされるサムネイルの作り方】重要な３つのポイントを詳しく解説！フォント・配色・レイアウト サムネデザイン" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[How to make thumbnails that get clicked] Three key points explained in detail: font, color scheme, layout" (Ama-chan Thumbnail Design Lab). A thumbnail designer explains how to make them in terms of typeface, color scheme and layout. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=rZ_Zn4D4pOk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/eEnpl_U86ac?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="「ゲーム実況系動画」のサムネの作り方 解説動画【書籍・サムネイルデザインのきほん】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"How to make thumbnails for game commentary videos [from the book Thumbnail Design Basics]" (Hobby Japan technique books channel). Shows, from a book on thumbnail design, the steps for making a game commentary thumbnail. Close to stream clips too. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=eEnpl_U86ac" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Don't let it contradict the content</h2>
+  <p>Using scenes that aren't in the video or exaggerated wording in the title or thumbnail disappoints the people who open it. If more people leave right after opening, both that video and the channel get shown less. Even more important is not making the original streamer or performers look bad.</p>
+  <p>A clip's thumbnail can be the first way someone who hasn't seen the original stream gets to know that streamer. Putting words they never said there, or provocative text that makes them look angry or mocking, damages their reputation. NIJISANJI's guidelines forbid using text or images in thumbnails that are far from what the streamer meant by their words and actions or by the stream, or that are provocative. hololive's guidelines also say they may take down videos depending on the thumbnail and so on (<a href="#cut-6">8F.6</a>).</p>
+  <p><strong>Keep both the effort to get it opened and honesty about what's inside.</strong> Choose the words on the thumbnail from things the person actually said, or words that describe the scene as it is.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>When many clips are made from the same stream, similar titles and thumbnails line up side by side. If you chose the same scene as other clips, set yours apart by which part of the scene you present as the main highlight (<a href="#cut-2">8F.2</a>).</p>
+  <p>Another is spending a long time choosing the thumbnail frame. When you spot a frame with a good expression while cutting, note its time. It's faster than looking for it later.</p>
 </template>
 
 <template id="body-cut-6">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cut-6" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Clips are a genre that uses other people's streams and videos directly as material. As with oto-MAD (<a href="#mad-6">8E.6</a>), rights can't be avoided, but with clips the original streamer has often set out clear rules, and the basics are to read and follow them. This chapter checks, in order, rights basics, streamers' guidelines, other rights contained in the original stream, YouTube's monetization rules, what happens if you use material without permission, and how to decide when you're unsure. Laws and terms change, and what's here was checked as of December 2026 and is based on Japanese law and Japanese streamers' guidelines, so reread the latest version of each guideline before you actually clip.</p>
+
+  <h2>Rights basics for clips</h2>
+  <p>Streams and videos are copyrighted by the streamers or producers who made them. Copying someone else's video and uploading it to YouTube or similar involves the reproduction and public transmission (delivering to many people online) rights within copyright, and cutting it or adding on-screen text and sound effects also counts as adaptation, altering the original work. All of these need the rights holder's permission. Lawyers' explanations also say that, as a rule, clip videos without permission infringe copyright.</p>
+  <p>"It's a quotation, so it's fine" rarely holds. For a quotation to be recognized under Japanese copyright law, your own work must be primary and the quoted part secondary. A clip video centers on the original video itself, so it's hard to have it recognized as quotation. Japanese copyright law also has no general rule like fair use in the United States (<a href="#mad-6">8E.6</a>).</p>
+  <p>Whether you monetize, and whether the original was a free stream, have no bearing on whether it's infringement. Minors, too, are liable for damages if they're old enough to understand responsibility for what they did. Being a club project or being a student doesn't make it OK.</p>
+  <p><strong>In short, clips are something you can make when the streamer who holds the rights allows it.</strong> The streamer's guidelines are what set out the conditions of that permission.</p>
+
+  <h2>Reading streamers' guidelines</h2>
+  <p>Many streamers and their agencies publish clip guidelines. The conditions differ by streamer, but they generally cover the following points (Fig. 1).</p>
+  <figure class="fig" aria-label="What to check in clip guidelines: whether clipping is allowed, registration or application, how to write the description, streams you can't use, monetization, and prohibitions on content and thumbnails">
+    <svg viewBox="0 0 720 250" role="img">
+      <g fill="#fff" stroke="#32006A" stroke-width="2"><rect x="30" y="20" width="210" height="62"/><rect x="255" y="20" width="210" height="62"/><rect x="480" y="20" width="210" height="62"/><rect x="30" y="98" width="210" height="62"/><rect x="255" y="98" width="210" height="62"/><rect x="480" y="98" width="210" height="62"/></g>
+      <g font-size="14" text-anchor="middle"><text x="135" y="46">May you clip?</text><text x="360" y="46">Registration</text><text x="585" y="46">Description</text><text x="135" y="124">Off-limits streams</text><text x="360" y="124">Monetization</text><text x="585" y="124">Content, thumbnails</text></g>
+      <g font-size="11" text-anchor="middle" style="fill:#5C5C5C"><text x="135" y="66">Allowed, conditional, banned</text><text x="360" y="66">Must you register first?</text><text x="585" y="66">Original URL, title, etc.</text><text x="135" y="144">Members-only, paid, still live</text><text x="360" y="144">Allowed? Shared?</text><text x="585" y="144">No misrepresenting intent</text></g>
+      <text x="30" y="192" font-size="12" style="fill:#5C5C5C">Every item differs by streamer. Even in one agency, individual streamers may have their own rules</text>
+      <text x="30" y="214" font-size="12" style="fill:#5C5C5C">If you can't find a streamer's guidelines, that doesn't mean they allow clips</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>What to check in clip guidelines (this site's breakdown).</figcaption>
+  </figure>
+  <p>As examples, let's look at the guidelines of two large agencies. The fan work guidelines of COVER Corporation, which runs hololive (checked in the version revised August 31, 2026), allow clip videos and also allow monetizing them, provided they don't violate the guidelines, the platform's terms, or the terms of other rights holders whose material is in the original video. They also require you to write the original video's URL and title at the top of the description, and not to post before the original stream has ended and its archive is public. Paid content such as members-only videos and ticketed live shows may not be clipped without specific permission. Registering clipped videos as your own work in Content ID or similar is also forbidden. If you register your clip channel through a form, you'll be contacted before any takedown.</p>
+  <p>ANYCOLOR Inc., which runs NIJISANJI, began requiring clip makers to register their channel through a dedicated form before making and posting clip videos, with its guideline revision of May 23, 2025. It also requires putting the URL of the original stream or archive somewhere easy to find, such as the description, and forbids using text or images in thumbnails that are far from what the streamer meant by their words and actions or by the stream, or that are provocative. Clips that violate the guidelines or are judged inappropriate may be asked to be taken down.</p>
+  <p>There are also independent streamers who authorize clips and share ad revenue with the people who make them. How revenue is split and how to apply differ by streamer, so read that streamer's instructions. In every case, a use the guidelines don't mention isn't necessarily allowed.</p>
+
+  <h2>Other rights inside the original stream</h2>
+  <p>Even if a streamer allows clips, that permission covers only the rights the streamer holds. The footage of a game being played on stream, background music or songs, and other people's works being shown each have separate rights holders. hololive's guidelines also make not violating the terms of other rights holders in the original video a condition of monetization.</p>
+  <p>For game footage, read the game company's streaming guidelines (<a href="#yukkuri-1">8D.1</a>). Songs from singing streams and commercial music playing on stream also involve rights in the recording (master rights, <a href="#moji-2">8B.2</a>), so take particular care with them in clips. If YouTube's Content ID (<a href="#mad-6">8E.6</a>) matches them, the revenue goes to the rights holder or the video becomes unwatchable.</p>
+
+  <h2>YouTube's monetization rules</h2>
+  <p>Even with the rights holder's permission, you can't necessarily receive ad revenue on YouTube. The YouTube Partner Program has a "reused content" rule: material that uses other people's videos with hardly any changes isn't eligible for monetization. YouTube's representatives explain that clip, compilation and reaction videos can stay monetized if they add significant original commentary or editing, or educational or entertainment value. The monetization policy update of July 15, 2025, aimed to make mass-produced, repetitive videos easier to identify, and this reuse rule did not change.</p>
+  <p>For clips, simply cutting out part of the original stream as is isn't enough. Choosing scenes, filling in the setup and adding on-screen text to make something easier to watch than the original (<a href="#cut-3">8F.3</a>, <a href="#cut-4">8F.4</a>) adds value as a work and meets the conditions for monetization.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/y4H6rMC-0-U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【収益停止が激増】再利用されたコンテンツに該当する５つの条件。切抜動画や総集編が収益停止になる根本的な理由" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Demonetizations are surging] Five conditions for reused content: the root reason clip videos and compilations get demonetized" (Douga Shukyaku Channel). Explains the traits of videos likely to be judged "reused content" and what to watch out for with clips and compilations. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=y4H6rMC-0-U" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/jt5xhxMArkU?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【復活？！】切り抜きチャンネルで収益化が復活？！ 収益化停止されないように、どのような編集をすれば良いかプロが徹底解説！！【VTuberクエスト】 #アニメ" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"[Back?!] Monetization returns for clip channels?! A pro explains what editing to do so you don't get demonetized [VTuber Quest]" (VTuber Quest). An animation explaining what kind of editing to add so a clip channel doesn't get demonetized. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=jt5xhxMArkU" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What happens if you use material without permission</h2>
+  <p>Unauthorized clips are taken down if the rights holder files a claim, and repeated strikes can get a channel shut down. Beyond that, you can be sued for damages.</p>
+  <p>A close example is the case of "fast movies" (fasuto eiga): films edited down to about 10 minutes with narration and uploaded to YouTube without permission. The uploaders were arrested on June 23, 2021, and in the civil case, on November 17, 2022, the Tokyo District Court ordered them to pay 500 million yen in damages to 13 companies, including film studios. Editing other people's footage down short and earning ad revenue makes them similar in form to clips. Fast movies differ from clips that streamers allow in that the studios never gave permission, but it's worth knowing how seriously unauthorized edited videos are treated.</p>
+
+  <h2>Consideration for the people who appear</h2>
+  <p>Even without rights issues, clips deal with the words of real people. Making someone appear to mean something they didn't through cuts or captions hurts them and can become a defamation issue (<a href="#cut-3">8F.3</a>). Streams can also show co-stars other than the streamer, or members of the public who joined by call. The streamer's guidelines may not be enough to cover their permission, so avoid scenes centered on people other than the streamer, or check those people's rules too.</p>
+  <p>Before posting, stop and think whether the person themselves could laugh at it, and whether people who watched the original would agree "yes, that's what happened." Clips can be an entry point that spreads a streamer's appeal, but misused, the same power hurts the person.</p>
+
+  <h2>Deciding when you're unsure</h2>
+  <p><strong>If you can't find guidelines or the conditions aren't clear, don't clip.</strong> If you really want to, contact the streamer and get permission, in a form that leaves a record, such as email. A clip made for practice never reaches the rights holder if you only watch it yourself (as in the exercise in <a href="#cut-1">8F.1</a>, using footage you recorded yourself is the surest way). If you publish it as the work of a club or group, check that group's policy too, and ask someone who knows, such as an advisor or an experienced member.</p>
 </template>
 
 <template id="body-cg-1">
@@ -3745,12 +4096,12 @@ var PARTS = [
    {id:"mad-6",pub:true,body:"body-mad-6",mins:6,title:"Sources and rights",sub:"What to check before you post",summary:"The rights layered in one oto-MAD (source, song, recording, people in the source); adaptation and the right to integrity; platform blanket licenses and Niconico's licensed masters; YouTube's Content ID; rights holders' guidelines; consideration for the people used; and preparing your own sources.",outline:["Rights basics", "Knowing how platforms work", "Reading rights holders' guidelines", "Consideration for the people you use", "Preparing your own sources", "Deciding when you're unsure"],further:["moji-2","edit-2","yukkuri-1"]}
   ]},
   {id:"genre-cut",k:"F",title:"Clips",sub:"Re-cutting the context",summary:"Short highlight clips cut from streams and long videos.",articles:[
-   {id:"cut-1",pub:true,body:"body-cut-1",mins:7,title:"What clips captivate with",sub:"An overview of the genre",summary:"",further:["structure-1", "edit-2", "edit-3"]},
-   {id:"cut-2",pub:true,body:"body-cut-2",mins:4,title:"Finding the highlights",sub:"Which part to clip",summary:"",further:["structure-1", "edit-3", "cut-3"]},
-   {id:"cut-3",pub:true,body:"body-cut-3",mins:4,title:"Re-cutting the context",sub:"Conveying the setup quickly",summary:"",further:["structure-2", "edit-2", "edit-3"]},
-   {id:"cut-4",pub:true,body:"body-cut-4",mins:4,title:"Captions and sound effects",sub:"Pointing out where the laughs are",summary:"",further:["visual-4", "yukkuri-5", "sound-3"]},
-   {id:"cut-5",pub:true,body:"body-cut-5",mins:4,title:"Titles and thumbnails",sub:"Getting people to click",summary:"",further:["visual-1", "visual-3", "visual-4"]},
-   {id:"cut-6",pub:true,body:"body-cut-6",mins:9,title:"Sources and rights",sub:"What to check before you post",summary:"",further:["mad-6", "yukkuri-1", "vlog-1"]}
+   {id:"cut-1",pub:true,body:"body-cut-1",mins:7,title:"What clips captivate with",sub:"An overview of the genre",summary:"How the genre grew, from TV digests through the spread of live streaming, authorized clips and streamers' guidelines; the two jobs of choosing and re-telling; the key elements (structure, hook, editing); the production flow; suitable tools (Premiere Pro, DaVinci Resolve, AviUtl); and an exercise clipping one minute from your own long video.",outline:["Where clips came from", "What clips captivate with", "Key elements: structure, hook, editing", "The production flow", "Suitable tools", "What to use as reference", "Try it: clip one minute from your own long video"],further:["structure-1", "edit-2", "edit-3"]},
+   {id:"cut-2",pub:true,body:"body-cut-2",mins:4,title:"Finding the highlights",sub:"Which part to clip",summary:"Noting candidates with a time and a few words; using chat and most-replayed peaks as clues; six kinds of highlights; telling candidates apart by how much setup they need; and deciding the length for Shorts and horizontal videos.",outline:["Picking candidates from the original", "Kinds of highlights", "Checking it still works short", "Deciding the length", "Where people get stuck"],further:["structure-1", "edit-3", "cut-3"]},
+   {id:"cut-3",pub:true,body:"body-cut-3",mins:4,title:"Re-cutting the context",sub:"Conveying the setup quickly",summary:"The three kinds of setup (who, doing what, what just happened); filling them in with footage and on-screen text; a hook that shows just before the payoff first; which pauses to tighten and which to keep; and not changing what someone meant through cuts.",outline:["Choosing the setup you need", "The opening hook", "Tightening pauses", "Don't change the meaning", "Where people get stuck"],further:["structure-2", "edit-2", "edit-3"]},
+   {id:"cut-4",pub:true,body:"body-cut-4",mins:4,title:"Captions and sound effects",sub:"Pointing out where the laughs are",summary:"Three kinds of on-screen text (speech, emphasis, setup) and where to put them; a color per speaker and where to break lines; adding emphasis and sound effects; knowing when not to add more; and checking automatic transcription.",outline:["Three roles of on-screen text", "Speech captions", "Emphasis and sound effects", "Don't overdo it", "Using automatic transcription", "Where people get stuck"],further:["visual-4", "yukkuri-5", "sound-3"]},
+   {id:"cut-5",pub:true,body:"body-cut-5",mins:4,title:"Titles and thumbnails",sub:"Getting people to click",summary:"Titles that lead with whose scene it is and what kind; making clear it's a clip; thumbnails readable in a phone list; splitting the jobs of title and thumbnail; and not presenting things far from what the person meant.",outline:["Writing the title", "Making the thumbnail", "Don't let it contradict the content", "Where people get stuck"],further:["visual-1", "visual-3", "visual-4"]},
+   {id:"cut-6",pub:true,body:"body-cut-6",mins:9,title:"Sources and rights",sub:"What to check before you post",summary:"Copyright and quotation as they apply to clips; the hololive and NIJISANJI guidelines as examples; other rights inside the original stream, such as games and songs; YouTube's \"reused content\" rule; the fast-movie ruling; consideration for the people who appear; and how to decide when you're unsure.",outline:["Rights basics for clips", "Reading streamers' guidelines", "Other rights inside the original stream", "YouTube's monetization rules", "What happens if you use material without permission", "Consideration for the people who appear", "Deciding when you're unsure"],further:["mad-6", "yukkuri-1", "vlog-1"]}
   ]},
   {id:"genre-3dcg",k:"G",title:"3DCG",sub:"You decide everything",summary:"3D computer graphics, where every shape, material, light and camera is your choice.",articles:[
    {id:"cg-1",pub:true,body:"body-cg-1",mins:12,title:"What 3DCG captivates with",sub:"An overview of the genre",summary:"",further:["visual-5", "motion-3", "composite-4"]},
@@ -3903,6 +4254,12 @@ var GLOSSARY=[
  {"t": "Pinterest", "d": "A service for collecting and browsing images such as posters, logos, diagrams and color palettes. Saved images can be organized into boards.", "l": "mg-1", "u": "https://www.pinterest.com/", "un": "Pinterest"},
  {"t": "HDRI", "d": "An image that contains lighting information from all around. In 3DCG it is used to light the whole scene.", "l": "cg-6"},
  {"t": "rendered", "a": ["rendering"], "d": "Rendering: the step of writing a 3DCG scene out as images.", "l": "cg-7"},
+ {"t": "authorized clips", "d": "An arrangement where a streamer officially approves clips and shares ad revenue with the people who make them. How revenue is split and how to apply differ by streamer.", "l": "cut-1"},
+ {"t": "transcription", "a": ["transcribe"], "d": "Writing spoken words out as text. An editor's automatic feature can draft on-screen text, but it easily gets names and terms wrong.", "l": "cut-4"},
+ {"t": "public transmission", "d": "Delivering a work to many people online or by broadcast. Under Japanese copyright law it needs the rights holder's permission; posting a video counts.", "l": "cut-6"},
+ {"t": "quotation", "d": "Using part of someone else's work within your own. Under Japanese law it's allowed without permission if conditions are met, such as your work being primary and the quoted part secondary, and the source being indicated.", "l": "cut-6"},
+ {"t": "reused content", "d": "One of YouTube's monetization rules. Videos that use other people's videos and the like with hardly any original commentary or editing aren't eligible for monetization.", "l": "cut-6"},
+ {"t": "fast movies", "d": "Videos that edit a film down to about 10 minutes and explain the plot with subtitles or narration. On November 17, 2022, the Tokyo District Court ordered uploaders who posted them without permission to pay 500 million yen in damages.", "l": "cut-6"},
  {"t": "YTPMV", "d": "Short for YouTube Poop Music Video: videos, originally on YouTube outside Japan, that line up source sounds to fit a song. The form appeared around 2007.", "l": "mad-1"},
  {"t": "collab", "a": ["collabs"], "d": "A work where many creators split a song or medley into parts, make one part each, and combine them into one video. Common in oto-MAD.", "l": "mad-1"},
  {"t": "human-powered Vocaloid", "d": "Cutting a source voice into single syllables and lining them up so it sounds as if the person is singing the lyrics.", "l": "mad-3"},

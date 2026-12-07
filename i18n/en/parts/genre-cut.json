@@ -1,0 +1,105 @@
+{
+ "translated": false,
+ "articles": {
+  "cut-1": {
+   "summary": "How the genre grew, from TV digests through the spread of live streaming, authorized clips and streamers' guidelines; the two jobs of choosing and re-telling; the key elements (structure, hook, editing); the production flow; suitable tools (Premiere Pro, DaVinci Resolve, AviUtl); and an exercise clipping one minute from your own long video.",
+   "outline": [
+    "Where clips came from",
+    "What clips captivate with",
+    "Key elements: structure, hook, editing",
+    "The production flow",
+    "Suitable tools",
+    "What to use as reference",
+    "Try it: clip one minute from your own long video"
+   ]
+  },
+  "cut-2": {
+   "summary": "Noting candidates with a time and a few words; using chat and most-replayed peaks as clues; six kinds of highlights; telling candidates apart by how much setup they need; and deciding the length for Shorts and horizontal videos.",
+   "outline": [
+    "Picking candidates from the original",
+    "Kinds of highlights",
+    "Checking it still works short",
+    "Deciding the length",
+    "Where people get stuck"
+   ]
+  },
+  "cut-3": {
+   "summary": "The three kinds of setup (who, doing what, what just happened); filling them in with footage and on-screen text; a hook that shows just before the payoff first; which pauses to tighten and which to keep; and not changing what someone meant through cuts.",
+   "outline": [
+    "Choosing the setup you need",
+    "The opening hook",
+    "Tightening pauses",
+    "Don't change the meaning",
+    "Where people get stuck"
+   ]
+  },
+  "cut-4": {
+   "summary": "Three kinds of on-screen text (speech, emphasis, setup) and where to put them; a color per speaker and where to break lines; adding emphasis and sound effects; knowing when not to add more; and checking automatic transcription.",
+   "outline": [
+    "Three roles of on-screen text",
+    "Speech captions",
+    "Emphasis and sound effects",
+    "Don't overdo it",
+    "Using automatic transcription",
+    "Where people get stuck"
+   ]
+  },
+  "cut-5": {
+   "summary": "Titles that lead with whose scene it is and what kind; making clear it's a clip; thumbnails readable in a phone list; splitting the jobs of title and thumbnail; and not presenting things far from what the person meant.",
+   "outline": [
+    "Writing the title",
+    "Making the thumbnail",
+    "Don't let it contradict the content",
+    "Where people get stuck"
+   ]
+  },
+  "cut-6": {
+   "summary": "Copyright and quotation as they apply to clips; the hololive and NIJISANJI guidelines as examples; other rights inside the original stream, such as games and songs; YouTube's \"reused content\" rule; the fast-movie ruling; consideration for the people who appear; and how to decide when you're unsure.",
+   "outline": [
+    "Rights basics for clips",
+    "Reading streamers' guidelines",
+    "Other rights inside the original stream",
+    "YouTube's monetization rules",
+    "What happens if you use material without permission",
+    "Consideration for the people who appear",
+    "Deciding when you're unsure"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "t": "authorized clips",
+   "d": "An arrangement where a streamer officially approves clips and shares ad revenue with the people who make them. How revenue is split and how to apply differ by streamer.",
+   "l": "cut-1"
+  },
+  {
+   "t": "transcription",
+   "a": [
+    "transcribe"
+   ],
+   "d": "Writing spoken words out as text. An editor's automatic feature can draft on-screen text, but it easily gets names and terms wrong.",
+   "l": "cut-4"
+  },
+  {
+   "t": "public transmission",
+   "d": "Delivering a work to many people online or by broadcast. Under Japanese copyright law it needs the rights holder's permission; posting a video counts.",
+   "l": "cut-6"
+  },
+  {
+   "t": "quotation",
+   "d": "Using part of someone else's work within your own. Under Japanese law it's allowed without permission if conditions are met, such as your work being primary and the quoted part secondary, and the source being indicated.",
+   "l": "cut-6"
+  },
+  {
+   "t": "reused content",
+   "d": "One of YouTube's monetization rules. Videos that use other people's videos and the like with hardly any original commentary or editing aren't eligible for monetization.",
+   "l": "cut-6"
+  },
+  {
+   "t": "fast movies",
+   "d": "Videos that edit a film down to about 10 minutes and explain the plot with subtitles or narration. On November 17, 2022, the Tokyo District Court ordered uploaders who posted them without permission to pay 500 million yen in damages.",
+   "l": "cut-6"
+  }
+ ],
+ "tipfigs": {}
+}
