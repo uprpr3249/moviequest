@@ -56,7 +56,7 @@ p,li{text-wrap:pretty}
 .band .tools{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;border-top:1px solid #3A3A3A;padding-top:16px}
 .band .tools a{font-size:.92rem;text-decoration:none;border-bottom:2px solid #fff}
 .band .tools a:hover{border-bottom-color:transparent}
-.band input{flex:1 1 220px;max-width:360px;font:inherit;font-size:.92rem;background:#fff;color:#000;border:0;padding:8px 12px;border-radius:0;min-height:40px}
+.band input{flex:1 1 220px;max-width:360px;font:inherit;font-size:16px;background:#fff;color:#000;border:0;padding:8px 12px;border-radius:0;min-height:40px}
 .band input::placeholder{color:#777}
 
 .thesis{padding:72px 0 8px}
@@ -243,7 +243,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 @media (max-width:760px){
   body{font-size:16px}
   .band .wrap{grid-template-columns:1fr}
-  .bars{height:52vh}
+  .bars{height:72vh}
   .bar .ct{font-size:.68rem}
   .chl a{grid-template-columns:2.8em minmax(0,1fr)}
   .chl .s{display:block;margin-left:0}
@@ -265,6 +265,11 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 .lang a:not(.on):hover,.lang a:not(.on):focus-visible{background:var(--shade)}
 .top .home{margin-right:auto}
 .top .row .where{margin-left:0}
+.tnav{display:flex;gap:6px;flex:none}
+.tnav a,.tnav span.off{display:flex;align-items:center;gap:6px;height:28px;padding:0 10px;border:2px solid var(--ink);font:700 13px/1 var(--body);color:var(--ink);text-decoration:none}
+.tnav span.off{opacity:.25}
+.tnav a:hover,.tnav a:focus-visible{background:var(--ink);color:var(--paper)}
+@media (max-width:760px){.tnav .tl{display:none}.tnav a,.tnav span.off{padding:0 11px;font-size:16px}}
 .band .tools .lang{border-color:var(--paper)}
 .band .tools .lang a{border:0;background:transparent;color:var(--paper);font-size:12px}
 .band .tools .lang a.on{background:var(--paper);color:var(--ink)}
@@ -7332,13 +7337,33 @@ function langRestore(){
     window.scrollTo(0,at+v.f*(bt-at)-top);
   },60);
 }
+/* もう片方の言語のページを先に読んでおき、押したらページを読み込み直さずに差し替える */
+var langDoc=null;
+function langFetch(){
+  if(!langDoc&&window.fetch)langDoc=fetch(LANG.other).then(function(r){if(!r.ok)throw 0;return r.text()});
+  return langDoc;
+}
 document.addEventListener("click",function(e){
   var l=e.target.closest&&e.target.closest(".lang a");if(!l)return;
-  if(l.classList.contains("on")){e.preventDefault();return}
+  e.preventDefault();
+  if(l.classList.contains("on"))return;
   try{var p=langPos();p.h=location.hash;p.t=Date.now();sessionStorage.setItem("mqLang",JSON.stringify(p))}catch(err){}
-  l.href=LANG.other+location.hash;
+  var to=LANG.other+location.hash,f=langFetch();
+  if(!f||!window.history||!history.pushState){location.href=to;return}
+  f.then(function(html){
+    history.pushState(null,"",to);
+    document.open();document.write(html);document.close();
+  }).catch(function(){location.href=to});
 });
-window.addEventListener("load",langRestore);
+window.addEventListener("popstate",function(){
+  var en=/\/en\/(index\.html)?$/.test(location.pathname);
+  if(en!==(LANG.cur==="en"))location.reload();
+});
+window.addEventListener("load",function(){
+  langRestore();
+  var c=navigator.connection;
+  if(!(c&&c.saveData))setTimeout(langFetch,1500);
+});
 var COLORS={intro:["#BFBFBF","#000"],prep:["#BFBF00","#000"],visual:["#00BFBF","#000"],motion:["#00BF00","#000"],
   sound:["#BF00BF","#fff"],edit:["#BF0000","#fff"],composite:["#0000BF","#fff"],structure:["#00214C","#fff"],genres:["#32006A","#fff"]};
 var app=document.getElementById("app");
@@ -7367,11 +7392,17 @@ function partList(p){
   if(!p.groups)return '<ul class="chl">'+p.articles.map(chRow).join("")+'</ul>';
   return p.groups.map(function(g){return '<div class="grp"><h3><a href="#'+g.id+'"><span class="gk">'+p.no+g.k+'</span>'+esc(g.title)+'</a><span class="s">'+esc(g.sub)+'</span></h3><ul class="chl">'+g.articles.map(chRow).join("")+'</ul></div>'}).join("");
 }
+function tnav(a){
+  if(!a)return "";
+  var i=FLAT.indexOf(a),pv=FLAT[i-1],nx=FLAT[i+1];
+  function one(x,cls,lab,txt){return x?'<a class="'+cls+'" href="#'+x.id+'" title="'+lab+x.num+' '+esc(x.title)+'" aria-label="'+lab+x.num+' '+esc(x.title)+'">'+txt+'</a>':'<span class="'+cls+' off" aria-hidden="true">'+txt+'</span>'}
+  return '<nav class="tnav" aria-label="前後の章">'+one(pv,"pv","前の章：",'‹<span class="tl">前の章</span>')+one(nx,"nx","次の章：",'<span class="tl">次の章</span>›')+'</nav>';
+}
 function topBar(a,p,cp){
   cp=cp||p;
   var pm=PARTS.map(function(x){return '<a href="#'+x.id+'" class="'+(cp===x?"on":"")+'" style="background:'+x.c+';color:'+x.ci+'"'+(cp===x?' aria-current="true"':'')+'><span class="nm">'+esc(x.no===0?x.name:x.no+" "+x.name)+'</span><span class="ct">'+(x.groups?x.groups.length+'ジャンル':x.articles.length+'章')+'</span></a>'}).join("");
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
-  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+langLink()+'</div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
+  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+tnav(a)+langLink()+'</div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
 }
 var FOOT='<footer><div class="wrap">MovieNote　作るための映像論</div></footer>';
 
@@ -7388,6 +7419,7 @@ function viewHome(){
 }
 function renderHomeMain(q){
   var m=document.getElementById("homeMain");
+  m.style.minHeight=q?"100vh":"";
   if(q){
     var hits=FLAT.filter(function(a){return a.index.indexOf(q)!==-1});
     m.innerHTML='<section class="results"><h2>'+(hits.length?hits.length+"章が該当":"該当する章はない")+'</h2>'+

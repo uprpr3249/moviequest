@@ -170,5 +170,13 @@
 [
 "--body:\"BIZ UDPGothic\",\"Hiragino Sans\",\"Yu Gothic\",sans-serif;",
 "--body:-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"BIZ UDPGothic\",sans-serif;"
+],
+[
+"\"前の章：\",'‹<span class=\"tl\">前の章</span>'",
+"\"Previous chapter: \",'‹<span class=\"tl\">Prev</span>'"
+],
+[
+"\"次の章：\",'<span class=\"tl\">次の章</span>›'",
+"\"Next chapter: \",'<span class=\"tl\">Next</span>›'"
 ]
 ]
