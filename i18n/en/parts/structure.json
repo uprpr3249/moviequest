@@ -1,12 +1,258 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "structure-1": {
+   "summary": "Putting what you want to captivate with into one sentence (for whom, what, how they should feel: the logline), how the audience changes the amount of explanation and the brief in commissioned work, Chekhov's gun and \"murder your darlings,\" the flow from proposal and structure sheet to script, storyboard and animatic, and starting points by genre.",
+   "outline": [
+    "Say what you want to captivate with in one sentence",
+    "Who it's for changes how much you explain",
+    "What to play up and what to drop",
+    "Putting decisions into form",
+    "Starting points by genre",
+    "Try it: put a work you love into one sentence"
+   ]
+  },
+  "structure-2": {
+   "summary": "How the audience retention graph shows the weight of the opening, thumbnails and titles as promises, four types of hooks (a question, the highlight first, starting in the middle, the first image and sound) and the cold open, Google's ABCD and TikTok's guide, keeping the promise, and hook types by genre.",
+   "outline": [
+    "Viewers decide in the first few seconds",
+    "The hook starts before playback",
+    "Types of hooks",
+    "How professionals think about it",
+    "Keep the promise",
+    "Hook types by genre",
+    "Try it: compare the first five seconds"
+   ]
+  },
+  "structure-3": {
+   "summary": "Comparing kishōtenketsu, jo-ha-kyū, three-act structure and Freytag's five parts, the hero's journey and Save the Cat!, applying patterns to short videos, Hitchcock's bomb (suspense and surprise), foreshadowing and payoff, balancing how information is released, and deciding to break the pattern.",
+   "outline": [
+    "There are many patterns",
+    "Applying patterns to short videos",
+    "Suspense and surprise",
+    "Foreshadowing and payoff",
+    "Releasing information bit by bit",
+    "Deciding to break the pattern",
+    "Try it: arrange the same material in two orders"
+   ]
+  },
+  "structure-4": {
+   "summary": "The difference between climax and punchline, the cold-water experiment and the peak-end rule, building up and releasing (Katsura Shijaku's \"tension and release\"), five types of endings (full circle, lingering, twist, one-line punch, leading on), YouTube end screens and looping shorts.",
+   "outline": [
+    "Punchline versus climax",
+    "The ending decides the impression: the peak-end rule",
+    "Build up, then release",
+    "Types of endings",
+    "Endings in online video",
+    "Try it: make the last 10 seconds three ways"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "hook",
    "d": "Something at the very start that grabs the audience's attention.",
    "l": "structure-2"
+  },
+  {
+   "t": "kishōtenketsu",
+   "a": [
+    "Kishōtenketsu"
+   ],
+   "img": "tipfig-kishoten",
+   "d": "A pattern for structuring information and flow in four parts: introduction, development, twist and conclusion.",
+   "l": "structure-3"
+  },
+  {
+   "t": "three-act structure",
+   "a": [
+    "Three-act structure"
+   ],
+   "img": "tipfig-threeact",
+   "d": "A pattern common in screenwriting that divides a story into setup, confrontation and resolution.",
+   "l": "structure-3"
+  },
+  {
+   "t": "logline",
+   "d": "A work summed up in one sentence, briefly conveying what it shows, to whom, and how.",
+   "l": "structure-1"
+  },
+  {
+   "t": "Chekhov's gun",
+   "d": "The idea that anything placed on screen is a promise to the viewer, so don't place things you won't use.",
+   "l": "structure-1"
+  },
+  {
+   "t": "brief",
+   "d": "The document handed over with a commission, summarizing the purpose, audience, length, where it will be used and so on.",
+   "l": "structure-1"
+  },
+  {
+   "t": "structure sheet",
+   "d": "A table of the order of scenes and the time given to each.",
+   "l": "structure-1"
+  },
+  {
+   "t": "animatic",
+   "a": [
+    "V-conte"
+   ],
+   "d": "A video laying storyboard drawings out at their actual lengths with temporary sound, made to check timing before building it out. Called a V-conte in Japan.",
+   "l": "structure-1"
+  },
+  {
+   "t": "audience retention",
+   "d": "The share of viewers still watching at each point in a video. The graph shows where people left.",
+   "l": "structure-2"
+  },
+  {
+   "t": "cold open",
+   "d": "Beginning with part of the main content before the title or theme song.",
+   "l": "structure-2"
+  },
+  {
+   "t": "in medias res",
+   "d": "Telling a story starting not from the beginning but in the middle of events.",
+   "l": "structure-2"
+  },
+  {
+   "t": "jo-ha-kyū",
+   "a": [
+    "Jo-ha-kyū"
+   ],
+   "d": "A flow that starts slowly, gradually speeds up and ends swiftly. From gagaku court music; Zeami discussed it for Noh.",
+   "l": "structure-3"
+  },
+  {
+   "t": "plot point",
+   "a": [
+    "plot points"
+   ],
+   "img": "tipfig-threeact",
+   "d": "In three-act structure, an event at the break between acts that turns the story's direction.",
+   "l": "structure-3"
+  },
+  {
+   "t": "foreshadowing",
+   "d": "An object or line placed early on so that it takes on meaning later. Its later meaning is the payoff.",
+   "l": "structure-3"
+  },
+  {
+   "t": "peak-end rule",
+   "img": "tipfig-peakend",
+   "d": "The idea that the memory of an experience is shaped less by its length than by its most intense moment and its final moment.",
+   "l": "structure-4"
+  },
+  {
+   "t": "tension and release",
+   "d": "The view that laughter happens when a taut state relaxes, advanced by the rakugo storyteller Katsura Shijaku II.",
+   "l": "structure-4"
+  },
+  {
+   "t": "end screen",
+   "d": "On YouTube, a screen over the last 5 to 20 seconds of a video laying out links to other videos or channels.",
+   "l": "structure-4"
+  },
+  {
+   "t": "climax",
+   "d": "The most exciting point in a work. It can be thought of separately from the punchline, the final landing.",
+   "l": "structure-4"
   }
  ],
- "tipfigs": {}
+ "tipfigs": {
+  "tipfig-kishoten": [
+   [
+    ">起<",
+    ">Ki<"
+   ],
+   [
+    ">導入<",
+    ">Intro<"
+   ],
+   [
+    ">承<",
+    ">Shō<"
+   ],
+   [
+    ">展開<",
+    ">Develop<"
+   ],
+   [
+    ">転<",
+    ">Ten<"
+   ],
+   [
+    ">転換<",
+    ">Twist<"
+   ],
+   [
+    ">結<",
+    ">Ketsu<"
+   ],
+   [
+    ">結末<",
+    ">End<"
+   ],
+   [
+    ">「転」で別の方向から話が入り、見え方が変わる<",
+    ">The twist changes how everything looks<"
+   ],
+   [
+    "aria-label=\"起承転結の4つの部分と、転で見え方が変わることを示した図\"",
+    "aria-label=\"The four parts of kishōtenketsu, with the view changing at the twist\""
+   ]
+  ],
+  "tipfig-threeact": [
+   [
+    ">時間<",
+    ">Time<"
+   ],
+   [
+    ">設定<",
+    ">Setup<"
+   ],
+   [
+    ">対立<",
+    ">Conflict<"
+   ],
+   [
+    ">解決<",
+    ">Resolution<"
+   ],
+   [
+    ">○がプロットポイント（話の向きが変わる所）<",
+    ">○ = plot point (where the story turns)<"
+   ],
+   [
+    "aria-label=\"三幕構成の設定・対立・解決と、幕の切れ目のプロットポイントの図\"",
+    "aria-label=\"Three-act structure: setup, confrontation and resolution, with plot points at the breaks between acts\""
+   ]
+  ],
+  "tipfig-peakend": [
+   [
+    ">時間<",
+    ">Time<"
+   ],
+   [
+    ">気持ちの強さ<",
+    ">Intensity<"
+   ],
+   [
+    ">ピーク<",
+    ">Peak<"
+   ],
+   [
+    ">エンド<",
+    ">End<"
+   ],
+   [
+    ">記憶は、一番強い所と最後の所で決まりやすい<",
+    ">Memory is shaped by the strongest moment and the last<"
+   ],
+   [
+    "aria-label=\"体験の記憶が一番強い瞬間と最後の瞬間で決まりやすいことを示した図\"",
+    "aria-label=\"The memory of an experience tends to be shaped by its most intense moment and its final moment\""
+   ]
+  ]
+ }
 }
