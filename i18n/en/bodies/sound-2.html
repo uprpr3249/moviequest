@@ -1,0 +1,57 @@
+
+  <h2>Turning beats into frames</h2>
+  <p>Music has a beat that ticks at a steady interval. The number of beats per minute is called BPM. One beat lasts 60 divided by the BPM, in seconds. At BPM 120, that is 0.5 seconds.</p>
+  <p>Video divides each second into frames, so you can turn the length of a beat into a number of frames: multiply the length of one beat in seconds by the fps. At BPM 120 and 30 fps, 0.5 × 30 gives 15 frames per beat. The beats land exactly on frame boundaries, which makes this an easy combination to sync to.</p>
+  <figure class="fig" aria-label="On a scale of 30 fps frames, BPM 120 beats land every 15 frames, while BPM 125 beats drift gradually off the frame boundaries">
+    <!--SVG 1 | BPM120・30fps：1拍＝15フレーム。拍がいつも目盛りに乗る=>BPM 120, 30 fps: 1 beat = 15 frames. Beats always land on a tick | BPM125・30fps：1拍＝14.4フレーム。目盛りから少しずつずれる=>BPM 125, 30 fps: 1 beat = 14.4 frames. Beats drift off the ticks | 灰色の目盛りが1フレーム、紫の線が拍の位置=>Each gray tick is one frame; purple lines mark the beats-->
+    <figcaption><span class="no">Fig. 1</span>On top, every beat falls on a tick. Below, beats fall between ticks, and the offset changes from beat to beat. Where they drift, you have to choose the frame before or after.</figcaption>
+  </figure>
+  <p>Depending on the BPM and fps, beats may not land exactly on frame boundaries. In that case, pick the frame closest to the beat. Don't decide by calculation alone; compare the frames on either side and choose the one that looks in sync. Most editing software can show the audio waveform and lets you place markers on the beats. Marking beats while listening by ear speeds up the rest of the work.</p>
+
+  <h2>Choosing where to sync</h2>
+  <p>Syncing to every single beat tends to make a monotonous, tiring video. <strong>Pick the parts of the song that sound strongest and put the big changes there.</strong> Good candidates include:</p>
+  <ul>
+    <li>The drum kick (the low "boom") and snare (the high "crack")</li>
+    <li>Where the vocals come in, or the start of a word</li>
+    <li>The start of a bar (the first of every four beats, for example)</li>
+    <li>Where the song's section changes (going into the chorus, or where the sound suddenly thins out)</li>
+  </ul>
+  <p>You can also change how finely you cut as the song develops. In quiet parts, hold each shot longer; in the build-ups, cut faster. The structure of the song becomes the structure of the video.</p>
+  <figure class="fig" aria-label="Under a band showing the song's structure (intro, verse, pre-chorus, chorus), cuts are drawn as vertical lines. In the chorus, the lines are closer together">
+    <!--SVG 2 | イントロ=>Intro | Aメロ=>Verse | Bメロ=>Pre-ch. | サビ=>Chorus | 曲=>Song | カット=>Cuts | 縦線がカットの切れ目。切れ目はどれも展開の境目か拍の上に置いている=>Vertical lines are cuts. Each one sits on a section boundary or a beat-->
+    <figcaption><span class="no">Fig. 2</span>In the intro and verse, each shot is held long; in the chorus, the picture switches on every beat. You don't have to put a cut on every section boundary, but doing so makes the change clear.</figcaption>
+  </figure>
+  <p>The film <i>Baby Driver</i> (2017) moves along to the songs the hero listens to on his earphones. The music is also sound inside the frame (<a href="#sound-1">4.1</a>). Watch the opening car chase while looking for where the wipers, doors and tires are placed in the song, and you will start to see how sync points are chosen.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>Baby Driver Opening Scene (2017) (Rotten Tomatoes Coming Soon). The opening scene of <i>Baby Driver</i>.<a class="yt" href="https://youtu.be/7ARFyrM6gVs" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Start moving a little early</h2>
+  <p>Rather than starting a movement on the beat, starting slightly before it so that the movement lands with the beat can feel more in sync. If a ball hitting the floor is to match a beat, the ball has to start falling before the beat. It is the same idea as anticipation in <a href="#motion-1">3.1</a>.</p>
+  <p>Cuts work the same way: cutting on the beat's frame or one frame earlier changes the feel slightly. Try both and pick whichever looks in sync in your own video.</p>
+
+  <h2>Matching sound effects to motion</h2>
+  <p>Timing sound is not only about the musical beat; matching sound effects to movement in the picture is part of the job too. Put the "bang" on the frame where the door finishes closing. When picture and sound happen together, they feel like one event even if the sound was recorded separately (synchresis, from <a href="#sound-1">4.1</a>).</p>
+  <p>So how far apart can sound and picture be before people notice? A recommendation from the International Telecommunication Union, which sets broadcast standards (ITU-R BT.1359, 1998), treats the range from sound 45 milliseconds ahead of the picture to 125 milliseconds behind it as hard to notice (according to the English Wikipedia article "Audio-to-video synchronization"). At 30 fps, that is from about 1.4 frames early to about 3.8 frames late.</p>
+  <figure class="fig" aria-label="With sound offset on the horizontal axis, a band shows the range from 45 milliseconds early to 125 milliseconds late. The band is longer on the late side">
+    <!--SVG 3 | ぴったり=>In sync | 45ミリ秒早い=>45 ms early | 125ミリ秒遅い=>125 ms late | ← 音が早い=>← Sound early | 音が遅い →=>Sound late → | 帯の中は、ずれに気付きにくい範囲（ITU-R BT.1359）=>Inside the band, offsets are hard to notice (ITU-R BT.1359)-->
+    <figcaption><span class="no">Fig. 3</span>Sound that comes early is noticed more easily. Delaying sound a little is less noticeable than advancing it.</figcaption>
+  </figure>
+  <p>These figures are a guide to "the limit where people start to notice an offset," measured as a basis for broadcast standards; actual broadcast transmission is held to a tighter range. Lip sync in film is stricter still, requiring dialogue to be within 22 milliseconds either way (same source). When syncing in your edit, you can trust your own eyes and ears over the numbers, but it is useful to remember to be especially careful with sound that plays before the picture.</p>
+
+  <h2>Missing on purpose, holding back, offbeats</h2>
+  <p>Once you are used to syncing, deliberately missing can become a means of expression too.</p>
+  <p>Holding back means building expectation and then not delivering. Where the viewer expects a big change at the top of the chorus, change nothing, and make the change in the next bar instead. Syncing to the offbeat means moving on the "ta" between "boom" and "boom," which gives a light, bouncy feel. Moving where there is no sound makes motion stand out by contrast with the parts that have sound.</p>
+  <p><strong>In every case, the misses only work because the syncs are solid.</strong> Miss too often and it just looks out of sync.</p>
+
+  <h2>Fitting BGM to length</h2>
+  <p>BGM often doesn't match the length of the video. When you cut a song short, cutting at a beat boundary, such as the start of a bar, makes the join less noticeable. When joining different parts of the same song, line up the beats there too.</p>
+  <p>If you want the end of the song to match the end of the video, one method is to place the song's ending at the end of the timeline first, then build the song backward from there. If you fade the song out partway, lowering the volume gradually, starting the fade at the end of a phrase sounds natural.</p>
+
+  <h2>How much to sync depends on the genre</h2>
+  <p>How much beat sync matters varies a great deal by genre. In oto-MAD (a Japanese genre that chops source clips into music) and moji PV (lyric videos built from moving type), beat sync is the heart of the work, while in Vlogs and clip videos it is often enough to time scene changes to the breaks in the BGM.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"Start here: making a beat-synced montage in DaVinci Resolve" (Nobe). Shows the flow of marking beats and cutting to them. In Japanese.<a class="yt" href="https://youtu.be/oVxkDTyqvbI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>

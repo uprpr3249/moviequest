@@ -1,0 +1,60 @@
+
+  <h2>Priorities change from scene to scene</h2>
+  <p>In <a href="#sound-1">4.1</a> we split sound in video into voice, sound effects, ambient sound and music. Play all four at the same level and none of them is easy to hear. <strong>For each scene, decide which one goes to the front.</strong></p>
+  <p>Voice comes first in scenes that tell the story, music in transitions and montages, sound effects at moments of surprise: the priority changes from scene to scene.</p>
+  <figure class="fig" aria-label="Bars comparing the levels of voice, effects, ambient sound and music in three scenes. Voice is longest in the talking scene, music in the transition, effects in the surprise">
+    <!--SVG 1 | 話を伝える場面=>Telling the story | 場面転換=>Transition | 驚きの瞬間=>Surprise | 声=>Voice | 効果音=>Effects | 環境音=>Ambient | 音楽=>Music | 棒が長いほど大きく鳴らす。濃い棒がその場面の主役=>Longer bars play louder. The dark bar leads each scene-->
+    <figcaption><span class="no">Fig. 1</span>Choose one lead sound and place the others beneath it. Stopping the music for an instant at a moment of surprise makes the sound effect stand out even more.</figcaption>
+  </figure>
+
+  <h2>Putting the voice first: ducking</h2>
+  <p>Where voice and BGM overlap, a common method is ducking: lowering the BGM only while someone is speaking, then bringing it back up when they stop. Some editing software can watch the voice track and lower the BGM automatically.</p>
+  <figure class="fig" aria-label="The voice track has two stretches of speech, and the BGM volume line dips only during those stretches">
+    <!--SVG 2 | 声=>Voice | 線の高さがBGMの音量。声の少し前から下げ始め、声が終わってから戻す=>Line height is BGM volume. Start lowering just before the voice; bring it back after-->
+    <figcaption><span class="no">Fig. 2</span>If you drop the music suddenly and bring it back suddenly, the volume change itself becomes noticeable. Taking a little time to lower and restore it blends better.</figcaption>
+  </figure>
+  <p>How far to lower it depends on the music and how loud the voice is. Lower it too much and the BGM seems to vanish. A simple rule is to lower it just until the voice is clearly audible, and no further.</p>
+
+  <h2>Making room in the frequency range</h2>
+  <p>A voice can be hard to hear for reasons other than low volume. As we saw in <a href="#prep-4">1.4</a>, the main components of the human voice sit roughly between a few hundred Hz and a few thousand Hz. If the BGM is loud in the same range, it collides with the voice and makes it hard to hear.</p>
+  <p>Using an equalizer to slightly lower only the part of the BGM that collides with the voice brings the voice forward without lowering the whole BGM much. The idea is to leave room for the voice's range.</p>
+  <figure class="fig" aria-label="A graph with frequency on the horizontal axis. The voice peaks in the middle range, and the BGM line is dipped only in that range">
+    <!--SVG 3 | 大きさ=>Level | 周波数（高い →）=>Frequency (higher →) | 数百Hz〜数千Hz=>A few hundred Hz to a few kHz | BGM（黒い線）=>BGM (black line) | 声（紫の山）=>Voice (purple)-->
+    <figcaption><span class="no">Fig. 3</span>The dashed line is the original BGM; the solid line is the BGM with only the voice's range lowered by an equalizer. The voice and BGM overlap less, and the voice comes forward.</figcaption>
+  </figure>
+
+  <h2>What is decided when you record</h2>
+  <p><strong>Most of a voice's clarity is decided at the recording stage.</strong> Less can be fixed afterward than you might think.</p>
+  <p>The first factor is distance from the microphone. When the mic is far from the mouth, the voice doesn't just get quieter; the room's echo and surrounding noise come in relatively louder. That is why a camera-mounted mic recording someone at a distance sounds muffled.</p>
+  <p>The second is room echo. In an empty room or a bathroom, the voice reflects and overlaps itself. Recording in a room with curtains or bedding reduces the echo.</p>
+  <p>The third is noise. Air conditioners, refrigerators and traffic outside are easy to miss while recording, because you get used to them. Stop and listen carefully once before you record. Outdoors, also watch out for wind hitting the mic.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"How to record and process a clear voice for YouTube" (Yuya Miyazaki's music channel). Tips at the recording stage and how to think about processing afterward. In Japanese.<a class="yt" href="https://youtu.be/2gYIkCzEMzE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Placing sound left and right</h2>
+  <p>In stereo, which plays through two speakers, left and right, you can also decide where to place each sound. The basic choice is to put the voice in the center. One common approach is to spread the BGM wide and pull sound effects toward the side of the frame where the sound originates. If a car enters from the right of the frame, start its sound on the right.</p>
+  <p>But you can't know how viewers will listen. Earphones, a phone speaker, a TV and a computer all sound quite different. Before you finish, listen at least on earphones and on a phone speaker to check that the voice is clear on both.</p>
+
+  <h2>Your platform's volume standard: loudness</h2>
+  <p>When watching videos one after another, sometimes one is suddenly much louder. To prevent this, broadcasting and streaming use systems that even out how loud things sound to the ear. The measured value of perceived loudness is called loudness.</p>
+  <p>The 0 dB ceiling we saw in <a href="#prep-4">1.4</a> was about the highest point of the wave (the peak). Even with the same peak, a song that stays loud throughout and a song that only occasionally gets loud sound different in loudness to the ear. Loudness approximates that perception by measuring the average level over a period of time. The unit is LUFS (or LKFS; they are the same thing), and the method of measurement is set out in the International Telecommunication Union recommendation ITU-R BS.1770.</p>
+  <figure class="fig" aria-label="A vertical loudness scale showing the levels of the TV broadcast standard and the target used by streaming sites">
+    <!--SVG 4 | -14前後=>around -14 | 配信サイトの多く（音量を自動でそろえる目安）=>Most streaming sites (target for auto leveling) | ヨーロッパのテレビ放送（EBU R 128）=>European TV broadcasting (EBU R 128) | 単位はLUFS。数字が0に近いほど大きい=>Unit: LUFS. The closer to 0, the louder-->
+    <figcaption><span class="no">Fig. 4</span>TV uses loudness values as a broadcast standard; streaming sites use them as a target for evening out volume during playback.</figcaption>
+  </figure>
+  <p>In TV broadcasting, loudness values are set as standards. The European Broadcasting Union's standard (EBU R 128, 2010) is -23 LUFS, and broadcasters in various countries began using it from around 2012 (according to the English Wikipedia article "EBU R 128"). In Japan, the Association of Radio Industries and Businesses (ARIB) set an operational guideline in 2011 (ARIB TR-B32), with a target of -24 LKFS and a tolerance of 1 dB either way. Japan's commercial broadcasters began following it under the technical standards of the Japan Commercial Broadcasters Association from October 1, 2012 (according to a 2013 article by Eiichi Matsunaga in the journal of the Japan Audio Society). Work that delivers video to TV stations is required to meet these values.</p>
+  <p>Most streaming sites automatically lower the playback volume of videos that are too loud. YouTube's target is said to be around -14 LUFS, but this is not a figure YouTube has officially published; it comes from outside measurements (according to the English Wikipedia articles "EBU R 128" and "Loudness war"). YouTube is also reported to adjust only downward. In other words, making a video louder than necessary just gets it turned down, and audio that is too quiet won't be turned up for you.</p>
+  <p>If you want to pay attention to this in your own work, start by measuring loudness in your editing software or a free metering tool, and check that the audio isn't far too quiet and that the peaks don't go over 0 dB.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"How to make your sound louder on YouTube: truths and myths about loudness normalization" (Yuya Miyazaki's music channel). Sorts out which parts of the common explanations are right and which are misunderstandings. In Japanese.<a class="yt" href="https://youtu.be/2IKjyIpJLdk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Backing it up with captions</h2>
+  <p>You don't have to convey everything through sound alone. Some people watch with the sound off, or in noisy places. Showing what is said as on-screen text or captions lets the words cover what is hard to hear. Some genres, such as yukkuri commentary (Japanese videos narrated by synthesized voices with character illustrations), assume voice and text appear together from the start. Readability of text was covered in <a href="#visual-4">2.4</a>.</p>
+  <p>On the other hand, if you neglect audio clarity because the text is there, people who don't read the text won't get it. Treat text as backup, and get the sound right on its own terms.</p>
+
+  <h2>Deciding to take sound away</h2>
+  <p>Sometimes taking sound away communicates better than adding it. Put a sound effect on every movement and you can no longer tell which movement matters; stop the BGM and leave only the voice, and those words stand out. How to use time when no sound plays at all is the subject of the next chapter.</p>

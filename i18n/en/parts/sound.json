@@ -1,6 +1,67 @@
 {
- "translated": false,
- "articles": {},
+ "translated": true,
+ "articles": {
+  "sound-1": {
+   "summary": "Starting from a meteor impact set to The Drifters' comedy music, we look at three things sound changes, the four kinds of sound in video, sound inside the frame versus sound added from outside, sound that sympathizes versus sound that ignores, and Michel Chion's \"added value.\"",
+   "outline": [
+    "Same picture, different sound",
+    "Three things sound changes",
+    "Four kinds of sound in video",
+    "Sound inside the frame, sound added from outside",
+    "Sound that sympathizes, sound that ignores",
+    "Sound adds meaning to the picture",
+    "Try it: put three pieces of music on one clip"
+   ]
+  },
+  "sound-2": {
+   "summary": "How to turn beats into frames, choosing where to sync, starting a little early, syncing sound effects to motion and how much offset goes unnoticed, missing on purpose, holding back and offbeats, and fitting BGM to length.",
+   "outline": [
+    "Turning beats into frames",
+    "Choosing where to sync",
+    "Start moving a little early",
+    "Matching sound effects to motion",
+    "Missing on purpose, holding back, offbeats",
+    "Fitting BGM to length",
+    "How much to sync depends on the genre"
+   ]
+  },
+  "sound-3": {
+   "summary": "Sound priorities that change from scene to scene, ducking and using an equalizer to make room for the voice, what is decided at the recording stage, left-right placement, platform volume standards (loudness), backing up with captions, and deciding to take sound away.",
+   "outline": [
+    "Priorities change from scene to scene",
+    "Putting the voice first: ducking",
+    "Making room in the frequency range",
+    "What is decided when you record",
+    "Placing sound left and right",
+    "Your platform's volume standard: loudness",
+    "Backing it up with captions",
+    "Deciding to take sound away"
+   ]
+  },
+  "sound-4": {
+   "summary": "Ambient sound and room tone, sound effects bigger than reality and Foley, choosing BGM, using silence, joining and cutting scenes with sound, and the lead sound in each genre.",
+   "outline": [
+    "Ambient sound creates a place",
+    "Creating texture with sound effects",
+    "Choose BGM by \"what you want to captivate with\"",
+    "Using silence",
+    "Joining scenes with sound, cutting scenes by cutting sound",
+    "The lead sound in each genre"
+   ]
+  },
+  "sound-5": {
+   "summary": "From live music and the benshi narrators, through Don Juan and The Jazz Singer, the statement on sound, Song Car-Tunes and Steamboat Willie, Japan's first talkie, and the birth of the sound designer, to syncing by waveform today.",
+   "outline": [
+    "Silent films were never shown in silence",
+    "Film gets sound (1926–1931)",
+    "Use sound against the picture (1928)",
+    "Animation syncs to sound (1924–1928)",
+    "Talkies in Japan (1931)",
+    "Toward designing sound (1979)",
+    "Today, we can sync by looking at waveforms"
+   ]
+  }
+ },
  "glossary": [
   {
    "t": "talkies",
@@ -9,7 +70,116 @@
    ],
    "d": "Films with sound (dialogue or songs) synchronized to the picture. They spread from the late 1920s.",
    "l": "sound-5"
+  },
+  {
+   "t": "hitting the beat",
+   "a": [
+    "beat sync"
+   ],
+   "d": "Matching movement or cuts to the beat of the music or the timing of a sound.",
+   "l": "sound-2"
+  },
+  {
+   "t": "BPM",
+   "d": "Beats per minute. At BPM 120, one beat lasts 0.5 seconds.",
+   "l": "sound-2"
+  },
+  {
+   "t": "ducking",
+   "img": "tipfig-ducking",
+   "d": "Lowering the BGM volume only while a voice is playing.",
+   "l": "sound-3"
+  },
+  {
+   "t": "ambient sound",
+   "a": [
+    "Ambient sound"
+   ],
+   "d": "Sound that keeps playing in a place, such as wind, traffic or a crowd. It makes a location feel real.",
+   "l": "sound-4"
+  },
+  {
+   "t": "Mickey Mousing",
+   "d": "Syncing a character's movements precisely to music.",
+   "l": "sound-5"
+  },
+  {
+   "t": "diegetic sound",
+   "a": [
+    "diegetic"
+   ],
+   "d": "Sound playing within the story world, which the characters can hear too: conversation, a song on a radio in the scene, and so on. Also called sound inside the frame.",
+   "l": "sound-1"
+  },
+  {
+   "t": "added value",
+   "d": "Michel Chion's term. Sound adds expression and information to the picture, yet the meaning feels as if it came naturally from the picture itself.",
+   "l": "sound-1"
+  },
+  {
+   "t": "synchresis",
+   "d": "Michel Chion's term. Sound and picture that happen at the same moment are felt as one event, even when they are actually unrelated.",
+   "l": "sound-1"
+  },
+  {
+   "t": "loudness",
+   "d": "Perceived loudness measured as an average over a period of time. The unit is LUFS (LKFS). Used to even out volume in broadcasting and streaming.",
+   "l": "sound-3"
+  },
+  {
+   "t": "LUFS",
+   "a": [
+    "LKFS"
+   ],
+   "d": "The unit of loudness. The closer to 0, the louder. Same as LKFS.",
+   "l": "sound-3"
+  },
+  {
+   "t": "room tone",
+   "d": "The sound of a location alone, recorded with no one talking or moving. Used in editing to fill gaps and smooth sound across cuts.",
+   "l": "sound-4"
+  },
+  {
+   "t": "Foley",
+   "d": "Performing and recording sound effects such as footsteps and rustling clothes afterward, to match the picture. Named after Jack Foley.",
+   "l": "sound-4"
+  },
+  {
+   "t": "sound bridge",
+   "img": "tipfig-jlcut",
+   "d": "Joining two scenes with sound, by carrying one scene's sound into the next or starting the next scene's sound early.",
+   "l": "sound-4"
+  },
+  {
+   "t": "benshi",
+   "d": "Japanese narrators who stood beside the screen at silent film screenings, read the intertitles, voiced the characters and added commentary.",
+   "l": "sound-5"
+  },
+  {
+   "t": "click track",
+   "d": "A sound ticking off the beats, played to keep time while performing or editing.",
+   "l": "sound-5"
+  },
+  {
+   "t": "sound designer",
+   "d": "The role of designing a film's whole soundtrack. Walter Murch was first credited with this title on Apocalypse Now (1979).",
+   "l": "sound-5"
   }
  ],
- "tipfigs": {}
+ "tipfigs": {
+  "tipfig-ducking": [
+   [
+    ">声<",
+    ">Voice<"
+   ],
+   [
+    ">声が鳴る間だけ、BGMの音量を下げる<",
+    ">Lower the BGM only while the voice plays<"
+   ],
+   [
+    "aria-label=\"声が鳴っている間だけBGMの音量の線が下がる図\"",
+    "aria-label=\"The BGM volume line dips only while the voice is playing\""
+   ]
+  ]
+ }
 }
