@@ -4437,28 +4437,341 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <h2>Common sticking points</h2>
   <p>If you work out the motion before the sound is set, you end up shifting everything later to fit the music or voice. Even temporary sound is fine; put the sound in place before you start animating. Also, putting sound effects on every motion gets noisy, so give the strongest sound to the motion you most want to show and keep the rest restrained or leave them out. The more finishing effects you stack, the heavier both playback during editing and export become, so keep texture and motion blur off while working and turn them on only to check, which makes timing easier to adjust.</p>
 </template>
-<template id="body-yukkuri-1">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-1" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-1">  <p>Yukkuri commentary is a Japanese genre in which two characters speaking in synthesized voices carry a game playthrough or an explanation of some topic through their back-and-forth. "Yukkuri jikkyō" (<span lang="ja">ゆっくり実況</span>), where they talk while playing a game, and "yukkuri kaisetsu" (<span lang="ja">ゆっくり解説</span>), where they explain something researched, share most of their production (script, voices, subtitles, character art), so we treat them together and separate them only where they differ. Here we call them yukkuri playthroughs and yukkuri explainers. A defining feature is that creators can compete on what to convey and in what order to make it clear, without showing their own voice or face. Let's get the overall picture first: how the genre came about, what it captivates with, the key elements, how the work flows, suitable tools, and what to watch for when monetizing.</p>
+
+  <h2>How yukkuri commentary came about</h2>
+  <p>The "yukkuri" are characters born from fan works of the game series <i>Touhou Project</i>. ASCII art (pictures made by arranging text characters) showing only the heads of Reimu Hakurei and Marisa Kirisame, saying "<span lang="ja">ゆっくりしていってね！！！</span>" ("Take it easy!!!"), spread on online message boards, and later became illustrations that settled into their current look. "Yukkuri" itself means "slowly" or "at your leisure."</p>
+  <p>The voices come from AquesTalk, a speech synthesis engine by AQUEST Corp. AquesTalk was first released on May 25, 2006, and the voices of free programs that used it to read text aloud, such as SofTalk and Bouyomi-chan, came to be used as the yukkuri voices. Around 2008, videos with yukkuri speaking in this voice appeared on Niconico Douga, and "yukkuri playthroughs," in which the two talk while playing a game, spread. In 2009 there was even a project to choose the year's popular works (according to Niconico Pedia).</p>
+  <p>At first, people generated audio with text-to-speech programs and arranged it in separate editing software to make videos. Then Yukkuri MovieMaker, made by <span lang="ja">饅頭遣い</span> (Manjuu-zukai), let creators handle dialogue audio, subtitles and character art (pictures of the characters shown at the edge of the screen) together, greatly reducing the work. Today the genre has spread to YouTube too, and besides game playthroughs there are "yukkuri explainers" on history, science and incidents, and "yukkuri skits" that show conversational dramas between the characters. Many videos in the same format use other synthesized-voice characters, such as VOICEVOX's Zundamon.</p>
+
+  <h2>What yukkuri commentary captivates with</h2>
+  <p>What yukkuri commentary wants to captivate with falls into three broad kinds by type (Fig. 1). The first is the playthrough: showing a game being played and conveying the fun of the play or the player's skill. The second is the explainer: showing what was researched in order, and sending the audience away with the feeling of having understood. The third is the skit: letting the audience enjoy the conversation between characters itself as a story.</p>
+  <p><strong>Whatever the type, at its heart is organizing information through the two characters' back-and-forth.</strong> When one explains and the other asks questions or pokes fun on the audience's behalf, the thread is easier to follow than a one-sided explanation. Decide what you want people to take away from this episode (<a href="#intro-1">0.1</a>), and build the script, voices, subtitles and screen layout around it.</p>
+  <figure class="fig" aria-label="Three types of yukkuri commentary: playthroughs where a game is played, explainers that convey knowledge, and skits that act out a story through conversation. Each has a subtitle band at the bottom">
+    <svg viewBox="0 0 720 210" role="img">
+      <rect x="30" y="30" width="200" height="112" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g fill="#9A9A9A"><rect x="30" y="102" width="200" height="20"/></g>
+      <rect x="62" y="84" width="14" height="18" fill="#000"/>
+      <g fill="#fff" stroke="#000" stroke-width="2"><rect x="260" y="30" width="200" height="112"/><rect x="490" y="30" width="200" height="112"/></g>
+      <g fill="#32006A"><rect x="322" y="78" width="16" height="22"/><rect x="342" y="64" width="16" height="36"/><rect x="362" y="70" width="16" height="30"/><rect x="382" y="50" width="16" height="50"/></g>
+      <line x1="314" y1="100" x2="406" y2="100" stroke="#000" stroke-width="2"/>
+      <line x1="490" y1="104.7" x2="690" y2="104.7" stroke="#9A9A9A" stroke-width="1.5"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="556.7" y1="30" x2="556.7" y2="122"/><line x1="623.3" y1="30" x2="623.3" y2="122"/></g>
+      <g stroke="#000" stroke-width="2"><circle cx="188" cy="88" r="12" fill="#BFBF00"/><circle cx="212" cy="88" r="12" fill="#BF0000"/><circle cx="282" cy="98" r="12" fill="#BF0000"/><circle cx="438" cy="98" r="12" fill="#BFBF00"/><circle cx="556.7" cy="86.7" r="18" fill="#BF0000"/><circle cx="623.3" cy="86.7" r="18" fill="#BFBF00"/></g>
+      <rect x="30" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="70" y="129" width="120" height="6" fill="#fff"/><rect x="260" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="300" y="129" width="120" height="6" fill="#fff"/><rect x="490" y="122" width="200" height="20" fill="#000" opacity=".8"/><rect x="530" y="129" width="120" height="6" fill="#fff"/>
+      <g font-size="14" text-anchor="middle"><text x="130" y="166">Playthrough: playing a game</text><text x="360" y="166">Explainer: conveying knowledge</text><text x="590" y="166">Skit: acting out a story</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="188">Fun of play and skill</text><text style="fill:#5C5C5C" x="360" y="188">Research shown in order</text><text style="fill:#5C5C5C" x="590" y="188">Drama between characters</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Three types of yukkuri commentary (this site's classification). The circles are the two characters, and the black band at the bottom is the dialogue subtitles. In the skit, the two characters' centers sit on the rule-of-thirds vertical lines, facing each other.</figcaption>
+  </figure>
+
+  <h2>Key elements: structure, sound, text and layout, tempo</h2>
+  <p>Of the six core elements, four carry particular weight in yukkuri commentary (Fig. 2). The first is structure: deciding in the script what to say in what order (<a href="#structure-3">7.3</a>). The second is sound: getting the synthesized voice's readings and pauses right, and balancing it with the music (<a href="#sound-3">4.3</a>). The third is text and layout: fitting subtitles, character art and the main footage into one frame (<a href="#visual-1">2.1</a>, <a href="#visual-4">2.4</a>). The fourth is tempo: cutting unneeded parts of the recording and keeping the pace of the talk (<a href="#edit-3">5.3</a>).</p>
+  <p>In yukkuri commentary, viewers often follow the story through voice and subtitles before the picture. Even if the picture is beautiful, if the order of the talk is hard to follow or the voice hard to hear, that's where people stop watching. So we start with the script (<a href="#yukkuri-2">8D.2</a>).</p>
+  <figure class="fig" aria-label="The weight of the six parts in yukkuri commentary. Structure and sound are largest, followed by image and editing, with compositing and motion smaller">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">Image, layout</text><text x="120" y="82">Motion</text><text x="120" y="120">Sound, voice</text><text x="120" y="158">Editing (tempo)</text><text x="120" y="196">Compositing</text><text x="120" y="234">Structure (script)</text></g>
+      <rect x="140" y="26" width="440" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="150" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="500" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="460" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="200" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="520" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="300" y="82">Lip flaps, bobbing</text><text style="fill:#5C5C5C" x="350" y="196">Art and subs over footage</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>The weight of each part in yukkuri commentary (this site's estimate, not a measured figure). In explainers, structure weighs even more; in skits, the motion of the character art weighs more.</figcaption>
+  </figure>
+
+  <h2>How the work flows</h2>
+  <p>From here we go in order: writing the script (<a href="#yukkuri-2">8D.2</a>), adjusting the voices (<a href="#yukkuri-3">8D.3</a>), character art and screen layout (<a href="#yukkuri-4">8D.4</a>), subtitles and captions (<a href="#yukkuri-5">8D.5</a>), and recording and editing footage (<a href="#yukkuri-6">8D.6</a>) (Fig. 3). The actual order varies by type, though: explainers and skits usually start from the script, while game playthroughs are commonly recorded first, with the script written while watching the footage back. Either way, entering a line generates the audio and the subtitle at the same time, so you don't have to make the script and the subtitles separately.</p>
+  <figure class="fig" aria-label="How yukkuri commentary is made: script, voices, layout, subtitles and captions, recording and editing, with an arrow from recording back to the script for playthroughs">
+    <svg viewBox="0 0 720 170" role="img">
+      <g fill="#32006A"><rect x="20" y="50" width="120" height="50"/><rect x="160" y="50" width="120" height="50"/><rect x="300" y="50" width="120" height="50"/><rect x="440" y="50" width="120" height="50"/><rect x="580" y="50" width="120" height="50"/></g>
+      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="80" y="80">Script</text><text style="fill:#fff" x="220" y="80">Voices</text><text style="fill:#fff" x="360" y="80">Layout</text><text style="fill:#fff" x="500" y="80">Subs, captions</text><text style="fill:#fff" x="640" y="80">Record, edit</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="80" y="38">8D.2</text><text style="fill:#5C5C5C" x="220" y="38">8D.3</text><text style="fill:#5C5C5C" x="360" y="38">8D.4</text><text style="fill:#5C5C5C" x="500" y="38">8D.5</text><text style="fill:#5C5C5C" x="640" y="38">8D.6</text></g>
+      <path d="M640,104 C640,150 80,150 80,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="74,114 80,102 86,114" fill="#5C5C5C"/>
+      <text x="360" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">For playthroughs, record first and write the script while watching</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>How yukkuri commentary is made. Explainers and skits usually start from the script, playthroughs from recording. Either way, subtitles and audio are made together from the script.</figcaption>
+  </figure>
+
+  <h2>Suitable tools</h2>
+  <p>Yukkuri commentary work centers on lining up each line's audio, subtitle and character art one row at a time, so dedicated software that handles all of that together is the efficient choice.</p>
+  <ul>
+    <li><b>Yukkuri MovieMaker4 (YMM4)</b>: video editing software for yukkuri commentary, distributed by Manjuu-zukai. Windows only (it doesn't run on Windows 8.1 or earlier, Mac or smartphones). Type a line and the voice audio and subtitle are created together, and the speaking character's art moves its mouth. The yukkuri voice (AquesTalk) is included from the start, and voices from other speech synthesis software, such as VOICEVOX, can be chosen too. You can do everything up to exporting the video in this one program.</li>
+  </ul>
+  <p>YMM4 is free to use, but if you use AquesTalk voices in videos that earn ad revenue (such as monetized YouTube videos), in editing done as paid work, or in company use, you need to buy an AquesTalk usage license. YMM4 includes three versions, AquesTalk1, 2 and 10, and each has its own license (there is also a license for commercial content that covers all three). According to YMM4's distribution page, if you monetize with the regular version of YMM4, which includes AquesTalk, you need a license even if you don't use the yukkuri voice, while the lightweight version without AquesTalk (YMM4 Lite) is free to use even when monetizing. License conditions can change, so check the distribution page before you start. Some creators combine it with other editing software such as AviUtl when they want elaborate motion or screen effects (Video 2). The thinking about script, voices, layout, subtitles and tempo is the same whatever tool you use.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/YE6O_qznuos?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ゆっくり実況の作り方#4】ゆっくりムービーメーカー4・基本的な使い方●初心者講座 【YMM4】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[How to make yukkuri playthroughs #4] Yukkuri MovieMaker4: basic use, beginner course [YMM4]" (<span lang="ja">寅モンチャンネル</span> / TORAMON channel). How to read YMM4's screen and the basic operations for typing lines to create audio and subtitles. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=YE6O_qznuos" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What to watch for when posting for ad revenue</h2>
+  <p>Yukkuri commentary is a genre often made and posted by individuals, but once you monetize on YouTube or are asked to write scripts or edit for someone else's channel, you're making it as work. Then, apart from the content of the piece, you need to check the rights to what you use and the rules of where you post.</p>
+  <p>The first is the rights to the game you play. Game footage and music are copyrighted, and whether you may post playthrough videos, and whether you may monetize them, is decided by each game company's guidelines. For example, Nintendo issued guidelines on November 29, 2018, allowing individuals to monetize posts through designated systems such as the YouTube Partner Program. On the other hand, it does not allow posts that simply copy game footage without the creator's commentary or creative input. The <i>Touhou Project</i> video streaming guidelines (updated July 8, 2021) also permit individual playthroughs and streams and monetization through video sites' official systems, but forbid publishing the original game's endings. Once you've decided on a game, read that company's guidelines first.</p>
+  <p>The second is the rights to the voice. As in the previous section, monetizing videos that use AquesTalk voices requires a license. On July 23, 2022, cncc, the author of SofTalk, announced that SofTalk would drop support for AquesTalk after failing to reach agreement with AQUEST over license terms. Know which speech synthesis engine the voice you use comes from, and what that engine permits.</p>
+  <p>The third is the rules of where you post. On July 15, 2025, YouTube updated its monetization policies and made clear that videos mass-produced from the same template with little difference in content, previously called "repetitious content," are excluded from monetization. Yukkuri explainers are easy to make by swapping only the text into the same screen template, so they can drift close to this line. <strong>Adding your own research, your own perspective and editing ideas to create content found only in that episode matters both for the work itself and for keeping it monetized.</strong></p>
+  <p>Finally, in 2022 the term "yukkuri skit" (<span lang="ja">ゆっくり茶番劇</span>) was registered as a trademark by an individual, who on May 15 announced they would charge usage fees, causing an uproar. On May 23, Dwango, which runs Niconico Douga, announced it would move to have the registration invalidated, and the registration was abandoned that June. In July 2023, the Japan Patent Office ruled the registration invalid. It's worth knowing as an example of how, even with the name of a culture everyone built together, creators can be troubled by how rights are handled.</p>
+
+  <h2>What to use as reference</h2>
+  <p>The best references are other yukkuri playthroughs and explainers. Searching Niconico Douga and YouTube for "<span lang="ja">ゆっくり実況</span>" or "<span lang="ja">ゆっくり解説</span>" turns up many works for each game or subject. Watching with an eye on what is presented in the first 30 seconds, the length of each line, and where subtitles and character art sit helps when you put together your own episode. Outside video, on-screen captions in TV variety shows, the order of explanation in educational programs, and the timing of the straight man and funny man in manzai comedy are useful too, because they share the trait of two people moving a story along.</p>
+  <p>Videos 2 to 4 are by yukkuri playthrough creators talking about how they work. Videos 3 and 4 take opposite approaches to editing, which shows clearly how, even within one genre, the way of making changes with what you want to captivate with.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/bTrtmg2MQS4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくり実況の作り方｜AviUtlもつかってYMM4だけよりも凝った編集をしよう" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"How to make yukkuri playthroughs: use AviUtl too for more elaborate editing than YMM4 alone" (<span lang="ja">らみやみ</span>). A creator shows, through their own work, the flow from script to export and how they divide work between YMM4 and AviUtl. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=bTrtmg2MQS4" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/84Z5yl38xvI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【初心者向け】面白いカオス編集なゆっくり実況を作るにはどうしたら良いの? オススメ設定から編集のコツ&amp;サムネ~公開まで全解説!!【ゆっくり実況】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 3</span>"[For beginners] How do you make a fun, chaotically edited yukkuri playthrough? Recommended settings, editing tips, thumbnails and publishing, all explained!! [Yukkuri playthrough]" (<span lang="ja">すーぱーあろま</span> / SuperAroma). A creator of busily edited yukkuri playthroughs talks about settings, editing tips, thumbnails and publishing. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=84Z5yl38xvI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/NX6_9XzVVI8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【編集控え】エモいゆっくり実況を作るコツ" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 4</span>"[Restrained editing] Tips for making emotional yukkuri playthroughs" (<span lang="ja">映像学区</span> / eizo-gak). In contrast to Video 3, explains how to make yukkuri playthroughs that convey atmosphere by keeping editing restrained. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=NX6_9XzVVI8" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Try it: make a one-minute back-and-forth</h2>
+  <p>For your first practice, pick one everyday question and fit it into a one-minute video of two characters talking. A question with a single tidy answer works well, such as "Why are the white stripes on a crosswalk broken up?" or "Why do vending machines label hot drinks with a drawn-out word?"</p>
+  <ol>
+    <li>Write the question and the answer in one sentence each (<a href="#yukkuri-2">8D.2</a>).</li>
+    <li>Decide who explains and who asks, and write a script of about ten exchanges. Keep each line to two lines of subtitles.</li>
+    <li>Put the script into YMM4, or whatever voice tool you use, find at least three misreadings and fix them in the dictionary (<a href="#yukkuri-3">8D.3</a>).</li>
+    <li>Place one reference image on screen and position the character art to face it (<a href="#yukkuri-4">8D.4</a>).</li>
+    <li>Make just one word, the one you most want to convey, an emphasis caption (<a href="#yukkuri-5">8D.5</a>).</li>
+    <li>After exporting, watch it on a phone speaker once by sound alone without looking at the subtitles, and once muted with subtitles only. If the story makes sense both ways, it's done.</li>
+  </ol>
+  <p>If it won't fit in one minute, the question is often too big. Make the question smaller or narrow it to one main point.</p>
 </template>
 
-<template id="body-yukkuri-2">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-2" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-2">  <p>In yukkuri commentary, the content of the talk, the voices and the subtitles all come from the script. <strong>If the script is hard to follow, it stays hard to follow however much you polish it in later steps.</strong> Let's cover deciding what to convey in one sentence, the opening question, structure and the division of roles in the back-and-forth, speech styles, the length of each line, and how to check facts.</p>
+
+  <h2>Decide what the episode conveys</h2>
+  <p>Before writing the script, decide in one sentence what you want people who watch this episode to take away. The way to decide is the same as in "Deciding what to captivate with" in the Structure part (<a href="#structure-1">7.1</a>). For a playthrough you might write "You can beat this boss by raising your shield when its second form changes"; for an explainer, "In Japan, the white stripes on crosswalks are broken up to let rainwater drain." Without this sentence, the back-and-forth wanders off and the talk gets scattered. Digressions can be fun, but only because there's somewhere to come back to.</p>
+
+  <h2>Pose a question at the start</h2>
+  <p>Many yukkuri explainers pose a "why is it that...?" question in the first few dozen seconds and end by giving the answer (Fig. 1). With the question up front, the audience keeps watching to learn the answer, and can hear the explanation in between as the road to it. This is exactly the thinking of the "hook" (<a href="#structure-2">7.2</a>) and "Story arcs and how to release information" (<a href="#structure-3">7.3</a>) in the Structure part. In a playthrough, instead of a question, state a goal at the start, such as "This time we beat this boss."</p>
+  <figure class="fig" aria-label="An example structure for a 10-minute explainer: pose the question in the first 30 seconds, then background, three main points, and a wrap-up that answers the question">
+    <svg viewBox="0 0 720 170" role="img">
+      <path d="M56,40 C56,4 648,4 648,36" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="642,32 648,44 654,32" fill="#5C5C5C"/>
+      <text x="360" y="30" font-size="12" text-anchor="middle" style="fill:#5C5C5C">At the end, answer the opening question</text>
+      <g font-size="13" text-anchor="middle"><text x="56" y="56">Q</text><text x="120" y="56">Background</text><text x="248" y="56">Point 1</text><text x="408" y="56">Point 2</text><text x="552" y="56">Point 3</text><text x="648" y="56">Wrap-up</text></g>
+      <rect x="40" y="62" width="32" height="36" fill="#00214C" stroke="#fff" stroke-width="2"/><rect x="72" y="62" width="96" height="36" fill="#9A9A9A" stroke="#fff" stroke-width="2"/><rect x="168" y="62" width="160" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="328" y="62" width="160" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="488" y="62" width="128" height="36" fill="#32006A" stroke="#fff" stroke-width="2"/><rect x="616" y="62" width="64" height="36" fill="#00214C" stroke="#fff" stroke-width="2"/>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><line x1="40" y1="98" x2="40" y2="104" stroke="#000" stroke-width="1.5"/><text x="40" y="120">0 min</text><line x1="168" y1="98" x2="168" y2="104" stroke="#000" stroke-width="1.5"/><text x="168" y="120">2 min</text><line x1="296" y1="98" x2="296" y2="104" stroke="#000" stroke-width="1.5"/><text x="296" y="120">4 min</text><line x1="424" y1="98" x2="424" y2="104" stroke="#000" stroke-width="1.5"/><text x="424" y="120">6 min</text><line x1="552" y1="98" x2="552" y2="104" stroke="#000" stroke-width="1.5"/><text x="552" y="120">8 min</text><line x1="680" y1="98" x2="680" y2="104" stroke="#000" stroke-width="1.5"/><text x="680" y="120">10 min</text></g>
+      <g font-size="12" style="fill:#5C5C5C"><text x="40" y="150">Pose the episode's question in the first 30 seconds (<tspan>the hook in 7.2</tspan>)</text><text x="680" y="150" text-anchor="end">Split the main body into about three</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>An example structure for a 10-minute explainer (this site's classification; lengths are rough). Putting the question and answer at either end keeps the audience from losing track of where the main points are heading.</figcaption>
+  </figure>
+  <p>Between the question and the answer, building it as background, main points, then wrap-up keeps you from getting lost. In the background, cover only the minimum needed to understand the answer. Split the main body into about three points, and putting a small summary at the end of each lets people who started watching partway keep up.</p>
+
+  <h2>Dividing roles in the back-and-forth</h2>
+  <p>The two characters are usually split into one who explains and one who asks questions or pokes fun. <strong>The questioner says "what does that mean?" out loud on the audience's behalf.</strong> If the explainer talks alone, it becomes a lecture; when the questioner interjects, it becomes a conversation and the explanation no longer sounds one-sided.</p>
+  <p>Choose the questioner's questions from what the audience is likely to be wondering at that point. If the explainer uses a difficult word, the questioner asks about it. Where the audience is likely to get ahead, the questioner says the answer first and the explainer replies "exactly." Swapping roles now and then also reduces monotony.</p>
+
+  <h2>Decide the characters' speech and personalities</h2>
+  <p>Keep the two characters' speech styles and personalities consistent from episode to episode. For yukkuri Reimu and Marisa, there are speech styles shared across many works, such as Marisa ending sentences with the boyish "<span lang="ja">〜だぜ</span>" (<i>daze</i>) and Reimu calmly asking back. With consistent speech, you can tell who is talking without looking at the subtitles, and writing lines is easier. When deciding personalities, first decide which of them knows more and which is closer to the audience, and their lines will divide naturally.</p>
+
+  <h2>The length of each line</h2>
+  <p>In yukkuri commentary, a line normally appears as a subtitle only while its voice is playing. If one line is long, the subtitle runs to several lines and can't be read in time, and listeners get tired. Aim for each line to fit in one or two lines of subtitles, and break up long explanations with questions and interjections (Fig. 2).</p>
+  <figure class="fig" aria-label="Comparing scripts with a long explanation left whole and broken up with questions and interjections. Breaking it up makes each line shorter">
+    <svg viewBox="0 0 720 200" role="img">
+      <g font-size="14" text-anchor="end"><text x="124" y="59">Unbroken</text><text x="124" y="119">Broken up</text></g>
+      <g font-size="13" text-anchor="middle"><rect x="140" y="40" width="440" height="28" fill="#BFBF00"/><text x="360" y="59" style="fill:#000">Explanation goes on (many subtitle screens to read)</text><rect x="140" y="100" width="146" height="28" fill="#BFBF00"/><text x="213" y="119" style="fill:#000">Explain</text><rect x="290" y="100" width="40" height="28" fill="#BF0000"/><text x="310" y="119" style="fill:#fff">Ask</text><rect x="334" y="100" width="146" height="28" fill="#BFBF00"/><text x="407" y="119" style="fill:#000">Explain</text><rect x="484" y="100" width="50" height="28" fill="#BF0000"/><text x="509" y="119" style="fill:#fff">Nod</text><rect x="538" y="100" width="148" height="28" fill="#BFBF00"/><text x="612" y="119" style="fill:#000">Explain</text></g>
+      <g font-size="12"><rect x="140" y="150" width="14" height="14" fill="#BFBF00"/><text x="160" y="162">Explainer</text><rect x="260" y="150" width="14" height="14" fill="#BF0000"/><text x="280" y="162">Questioner</text></g>
+      <text x="140" y="190" font-size="12" style="fill:#5C5C5C">Same content. Broken up, each line fits in 1-2 subtitle lines and listeners can catch their breath</text>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Breaking up a long explanation with questions and interjections. Bar length is line length. The whole gets a little longer, but the audience can keep up.</figcaption>
+  </figure>
+  <p>Whether subtitles can be read depends on the length of the line and the speed of the voice. Netflix's Japanese subtitle guidelines, introduced in "Text and typography" in the Image part (<a href="#visual-4">2.4</a>), set the upper limit of reading speed at 4 characters per second. Synthesized voices usually read faster than this. The faster the voice in an episode, the shorter each line has to be, or people reading the subtitles get left behind.</p>
+
+  <h2>Check facts and keep sources</h2>
+  <p>In an explainer script, don't skimp on checking that what you wrote is correct. Note beside the script where you found each piece of information (book title and page, website name and URL). Don't rely on a single source; where you can trace back to official announcements or original documents, go that far. Putting the sources you used in the video description lets viewers check too, and makes it easier to correct mistakes when they're pointed out.</p>
+  <p>Even in game playthroughs, when you state strategy information or game mechanics, note which version you're talking about, because updates can change them.</p>
+
+  <h2>Common sticking points</h2>
+  <p>You may forget to explain things that you, the writer, already understand. After writing the script, reread it as someone who doesn't know the topic, and check that no unfamiliar words appear unexplained. Putting it into YMM4 and listening once by voice reveals lines that are too long or repeated phrasing you didn't notice reading by eye.</p>
+  <p>Too many jokes and comebacks can also stall the main topic. Limit the laughs to places where the audience wants a breather, such as breaks between main points or right after a difficult explanation.</p>
 </template>
 
-<template id="body-yukkuri-3">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-3" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-3">  <p>A synthesized voice reads out exactly the text you enter, so misreadings and unnatural accents stay in the video too. Here are tips for shaping easy-to-hear sound: fixing readings with the dictionary, accent and intonation, voice speed, pauses between lines, and balance with music and sound effects.</p>
+
+  <h2>Fix readings</h2>
+  <p>Synthesized voices sometimes misread kanji. Words with more than one reading, such as <span lang="ja">今日</span> (<i>kyō</i>, "today," or <i>konnichi</i>, "nowadays"), game terms, and names of people and places are especially prone to it. When you find a misreading, register the correct reading in the software's dictionary (dictionary registration). Once registered, the word is read correctly from then on. You can also type it in hiragana just for that spot without using the dictionary, but then the subtitle becomes hiragana too, so if your software lets you set the subtitle and the reading separately, use that. With English or other languages, the same applies to names and terms the voice mispronounces.</p>
+  <p><strong>Misreadings can't be found just by reading the script with your eyes.</strong> Before exporting, listen through to the voice alone without looking at the subtitles, and mark anything that catches.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/QLxmpOYuRnQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="ゆっくりのイントネーション、発音と辞書について解説！【YMM4解説/ゆっくりムービーメーカー4】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Yukkuri intonation, pronunciation and the dictionary explained! [YMM4 explainer / Yukkuri MovieMaker4]" (<span lang="ja">らみやみ</span>). How to fix misreadings and intonation with YMM4's dictionary. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=QLxmpOYuRnQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Fix accent and intonation</h2>
+  <p>In speech synthesis like AquesTalk, you can specify in detail with symbols which part of a word is pitched high (accent) and where to break. You don't need to fix every line. <strong>Start with the parts you most want to reach listeners: key words, the question, the punchline.</strong></p>
+  <p>Adjustments such as raising the end of a question, putting a short pause before a word you want to emphasize, or reading only the emphasized word a little slower change how the same text comes across.</p>
+
+  <h2>Decide the voice speed</h2>
+  <p>Change voice speed with the genre and content. Snappy playthroughs and gag-heavy skits are easier to listen to on the fast side; explainers where new words keep coming, a little slower. Giving each character a slightly different speed makes the two voices easier to tell apart.</p>
+  <p>When you change the speed, also review the length of each line (<a href="#yukkuri-2">8D.2</a>), because a faster voice shortens the time a subtitle is on screen for the same line.</p>
+
+  <h2>Timing pauses</h2>
+  <p>The length of the pauses between lines also conveys the flow of the talk (Fig. 1). Tighten the pause where a comeback answers a joke right away, and leave a slightly longer gap where the topic changes. If every pause is the same, it's hard to tell where the talk switched. Pauses and tempo are covered in "Creating tempo" in the Editing part (<a href="#edit-3">5.3</a>).</p>
+  <figure class="fig" aria-label="Example pause lengths between lines: short, 0.2 seconds, before a comeback, and long, 0.8 seconds, before a change of topic">
+    <svg viewBox="0 0 720 200" role="img">
+      <g font-size="12"><rect x="40" y="22" width="14" height="14" fill="#BFBF00"/><text x="60" y="34">Character A</text><rect x="170" y="22" width="14" height="14" fill="#BF0000"/><text x="190" y="34">Character B</text></g>
+      <g font-size="13" text-anchor="middle"><rect x="40" y="60" width="220" height="32" fill="#BFBF00"/><text x="150" y="81" style="fill:#000">Joke</text><rect x="280" y="60" width="80" height="32" fill="#BF0000"/><text x="320" y="81" style="fill:#fff">Comeback</text><rect x="390" y="60" width="130" height="32" fill="#BFBF00"/><text x="455" y="81" style="fill:#000">Explain</text><rect x="600" y="60" width="100" height="32" fill="#BF0000"/><text x="650" y="81" style="fill:#fff">Next topic</text></g>
+      <g font-size="12" text-anchor="middle"><path d="M260,100 L260,106 L280,106 L280,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="270" y="124">0.2 s</text><path d="M360,100 L360,106 L390,106 L390,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="375" y="124">0.3 s</text><path d="M520,100 L520,106 L600,106 L600,100" fill="none" stroke="#000" stroke-width="1.5"/><text x="560" y="124">0.8 s</text></g>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="270" y="150">Tight before a comeback</text><text x="560" y="150">Gap where the topic changes</text></g>
+      <line x1="40" y1="180" x2="140" y2="180" stroke="#000" stroke-width="2"/><text x="148" y="184" font-size="12" style="fill:#5C5C5C">1 s</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Example pauses between lines (the seconds are this site's rough guide, not a rule). The length of a pause tells whether it's a continuation of the same topic or the talk has moved on.</figcaption>
+  </figure>
+
+  <h2>Balance with music and sound effects</h2>
+  <p>Synthesized voices are thinner than human voices and easily buried if the music is loud. Keep the music down while a voice is playing (ducking, <a href="#sound-3">4.3</a>). Choosing music with few sounds in the same range as the voice, such as instrumental or quiet tracks, keeps it from clashing with the voice.</p>
+  <p>Use sound effects to strengthen moments of comeback or surprise. But playing an effect on every line makes the voices hard to hear and dilutes the effects' meaning. Limit sound effects to the climaxes and breaks in the talk. Before exporting, also check that the loudness of the whole video matches your destination's target (loudness, <a href="#sound-3">4.3</a>).</p>
+
+  <h2>Common sticking points</h2>
+  <p>Voices you can make out on earphones can get buried under the music on a phone speaker. After exporting, also listen on a phone speaker to check.</p>
+  <p>When revising the script, you may change a word you registered in the dictionary to a different spelling, and it gets misread again. After revising, listen to the voice again, at least for the parts you changed.</p>
 </template>
 
-<template id="body-yukkuri-4">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-4" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-4">  <p>The screen of yukkuri commentary holds the main footage, such as gameplay or reference material, plus the characters' art and subtitles, all at once. Without deciding what goes where, viewers won't know where to look. Let's sort out how to divide the screen into areas, which way the character art faces, expressions and motion, and the rights to character art.</p>
+
+  <h2>Decide the screen areas</h2>
+  <p>First decide how large to show the main footage and where to put the character art and subtitles (Fig. 1). A common layout puts the main footage full screen, the character art at the bottom right, and the subtitles in a band at the bottom. Don't place character art or subtitles over important information in the main footage, such as health bars or minimaps. Where the important information sits varies by game, so look at the game's screen before deciding the layout.</p>
+  <p>In explainers, reference images or diagrams usually go in the center of the screen with the character art at the left and right edges. Whatever the layout, using the rule-of-thirds lines (<a href="#visual-1">2.1</a>) as a base and aligning the centers and edges of elements to the lines and intersections makes the screen look cohesive.</p>
+  <figure class="fig" aria-label="An example screen layout for a yukkuri playthrough. The health bar and minimap are not covered, the character art sits in the bottom-right section, and the subtitles are fixed in a band at the bottom">
+    <svg viewBox="0 0 720 265" role="img">
+      <rect x="160" y="20" width="400" height="225" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="293.3" y1="20" x2="293.3" y2="245"/><line x1="426.7" y1="20" x2="426.7" y2="245"/><line x1="160" y1="95" x2="560" y2="95"/><line x1="160" y1="170" x2="560" y2="170"/></g>
+      <rect x="172" y="32" width="90" height="12" fill="#BF0000"/>
+      <rect x="500" y="32" width="48" height="48" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="524" cy="56" r="4" fill="#BF0000"/>
+      <g fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="3 3"><rect x="167" y="27" width="100" height="22"/><rect x="495" y="27" width="58" height="58"/></g>
+      <g stroke="#000" stroke-width="2"><circle cx="473.3" cy="193" r="18" fill="#BF0000"/><circle cx="513.3" cy="193" r="18" fill="#BFBF00"/></g>
+      <rect x="160" y="211" width="400" height="34" fill="#000" opacity=".8"/><rect x="260" y="225" width="200" height="6" fill="#fff"/>
+      <g stroke="#000" stroke-width="1"><line x1="150" y1="38" x2="167" y2="38"/><line x1="150" y1="228" x2="160" y2="228"/><line x1="553" y1="56" x2="566" y2="56"/><line x1="531.3" y1="193" x2="566" y2="193"/></g>
+      <g font-size="13" text-anchor="end"><text x="146" y="42">Health bar (keep clear)</text><text x="146" y="232">Fixed subtitles</text></g>
+      <g font-size="13"><text x="570" y="60">Minimap (keep clear)</text><text x="570" y="197">Characters here</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>An example screen layout for a yukkuri playthrough (of a game). The dotted lines are the rule-of-thirds lines. The center of the pair of characters sits in the middle of the bottom-right section, and the center of the subtitles in the middle of the screen. Nothing is placed over the game's important displays (dotted rectangles).</figcaption>
+  </figure>
+  <p><strong>Once you decide a layout, keep it the same across episodes.</strong> People who watch a series in a row remember where everything is, so if the layout is always the same, they can focus on the talk without moving their eyes around.</p>
+
+  <h2>Which way the character art faces</h2>
+  <p>People look in the direction a figure in a picture is looking. If character art at the edge of the screen faces outward, the viewer's eye drifts off the screen too. <strong>Turn character art toward the inside of the screen, toward the material or main footage</strong> (Fig. 2). When placing two characters at the left and right edges, have both face the center. If the art only faces one way, flip it horizontally.</p>
+  <figure class="fig" aria-label="Comparing which way character art faces. Facing outward, the gaze escapes the screen; facing inward, it goes to the material">
+    <svg viewBox="0 0 720 240" role="img">
+      <rect x="30" y="20" width="300" height="169" fill="#fff" stroke="#000" stroke-width="2"/><rect x="90" y="50" width="130" height="80" fill="#32006A" opacity=".25" stroke="#32006A" stroke-width="2"/><circle cx="280" cy="90" r="26" fill="#BFBF00" stroke="#000" stroke-width="2"/><circle cx="282" cy="86" r="3" fill="#000"/><circle cx="294" cy="86" r="3" fill="#000"/><line x1="310" y1="90" x2="360" y2="90" stroke="#000" stroke-width="2"/><polygon points="352,84 364,90 352,96" fill="#000"/><rect x="390" y="20" width="300" height="169" fill="#fff" stroke="#000" stroke-width="2"/><rect x="450" y="50" width="130" height="80" fill="#32006A" opacity=".25" stroke="#32006A" stroke-width="2"/><circle cx="640" cy="90" r="26" fill="#BFBF00" stroke="#000" stroke-width="2"/><circle cx="626" cy="86" r="3" fill="#000"/><circle cx="638" cy="86" r="3" fill="#000"/><line x1="610" y1="90" x2="590" y2="90" stroke="#000" stroke-width="2"/><polygon points="592,84 580,90 592,96" fill="#000"/>
+      <g font-size="14" text-anchor="middle"><text x="180" y="214">Facing out</text><text x="540" y="214">Facing in</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="180" y="234">The viewer's eye drifts off screen</text><text style="fill:#5C5C5C" x="540" y="234">The viewer's eye goes to the material</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Which way the character art faces. Turning character art at the edge of the screen toward the inside (the material or main footage) sends the viewer's eye there too (the idea of gaze in <a href="#visual-1">2.1</a>).</figcaption>
+  </figure>
+
+  <h2>Expressions and motion of the character art</h2>
+  <p>Changing the character art's expressions to suit the talk makes emotions easier to convey. With expressions for surprise, laughter, worry and anger, you can handle most scenes. Lip flaps, where the speaking character's mouth opens and closes with the voice, and occasional blinks signal who is talking and make the art look alive (Video 1).</p>
+  <p>Keep motions like swaying or jumping for moments of surprise or laughter. If the art is always moving, the eye strays from the main footage. As in "Designing motion" in the Motion part (<a href="#motion-1">3.1</a>), decide what a motion is for before adding it to the character art.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/Y-sqjufK5JM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【2022最新版】ゆっくりムービーメーカー4 口パク・まばたき・ほっぺのやり方解説！ゆっくり実況の作り方" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[2022 edition] Yukkuri MovieMaker4: lip flaps, blinking and blushing explained! How to make yukkuri playthroughs" (<span lang="ja">無坂AI</span>). How to add the small motions, such as lip flaps and blinks, that make character art look alive. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=Y-sqjufK5JM" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Rights to character art</h2>
+  <p>Yukkuri character art is usually material distributed by the artists who drew it. Materials come with terms of use set by the distributor. Before using them, read whether you may monetize, where and how to credit the artist, and whether you may edit the art. Terms differ for each material, so when combining two or more, check each one's terms. When using <i>Touhou Project</i> characters, also follow the <i>Touhou Project</i> guidelines (<a href="#yukkuri-1">8D.1</a>).</p>
+
+  <h2>Common sticking points</h2>
+  <p>Making the character art too large shrinks the main footage. Check that the main footage can still be followed on a small phone screen. When remaking it as a short vertical video, don't just shrink the horizontal layout; rearrange it, for example with the main footage on top and the character art and subtitles below.</p>
 </template>
 
-<template id="body-yukkuri-5">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-5" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-5">  <p>In yukkuri commentary, it's standard to show every line as a subtitle to make up for synthesized voices being hard to catch. Some people watch with the sound off, so make sure the story can be followed from the subtitles alone. We cover the readability of dialogue subtitles, color-coding by character, how to switch subtitles, and using emphasis captions.</p>
+
+  <h2>Readable dialogue subtitles</h2>
+  <p>In game footage, bright and dark areas swap from scene to scene. White subtitles melt into the background in bright areas, and black ones disappear in dark areas. Give subtitles a text outline or lay a semi-transparent band under them so the letter shapes survive on any background (Fig. 1). A sans serif with even stroke widths is easy to read (<a href="#visual-4">2.4</a>).</p>
+  <figure class="fig" aria-label="Comparing white subtitles over a bright striped background. Without an outline they are hard to read; with one they are readable">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="30" y="20" width="20" height="150" fill="#fff"/><rect x="50" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="70" y="20" width="20" height="150" fill="#fff"/><rect x="90" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="110" y="20" width="20" height="150" fill="#fff"/><rect x="130" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="150" y="20" width="20" height="150" fill="#fff"/><rect x="170" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="190" y="20" width="20" height="150" fill="#fff"/><rect x="210" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="230" y="20" width="20" height="150" fill="#fff"/><rect x="250" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="270" y="20" width="20" height="150" fill="#fff"/><rect x="290" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="310" y="20" width="20" height="150" fill="#fff"/><rect x="330" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="370" y="20" width="20" height="150" fill="#fff"/><rect x="390" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="410" y="20" width="20" height="150" fill="#fff"/><rect x="430" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="450" y="20" width="20" height="150" fill="#fff"/><rect x="470" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="490" y="20" width="20" height="150" fill="#fff"/><rect x="510" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="530" y="20" width="20" height="150" fill="#fff"/><rect x="550" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="570" y="20" width="20" height="150" fill="#fff"/><rect x="590" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="610" y="20" width="20" height="150" fill="#fff"/><rect x="630" y="20" width="20" height="150" fill="#BFBFBF"/><rect x="650" y="20" width="20" height="150" fill="#fff"/><rect x="670" y="20" width="20" height="150" fill="#BFBFBF"/>
+      <g fill="none" stroke="#000" stroke-width="2"><rect x="30" y="20" width="320" height="150"/><rect x="370" y="20" width="320" height="150"/></g>
+      <g font-size="24" text-anchor="middle"><text x="190" y="140" style="fill:#fff">Turning right here</text><text x="530" y="140" style="fill:#fff;stroke:#000;stroke-width:6px;stroke-linejoin:round;paint-order:stroke">Turning right here</text></g>
+      <g font-size="14" text-anchor="middle"><text x="190" y="196">No outline</text><text x="530" y="196">Outline</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="190" y="218">Text melts into bright areas</text><text style="fill:#5C5C5C" x="530" y="218">Letter shapes survive on any background</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Outlined subtitles. Game footage alternates between bright and dark areas, so use an outline or band to make subtitles readable over both.</figcaption>
+  </figure>
+  <p><strong>Fix the position and size of the subtitles.</strong> If they always appear in the same place at the same size, the viewer's eye learns where they are and reading becomes steady. Also decide how many characters go in one line, and split lines that exceed it into two, or break them up at the script stage (<a href="#yukkuri-2">8D.2</a>). Break lines at a break in meaning, not in the middle of a word or phrase.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/bLbYJ1ZthQE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ゆっくり解説】字幕のクオリティを上げる方法！！！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Yukkuri explainer] How to raise the quality of your subtitles!!!" (<span lang="ja">へるさん</span>). Ways to improve readability: subtitle typeface, outlines, position and more. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=bLbYJ1ZthQE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Color-coding by character</h2>
+  <p>Deciding a subtitle color (text color or outline color) for each character makes it clear at once who is talking. Matching the character's clothes or hair, such as red for yukkuri Reimu and yellow for Marisa, makes it easy to remember. Separating information by color is covered in "Color" in the Image part (<a href="#visual-3">2.3</a>). Relying on color differences alone won't reach people who have trouble telling colors apart, so use other cues too, such as the character art's lip flaps and the position of the subtitles.</p>
+
+  <h2>Switching subtitles</h2>
+  <p>A dialogue subtitle appears as soon as its voice starts and switches to the next line. If nothing is shown for an instant at the switch, the subtitles seem to flicker. Decide in the software's settings whether to keep the previous subtitle until the next appears or to tighten the interval between them (Video 2). Dialogue subtitles usually get no entrance animation, because moving every time delays the start of reading.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/WoGCyJshqUM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="0.0ミリ秒・・・？　テロップ表示間隔機能【ゆっくりムービーメーカー４】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"0.0 milliseconds...? The caption display interval feature [Yukkuri MovieMaker4]" (<span lang="ja">thy・All /yukkuri</span>). Explains the YMM4 feature for adjusting the interval at which subtitles switch. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=WoGCyJshqUM" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Emphasis captions</h2>
+  <p>Separate from dialogue subtitles, there are emphasis captions that show key words or punchlines large. If they look like the dialogue subtitles they get buried, so set them clearly apart by size, color and position (Fig. 2). Keep emphasis captions short, a few words at most. Too many and nobody can tell which one really matters. <strong>Limit emphasis captions in a piece to the climaxes of the talk.</strong></p>
+  <p>It helps to divide on-screen text into three kinds, dialogue subtitles, emphasis captions and notes (supplements or sources marked with "*"), and decide size steps for them. If all text is the same size, nobody knows what to read first.</p>
+  <figure class="fig" aria-label="Three kinds of on-screen text: emphasis captions large on the upper horizontal line, dialogue subtitles fixed in the bottom band, notes small at the top left">
+    <svg viewBox="0 0 720 300" role="img">
+      <rect x="40" y="15" width="480" height="270" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="200" y1="15" x2="200" y2="285"/><line x1="360" y1="15" x2="360" y2="285"/><line x1="40" y1="105" x2="520" y2="105"/><line x1="40" y1="195" x2="520" y2="195"/></g>
+      <text x="52" y="33" font-size="12" style="fill:#5C5C5C">* Specs as of Nov. 2026</text>
+      <text x="280" y="122" font-size="48" font-weight="700" text-anchor="middle" style="fill:#BF0000;stroke:#fff;stroke-width:8px;stroke-linejoin:round;paint-order:stroke">Wiped out!</text>
+      <rect x="40" y="245" width="480" height="40" fill="#000" opacity=".8"/>
+      <text x="280" y="271" font-size="18" text-anchor="middle" style="fill:#fff">Can't believe we got wiped out here</text>
+      <g stroke="#000" stroke-width="1"><line x1="210" y1="29" x2="536" y2="29"/><line x1="356" y1="105" x2="536" y2="105"/><line x1="520" y1="265" x2="536" y2="265"/></g>
+      <g font-size="13"><text x="540" y="33">Notes: small, at the edge</text><text x="540" y="109">Emphasis: large, short, rare</text><text x="540" y="269">Subs: fixed place, size</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>Three kinds of on-screen text. A clear difference in size settles what to read first without hesitation (jump ratio, from <a href="#moji-3">8B.3</a>). The emphasis caption's center sits on the upper horizontal line.</figcaption>
+  </figure>
+  <p>Keep the meaning of colors consistent within a piece too. If you use red for "warning," don't use it for anything else. Decide the color assignments at the start so the colors for emphasis captions, notes and characters don't overlap.</p>
+
+  <h2>Common sticking points</h2>
+  <p>Sometimes the subtitles and the audio don't match. A common cause is revising the script and fixing only one of the subtitle or the reading. Before exporting, read through the subtitles while listening to the audio and check for mismatches.</p>
+  <p>Also check that emphasis captions don't overlap the game's important displays or the character art. Emphasis captions are large, so depending on where you put them they can hide the main footage.</p>
 </template>
 
-<template id="body-yukkuri-6">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#yukkuri-6" hreflang="ja">Read it in Japanese</a>.</p>
+<template id="body-yukkuri-6">  <p>In yukkuri playthroughs of games, recordings of the play are the material for the main footage. Recordings inevitably run long, and laid out as is they drag. Here are the key points for handling recorded footage, from recording and marking moments to cutting and fast-forwarding to fit the talk, and handling spoilers.</p>
+
+  <h2>Record the footage</h2>
+  <p>Record PC game screens with recording software such as OBS Studio. Record console screens with the console's own recording feature, or with a capture card (a device that brings a console's video into a computer) and OBS Studio (Video 1). Setting the recording resolution and fps to match the video you'll export saves converting later (<a href="#prep-1">1.1</a>, <a href="#prep-2">1.2</a>). Turn off notifications before recording so the game sound doesn't mix with other sounds, such as computer notification chimes.</p>
+  <p>Recording for a long time makes files large, so check there's free space where you save. An hour of recording can run to tens of gigabytes.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/iXrlNeyM4zA?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【とっても丁寧解説】OBS Studioゲーム動画向け高画質録画設定：PS5&amp;Switchなどを高画質で録画！【2024年末最新完全ガイド】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Very thorough] High-quality OBS Studio recording settings for game videos: record PS5, Switch and more in high quality! [Complete guide, late 2024]" (<span lang="ja">きょうのクリエイト</span>). Settings for recording console screens cleanly in OBS Studio. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=iXrlNeyM4zA" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Mark moments as you record</h2>
+  <p>With a lot of footage, just finding the scenes to use takes time. Noting the times of funny moments, failures and scenes likely to be useful in the script while you play shortens the time spent reviewing (Fig. 1). A time and a few words are enough, like "12:30 got the shield up in time on the boss's second form." These notes become the first draft of your script as is.</p>
+
+  <h2>Cut the footage to fit the talk</h2>
+  <p>Cut and arrange the recorded footage to fit the flow of the script. Travel, waiting and repeated actions unrelated to the talk are cut down or fast-forwarded. Conversely, scenes that are highlights of the talk are kept at their original speed, sometimes even slowed down (Fig. 1).</p>
+  <figure class="fig" aria-label="Choosing only the parts to use from a long recording to make a short video. The parts marked during recording are used, and travel scenes are fast-forwarded">
+    <svg viewBox="0 0 720 215" role="img">
+      <g font-size="13"><text x="40" y="36">Recording (all)</text><text x="40" y="176">Finished (only what's used)</text></g>
+      <polygon points="85,44 95,44 90,54" fill="#000"/><polygon points="255,44 265,44 260,54" fill="#000"/><polygon points="375,44 385,44 380,54" fill="#000"/><polygon points="595,44 605,44 600,54" fill="#000"/>
+      <g stroke="#000" stroke-width="1.5" fill="none"><rect x="40" y="60" width="640" height="24"/></g>
+      <line x1="120" y1="84" x2="70" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="280" y1="84" x2="124" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="425" y1="84" x2="193" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="515" y1="84" x2="253.25" y2="130" stroke="#9A9A9A" stroke-width="1"/><line x1="630" y1="84" x2="298.5" y2="130" stroke="#9A9A9A" stroke-width="1"/><rect x="40" y="60" width="50" height="24" fill="#D9D9D9"/><rect x="90" y="60" width="60" height="24" fill="#32006A"/><rect x="150" y="60" width="110" height="24" fill="#D9D9D9"/><rect x="260" y="60" width="40" height="24" fill="#32006A"/><rect x="300" y="60" width="80" height="24" fill="#D9D9D9"/><rect x="380" y="60" width="90" height="24" fill="#32006A"/><rect x="470" y="60" width="90" height="24" fill="#9B80B5"/><rect x="560" y="60" width="40" height="24" fill="#D9D9D9"/><rect x="600" y="60" width="60" height="24" fill="#32006A"/><rect x="660" y="60" width="20" height="24" fill="#D9D9D9"/><rect x="40" y="130" width="60" height="24" fill="#32006A"/><rect x="104" y="130" width="40" height="24" fill="#32006A"/><rect x="148" y="130" width="90" height="24" fill="#32006A"/><rect x="242" y="130" width="22.5" height="24" fill="#9B80B5"/><rect x="268.5" y="130" width="60" height="24" fill="#32006A"/>
+      <g font-size="12" text-anchor="middle"><text x="515" y="77" style="fill:#fff">×4</text><text x="253.25" y="147" style="fill:#fff">×4</text></g>
+      <g font-size="12"><polygon points="335,190 345,190 340,200" fill="#000"/><text x="352" y="200">Marks</text><rect x="490" y="189" width="14" height="14" fill="#32006A"/><text x="510" y="200">Use</text><rect x="550" y="189" width="14" height="14" fill="#9B80B5"/><text x="570" y="200">Fast</text><rect x="620" y="189" width="14" height="14" fill="#D9D9D9"/><text x="640" y="200">Cut</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Choosing what to use from a long recording. Marking moments as you record shortens review time. "Fast" means fast-forwarded. Travel and waiting are cut or fast-forwarded, and the highlights of the talk are kept at their original speed.</figcaption>
+  </figure>
+  <p>Showing the speed small, such as "×4," where footage is fast-forwarded tells viewers that time has skipped. Where the screen changes suddenly across a cut, insert a short bridge (a fade to black, or a caption showing the place or time). Decide what to keep by going back to the script's one sentence (<a href="#yukkuri-2">8D.2</a>). Scenes unrelated to that sentence, however funny, go to another episode.</p>
+
+  <h2>Keep the tempo</h2>
+  <p>The tempo of yukkuri commentary is decided by both the pauses between lines (<a href="#yukkuri-3">8D.3</a>) and how the footage is cut. If stretches go on where the talk continues but the picture sits still, or the picture moves but there's no talk, viewers get bored. When a stretch without talk goes on, fill the gap with music, sound effects or emphasis captions, or shorten it. Tempo is covered in "Creating tempo" in the Editing part (<a href="#edit-3">5.3</a>).</p>
+
+  <h2>Spoilers and game guidelines</h2>
+  <p>With story-driven games, be careful about how much you show. Some game companies forbid publishing endings or key story scenes, or limit what can be published for a while after release. Before posting, check that game's guidelines (<a href="#yukkuri-1">8D.1</a>) once more. For episodes that touch on the ending, keep spoilers out of the title and thumbnail, and say at the start that there are spoilers.</p>
+  <p>For export settings, YouTube's recommended settings introduced in "Color and finishing" in the Vlog genre (<a href="#vlog-6">8A.6</a>) are a guide.</p>
+
+  <h2>Common sticking points</h2>
+  <p>Before exporting, review and cut mistakes in play captured in the recording and screens you don't want to show (such as notifications showing personal information). Especially when recording the whole computer screen, check that nothing other than the game got captured.</p>
+  <p>Trying to use all the footage can also make the video far too long. <strong>Accept that the length of the recording and the length of the finished piece are different things, and keep only the scenes the script's one sentence needs.</strong></p>
 </template>
 
 <template id="body-mad-1">
@@ -6303,19 +6616,19 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   </svg>
 </template>
 <template id="tipfig-kuchipaku">
-  <svg viewBox="0 0 360 120" role="img" aria-label="口を閉じる、半分開く、開くの3枚の絵を声に合わせて切り替える図">
+  <svg viewBox="0 0 360 120" role="img" aria-label="Three mouth pictures, closed, half open and open, switched in time with the voice">
 <g fill="#BFBF00" stroke="#000" stroke-width="2"><circle cx="60" cy="50" r="28"/><circle cx="180" cy="50" r="28"/><circle cx="300" cy="50" r="28"/></g>
 <g fill="#000"><circle cx="50" cy="44" r="3"/><circle cx="70" cy="44" r="3"/><circle cx="170" cy="44" r="3"/><circle cx="190" cy="44" r="3"/><circle cx="290" cy="44" r="3"/><circle cx="310" cy="44" r="3"/></g>
 <line x1="52" y1="62" x2="68" y2="62" stroke="#000" stroke-width="2"/>
 <ellipse cx="180" cy="62" rx="8" ry="4" fill="#000"/><ellipse cx="300" cy="63" rx="9" ry="8" fill="#000"/>
-<g font-size="13" text-anchor="middle"><text x="60" y="102">閉じる</text><text x="180" y="102">半分</text><text x="300" y="102">開く</text></g>
+<g font-size="13" text-anchor="middle"><text x="60" y="102">Closed</text><text x="180" y="102">Half</text><text x="300" y="102">Open</text></g>
   </svg>
 </template>
 <template id="tipfig-fuchidori">
-  <svg viewBox="0 0 360 112" role="img" aria-label="明るい背景と暗い背景にまたがる白い字に黒い縁取りを付け、どちらの上でも読める図">
+  <svg viewBox="0 0 360 112" role="img" aria-label="White text with a black outline across bright and dark backgrounds, readable over both">
 <rect x="20" y="10" width="160" height="70" fill="#fff" stroke="#000" stroke-width="1.5"/><rect x="180" y="10" width="160" height="70" fill="#5C5C5C" stroke="#000" stroke-width="1.5"/>
-<text x="180" y="60" font-size="36" text-anchor="middle" style="fill:#fff;stroke:#000;stroke-width:6px;stroke-linejoin:round;paint-order:stroke">縁取り字幕</text>
-<text x="180" y="104" font-size="12" text-anchor="middle" style="fill:#5C5C5C">明るい所でも暗い所でも字の形が残る</text>
+<text x="180" y="60" font-size="36" text-anchor="middle" style="fill:#fff;stroke:#000;stroke-width:6px;stroke-linejoin:round;paint-order:stroke">Outlined text</text>
+<text x="180" y="104" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Letter shapes survive on bright and dark</text>
   </svg>
 </template>
 <template id="tipfig-ducking">
@@ -6603,12 +6916,12 @@ var PARTS = [
    {id:"mg-6",pub:true,body:"body-mg-6",mins:7,title:"Sound and finishing",sub:"Syncing to sound and exporting",summary:"Deciding the music or narration first and fitting the visuals to it, syncing to beats and words, adding sound effects afterwards with dynamics, motion blur and shutter angle, finishing color and texture, steps in gradients (banding), and export and delivery formats such as transparent backgrounds.",outline:["Decide the sound first", "Sync to beats and words", "Add sound effects afterwards", "Motion blur", "Finishing color and texture", "Watch out for steps in gradients", "Export and delivery", "Common sticking points"],further:["sound-2","composite-5","moji-6"]}
   ]},
   {id:"genre-yukkuri",k:"D",title:"Yukkuri commentary",sub:"Organizing with voice and subtitles",summary:"Japanese commentary and explainer videos voiced by text-to-speech characters.",articles:[
-   {id:"yukkuri-1",pub:true,body:"body-yukkuri-1",mins:10,title:"What yukkuri commentary captivates with",sub:"An overview of the genre",summary:"",further:["structure-3","sound-3","visual-4"]},
-   {id:"yukkuri-2",pub:true,body:"body-yukkuri-2",mins:7,title:"Writing the script",sub:"Organizing information through dialogue",summary:"",further:["structure-1","structure-2","structure-3"]},
-   {id:"yukkuri-3",pub:true,body:"body-yukkuri-3",mins:5,title:"Adjusting the voices",sub:"Making speech easy to follow",summary:"",further:["sound-3","edit-3","yukkuri-2"]},
-   {id:"yukkuri-4",pub:true,body:"body-yukkuri-4",mins:5,title:"Character art and screen layout",sub:"What goes where",summary:"",further:["visual-1","motion-1","yukkuri-5"]},
-   {id:"yukkuri-5",pub:true,body:"body-yukkuri-5",mins:5,title:"Subtitles and captions",sub:"Text that gets read",summary:"",further:["visual-4","visual-3","moji-3"]},
-   {id:"yukkuri-6",pub:true,body:"body-yukkuri-6",mins:5,title:"Recording and editing footage",sub:"Building the main screen",summary:"",further:["edit-3","prep-1","vlog-6"]}
+   {id:"yukkuri-1",pub:true,body:"body-yukkuri-1",mins:10,title:"What yukkuri commentary captivates with",sub:"An overview of the genre",summary:"How the genre came about, from ASCII art in Touhou Project fan works, AquesTalk (2006) and SofTalk, and yukkuri playthroughs on Niconico to Yukkuri MovieMaker; the three types (playthrough, explainer, skit); the key elements (structure, sound, text and layout, tempo); how the work flows; suitable tools (YMM4) and AquesTalk licenses; game guidelines and YouTube's monetization policies; and practice making a one-minute back-and-forth.",outline:["How yukkuri commentary came about", "What yukkuri commentary captivates with", "Key elements: structure, sound, text and layout, tempo", "How the work flows", "Suitable tools", "What to watch for when posting for ad revenue", "What to use as reference", "Try it: make a one-minute back-and-forth"],further:["structure-3","sound-3","visual-4"]},
+   {id:"yukkuri-2",pub:true,body:"body-yukkuri-2",mins:7,title:"Writing the script",sub:"Organizing information through dialogue",summary:"Deciding in one sentence what to convey, a structure that poses a question at the start and answers it at the end, dividing roles between explainer and questioner, the characters' speech styles, line lengths that fit in one or two subtitle lines, and how to check facts and keep sources.",outline:["Decide what the episode conveys", "Pose a question at the start", "Dividing roles in the back-and-forth", "Decide the characters' speech and personalities", "The length of each line", "Check facts and keep sources", "Common sticking points"],further:["structure-1","structure-2","structure-3"]},
+   {id:"yukkuri-3",pub:true,body:"body-yukkuri-3",mins:5,title:"Adjusting the voices",sub:"Making speech easy to follow",summary:"Fixing synthesized-voice misreadings with the dictionary, adjusting accent and intonation, voice speed to suit the genre, the length of pauses between lines, and balance with music and sound effects.",outline:["Fix readings", "Fix accent and intonation", "Decide the voice speed", "Timing pauses", "Balance with music and sound effects", "Common sticking points"],further:["sound-3","edit-3","yukkuri-2"]},
+   {id:"yukkuri-4",pub:true,body:"body-yukkuri-4",mins:5,title:"Character art and screen layout",sub:"What goes where",summary:"Deciding the areas for main footage, character art and subtitles by aligning them to the rule-of-thirds lines, turning character art toward the inside of the screen, expressions and lip flaps, and the terms of use for character art.",outline:["Decide the screen areas", "Which way the character art faces", "Expressions and motion of the character art", "Rights to character art", "Common sticking points"],further:["visual-1","motion-1","yukkuri-5"]},
+   {id:"yukkuri-5",pub:true,body:"body-yukkuri-5",mins:5,title:"Subtitles and captions",sub:"Text that gets read",summary:"Making subtitles readable with outlines and bands, color-coding by character, switching subtitles, and the size steps of emphasis captions and notes.",outline:["Readable dialogue subtitles", "Color-coding by character", "Switching subtitles", "Emphasis captions", "Common sticking points"],further:["visual-4","visual-3","moji-3"]},
+   {id:"yukkuri-6",pub:true,body:"body-yukkuri-6",mins:5,title:"Recording and editing footage",sub:"Building the main screen",summary:"Recording with OBS Studio and a capture card, marking moments as you record, cutting and fast-forwarding to fit the talk, keeping the tempo, and spoilers and game guidelines.",outline:["Record the footage", "Mark moments as you record", "Cut the footage to fit the talk", "Keep the tempo", "Spoilers and game guidelines", "Common sticking points"],further:["edit-3","prep-1","vlog-6"]}
   ]},
   {id:"genre-mad",k:"E",title:"Oto-MAD",sub:"Sound takes the lead",summary:"Japanese remix videos that turn clips of speech and sound into music.",articles:[
    {id:"mad-1",pub:true,body:"body-mad-1",mins:8,title:"What oto-MAD captivates with",sub:"An overview of the genre",summary:"How the genre grew, from MAD tapes through the 2channel and Flash era, oto-MAD on Niconico, YTPMV on YouTube, and collabs; three ways of making it (layering over the original, no original audio, making the source sing); the key elements (sound, choosing sources, timing); the production flow; suitable tools (REAPER, AviUtl); and an exercise playing one bar with a source voice.",outline:["Where oto-MAD came from", "What oto-MAD captivates with", "Key elements: sound, choosing sources, timing", "The production flow", "Suitable tools", "What to use as reference", "Try it: play one bar with a source voice"],further:["sound-2","edit-2","sound-1"]},
@@ -6928,7 +7241,15 @@ var GLOSSARY=[
  {"t": "LUT", "d": "A settings file that bundles a color conversion. Applying it gives a set look in one go.", "l": "vlog-6"},
  {"t": "vectorscope", "d": "A tool that shows the colors in the frame as a cloud of points in a circle: direction for hue, distance for saturation.", "l": "vlog-6"},
  {"t": "skin tone line", "d": "A line on the vectorscope near which human skin tones tend to cluster. A guide for checking whether skin color is off.", "l": "vlog-6"},
- {"t": "Log footage", "a": ["shoot in Log"], "d": "Footage recorded with lowered contrast and saturation to keep plenty of information from bright to dark areas. The color is brought back in the edit.", "l": "vlog-6"}
+ {"t": "Log footage", "a": ["shoot in Log"], "d": "Footage recorded with lowered contrast and saturation to keep plenty of information from bright to dark areas. The color is brought back in the edit.", "l": "vlog-6"},
+ {"t": "AquesTalk", "d": "A speech synthesis engine by AQUEST Corp., first released in 2006. Known as the voice of the yukkuri; a usage license is needed for monetized videos.", "l": "yukkuri-1"},
+ {"t": "Yukkuri MovieMaker", "a": ["YMM4"], "d": "Video editing software for yukkuri commentary. Typing a line creates the audio and subtitle, and the character art moves its mouth. The current version is YMM4.", "l": "yukkuri-1"},
+ {"t": "Touhou Project", "d": "A series of games made by ZUN of Team Shanghai Alice. The yukkuri were born from fan works of this series.", "l": "yukkuri-1"},
+ {"t": "dictionary registration", "d": "Registering the correct reading and accent of a word in speech synthesis software. Once registered, the word is read correctly from then on.", "l": "yukkuri-3"},
+ {"t": "character art", "d": "In yukkuri commentary and similar videos, pictures of the characters shown at the edge of the screen (tachi-e in Japanese).", "l": "yukkuri-4"},
+ {"t": "lip flaps", "a": ["Lip flaps"], "img": "tipfig-kuchipaku", "d": "Switching a character's mouth picture between closed and open in time with the voice. It signals who is talking.", "l": "yukkuri-4"},
+ {"t": "text outline", "img": "tipfig-fuchidori", "d": "A line of another color around the outside of letters. The letter shapes stay readable over both bright and dark backgrounds.", "l": "yukkuri-5"},
+ {"t": "capture card", "d": "A device that brings video from a game console or similar into a computer. Used together with recording software.", "l": "yukkuri-6"}
 ];
 </script>
 <script>

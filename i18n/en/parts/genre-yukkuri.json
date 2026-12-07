@@ -1,0 +1,25 @@
+{
+ "translated": false,
+ "articles": {
+  "yukkuri-1": {"summary": "How the genre came about, from ASCII art in Touhou Project fan works, AquesTalk (2006) and SofTalk, and yukkuri playthroughs on Niconico to Yukkuri MovieMaker; the three types (playthrough, explainer, skit); the key elements (structure, sound, text and layout, tempo); how the work flows; suitable tools (YMM4) and AquesTalk licenses; game guidelines and YouTube's monetization policies; and practice making a one-minute back-and-forth.", "outline": ["How yukkuri commentary came about", "What yukkuri commentary captivates with", "Key elements: structure, sound, text and layout, tempo", "How the work flows", "Suitable tools", "What to watch for when posting for ad revenue", "What to use as reference", "Try it: make a one-minute back-and-forth"]},
+  "yukkuri-2": {"summary": "Deciding in one sentence what to convey, a structure that poses a question at the start and answers it at the end, dividing roles between explainer and questioner, the characters' speech styles, line lengths that fit in one or two subtitle lines, and how to check facts and keep sources.", "outline": ["Decide what the episode conveys", "Pose a question at the start", "Dividing roles in the back-and-forth", "Decide the characters' speech and personalities", "The length of each line", "Check facts and keep sources", "Common sticking points"]},
+  "yukkuri-3": {"summary": "Fixing synthesized-voice misreadings with the dictionary, adjusting accent and intonation, voice speed to suit the genre, the length of pauses between lines, and balance with music and sound effects.", "outline": ["Fix readings", "Fix accent and intonation", "Decide the voice speed", "Timing pauses", "Balance with music and sound effects", "Common sticking points"]},
+  "yukkuri-4": {"summary": "Deciding the areas for main footage, character art and subtitles by aligning them to the rule-of-thirds lines, turning character art toward the inside of the screen, expressions and lip flaps, and the terms of use for character art.", "outline": ["Decide the screen areas", "Which way the character art faces", "Expressions and motion of the character art", "Rights to character art", "Common sticking points"]},
+  "yukkuri-5": {"summary": "Making subtitles readable with outlines and bands, color-coding by character, switching subtitles, and the size steps of emphasis captions and notes.", "outline": ["Readable dialogue subtitles", "Color-coding by character", "Switching subtitles", "Emphasis captions", "Common sticking points"]},
+  "yukkuri-6": {"summary": "Recording with OBS Studio and a capture card, marking moments as you record, cutting and fast-forwarding to fit the talk, keeping the tempo, and spoilers and game guidelines.", "outline": ["Record the footage", "Mark moments as you record", "Cut the footage to fit the talk", "Keep the tempo", "Spoilers and game guidelines", "Common sticking points"]}
+ },
+ "glossary": [
+  {"t": "AquesTalk", "d": "A speech synthesis engine by AQUEST Corp., first released in 2006. Known as the voice of the yukkuri; a usage license is needed for monetized videos.", "l": "yukkuri-1"},
+  {"t": "Yukkuri MovieMaker", "a": ["YMM4"], "d": "Video editing software for yukkuri commentary. Typing a line creates the audio and subtitle, and the character art moves its mouth. The current version is YMM4.", "l": "yukkuri-1"},
+  {"t": "Touhou Project", "d": "A series of games made by ZUN of Team Shanghai Alice. The yukkuri were born from fan works of this series.", "l": "yukkuri-1"},
+  {"t": "dictionary registration", "d": "Registering the correct reading and accent of a word in speech synthesis software. Once registered, the word is read correctly from then on.", "l": "yukkuri-3"},
+  {"t": "character art", "d": "In yukkuri commentary and similar videos, pictures of the characters shown at the edge of the screen (tachi-e in Japanese).", "l": "yukkuri-4"},
+  {"t": "lip flaps", "a": ["Lip flaps"], "img": "tipfig-kuchipaku", "d": "Switching a character's mouth picture between closed and open in time with the voice. It signals who is talking.", "l": "yukkuri-4"},
+  {"t": "text outline", "img": "tipfig-fuchidori", "d": "A line of another color around the outside of letters. The letter shapes stay readable over both bright and dark backgrounds.", "l": "yukkuri-5"},
+  {"t": "capture card", "d": "A device that brings video from a game console or similar into a computer. Used together with recording software.", "l": "yukkuri-6"}
+ ],
+ "tipfigs": {
+  "tipfig-kuchipaku": [[">閉じる<", ">Closed<"], [">半分<", ">Half<"], [">開く<", ">Open<"], ["aria-label=\"口を閉じる、半分開く、開くの3枚の絵を声に合わせて切り替える図\"", "aria-label=\"Three mouth pictures, closed, half open and open, switched in time with the voice\""]],
+  "tipfig-fuchidori": [[">縁取り字幕<", ">Outlined text<"], [">明るい所でも暗い所でも字の形が残る<", ">Letter shapes survive on bright and dark<"], ["aria-label=\"明るい背景と暗い背景にまたがる白い字に黒い縁取りを付け、どちらの上でも読める図\"", "aria-label=\"White text with a black outline across bright and dark backgrounds, readable over both\""]]
+ }
+}
