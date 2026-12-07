@@ -1,0 +1,52 @@
+
+  <p>Lighting and camera are the step that decides how to show what you've made. In 3DCG there's not a single light unless you place it, and the camera can go anywhere with any lens. Because anything is possible, the ideas from the Image and Motion parts are put directly to the test.</p>
+
+  <h2>Light what you want to show</h2>
+  <p>Lighting in 3DCG is the work of putting light on what you want to show and letting what doesn't need showing fall into darkness. You decide the light's direction, strength, color and size. One starting point is to build from three-point lighting: the main light (key light), a light that softens shadows (fill light), and a light that brings out outlines (rim light). The ideas are covered in "Light and lighting" in the Image part (<a href="#visual-5">2.5</a>), which also includes renders adding lights one at a time.</p>
+  <p>Add lights one at a time. Place only the key light first, and refine its direction until it alone gives a picture where the shape and what you want to show are clear. Place fill and rim afterwards to make up for what's missing. If you place several lights from the start, you lose track of which light is doing what.</p>
+
+  <h2>Sky light and the sun</h2>
+  <p>When you want outdoor light or light close to a real room, the quick way is to wrap the whole space in an image that records all the surrounding light (an HDRI). Light from the sky, windows and lamps is reproduced with its direction and color intact. Poly Haven and others distribute HDRIs for free: sunny outdoors, overcast, interiors, evenings and more. A common combination is to make the overall light with an HDRI and add one sun light (strong, parallel light) to make the shadow direction clear.</p>
+
+  <h2>Light size and color</h2>
+  <p>Lights in 3DCG have a size. A small light gives hard light with crisp shadow edges. A large light gives soft light with blurred shadow edges (<a href="#visual-5">2.5</a>). Default lights are often small, so when you want people or things to look good, try enlarging the light.</p>
+  <p>Decide the light's color too. For example, making the key light a warm sunset color and the fill light a bluish sky color creates a color difference between lit areas and shadows, giving the picture depth. Color temperature is covered in <a href="#prep-3">1.3</a>.</p>
+
+  <h2>Adding atmosphere</h2>
+  <p>By default, 3DCG space is perfectly clear, like a vacuum. In reality, distant things look hazier, and light coming through a window shows up as shafts in the dust in the air. Adding a thin fog (volume) to the space makes distant things slightly paler, adding depth (Fig. 1), and makes light shafts visible. But it's heavy to calculate, so weigh it against render time (<a href="#cg-7">8G.7</a>).</p>
+  <figure class="fig render" aria-label="Comparing an outdoor scene without fog and with a thin fog added">
+    <div class="shots c2"><div class="shot"><img src="img/blender/41_nofog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">No fog</span></div><div class="shot"><img src="img/blender/41_fog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Thin fog added</span></div></div>
+    <figcaption><span class="no">Fig. 1</span>On the right, a thin fog (volume) was added to the space. The more distant the mountains, the whiter and hazier they get, making the difference in distance between the statue in front, the trees in the middle and the mountains behind clear. It's thin enough that objects in front barely change.</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] 7 lighting techniques that instantly boost quality [full explanation]" (Menega, Blender explainers). Demonstrates seven techniques in Blender: three-point lighting, soft light and shadow, placing highlights, HDRIs, gobo lights that project patterns, light linking to light only specific objects, and light groups that let you adjust each light after rendering. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=89nAvFhGcbc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Camera position and lens</h2>
+  <p>The camera's position and height change how the subject looks. Looking up from low makes it look big and strong; looking down from high makes it look small. The lens's focal length matters too: to frame something at the same size, a wider lens has to get closer, so perspective looks stronger, and a longer lens stays farther away, so perspective looks weaker. <strong>Choosing focal lengths and heights that real cameras use tends to give a familiar, natural picture.</strong> Start at human eye level and around 35–50mm, and depart from that only when you have a reason.</p>
+  <p>You can also try out these camera positions and lenses in 3DCG before a live-action shoot (previs, <a href="#cg-1">8G.1</a>). 3DCG cameras can be set to the same sensor size and focal length as real cameras, so the picture you decide in 3DCG can serve directly as a guide for the shoot.</p>
+  <figure class="fig render" aria-label="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm">
+    <div class="shots c3 wide"><div class="shot"><img src="img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>Shot with the camera distance changed so the statue stays the same size. With the 18mm wide angle, the trees and mountains behind look small and far away; with the 135mm telephoto, they loom large. 50mm gives the familiar look in between.</figcaption>
+  </figure>
+
+  <h2>Blur (depth of field)</h2>
+  <p>By default, a 3DCG camera has everything in focus from front to back. With a real camera, things blur the farther they are from the focus distance. The range that appears in focus is called depth of field, and it gets narrower the smaller the f-number (aperture), the longer the focal length, and the closer the subject. Focus on what you want to show and blur the foreground and background a little, and the eye naturally goes to it (Fig. 3).</p>
+  <figure class="fig render" aria-label="The same scene rendered at f-numbers of 0.1 and 1">
+    <div class="shots c2 wide"><div class="shot"><img src="img/blender/51_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/0.1</span></div><div class="shot"><img src="img/blender/51_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/1</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>A scene of a glowing orb floating above a hand, rendered with only the f-number changed, keeping the focus point and focal length (18mm) the same. At f/0.1, the glass shards and fine particles behind melt into blur, leaving only the hand and orb as shapes. At f/1, the shards and fine particles behind become visible. Wide lenses like 18mm normally blur little, but a 3DCG camera can be set to extreme values like f/0.1 that no real lens has.</figcaption>
+  </figure>
+  <p>The amount of blur changes with the size of things. Getting very close to a small object blurs a lot, so match object sizes to reality (<a href="#cg-2">8G.2</a>). If sizes are arbitrary, even a plausible f-number gives an unnatural, miniature-like blur.</p>
+
+  <h2>Composition patterns (the rule of thirds and others)</h2>
+  <p>Decide where to place the hero in the camera frame. The rule of thirds, which draws lines dividing the frame into thirds vertically and horizontally and places the hero on those lines or their intersections, is a guide to placement (<a href="#visual-1">2.1</a>). Leave space in front of people and moving things, that is, in the direction they face or travel. Horizons and the edge of the floor look settled when kept off the center and aligned with the upper or lower line.</p>
+  <p>In 3DCG, you can move not only the camera but the arrangement of objects itself to fit the composition (Fig. 4). Make adjustments while looking through the camera, such as nudging something cut off at the frame edge inward, or moving a background object so it doesn't overlap the hero's head. An arrangement that looks odd from directly above is fine if it looks good from the camera. Shifting objects to suit the camera is normal on film sets and photo shoots too.</p>
+  <figure class="fig" aria-label="A frame with the hero placed on a rule-of-thirds intersection, and the arrangement of objects seen from directly above">
+    <!--SVG 1 | 視線の先に余白=>Lead room | カメラから見た画面=>Frame from the camera | 真上から見た配置=>Layout from above | 箱を画面に入る位置へ動かした=>Box moved into frame-->
+    <figcaption><span class="no">Fig. 4</span>On the left, the frame seen from the camera. The hero's (purple figure's) head is on the upper-right intersection, the floor edge on the lower line, with space left where they're looking. On the right, the layout from directly above. The box on the left was shifted to suit the camera so it falls within the frame (dotted line is the original position).</figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>As you add lights, shadows tend to disappear and the picture goes flat. Before adding a light, ask whether you really need it, and whether keeping the shadow would make what you want to show stand out more. Viewing the render in black and white makes the balance of light and dark easy to see. Check that the brightest area is what you want to show and that there's somewhere properly dark in the frame.</p>
+  <p>Another common mistake is placing lights without deciding the camera, trying to make it look good from every angle. Place light for the picture as seen from the camera. Refining the light after the camera is decided gets you a better picture faster.</p>

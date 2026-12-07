@@ -1,0 +1,79 @@
+
+  <p>3DCG is the genre where you build shapes in a space inside the computer, decide their materials, light, camera and motion, and turn it all into video. It's used widely: characters in films and anime, games, visual effects composited into live action, commercials, product showcases, music videos and more. You can make things that don't exist and places no camera could go. Let's look at where 3DCG came from, what it captivates with, which elements of the main parts matter most, the production flow, suitable tools, and how professional work proceeds.</p>
+
+  <h2>Where 3DCG came from</h2>
+  <p>Research into drawing and moving shapes on a computer screen began in the 1960s. Sketchpad, made by Ivan Sutherland in 1963, was a program that let you draw and manipulate shapes on screen directly with a pen, and it's considered one of the starting points of computer graphics.</p>
+  <p>In the 1970s, the University of Utah, where Sutherland also worked, became the center of research into drawing solid objects with light and shadow. In 1975, Martin Newell, who was there, traced the shape of a teapot he had at hand onto graph paper and turned it into coordinate data. This "Utah teapot" went on to be the standard test subject for new ways of showing light, shadow and color for some 20 years. In the 3DCG world it is still the byword for an object you place just to try something out.</p>
+  <p>Films started using it in the 1980s. In 1986, the short <cite>Luxo Jr.</cite>, directed by John Lasseter, was screened at the SIGGRAPH conference. It's a roughly two-minute piece in which a parent and child desk lamp play with a ball, but it became the first 3DCG animated short nominated for an Academy Award, and the lamp became Pixar's mascot. The following year, 1987, Lasseter presented a paper at SIGGRAPH applying the principles of hand-drawn animation to 3DCG animation. He showed that the principles of making motion carry over unchanged even when the tools change (<a href="#cg-5">8G.5</a>).</p>
+  <p>In <cite>Jurassic Park</cite> (1993), dinosaurs made in 3DCG by ILM walked through live-action footage, widely regarded as a turning point for visual effects in modern film. <cite>Toy Story</cite>, released on November 22, 1995, was the first feature film made entirely in 3DCG.</p>
+  <p>It came within reach of individuals after that. Blender, which Ton Roosendaal of the Netherlands started, went through the collapse of its development company; in July 2002 a fundraiser to buy out the source code raised 110,000 euros in seven weeks. On October 13 that year it was released as open-source software anyone can use for free. Cycles, a renderer that calculates light accurately, arrived in 2011, and version 2.8 in July 2019 brought the fast EEVEE renderer and a new interface, and the number of individual creators surged. In Japan, on February 24, 2008, Yu Higuchi released the free MikuMikuDance (MMD). It let you make a Hatsune Miku model dance by moving its bones with the mouse, spread quickly on video sites, and was the way into making 3DCG motion for many people.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>CHARGE - Blender Open Movie (Blender Studio). A short (an "open movie") made by Blender Studio, which supports Blender's development. An example of the picture and motion 3DCG can achieve.<a class="yt" href="https://www.youtube.com/watch?v=UXqq0ZvbOnk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What 3DCG captivates with</h2>
+  <p>What you want to captivate with in 3DCG falls into three broad types depending on what it's for (Fig. 1). The first is making worlds that don't exist: character animation, games, imaginary cities and creatures. The second is adding to reality: visual effects that composite 3DCG objects and backgrounds into live-action footage. The third is showing things at their best: product showcases, renderings of buildings before they're built, explanatory diagrams of how things work, and 3D effects in music videos.</p>
+  <p>In terms of the definition in <a href="#intro-1">0.1</a>, designing 3DCG for any of these means deciding what you want viewers to take away and pointing shape, light and camera toward it. 3DCG gives you great freedom, and you can keep refining forever if you want. <strong>If you don't decide before you start what you most want to show and from what angle, the work never ends.</strong></p>
+  <figure class="fig" aria-label="Three uses of 3DCG: making worlds that don't exist, adding to reality, showing things at their best">
+    <!--SVG 1 | 現実にない世界を作る=>Worlds that don't exist | 現実に足す=>Adding to reality | 物をよく見せる=>Showing things at their best | キャラクター、アニメ、ゲーム=>Characters, animation, games | 実写への合成（VFX）=>Compositing into live action (VFX) | 製品、建築、図解、MV=>Products, architecture, diagrams, MVs | 実写の部屋（灰色）に、3DCGの球と影を置いた=>A 3DCG ball and shadow placed in a live-action room (gray)-->
+    <figcaption><span class="no">Fig. 1</span>Three uses of 3DCG (this site's breakdown). They often mix within one piece, for example a music video where imaginary creatures fly around a live-action singer.</figcaption>
+  </figure>
+
+  <h2>Key elements: image, motion, compositing</h2>
+  <p>Of the six elements in the main parts, three carry the most weight in 3DCG (Fig. 2). The first is the image: you decide the light (<a href="#visual-5">2.5</a>), color (<a href="#visual-3">2.3</a>) and composition (<a href="#visual-1">2.1</a>) yourself. The second is motion: you decide how objects and characters move (<a href="#motion-2">3.2</a>) and how the camera moves (<a href="#motion-3">3.3</a>). The third is compositing: layering the rendered images to finish them (<a href="#composite-4">6.4</a>).</p>
+  <p>Light carries especially heavy weight. In live action, light comes in from windows and the sky on its own, and objects cast shadows without you doing anything. <strong>In 3DCG, the only light is the light you place.</strong> Place none and it's pitch black; place it carelessly and the picture comes out flat and lifeless. The ideas about light from the Image part translate directly into differences in skill in 3DCG.</p>
+  <figure class="fig" aria-label="The weight of the six parts in 3DCG. Image and motion are large; compositing and structure are medium; sound and editing are smaller">
+    <!--SVG 2 | 画（光・質感・構図）=>Image (light, material) | 動き（カメラ・動作）=>Motion (camera) | 合成=>Compositing | 構成=>Structure | 音=>Sound | 編集=>Editing | パスを重ねて仕上げる=>Layer passes to finish | 見せる順番、尺=>Order and length | 効果音、曲=>SFX, music | カットのつなぎ=>Joining cuts-->
+    <figcaption><span class="no">Fig. 2</span>The weight of each part in 3DCG (this site's estimate, not a measured figure). In a short with a story, structure and editing matter more; in a music video, sound does.</figcaption>
+  </figure>
+
+  <h2>The production flow</h2>
+  <p>Making 3DCG goes in this order: modeling (<a href="#cg-2">8G.2</a>) → materials and textures (<a href="#cg-3">8G.3</a>) → rigging (<a href="#cg-4">8G.4</a>) → animation (<a href="#cg-5">8G.5</a>) → lighting and camera (<a href="#cg-6">8G.6</a>) → rendering (<a href="#cg-7">8G.7</a>) → compositing (<a href="#cg-8">8G.8</a>) (Fig. 3). For a piece that shows only still objects, you can skip rigging and animation.</p>
+  <p>The steps are listed in order like a book's contents, but in practice you go back and forth. What matters most is placing a rough camera at the start. Once you know where you're looking from, you know what to build and where to add detail, and the amount of work drops sharply (<a href="#cg-2">8G.2</a>). For pieces with motion, lay out the whole thing from start to finish with rough shapes and a rough camera, check the timing and composition, and only then refine. The thinking behind storyboards and video storyboards (<a href="#structure-1">7.1</a>) applies directly.</p>
+  <figure class="fig" aria-label="The 3DCG production flow: modeling, materials, rigging, animation, light and camera, rendering, compositing. For still objects, skip rigging and animation">
+    <!--SVG 3 | モデリング=>Modeling | 質感=>Materials | リギング=>Rigging | 動き=>Animation | 光とカメラ=>Light, camera | レンダー=>Render | 合成=>Composite | 動かない物だけなら、リギングと動きは飛ばす=>For still objects only, skip rigging and animation | 最初に仮のカメラを置いて、映る所を決めておく=>Place a rough camera first and decide what's in frame-->
+    <figcaption><span class="no">Fig. 3</span>The 3DCG production flow. The two lighter boxes (rigging and animation) can be skipped for pieces that show only still objects.</figcaption>
+  </figure>
+
+  <h2>Suitable tools</h2>
+  <p>In 3DCG, building shapes, adding materials, putting in bones to move things, and placing lights and cameras to render are usually all done inside one application. The four best known are these.</p>
+  <ul>
+    <li><b>Blender</b>: free and open source. It has modeling, sculpting, rigging, animation, rendering (EEVEE and Cycles), compositing and even video editing. There are lots of tutorial videos and articles, and it's the easiest for individuals to start with.</li>
+    <li><b>Maya</b>: paid software from Autodesk (annual or other subscriptions). Released in 1998, it has been widely used for character animation in films, anime and games. In Japan there is Maya Indie for individuals whose annual income from production is below a set amount, and there are educational licenses for students.</li>
+    <li><b>3ds Max</b>: paid software from Autodesk, for Windows only. It has been used for games, renderings of buildings before they're built (architectural visualization) and commercial production.</li>
+    <li><b>Cinema 4D</b>: paid software from Maxon. Its MoGraph feature lines up many objects and moves them all at once, so it's often chosen when using 3D in motion graphics (<a href="#mg-1">8C.1</a>). It works well alongside After Effects.</li>
+  </ul>
+  <p>The ideas about shape, material, light, camera and motion covered from here apply the same way in any tool. Where the text names features, it uses Blender's names, since you can try it for free.</p>
+
+  <h2>3DCG as a job</h2>
+  <p>When you work alone, you handle everything from modeling to compositing yourself. In professional work, each step has its own people: one person often takes on just one or two roles such as modeling, materials, rigging, animation, lighting or compositing. Data is passed from one person to the next, so keeping object naming, units of size and file locations consistent with the rules becomes part of the quality of the work.</p>
+  <p>What's required also changes with where it's used. Visual effects for films and dramas demand light and materials indistinguishable from live action. Japanese anime often uses cel-look 3DCG, with outlines and shadows painted in two or three flat steps so it looks hand-drawn. Games redraw the picture dozens of times a second, so there are limits on the number of faces in a shape and the size of textures. Commercials and product videos require showing the real colors and shapes accurately and beautifully.</p>
+  <p>The work proceeds in several rounds of approval: a stage for checking composition and timing with rough shapes and a rough camera, a stage for checking motion, and a stage for checking light and materials. As in other genres, the later the stage, the longer fixes take. When looking for 3DCG work, people usually show a reel of their best moments (<a href="#mg-1">8C.1</a>). To show which steps they're good at, they sometimes add the shape's lines (wireframe) or images before lighting alongside the finished frames.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"[Behind the job] Making of a brand movie, including shoot simulation in Blender [Behind The Scenes]" (Kasahara CG). A making-of for a professional video. It includes using Blender to try out camera positions and moves before the live-action shoot. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ap8BpRDsPPE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Previs: trying it in 3DCG before the shoot</h2>
+  <p>Even for live-action films, commercials and music videos, people sometimes place simple-shaped figures and sets in 3DCG before the shoot and try out camera positions, lenses, moves and how cuts join, as moving video. This is called previs (previsualization). Think of it as a tool for checking a storyboard (<a href="#structure-1">7.1</a>) with the camera and timing actually moving.</p>
+  <p>Trying things in 3DCG is far cheaper and faster than reconfiguring several cameras on set or rebuilding a large set. You can decide before the shoot which lens will fit the frame, how high the crane needs to go, and where compositing will happen. Simple gray boxes and mannequins are enough for the look; what matters is composition, motion and timing. Even working alone, running the whole piece from start to finish with rough shapes and a rough camera before a detailed piece follows the same idea as previs (<a href="#cg-6">8G.6</a>). Video 2 above also tries out camera positions and moves in Blender before the live-action shoot.</p>
+
+  <h2>What to use as reference</h2>
+  <p>Good references include other 3DCG work, photography, cinematography and lighting in film, and real objects themselves. Much of why 3DCG doesn't look real comes from missing small things that real objects naturally have: corners slightly rounded, a different sheen only where things are touched often, dirt collected in hollows, shadows darker closer to the floor. Look closely at the things around you, and when something catches your eye, take a photo with your phone as reference.</p>
+  <p>When you watch 3DCG work, pause it and check where the light comes from, how high the camera is, and what's brightest. Copying the light and camera from a piece you like is good practice.</p>
+
+  <h2>Try it: turn one object on your desk into a single image</h2>
+  <p>We recommend starting your first piece with a single still image. Choose one object on your desk, ideally something simple in shape, like a mug, an eraser or a pen holder. Photograph it with your phone from the front, side and top, and take one more shot of it lit by the window.</p>
+  <ol>
+    <li>Working from the photos, build it starting with the big shapes (<a href="#cg-2">8G.2</a>). Measure the real object with a ruler to match its size.</li>
+    <li>Add color and sheen (<a href="#cg-3">8G.3</a>).</li>
+    <li>Place one light, shining from the same direction as in the photo. Decide the camera position and lens (<a href="#cg-6">8G.6</a>).</li>
+    <li>Render one image (<a href="#cg-7">8G.7</a>).</li>
+  </ol>
+  <p>When it's done, put it next to your photo and write down three differences. Usually the roundness of the corners, the strength of the sheen or the softness of the shadow will look different. Look again after a day, fix just the most noticeable difference, and render again. This cycle of comparing and fixing is the shortcut to getting better at 3DCG.</p>
+  <p>For people who want to learn the whole process by following along, the donut tutorial by Blender Guru (Andrew Price) is famous. It's a course that builds a donut and a coffee cup step by step, from modeling to rendering, and it's remade each time a new version of Blender comes out. There are also many videos explaining the same flow in Japanese.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 3</span>Beginner Blender 4.0 Tutorial (2023) (Blender Guru). The donut tutorial (Blender 4.0 version).<a class="yt" href="https://www.youtube.com/watch?v=4haAdmHqGOw" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>

@@ -1,0 +1,61 @@
+
+  <p>Modeling is the step of building the shapes of things in 3DCG. Characters, buildings, props, even the ground: everything on screen has to be built as some kind of shape. The basic approach is to block it out in big masses starting from what the camera sees, and add only the details you need.</p>
+
+  <h2>Build what the camera sees</h2>
+  <p>First, decide how things will appear to the camera. Even just placing a rough box and looking through a rough camera is enough. <strong>Backs the camera never sees, and things so far away they appear tiny, don't need detailed work.</strong> It's the same as a film set built only on the sides the camera sees. If you start building without deciding where you'll look from, it's easy to spend time on parts nobody will see.</p>
+
+  <h2>From big shapes to details</h2>
+  <p>Start the shape from rough masses. The stage where you combine boxes and cylinders to decide only the overall size and proportions is called a blockout. At this point, check whether the shape is recognizable from the camera, and whether it can be told apart by its outline (silhouette) alone. Once the proportions are settled, add details such as rounding corners and adding hollows.</p>
+  <p>If you build details from the start, it's hard to fix when you later notice the overall proportions are off. Working over reference photos, or drawings from the front, side and top (orthographic views), makes it easier to get the shape right.</p>
+
+  <h2>Ways of building shapes</h2>
+  <p>There are three broad ways to build shapes. The first is polygon modeling, where you assemble shapes by extruding faces, adding cuts and moving vertices. It suits things with corners and flat faces, like buildings, furniture and machines. The second is sculpting, where you build shapes by stroking with a brush, as if adding and carving clay. It suits smooth, organic shapes like faces, bodies, rocks and tree trunks. The third uses features that draw a curve and give it thickness, repeat a shape in rows, or round corners automatically (modifiers in Blender), which lets you quickly make repetitive things like cables, chains and fences.</p>
+  <p>Shapes made by sculpting end up with a huge number of faces. That makes them hard to animate or texture as is, so professional work often includes a step called retopology, tracing the surface and rebuilding it with four-sided faces. For your first piece, polygon modeling plus the corner-rounding feature (bevel) is enough to make most everyday objects.</p>
+
+  <h2>Matching real-world size</h2>
+  <p>3DCG space has units of size too. A mug 10 cm tall should be 10 cm in the software as well. If you only cared about looks, size might seem irrelevant, but how light falls off, the amount of blur (<a href="#cg-6">8G.6</a>), and calculations for things falling or swaying all change with size. Get the size wrong and the light comes out too strong or the blur looks unnatural. After scaling an object up or down, bake that size into the shape itself ("Apply Scale" in Blender).</p>
+
+  <h2>Deciding how much detail</h2>
+  <p>How much detail to build is decided by distance from the camera and how important the object is on screen. Refine the hero object and keep background objects simple. Fine bumps can also be expressed with textures in the next chapter instead of with shape (<a href="#cg-3">8G.3</a>). If in doubt, look through the camera and don't build details you can't make out on screen.</p>
+
+  <h2>Triangles, quads and n-gons</h2>
+  <p>3DCG shapes are made of collections of faces called polygons. A face with three corners (vertices) is a triangle, one with four is a quad, and one with five or more is called an n-gon.</p>
+  <figure class="fig" aria-label="A triangle, a quad and an n-gon side by side">
+    <!--SVG 1 | 三角ポリゴン（頂点3）=>Triangle (3 vertices) | 四角ポリゴン（頂点4）=>Quad (4 vertices) | Nゴン（頂点5以上）=>N-gon (5 or more)-->
+    <figcaption><span class="no">Fig. 1</span>The name changes with the number of vertices in a face. The n-gon on the right has six vertices.</figcaption>
+  </figure>
+  <p>Models that will bend in animation, or that will later have their faces subdivided to make them smooth (subdivision), are usually built mainly from quads. N-gons tend to cause creases and messy shading in the surface when bent or smoothed. The software splits n-gons into triangles internally for display and rendering, but the creator can't control how they're split.</p>
+  <p>Another reason is edge loops. When quads line up, their edges connect into continuous lines running across or down. You can select such a line all at once, or add one more line to tighten the shape, which makes editing easier. An n-gon breaks that connection where it sits.</p>
+  <figure class="fig" aria-label="An animated diagram showing an edge loop breaking at an n-gon">
+    <!--SVG 2 | Nゴン=>N-gon | 四角だけの列：上から下までつながる=>Quads only: connects top to bottom | Nゴンのある列：そこで途切れる=>With an n-gon: it breaks there-->
+    <figcaption><span class="no">Fig. 2</span>A surface of quads with an n-gon in just one place (a face joining two quads, with six vertices). The purple line can be selected as one continuous edge loop from top to bottom. The red line breaks where it hits the n-gon.</figcaption>
+  </figure>
+  <figure class="fig render" aria-label="Comparing a shape of only quads and a shape containing an n-gon by their reflections after smoothing">
+    <div class="shots c1"><div class="shot"><img src="img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">The original shapes. Left: quads only. Right: the purple area is an n-gon</span></div><div class="shot"><img src="img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">After smoothing, reflecting a striped pattern</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>In the shape on the right, the four front quads have been made into one n-gon (eight vertices). Both were smoothed and made to reflect stripes. On the right, the stripes warp where the n-gon was, showing the surface is distorted.</figcaption>
+  </figure>
+  <p>A flat face that is never bent or smoothed rarely causes problems as an n-gon. It's enough to convert the areas that need it to quads, according to how you plan to animate and finish the model.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Graduate from modeling beginner! Understand topology and learn the best way to model" (CG Hourouki). Explains how faces are laid out (topology), including the difference between quads and n-gons. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=eqSjW04DjgY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Borrowing assets</h2>
+  <p>You don't have to build everything on screen yourself. You can use freely distributed models for background props, trees and rocks, and floor and wall materials. The bust and trees used in this site's figures are models distributed by Poly Haven. Poly Haven's assets are released under CC0, terms that let anyone use them freely.</p>
+  <p>But terms of use differ by site. Conditions are often attached, such as usable if you credit the author, not for commercial use, or no modifications, so always check before using. Refining only the hero object and filling in the surroundings with borrowed assets is a perfectly good way to work alone.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"[Background making-of] Building a landscape with a torii gate / 3D modeling [Blender]" (sachiko15). A background making-of that shows the order of building from big shapes and then adding details and props. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=q6drI0pQlQY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 3</span>"[Blender] Behind the scenes of making a room background (making-of)" (e3D). A making-of for a room background, useful for judging how far to refine furniture and props. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=9ZeimGQtAGY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>Shape problems such as flipped faces or vertices and faces overlapping in the same position easily turn into display or rendering glitches later. In Blender, you can find flipped faces with the feature that shows them in red (Face Orientation) and remove overlaps with the feature that merges vertices that are too close. Check at each break in your work.</p>
+  <p>Corners that are too sharp often look fake. The corners of real objects, from desks to phones, are almost all slightly rounded. Rounding a corner slightly lets light catch it as a thin highlight, which makes the shape look crisper (Fig. 4).</p>
+  <figure class="fig render" aria-label="Comparing a box with sharp corners and a box with slightly rounded corners">
+    <div class="shots c1"><div class="shot"><img src="img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">Left: sharp corners. Right: slightly rounded corners</span></div></div>
+    <figcaption><span class="no">Fig. 4</span>On the left, a box with sharp corners; on the right, one with very slightly rounded corners (bevel). Under the same light, the right one shows thin highlights on its corners, making its outline clearer.</figcaption>
+  </figure>

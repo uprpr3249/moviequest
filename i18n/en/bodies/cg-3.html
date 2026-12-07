@@ -1,0 +1,46 @@
+
+  <p>Materials and textures are the step that decides how an object's surface looks. Even the same sphere can look like a marble or a rubber ball just by changing the sheen of its surface.</p>
+
+  <h2>Color and sheen</h2>
+  <p>A material is the setting for how an object's surface returns light. Today's 3DCG is dominated by an approach called PBR (physically based rendering), which calculates materials to be close to how real light behaves, and Blender's "Principled BSDF" follows it too. The three basics are the surface color (base color), how glossy it is (roughness), and whether it's metal (metallic). Even with the same shape, changing just the sheen can make it look like plastic or ceramic.</p>
+  <figure class="fig render" aria-label="Ten spheres with different roughness and metallic values">
+    <div class="shots c1"><div class="shot"><img src="img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <figcaption><span class="no">Fig. 1</span>The top row is non-metal, the bottom row metal. From left to right, roughness rises from 0 to 1. The lower the roughness, the sharper the reflection of the surroundings; the higher, the blurrier. Metals tint their reflections with their own color.</figcaption>
+  </figure>
+  <p>Set metallic to either 0 or 1, as a rule. Real things are either metal or not, and in-between values are used only for edges like rust or peeling paint. For color, too, avoid pure white and pure black. Almost nothing in reality returns all light or absorbs all of it, so PBR guides usually recommend keeping color brightness a little short of pure white and pure black.</p>
+
+  <h2>Adding information with textures</h2>
+  <p>A texture is an image applied to a surface to express color patterns, dirt, fine bumps and uneven sheen. The three most used are a texture that sets color, one that varies roughness from place to place, and one that makes the surface look bumpy (a normal map). Materials like wooden floors and brick walls are distributed as sets of these three (by Poly Haven and others), and just applying them makes things look much more real.</p>
+  <p>A normal map keeps the shape flat and uses an image to tilt only the direction each point of the surface faces, which changes how light hits it (Fig. 2). Building every fine bump with shape adds faces and makes the scene heavy, but a normal map makes it look bumpy while staying light. The shape is still flat, though, so seen from the side its outline stays straight. If you want to change the outline too, change the shape itself (displacement).</p>
+  <figure class="fig" aria-label="Comparing bumps built with shape and bumps shown on a flat surface with a normal map">
+    <!--SVG 1 | 形で作った凹凸（面が多い）=>Bumps built with shape (many faces) | 平らな面＋ノーマルマップ=>Flat surface + normal map | 青い矢印：面がどちらを向いているか（光の返り方を決める）=>Blue arrows: which way the surface faces (decides how light returns) | 形は平らなまま、向きだけ傾ける=>Shape stays flat; only direction tilts-->
+    <figcaption><span class="no">Fig. 2</span>On the left, a surface with bumps built into the shape itself. On the right, the shape stays flat and a normal map tilts only the direction the surface faces. Lit from the front, both look bumpy.</figcaption>
+  </figure>
+
+  <h2>UV unwrapping</h2>
+  <p>To apply an image to a 3D surface, you need a flattened layout of that surface. The work of making it is UV unwrapping (Fig. 3). A box just unfolds into six squares, but complex shapes are unfolded after deciding where to cut them open (seams). Put cuts where a join won't stand out even if visible, such as the back of an object, or where real objects have joins too, like the seams of clothing.</p>
+  <figure class="fig" aria-label="Cutting a 3D box open along red lines into a flat layout">
+    <!--SVG 2 | 立体の箱=>3D box | 切り開く=>Cut open | 平らに開いた展開図（UV）=>Flattened layout (UV) | 赤い線（シーム）で切った=>Cut along the red lines (seams)-->
+    <figcaption><span class="no">Fig. 3</span>Cutting a box open along the red lines (seams) and others gives a layout of six squares. Whatever you draw or apply on this layout shows on the 3D surface.</figcaption>
+  </figure>
+  <p>If the proportions of faces on the layout differ from the 3D object, the image gets stretched or squashed when applied. After unwrapping, apply a checkerboard test image and check that every square looks like a square of the same size.</p>
+
+  <h2>Variation and dirt</h2>
+  <p>Look closely at real objects and almost none have perfectly uniform color or sheen. Places touched often wear smooth and shiny, dirt and dust collect in hollows, and edges rub pale. <strong>When a 3DCG object looks fake, try adding variation in sheen before touching the color.</strong> Just mixing a faint smudge or fingerprint pattern into the roughness (Fig. 4) makes reflections change from place to place and brings it much closer to real.</p>
+  <figure class="fig render" aria-label="Comparing a black panel with uniform sheen and one with variation added to the sheen">
+    <div class="shots c2"><div class="shot"><img src="img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Uniform sheen</span></div><div class="shot"><img src="img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Variation added to roughness</span></div></div>
+    <figcaption><span class="no">Fig. 4</span>The same black panel reflecting a square light from above. On the right, only faint variation (a pattern like fingerprints and wipe marks) was mixed into the roughness; the color wasn't changed. The variation shows up within the reflection, making it look like something that has been handled.</figcaption>
+  </figure>
+  <p>Overdo the variation and it looks dirty. Decide the object's history first, how many years it's been used and where it sits, and where to dirty it follows naturally.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Material super basics: settings and how to use them [Blender for beginners]" (Saru demo Wakaru Blender). Explains the basic operations for adding materials in Blender, for first-timers. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=-gVHgBqI4fQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"How to recreate any material in Blender" (kinoko). Explains which values to change to create various materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=CYDBZY5OrCE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>How a material looks changes a lot with lighting. If you adjust it under temporary lights only, it can look different under the final lighting. Settle the lighting to some degree before fine-tuning materials. Using an HDRI (<a href="#cg-6">8G.6</a>) as your temporary light makes it easier to check under conditions close to the final ones.</p>
+  <p>If a texture looks washed out or the bumps look wrong after applying it, check the image's color handling setting. Textures that set color need to be loaded as color ("sRGB" in Blender), and roughness and normal maps as non-color numbers ("Non-Color").</p>

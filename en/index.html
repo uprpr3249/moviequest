@@ -4445,57 +4445,634 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </template>
 
 <template id="body-cg-1">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-1" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>3DCG is the genre where you build shapes in a space inside the computer, decide their materials, light, camera and motion, and turn it all into video. It's used widely: characters in films and anime, games, visual effects composited into live action, commercials, product showcases, music videos and more. You can make things that don't exist and places no camera could go. Let's look at where 3DCG came from, what it captivates with, which elements of the main parts matter most, the production flow, suitable tools, and how professional work proceeds.</p>
+
+  <h2>Where 3DCG came from</h2>
+  <p>Research into drawing and moving shapes on a computer screen began in the 1960s. Sketchpad, made by Ivan Sutherland in 1963, was a program that let you draw and manipulate shapes on screen directly with a pen, and it's considered one of the starting points of computer graphics.</p>
+  <p>In the 1970s, the University of Utah, where Sutherland also worked, became the center of research into drawing solid objects with light and shadow. In 1975, Martin Newell, who was there, traced the shape of a teapot he had at hand onto graph paper and turned it into coordinate data. This "Utah teapot" went on to be the standard test subject for new ways of showing light, shadow and color for some 20 years. In the 3DCG world it is still the byword for an object you place just to try something out.</p>
+  <p>Films started using it in the 1980s. In 1986, the short <cite>Luxo Jr.</cite>, directed by John Lasseter, was screened at the SIGGRAPH conference. It's a roughly two-minute piece in which a parent and child desk lamp play with a ball, but it became the first 3DCG animated short nominated for an Academy Award, and the lamp became Pixar's mascot. The following year, 1987, Lasseter presented a paper at SIGGRAPH applying the principles of hand-drawn animation to 3DCG animation. He showed that the principles of making motion carry over unchanged even when the tools change (<a href="#cg-5">8G.5</a>).</p>
+  <p>In <cite>Jurassic Park</cite> (1993), dinosaurs made in 3DCG by ILM walked through live-action footage, widely regarded as a turning point for visual effects in modern film. <cite>Toy Story</cite>, released on November 22, 1995, was the first feature film made entirely in 3DCG.</p>
+  <p>It came within reach of individuals after that. Blender, which Ton Roosendaal of the Netherlands started, went through the collapse of its development company; in July 2002 a fundraiser to buy out the source code raised 110,000 euros in seven weeks. On October 13 that year it was released as open-source software anyone can use for free. Cycles, a renderer that calculates light accurately, arrived in 2011, and version 2.8 in July 2019 brought the fast EEVEE renderer and a new interface, and the number of individual creators surged. In Japan, on February 24, 2008, Yu Higuchi released the free MikuMikuDance (MMD). It let you make a Hatsune Miku model dance by moving its bones with the mouse, spread quickly on video sites, and was the way into making 3DCG motion for many people.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/UXqq0ZvbOnk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CHARGE - Blender Open Movie" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>CHARGE - Blender Open Movie (Blender Studio). A short (an "open movie") made by Blender Studio, which supports Blender's development. An example of the picture and motion 3DCG can achieve.<a class="yt" href="https://www.youtube.com/watch?v=UXqq0ZvbOnk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>What 3DCG captivates with</h2>
+  <p>What you want to captivate with in 3DCG falls into three broad types depending on what it's for (Fig. 1). The first is making worlds that don't exist: character animation, games, imaginary cities and creatures. The second is adding to reality: visual effects that composite 3DCG objects and backgrounds into live-action footage. The third is showing things at their best: product showcases, renderings of buildings before they're built, explanatory diagrams of how things work, and 3D effects in music videos.</p>
+  <p>In terms of the definition in <a href="#intro-1">0.1</a>, designing 3DCG for any of these means deciding what you want viewers to take away and pointing shape, light and camera toward it. 3DCG gives you great freedom, and you can keep refining forever if you want. <strong>If you don't decide before you start what you most want to show and from what angle, the work never ends.</strong></p>
+  <figure class="fig" aria-label="Three uses of 3DCG: making worlds that don't exist, adding to reality, showing things at their best">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#fff"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
+      <polygon points="60,130 100,70 130,105 160,60 205,130" fill="#32006A" opacity=".85"/>
+      <circle cx="185" cy="58" r="12" fill="#BFBF00"/>
+      <rect x="260" y="110" width="200" height="40" fill="#D9D9D9"/>
+      <g stroke="#5C5C5C" stroke-width="2" fill="#fff"><rect x="282" y="66" width="34" height="44"/><rect x="398" y="56" width="40" height="54"/></g>
+      <ellipse cx="357" cy="111" rx="26" ry="5" fill="#000" opacity=".25"/>
+      <circle cx="357" cy="86" r="22" fill="#32006A"/>
+      <rect x="560" y="122" width="60" height="6" fill="#000" opacity=".2"/>
+      <rect x="568" y="56" width="44" height="66" rx="6" fill="#32006A"/>
+      <rect x="574" y="64" width="32" height="44" fill="#E4DCEC"/>
+      <g fill="none" stroke="#000" stroke-width="2"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
+      <g font-size="14" text-anchor="middle"><text x="130" y="176">Worlds that don't exist</text><text x="360" y="176">Adding to reality</text><text x="590" y="176">Showing things at their best</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="198">Characters, animation, games</text><text style="fill:#5C5C5C" x="360" y="198">Compositing into live action (VFX)</text><text style="fill:#5C5C5C" x="590" y="198">Products, architecture, diagrams, MVs</text></g>
+      <text x="360" y="218" font-size="11" text-anchor="middle" style="fill:#5C5C5C">A 3DCG ball and shadow placed in a live-action room (gray)</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Three uses of 3DCG (this site's breakdown). They often mix within one piece, for example a music video where imaginary creatures fly around a live-action singer.</figcaption>
+  </figure>
+
+  <h2>Key elements: image, motion, compositing</h2>
+  <p>Of the six elements in the main parts, three carry the most weight in 3DCG (Fig. 2). The first is the image: you decide the light (<a href="#visual-5">2.5</a>), color (<a href="#visual-3">2.3</a>) and composition (<a href="#visual-1">2.1</a>) yourself. The second is motion: you decide how objects and characters move (<a href="#motion-2">3.2</a>) and how the camera moves (<a href="#motion-3">3.3</a>). The third is compositing: layering the rendered images to finish them (<a href="#composite-4">6.4</a>).</p>
+  <p>Light carries especially heavy weight. In live action, light comes in from windows and the sky on its own, and objects cast shadows without you doing anything. <strong>In 3DCG, the only light is the light you place.</strong> Place none and it's pitch black; place it carelessly and the picture comes out flat and lifeless. The ideas about light from the Image part translate directly into differences in skill in 3DCG.</p>
+  <figure class="fig" aria-label="The weight of the six parts in 3DCG. Image and motion are large; compositing and structure are medium; sound and editing are smaller">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="146" y="44">Image (light, material)</text><text x="146" y="82">Motion (camera)</text><text x="146" y="120">Compositing</text><text x="146" y="158">Structure</text><text x="146" y="196">Sound</text><text x="146" y="234">Editing</text></g>
+      <rect x="162" y="26" width="500" height="24" fill="#00BFBF"/>
+      <rect x="162" y="64" width="430" height="24" fill="#00BF00"/>
+      <rect x="162" y="102" width="340" height="24" fill="#0000BF"/>
+      <rect x="162" y="140" width="290" height="24" fill="#00214C"/>
+      <rect x="162" y="178" width="190" height="24" fill="#BF00BF"/>
+      <rect x="162" y="216" width="170" height="24" fill="#BF0000"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="512" y="120">Layer passes to finish</text><text style="fill:#5C5C5C" x="462" y="158">Order and length</text><text style="fill:#5C5C5C" x="362" y="196">SFX, music</text><text style="fill:#5C5C5C" x="342" y="234">Joining cuts</text></g>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>The weight of each part in 3DCG (this site's estimate, not a measured figure). In a short with a story, structure and editing matter more; in a music video, sound does.</figcaption>
+  </figure>
+
+  <h2>The production flow</h2>
+  <p>Making 3DCG goes in this order: modeling (<a href="#cg-2">8G.2</a>) → materials and textures (<a href="#cg-3">8G.3</a>) → rigging (<a href="#cg-4">8G.4</a>) → animation (<a href="#cg-5">8G.5</a>) → lighting and camera (<a href="#cg-6">8G.6</a>) → rendering (<a href="#cg-7">8G.7</a>) → compositing (<a href="#cg-8">8G.8</a>) (Fig. 3). For a piece that shows only still objects, you can skip rigging and animation.</p>
+  <p>The steps are listed in order like a book's contents, but in practice you go back and forth. What matters most is placing a rough camera at the start. Once you know where you're looking from, you know what to build and where to add detail, and the amount of work drops sharply (<a href="#cg-2">8G.2</a>). For pieces with motion, lay out the whole thing from start to finish with rough shapes and a rough camera, check the timing and composition, and only then refine. The thinking behind storyboards and video storyboards (<a href="#structure-1">7.1</a>) applies directly.</p>
+  <figure class="fig" aria-label="The 3DCG production flow: modeling, materials, rigging, animation, light and camera, rendering, compositing. For still objects, skip rigging and animation">
+    <svg viewBox="0 0 720 202" role="img">
+      <g fill="#32006A"><rect x="18" y="56" width="88" height="46"/><rect x="118" y="56" width="88" height="46"/><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/><rect x="418" y="56" width="88" height="46"/><rect x="518" y="56" width="88" height="46"/><rect x="618" y="56" width="88" height="46"/></g>
+      <g fill="#755A96"><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/></g>
+      <g font-size="13" text-anchor="middle"><text style="fill:#fff" x="62" y="84">Modeling</text><text style="fill:#fff" x="162" y="84">Materials</text><text style="fill:#fff" x="262" y="84">Rigging</text><text style="fill:#fff" x="362" y="84">Animation</text><text style="fill:#fff" x="462" y="84">Light, camera</text><text style="fill:#fff" x="562" y="84">Render</text><text style="fill:#fff" x="662" y="84">Composite</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="62" y="44">8G.2</text><text style="fill:#5C5C5C" x="162" y="44">8G.3</text><text style="fill:#5C5C5C" x="262" y="44">8G.4</text><text style="fill:#5C5C5C" x="362" y="44">8G.5</text><text style="fill:#5C5C5C" x="462" y="44">8G.6</text><text style="fill:#5C5C5C" x="562" y="44">8G.7</text><text style="fill:#5C5C5C" x="662" y="44">8G.8</text></g>
+      <path d="M162,106 C180,150 440,150 458,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="452,114 458,102 464,114" fill="#5C5C5C"/>
+      <text x="310" y="168" font-size="12" text-anchor="middle" style="fill:#5C5C5C">For still objects only, skip rigging and animation</text>
+      <text x="360" y="188" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Place a rough camera first and decide what's in frame</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>The 3DCG production flow. The two lighter boxes (rigging and animation) can be skipped for pieces that show only still objects.</figcaption>
+  </figure>
+
+  <h2>Suitable tools</h2>
+  <p>In 3DCG, building shapes, adding materials, putting in bones to move things, and placing lights and cameras to render are usually all done inside one application. The four best known are these.</p>
+  <ul>
+    <li><b>Blender</b>: free and open source. It has modeling, sculpting, rigging, animation, rendering (EEVEE and Cycles), compositing and even video editing. There are lots of tutorial videos and articles, and it's the easiest for individuals to start with.</li>
+    <li><b>Maya</b>: paid software from Autodesk (annual or other subscriptions). Released in 1998, it has been widely used for character animation in films, anime and games. In Japan there is Maya Indie for individuals whose annual income from production is below a set amount, and there are educational licenses for students.</li>
+    <li><b>3ds Max</b>: paid software from Autodesk, for Windows only. It has been used for games, renderings of buildings before they're built (architectural visualization) and commercial production.</li>
+    <li><b>Cinema 4D</b>: paid software from Maxon. Its MoGraph feature lines up many objects and moves them all at once, so it's often chosen when using 3D in motion graphics (<a href="#mg-1">8C.1</a>). It works well alongside After Effects.</li>
+  </ul>
+  <p>The ideas about shape, material, light, camera and motion covered from here apply the same way in any tool. Where the text names features, it uses Blender's names, since you can try it for free.</p>
+
+  <h2>3DCG as a job</h2>
+  <p>When you work alone, you handle everything from modeling to compositing yourself. In professional work, each step has its own people: one person often takes on just one or two roles such as modeling, materials, rigging, animation, lighting or compositing. Data is passed from one person to the next, so keeping object naming, units of size and file locations consistent with the rules becomes part of the quality of the work.</p>
+  <p>What's required also changes with where it's used. Visual effects for films and dramas demand light and materials indistinguishable from live action. Japanese anime often uses cel-look 3DCG, with outlines and shadows painted in two or three flat steps so it looks hand-drawn. Games redraw the picture dozens of times a second, so there are limits on the number of faces in a shape and the size of textures. Commercials and product videos require showing the real colors and shapes accurately and beautifully.</p>
+  <p>The work proceeds in several rounds of approval: a stage for checking composition and timing with rough shapes and a rough camera, a stage for checking motion, and a stage for checking light and materials. As in other genres, the later the stage, the longer fixes take. When looking for 3DCG work, people usually show a reel of their best moments (<a href="#mg-1">8C.1</a>). To show which steps they're good at, they sometimes add the shape's lines (wireframe) or images before lighting alongside the finished frames.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ap8BpRDsPPE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【仕事の裏側】ブランドムービーのメイキング！Blenderを使った撮影シミュレーションも【Behind The Scenes】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"[Behind the job] Making of a brand movie, including shoot simulation in Blender [Behind The Scenes]" (Kasahara CG). A making-of for a professional video. It includes using Blender to try out camera positions and moves before the live-action shoot. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ap8BpRDsPPE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Previs: trying it in 3DCG before the shoot</h2>
+  <p>Even for live-action films, commercials and music videos, people sometimes place simple-shaped figures and sets in 3DCG before the shoot and try out camera positions, lenses, moves and how cuts join, as moving video. This is called previs (previsualization). Think of it as a tool for checking a storyboard (<a href="#structure-1">7.1</a>) with the camera and timing actually moving.</p>
+  <p>Trying things in 3DCG is far cheaper and faster than reconfiguring several cameras on set or rebuilding a large set. You can decide before the shoot which lens will fit the frame, how high the crane needs to go, and where compositing will happen. Simple gray boxes and mannequins are enough for the look; what matters is composition, motion and timing. Even working alone, running the whole piece from start to finish with rough shapes and a rough camera before a detailed piece follows the same idea as previs (<a href="#cg-6">8G.6</a>). Video 2 above also tries out camera positions and moves in Blender before the live-action shoot.</p>
+
+  <h2>What to use as reference</h2>
+  <p>Good references include other 3DCG work, photography, cinematography and lighting in film, and real objects themselves. Much of why 3DCG doesn't look real comes from missing small things that real objects naturally have: corners slightly rounded, a different sheen only where things are touched often, dirt collected in hollows, shadows darker closer to the floor. Look closely at the things around you, and when something catches your eye, take a photo with your phone as reference.</p>
+  <p>When you watch 3DCG work, pause it and check where the light comes from, how high the camera is, and what's brightest. Copying the light and camera from a piece you like is good practice.</p>
+
+  <h2>Try it: turn one object on your desk into a single image</h2>
+  <p>We recommend starting your first piece with a single still image. Choose one object on your desk, ideally something simple in shape, like a mug, an eraser or a pen holder. Photograph it with your phone from the front, side and top, and take one more shot of it lit by the window.</p>
+  <ol>
+    <li>Working from the photos, build it starting with the big shapes (<a href="#cg-2">8G.2</a>). Measure the real object with a ruler to match its size.</li>
+    <li>Add color and sheen (<a href="#cg-3">8G.3</a>).</li>
+    <li>Place one light, shining from the same direction as in the photo. Decide the camera position and lens (<a href="#cg-6">8G.6</a>).</li>
+    <li>Render one image (<a href="#cg-7">8G.7</a>).</li>
+  </ol>
+  <p>When it's done, put it next to your photo and write down three differences. Usually the roundness of the corners, the strength of the sheen or the softness of the shadow will look different. Look again after a day, fix just the most noticeable difference, and render again. This cycle of comparing and fixing is the shortcut to getting better at 3DCG.</p>
+  <p>For people who want to learn the whole process by following along, the donut tutorial by Blender Guru (Andrew Price) is famous. It's a course that builds a donut and a coffee cup step by step, from modeling to rendering, and it's remade each time a new version of Blender comes out. There are also many videos explaining the same flow in Japanese.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/4haAdmHqGOw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Beginner Blender 4.0 Tutorial (2023)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 3</span>Beginner Blender 4.0 Tutorial (2023) (Blender Guru). The donut tutorial (Blender 4.0 version).<a class="yt" href="https://www.youtube.com/watch?v=4haAdmHqGOw" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
 </template>
 
 <template id="body-cg-2">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-2" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Modeling is the step of building the shapes of things in 3DCG. Characters, buildings, props, even the ground: everything on screen has to be built as some kind of shape. The basic approach is to block it out in big masses starting from what the camera sees, and add only the details you need.</p>
+
+  <h2>Build what the camera sees</h2>
+  <p>First, decide how things will appear to the camera. Even just placing a rough box and looking through a rough camera is enough. <strong>Backs the camera never sees, and things so far away they appear tiny, don't need detailed work.</strong> It's the same as a film set built only on the sides the camera sees. If you start building without deciding where you'll look from, it's easy to spend time on parts nobody will see.</p>
+
+  <h2>From big shapes to details</h2>
+  <p>Start the shape from rough masses. The stage where you combine boxes and cylinders to decide only the overall size and proportions is called a blockout. At this point, check whether the shape is recognizable from the camera, and whether it can be told apart by its outline (silhouette) alone. Once the proportions are settled, add details such as rounding corners and adding hollows.</p>
+  <p>If you build details from the start, it's hard to fix when you later notice the overall proportions are off. Working over reference photos, or drawings from the front, side and top (orthographic views), makes it easier to get the shape right.</p>
+
+  <h2>Ways of building shapes</h2>
+  <p>There are three broad ways to build shapes. The first is polygon modeling, where you assemble shapes by extruding faces, adding cuts and moving vertices. It suits things with corners and flat faces, like buildings, furniture and machines. The second is sculpting, where you build shapes by stroking with a brush, as if adding and carving clay. It suits smooth, organic shapes like faces, bodies, rocks and tree trunks. The third uses features that draw a curve and give it thickness, repeat a shape in rows, or round corners automatically (modifiers in Blender), which lets you quickly make repetitive things like cables, chains and fences.</p>
+  <p>Shapes made by sculpting end up with a huge number of faces. That makes them hard to animate or texture as is, so professional work often includes a step called retopology, tracing the surface and rebuilding it with four-sided faces. For your first piece, polygon modeling plus the corner-rounding feature (bevel) is enough to make most everyday objects.</p>
+
+  <h2>Matching real-world size</h2>
+  <p>3DCG space has units of size too. A mug 10 cm tall should be 10 cm in the software as well. If you only cared about looks, size might seem irrelevant, but how light falls off, the amount of blur (<a href="#cg-6">8G.6</a>), and calculations for things falling or swaying all change with size. Get the size wrong and the light comes out too strong or the blur looks unnatural. After scaling an object up or down, bake that size into the shape itself ("Apply Scale" in Blender).</p>
+
+  <h2>Deciding how much detail</h2>
+  <p>How much detail to build is decided by distance from the camera and how important the object is on screen. Refine the hero object and keep background objects simple. Fine bumps can also be expressed with textures in the next chapter instead of with shape (<a href="#cg-3">8G.3</a>). If in doubt, look through the camera and don't build details you can't make out on screen.</p>
+
+  <h2>Triangles, quads and n-gons</h2>
+  <p>3DCG shapes are made of collections of faces called polygons. A face with three corners (vertices) is a triangle, one with four is a quad, and one with five or more is called an n-gon.</p>
+  <figure class="fig" aria-label="A triangle, a quad and an n-gon side by side">
+    <svg viewBox="0 0 720 250" role="img">
+      <polygon points="60,180 180,180 120,60" fill="#E4DCEC" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="300,70 420,62 428,182 292,176" fill="#E4DCEC" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="542,88 600,58 660,86 668,156 604,190 540,160" fill="#F6D9D9" stroke="#BF0000" stroke-width="3" stroke-linejoin="round"/>
+      <g fill="#000"><circle cx="60" cy="180" r="6"/><circle cx="180" cy="180" r="6"/><circle cx="120" cy="60" r="6"/>
+      <circle cx="300" cy="70" r="6"/><circle cx="420" cy="62" r="6"/><circle cx="428" cy="182" r="6"/><circle cx="292" cy="176" r="6"/></g>
+      <g fill="#BF0000"><circle cx="542" cy="88" r="6"/><circle cx="600" cy="58" r="6"/><circle cx="660" cy="86" r="6"/><circle cx="668" cy="156" r="6"/><circle cx="604" cy="190" r="6"/><circle cx="540" cy="160" r="6"/></g>
+      <text x="120" y="226" font-size="19" text-anchor="middle">Triangle (3 vertices)</text>
+      <text x="360" y="226" font-size="19" text-anchor="middle">Quad (4 vertices)</text>
+      <text x="604" y="226" font-size="19" text-anchor="middle" style="fill:#BF0000">N-gon (5 or more)</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The name changes with the number of vertices in a face. The n-gon on the right has six vertices.</figcaption>
+  </figure>
+  <p>Models that will bend in animation, or that will later have their faces subdivided to make them smooth (subdivision), are usually built mainly from quads. N-gons tend to cause creases and messy shading in the surface when bent or smoothed. The software splits n-gons into triangles internally for display and rendering, but the creator can't control how they're split.</p>
+  <p>Another reason is edge loops. When quads line up, their edges connect into continuous lines running across or down. You can select such a line all at once, or add one more line to tighten the shape, which makes editing easier. An n-gon breaks that connection where it sits.</p>
+  <figure class="fig" aria-label="An animated diagram showing an edge loop breaking at an n-gon">
+    <svg viewBox="0 0 640 270" role="img">
+      <rect x="320" y="80" width="160" height="50" fill="#F6D9D9"/>
+      <g stroke="#000" stroke-width="2" fill="none">
+        <line x1="80" y1="30" x2="560" y2="30"/><line x1="80" y1="80" x2="560" y2="80"/><line x1="80" y1="130" x2="560" y2="130"/><line x1="80" y1="180" x2="560" y2="180"/>
+        <line x1="80" y1="30" x2="80" y2="180"/><line x1="160" y1="30" x2="160" y2="180"/><line x1="240" y1="30" x2="240" y2="180"/><line x1="320" y1="30" x2="320" y2="180"/>
+        <line x1="400" y1="30" x2="400" y2="80"/><line x1="400" y1="130" x2="400" y2="180"/>
+        <line x1="480" y1="30" x2="480" y2="180"/><line x1="560" y1="30" x2="560" y2="180"/>
+      </g>
+      <text x="400" y="111" font-size="17" text-anchor="middle" style="fill:#BF0000">N-gon</text>
+      <line class="draw" pathLength="1" x1="240" y1="30" x2="240" y2="180" stroke="#32006A" stroke-width="7" stroke-linecap="round"/>
+      <line class="draw" pathLength="1" x1="400" y1="30" x2="400" y2="80" stroke="#BF0000" stroke-width="7" stroke-linecap="round"/>
+      <line class="draw" pathLength="1" x1="400" y1="180" x2="400" y2="130" stroke="#BF0000" stroke-width="7" stroke-linecap="round"/>
+      <g class="pop" stroke="#BF0000" stroke-width="4" stroke-linecap="round">
+        <line x1="390" y1="70" x2="410" y2="90"/><line x1="410" y1="70" x2="390" y2="90"/>
+        <line x1="390" y1="120" x2="410" y2="140"/><line x1="410" y1="120" x2="390" y2="140"/>
+      </g>
+      <text x="240" y="216" font-size="18" text-anchor="middle" style="fill:#32006A">Quads only: connects top to bottom</text>
+      <text x="420" y="246" font-size="18" text-anchor="middle" style="fill:#BF0000">With an n-gon: it breaks there</text>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>A surface of quads with an n-gon in just one place (a face joining two quads, with six vertices). The purple line can be selected as one continuous edge loop from top to bottom. The red line breaks where it hits the n-gon.</figcaption>
+  </figure>
+  <figure class="fig render" aria-label="Comparing a shape of only quads and a shape containing an n-gon by their reflections after smoothing">
+    <div class="shots c1"><div class="shot"><img src="../img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">The original shapes. Left: quads only. Right: the purple area is an n-gon</span></div><div class="shot"><img src="../img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">After smoothing, reflecting a striped pattern</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>In the shape on the right, the four front quads have been made into one n-gon (eight vertices). Both were smoothed and made to reflect stripes. On the right, the stripes warp where the n-gon was, showing the surface is distorted.</figcaption>
+  </figure>
+  <p>A flat face that is never bent or smoothed rarely causes problems as an n-gon. It's enough to convert the areas that need it to quads, according to how you plan to animate and finish the model.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/eqSjW04DjgY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="脱モデリング素人！トポロジーを理解して最適なモデリング方法を覚えよう！！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Graduate from modeling beginner! Understand topology and learn the best way to model" (CG Hourouki). Explains how faces are laid out (topology), including the difference between quads and n-gons. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=eqSjW04DjgY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Borrowing assets</h2>
+  <p>You don't have to build everything on screen yourself. You can use freely distributed models for background props, trees and rocks, and floor and wall materials. The bust and trees used in this site's figures are models distributed by Poly Haven. Poly Haven's assets are released under CC0, terms that let anyone use them freely.</p>
+  <p>But terms of use differ by site. Conditions are often attached, such as usable if you credit the author, not for commercial use, or no modifications, so always check before using. Refining only the hero object and filling in the surroundings with borrowed assets is a perfectly good way to work alone.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/q6drI0pQlQY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【背景メイキング】鳥居のある風景を作る／3Dモデリング【blender】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"[Background making-of] Building a landscape with a torii gate / 3D modeling [Blender]" (sachiko15). A background making-of that shows the order of building from big shapes and then adding details and props. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=q6drI0pQlQY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/9ZeimGQtAGY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】部屋背景制作の裏側！（メイキング動画）" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 3</span>"[Blender] Behind the scenes of making a room background (making-of)" (e3D). A making-of for a room background, useful for judging how far to refine furniture and props. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=9ZeimGQtAGY" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>Shape problems such as flipped faces or vertices and faces overlapping in the same position easily turn into display or rendering glitches later. In Blender, you can find flipped faces with the feature that shows them in red (Face Orientation) and remove overlaps with the feature that merges vertices that are too close. Check at each break in your work.</p>
+  <p>Corners that are too sharp often look fake. The corners of real objects, from desks to phones, are almost all slightly rounded. Rounding a corner slightly lets light catch it as a thin highlight, which makes the shape look crisper (Fig. 4).</p>
+  <figure class="fig render" aria-label="Comparing a box with sharp corners and a box with slightly rounded corners">
+    <div class="shots c1"><div class="shot"><img src="../img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">Left: sharp corners. Right: slightly rounded corners</span></div></div>
+    <figcaption><span class="no">Fig. 4</span>On the left, a box with sharp corners; on the right, one with very slightly rounded corners (bevel). Under the same light, the right one shows thin highlights on its corners, making its outline clearer.</figcaption>
+  </figure>
 </template>
 
 <template id="body-cg-3">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-3" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Materials and textures are the step that decides how an object's surface looks. Even the same sphere can look like a marble or a rubber ball just by changing the sheen of its surface.</p>
+
+  <h2>Color and sheen</h2>
+  <p>A material is the setting for how an object's surface returns light. Today's 3DCG is dominated by an approach called PBR (physically based rendering), which calculates materials to be close to how real light behaves, and Blender's "Principled BSDF" follows it too. The three basics are the surface color (base color), how glossy it is (roughness), and whether it's metal (metallic). Even with the same shape, changing just the sheen can make it look like plastic or ceramic.</p>
+  <figure class="fig render" aria-label="Ten spheres with different roughness and metallic values">
+    <div class="shots c1"><div class="shot"><img src="../img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <figcaption><span class="no">Fig. 1</span>The top row is non-metal, the bottom row metal. From left to right, roughness rises from 0 to 1. The lower the roughness, the sharper the reflection of the surroundings; the higher, the blurrier. Metals tint their reflections with their own color.</figcaption>
+  </figure>
+  <p>Set metallic to either 0 or 1, as a rule. Real things are either metal or not, and in-between values are used only for edges like rust or peeling paint. For color, too, avoid pure white and pure black. Almost nothing in reality returns all light or absorbs all of it, so PBR guides usually recommend keeping color brightness a little short of pure white and pure black.</p>
+
+  <h2>Adding information with textures</h2>
+  <p>A texture is an image applied to a surface to express color patterns, dirt, fine bumps and uneven sheen. The three most used are a texture that sets color, one that varies roughness from place to place, and one that makes the surface look bumpy (a normal map). Materials like wooden floors and brick walls are distributed as sets of these three (by Poly Haven and others), and just applying them makes things look much more real.</p>
+  <p>A normal map keeps the shape flat and uses an image to tilt only the direction each point of the surface faces, which changes how light hits it (Fig. 2). Building every fine bump with shape adds faces and makes the scene heavy, but a normal map makes it look bumpy while staying light. The shape is still flat, though, so seen from the side its outline stays straight. If you want to change the outline too, change the shape itself (displacement).</p>
+  <figure class="fig" aria-label="Comparing bumps built with shape and bumps shown on a flat surface with a normal map">
+    <svg viewBox="0 0 720 250" role="img">
+      <defs><marker id="cgnm" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#0000BF"/></marker></defs>
+      <g stroke="#000" stroke-width="2" fill="#E4DCEC">
+        <path d="M30,150 L80,150 L80,110 L130,110 L130,150 L200,150 L200,110 L250,110 L250,150 L300,150 L300,190 L30,190 Z"/>
+      </g>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="50" y1="150" x2="50" y2="124"/><line x1="80" y1="130" x2="60" y2="130"/><line x1="105" y1="110" x2="105" y2="84"/><line x1="130" y1="130" x2="150" y2="130"/>
+        <line x1="165" y1="150" x2="165" y2="124"/><line x1="200" y1="130" x2="180" y2="130"/><line x1="225" y1="110" x2="225" y2="84"/><line x1="250" y1="130" x2="270" y2="130"/><line x1="282" y1="150" x2="282" y2="124"/>
+      </g>
+      <text x="165" y="222" font-size="14" text-anchor="middle">Bumps built with shape (many faces)</text>
+      <rect x="400" y="150" width="270" height="40" fill="#E4DCEC" stroke="#000" stroke-width="2"/>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="422" y1="150" x2="422" y2="124"/><line x1="452" y1="150" x2="434" y2="132"/><line x1="475" y1="150" x2="475" y2="124"/><line x1="498" y1="150" x2="516" y2="132"/>
+        <line x1="535" y1="150" x2="535" y2="124"/><line x1="572" y1="150" x2="554" y2="132"/><line x1="595" y1="150" x2="595" y2="124"/><line x1="618" y1="150" x2="636" y2="132"/><line x1="650" y1="150" x2="650" y2="124"/>
+      </g>
+      <text x="535" y="222" font-size="14" text-anchor="middle">Flat surface + normal map</text>
+      <text x="360" y="40" font-size="13" text-anchor="middle" style="fill:#0000BF">Blue arrows: which way the surface faces (decides how light returns)</text>
+      <text x="535" y="108" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Shape stays flat; only direction tilts</text>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>On the left, a surface with bumps built into the shape itself. On the right, the shape stays flat and a normal map tilts only the direction the surface faces. Lit from the front, both look bumpy.</figcaption>
+  </figure>
+
+  <h2>UV unwrapping</h2>
+  <p>To apply an image to a 3D surface, you need a flattened layout of that surface. The work of making it is UV unwrapping (Fig. 3). A box just unfolds into six squares, but complex shapes are unfolded after deciding where to cut them open (seams). Put cuts where a join won't stand out even if visible, such as the back of an object, or where real objects have joins too, like the seams of clothing.</p>
+  <figure class="fig" aria-label="Cutting a 3D box open along red lines into a flat layout">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2" stroke-linejoin="round">
+        <polygon points="70,90 150,60 230,90 150,120" fill="#E4DCEC"/>
+        <polygon points="70,90 150,120 150,210 70,180" fill="#C9B8DB"/>
+        <polygon points="150,120 230,90 230,180 150,210" fill="#9F86BC"/>
+      </g>
+      <g stroke="#BF0000" stroke-width="4" stroke-linecap="round"><line x1="150" y1="120" x2="150" y2="210"/><line x1="70" y1="90" x2="150" y2="60"/><line x1="150" y1="60" x2="230" y2="90"/><line x1="70" y1="180" x2="150" y2="210"/></g>
+      <text x="150" y="240" font-size="14" text-anchor="middle">3D box</text>
+      <path d="M262,135 L330,135" stroke="#5C5C5C" stroke-width="2"/><polygon points="330,128 342,135 330,142" fill="#5C5C5C"/>
+      <text x="300" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Cut open</text>
+      <g stroke="#000" stroke-width="2">
+        <rect x="430" y="20" width="56" height="56" fill="#E4DCEC"/>
+        <rect x="374" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="430" y="76" width="56" height="56" fill="#9F86BC"/><rect x="486" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="542" y="76" width="56" height="56" fill="#9F86BC"/>
+        <rect x="430" y="132" width="56" height="56" fill="#E4DCEC"/>
+      </g>
+      <text x="486" y="240" font-size="14" text-anchor="middle">Flattened layout (UV)</text>
+      <text x="486" y="214" font-size="12" text-anchor="middle" style="fill:#BF0000">Cut along the red lines (seams)</text>
+    </svg>
+    <figcaption><span class="no">Fig. 3</span>Cutting a box open along the red lines (seams) and others gives a layout of six squares. Whatever you draw or apply on this layout shows on the 3D surface.</figcaption>
+  </figure>
+  <p>If the proportions of faces on the layout differ from the 3D object, the image gets stretched or squashed when applied. After unwrapping, apply a checkerboard test image and check that every square looks like a square of the same size.</p>
+
+  <h2>Variation and dirt</h2>
+  <p>Look closely at real objects and almost none have perfectly uniform color or sheen. Places touched often wear smooth and shiny, dirt and dust collect in hollows, and edges rub pale. <strong>When a 3DCG object looks fake, try adding variation in sheen before touching the color.</strong> Just mixing a faint smudge or fingerprint pattern into the roughness (Fig. 4) makes reflections change from place to place and brings it much closer to real.</p>
+  <figure class="fig render" aria-label="Comparing a black panel with uniform sheen and one with variation added to the sheen">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Uniform sheen</span></div><div class="shot"><img src="../img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Variation added to roughness</span></div></div>
+    <figcaption><span class="no">Fig. 4</span>The same black panel reflecting a square light from above. On the right, only faint variation (a pattern like fingerprints and wipe marks) was mixed into the roughness; the color wasn't changed. The variation shows up within the reflection, making it look like something that has been handled.</figcaption>
+  </figure>
+  <p>Overdo the variation and it looks dirty. Decide the object's history first, how many years it's been used and where it sits, and where to dirty it follows naturally.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/-gVHgBqI4fQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="マテリアルの超基本！設定と使い方【Blender初心者】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"Material super basics: settings and how to use them [Blender for beginners]" (Saru demo Wakaru Blender). Explains the basic operations for adding materials in Blender, for first-timers. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=-gVHgBqI4fQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/CYDBZY5OrCE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blenderであらゆる「質感」を再現する方法" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"How to recreate any material in Blender" (kinoko). Explains which values to change to create various materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=CYDBZY5OrCE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>How a material looks changes a lot with lighting. If you adjust it under temporary lights only, it can look different under the final lighting. Settle the lighting to some degree before fine-tuning materials. Using an HDRI (<a href="#cg-6">8G.6</a>) as your temporary light makes it easier to check under conditions close to the final ones.</p>
+  <p>If a texture looks washed out or the bumps look wrong after applying it, check the image's color handling setting. Textures that set color need to be loaded as color ("sRGB" in Blender), and roughness and normal maps as non-color numbers ("Non-Color").</p>
 </template>
 
 <template id="body-cg-4">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-4" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Rigging is the step of building the mechanism for moving characters and objects. A model that has only been shaped is frozen like a clay statue. Only after you put in bones, bind the bones to the shape and set up easy-to-use controls can it be moved in the next step, animation.</p>
+
+  <h2>Putting in bones</h2>
+  <p>For a human body, you put bones at the joints and bind them so that when a bone moves, the shape around it moves with it. Bones are connected in parent-child relationships (<a href="#mg-3">8C.3</a>), so rotating the shoulder bone carries everything from the elbow down with it. Place the root of each bone at the real joint position. If the elbow bone is off from the middle of the arm, the arm deforms as if snapping when it bends.</p>
+  <p>Before putting in bones, check that several lines of faces run through the places where the model bends: elbows, knees, the bases of the fingers. If a bending area doesn't have enough faces, the shape won't bend cleanly however well you place the bones (<a href="#cg-2">8G.2</a>).</p>
+
+  <h2>Binding bones to the shape (weights)</h2>
+  <p>The values that decide how much each vertex of the shape is pulled by which bone are called weights (Fig. 1). Upper-arm vertices are bound to the upper-arm bone and forearm vertices to the forearm bone, but around the elbow the two bones share them. If the shared range is too narrow, the shape folds at the elbow; if too wide, the whole arm bends like rubber.</p>
+  <figure class="fig" aria-label="The two bones of an arm with the area each bone moves shown in color, alongside the arm with the elbow bent">
+    <svg viewBox="0 0 720 250" role="img">
+      <defs><linearGradient id="cgw" x1="0" x2="1"><stop offset="0" stop-color="#BF0000"/><stop offset=".38" stop-color="#BF0000"/><stop offset=".62" stop-color="#0000BF"/><stop offset="1" stop-color="#0000BF"/></linearGradient></defs>
+      <rect x="40" y="70" width="280" height="50" rx="22" fill="url(#cgw)" opacity=".75"/>
+      <g stroke="#000" stroke-width="3" stroke-linecap="round"><line x1="60" y1="95" x2="180" y2="95"/><line x1="180" y1="95" x2="300" y2="95"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="60" cy="95" r="7"/><circle cx="180" cy="95" r="7"/><circle cx="300" cy="95" r="7"/></g>
+      <text x="110" y="150" font-size="13" text-anchor="middle" style="fill:#BF0000">Upper-arm bone</text>
+      <text x="250" y="150" font-size="13" text-anchor="middle" style="fill:#0000BF">Forearm bone</text>
+      <text x="180" y="58" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Both bones share around the elbow</text>
+      <path d="M402,95 L560,95" fill="none" stroke="#BF0000" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+      <path d="M560,95 L640,175" fill="none" stroke="#0000BF" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+      <g stroke="#000" stroke-width="3" stroke-linecap="round"><line x1="420" y1="95" x2="560" y2="95"/><line x1="560" y1="95" x2="640" y2="175"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="420" cy="95" r="7"/><circle cx="560" cy="95" r="7"/><circle cx="640" cy="175" r="7"/></g>
+      <text x="530" y="225" font-size="13" text-anchor="middle">Bend the elbow and the outside wraps around naturally</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>On the left, the arm straight. Red is the area the upper-arm bone moves and blue the area the forearm bone moves; around the elbow the colors blend, shared by both bones. On the right, the elbow bent. When the shared range is just right, the outside of the elbow wraps around naturally.</figcaption>
+  </figure>
+  <p>Software has a feature that assigns weights automatically by distance from the bones. The quick way is to assign them automatically first, then bend the limb and paint fixes with a brush only where it breaks.</p>
+
+  <h2>Two ways to move: FK and IK</h2>
+  <p>There are two ways to move bones (Fig. 2). FK rotates bones one at a time from the root: shoulder, then elbow, then wrist. It makes arc-shaped moves easy, like swinging an arm or turning a wrist. IK lets you set the position of the hand or foot first, and the software calculates the joint angles in between. It suits moves where the end is fixed to something, like moving the body with a hand on a desk, or walking with feet planted on the ground.</p>
+  <figure class="fig" aria-label="The difference between FK and IK: FK rotates from the root in order; IK sets the hand position and the elbow follows automatically">
+    <svg viewBox="0 0 720 272" role="img">
+      <g stroke="#9A9A9A" stroke-width="2" stroke-dasharray="4 3" fill="none"><polyline points="80,80 180,80 280,80"/><polyline points="440,80 540,150 640,90"/></g>
+      <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="80" y1="80" x2="160" y2="140"/><line x1="160" y1="140" x2="260" y2="160"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="80" cy="80" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="260" cy="160" r="7"/></g>
+      <path d="M118,60 A50,50 0 0 1 125,118" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="118,122 128,112 131,124" fill="#32006A"/>
+      <path d="M200,118 A40,40 0 0 1 198,158" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="192,155 204,155 197,165" fill="#32006A"/>
+      <text x="170" y="232" font-size="14" text-anchor="middle">FK: rotate shoulder, elbow, wrist</text>
+      <text x="170" y="254" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Suits swinging arms, turning hands</text>
+      <rect x="580" y="186" width="120" height="10" fill="#D9D9D9"/>
+      <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="440" y1="80" x2="560" y2="110"/><line x1="560" y1="110" x2="630" y2="180"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="440" cy="80" r="7"/><circle cx="560" cy="110" r="7"/></g>
+      <rect x="621" y="171" width="18" height="18" fill="#32006A"/>
+      <text x="560" y="88" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Elbow set automatically</text>
+      <text x="550" y="232" font-size="14" text-anchor="middle">IK: set the hand (purple square)</text>
+      <text x="550" y="254" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Suits hands on desks, feet on the ground</text>
+    </svg>
+    <figcaption><span class="no">Fig. 2</span>FK on the left, IK on the right. The dotted lines are the arm before moving. In IK, placing the purple square (the hand control) on the desk sets the elbow position automatically.</figcaption>
+  </figure>
+  <p>Humanoid rigs usually provide both FK and IK for arms and legs so you can switch scene by scene: IK for walking feet, FK for swinging arms, for example.</p>
+
+  <h2>Building easy-to-use controls</h2>
+  <p>Selecting and moving bones one by one is tedious. So you place control markers shaped like rings or arrows outside the bones (controllers), and moving them moves the bones. Moving one ring on the hand curls all the fingers; lifting the ring on the foot bends it naturally from heel to toe. <strong>A rig is a tool for the person animating.</strong> Build it by thinking about what you'd touch, and how, to get the pose you want when animating, and the next step gets much faster.</p>
+
+  <h2>Making facial expressions</h2>
+  <p>Facial expressions are usually made with shape variations rather than bones. You make separate shapes with the mouth open, eyes closed, smiling and so on, and change how much each is blended with the original shape on a value from 0 to 1. Blender calls these shape keys; other software calls them blend shapes or morphs. With several mouth shapes ready, you can also move the mouth in time with audio.</p>
+
+  <h2>Putting in bones automatically</h2>
+  <p>For humanoid characters, you can also use tools that build the skeleton automatically. Blender has Rigify, a standard add-on that builds a humanoid skeleton and controllers together. With Mixamo, Adobe's web service, uploading a humanoid model puts in bones automatically, and you can apply motion data such as walking, running and dancing. For your first character, getting it moving with tools like these and fixing only what doesn't work helps you grasp the mechanism faster.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/Y7HVmRkbleE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】リギング入門講座 ～初心者向けに親子関係、リグの作り方、IKとFKを解説～" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Intro to rigging: parent-child relationships, building rigs, IK and FK for beginners" (Katsu Natsumori). Explains in order, for first-timers, from parent-child relationships to placing bones, IK and FK. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=Y7HVmRkbleE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ZvM61aOSv-k?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Rigify】Rigifyを使ったキャラクターリギング入門講座！【Blender】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"[Rigify] Intro to character rigging with Rigify [Blender]" (Dokuroya). Explains how to put bones into a humanoid character with Rigify. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ZvM61aOSv-k" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Rigs for things other than characters</h2>
+  <p>Rigging also builds mechanisms other than characters: a car's wheels turning to match the distance traveled, a door opening on its hinge, a clock's hour hand turning one-twelfth when the minute hand goes around once. If you build the rules of motion as a mechanism first, you can just move the car and the wheels turn on their own.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Shoulders and elbows easily collapse or twist when bent far. After rigging, put the character in extreme poses, such as arms straight up, knees deeply bent and the body strongly twisted, and check for anything that breaks. Saving these test poses lets you recheck right away each time you fix the weights.</p>
+  <p>It's also common for a bone to twist in an unexpected direction when rotated. Bones have orientation too, and if their axis rotation (roll in Blender) isn't consistent, the same operation turns the left and right arms differently. Using the symmetry features to build one side and mirror it to the other keeps them consistent.</p>
 </template>
 
 <template id="body-cg-5">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-5" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Animation is the step of giving objects and characters motion. In 3DCG, instead of drawing frames one by one, you record key poses and let the software calculate what's in between. That makes smooth motion easier than drawing by hand, but if you leave everything to the software, the motion tends to look weightless and mechanical.</p>
+
+  <h2>Keyframes and the graph editor</h2>
+  <p>3DCG animation also works by recording a pose or position at certain moments as keyframes and having the software interpolate between them. The graph editor shows, as curves, how position and rotation values change over time (Fig. 1). The slope of the curve is the speed: the steeper, the faster it moves. Change the shape of the curve and the feel of the motion changes completely, even between the same two poses. The idea is covered under easing in the Motion part (<a href="#motion-2">3.2</a>).</p>
+  <figure class="fig" aria-label="Three example curves in the graph editor: a straight line, a curve that starts and stops slowly, and a curve that overshoots and comes back">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="1.5"><line x1="40" y1="200" x2="220" y2="200"/><line x1="40" y1="40" x2="40" y2="200"/><line x1="270" y1="200" x2="450" y2="200"/><line x1="270" y1="40" x2="270" y2="200"/><line x1="500" y1="200" x2="680" y2="200"/><line x1="500" y1="40" x2="500" y2="200"/></g>
+      <polyline points="50,190 210,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <path d="M280,190 C340,190 380,60 440,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <path d="M510,190 C560,190 580,30 625,40 C650,46 655,62 670,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <line x1="500" y1="60" x2="680" y2="60" stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"/>
+      <g fill="#BF0000"><circle cx="50" cy="190" r="5"/><circle cx="210" cy="60" r="5"/><circle cx="280" cy="190" r="5"/><circle cx="440" cy="60" r="5"/><circle cx="510" cy="190" r="5"/><circle cx="670" cy="60" r="5"/></g>
+      <g font-size="14" text-anchor="middle"><text x="130" y="228">Straight: constant speed</text><text x="360" y="228">Slow start, slow stop</text><text x="590" y="228">Overshoot and return</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="248">Looks mechanical</text><text style="fill:#5C5C5C" x="360" y="248">Close to the default interpolation</text><text style="fill:#5C5C5C" x="590" y="248">Adds energy to the stop</text></g>
+      <text x="30" y="34" font-size="11" style="fill:#5C5C5C">Position</text><text x="214" y="216" font-size="11" style="fill:#5C5C5C">Time</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Three kinds of motion between the same two points (red dots), as seen in the graph editor. Horizontal is time, vertical is position. On the right, the motion passes the stopping position (dotted line) once and comes back.</figcaption>
+  </figure>
+
+  <h2>Starting from poses</h2>
+  <p>Character motion is usually made in stages rather than trying to make it smooth from the start. First, place only the most important poses in the motion (blocking). For a jump, that's about four: crouch, stretch up, highest point, landing. At this stage, turn interpolation off so it snaps from pose to pose; that lets you concentrate only on how good the poses and timing are.</p>
+  <p>Once you're happy with the poses and timing, turn interpolation back on to connect them, and add poses where the connections look wrong. Finally, add details such as fingertips, swaying hair and blinks. It's the "pose to pose" method from the 12 principles, done with 3DCG tools.</p>
+
+  <h2>Conveying weight</h2>
+  <p>Left to interpolation, 3DCG motion tends to look weightless and floaty, because the software tries to connect every pair of keyframes equally smoothly. Heavy things start moving slowly and stop short and hard. At the moment of landing they sink a little, then recover. Light things start quickly and keep wobbling a bit after they stop. <strong>Weight shows less in the middle of a move than in how it starts and stops.</strong> Adjust in the graph editor while comparing the start and stop curves.</p>
+
+  <h2>What to use from the 12 principles of animation</h2>
+  <p>As John Lasseter showed in 1987 (<a href="#cg-1">8G.1</a>), the 12 principles of animation work just as well in 3DCG. The ones to keep especially in mind in 3DCG are these. The full list of the 12 principles and their history are in "<a href="#motion-4">History: the principles of motion</a>" in the Motion part.</p>
+  <ul>
+    <li>Anticipation: crouching before a jump, pulling the arm back before a throw. Easily lost when left to interpolation.</li>
+    <li>Follow-through and overlapping action: after the body stops, hair, clothes and tails move a little later and stop later. Offset the start and stop of each part.</li>
+    <li>Arcs: arms and heads move in arcs, not straight lines. Interpolation tends to connect two poses in a straight line, so display the motion path and check.</li>
+    <li>Squash and stretch: squashing and stretching things that bounce. In 3DCG too, widen things as you squash them so the volume appears unchanged.</li>
+    <li>Timing: even with the same poses, how many frames you spend changes the weight and mood.</li>
+  </ul>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/5CGKVZaofwI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="魅力ある動きを作るための「アニメーションの12の原則」" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"The 12 principles of animation for creating appealing motion" (Putti Monkey Wrench). Explains the 12 principles in Japanese, showing an example of each. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=5CGKVZaofwI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/DptvZpOewrk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】魅力的な動きをつくりたい ～グラフエディターの基本的な使い方～" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 2</span>"[Blender] I want to make appealing motion: basic use of the Graph Editor" (Akari Note, Blender Girl). Explains the basics of adjusting motion by changing curves in Blender's Graph Editor. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=DptvZpOewrk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Moving the camera too</h2>
+  <p>A 3DCG camera has no weight or size, so it can make any move. That's exactly why sticking to moves a real camera can make, namely dolly, crane, pan and handheld (<a href="#motion-3">3.3</a>), tends to give a familiar, settled picture. Save cameras that fly around at impossible speeds for a moment of spectacle. When you want handheld shake, add small wobbles (noise) to the camera's position and rotation.</p>
+
+  <h2>Film yourself for reference</h2>
+  <p>When animating human motion, it helps to act out the same motion yourself and film it with your phone. Put the phone on a tripod or shelf and film from the camera angle you want to create. The more everyday the motion, like walking, sitting or picking something up, the more the picture in your head differs from how the body actually moves. Watching frame by frame shows clearly where the weight shifts and which part moves first.</p>
+
+  <h2>Frame rate and motion blur</h2>
+  <p>Decide the export frame rate (<a href="#prep-1">1.1</a>) before you start. Changing from 24fps to 30fps partway shifts the keyframe positions, and you end up redoing the timing. Adding motion blur to fast-moving things gives the smoothness of footage shot with a real camera. For how much to add, the same thinking as the 180-degree shutter in live action (<a href="#vlog-3">8A.3</a>) works.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>When every part of the body starts and stops at the same time, it looks like a robot. Offsetting the start and stop of each part slightly makes it look alive.</p>
+  <p>It's also common for feet to slide over the ground when walking. While a foot is on the ground, pin its position with IK (<a href="#cg-4">8G.4</a>) and carry only the body forward. When checking motion, look not just from one angle but also from the side and above. It may look fine from the front, but from the side the body may be walking while leaning back the whole time.</p>
 </template>
 
 <template id="body-cg-6">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-6" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Lighting and camera are the step that decides how to show what you've made. In 3DCG there's not a single light unless you place it, and the camera can go anywhere with any lens. Because anything is possible, the ideas from the Image and Motion parts are put directly to the test.</p>
+
+  <h2>Light what you want to show</h2>
+  <p>Lighting in 3DCG is the work of putting light on what you want to show and letting what doesn't need showing fall into darkness. You decide the light's direction, strength, color and size. One starting point is to build from three-point lighting: the main light (key light), a light that softens shadows (fill light), and a light that brings out outlines (rim light). The ideas are covered in "Light and lighting" in the Image part (<a href="#visual-5">2.5</a>), which also includes renders adding lights one at a time.</p>
+  <p>Add lights one at a time. Place only the key light first, and refine its direction until it alone gives a picture where the shape and what you want to show are clear. Place fill and rim afterwards to make up for what's missing. If you place several lights from the start, you lose track of which light is doing what.</p>
+
+  <h2>Sky light and the sun</h2>
+  <p>When you want outdoor light or light close to a real room, the quick way is to wrap the whole space in an image that records all the surrounding light (an HDRI). Light from the sky, windows and lamps is reproduced with its direction and color intact. Poly Haven and others distribute HDRIs for free: sunny outdoors, overcast, interiors, evenings and more. A common combination is to make the overall light with an HDRI and add one sun light (strong, parallel light) to make the shadow direction clear.</p>
+
+  <h2>Light size and color</h2>
+  <p>Lights in 3DCG have a size. A small light gives hard light with crisp shadow edges. A large light gives soft light with blurred shadow edges (<a href="#visual-5">2.5</a>). Default lights are often small, so when you want people or things to look good, try enlarging the light.</p>
+  <p>Decide the light's color too. For example, making the key light a warm sunset color and the fill light a bluish sky color creates a color difference between lit areas and shadows, giving the picture depth. Color temperature is covered in <a href="#prep-3">1.3</a>.</p>
+
+  <h2>Adding atmosphere</h2>
+  <p>By default, 3DCG space is perfectly clear, like a vacuum. In reality, distant things look hazier, and light coming through a window shows up as shafts in the dust in the air. Adding a thin fog (volume) to the space makes distant things slightly paler, adding depth (Fig. 1), and makes light shafts visible. But it's heavy to calculate, so weigh it against render time (<a href="#cg-7">8G.7</a>).</p>
+  <figure class="fig render" aria-label="Comparing an outdoor scene without fog and with a thin fog added">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/41_nofog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">No fog</span></div><div class="shot"><img src="../img/blender/41_fog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Thin fog added</span></div></div>
+    <figcaption><span class="no">Fig. 1</span>On the right, a thin fog (volume) was added to the space. The more distant the mountains, the whiter and hazier they get, making the difference in distance between the statue in front, the trees in the middle and the mountains behind clear. It's thin enough that objects in front barely change.</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/89nAvFhGcbc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】一撃でクオリティを爆上げする ライティングのテクニック７選！【徹底解説】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] 7 lighting techniques that instantly boost quality [full explanation]" (Menega, Blender explainers). Demonstrates seven techniques in Blender: three-point lighting, soft light and shadow, placing highlights, HDRIs, gobo lights that project patterns, light linking to light only specific objects, and light groups that let you adjust each light after rendering. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=89nAvFhGcbc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Camera position and lens</h2>
+  <p>The camera's position and height change how the subject looks. Looking up from low makes it look big and strong; looking down from high makes it look small. The lens's focal length matters too: to frame something at the same size, a wider lens has to get closer, so perspective looks stronger, and a longer lens stays farther away, so perspective looks weaker. <strong>Choosing focal lengths and heights that real cameras use tends to give a familiar, natural picture.</strong> Start at human eye level and around 35–50mm, and depart from that only when you have a reason.</p>
+  <p>You can also try out these camera positions and lenses in 3DCG before a live-action shoot (previs, <a href="#cg-1">8G.1</a>). 3DCG cameras can be set to the same sensor size and focal length as real cameras, so the picture you decide in 3DCG can serve directly as a guide for the shoot.</p>
+  <figure class="fig render" aria-label="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm">
+    <div class="shots c3 wide"><div class="shot"><img src="../img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="../img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="../img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>Shot with the camera distance changed so the statue stays the same size. With the 18mm wide angle, the trees and mountains behind look small and far away; with the 135mm telephoto, they loom large. 50mm gives the familiar look in between.</figcaption>
+  </figure>
+
+  <h2>Blur (depth of field)</h2>
+  <p>By default, a 3DCG camera has everything in focus from front to back. With a real camera, things blur the farther they are from the focus distance. The range that appears in focus is called depth of field, and it gets narrower the smaller the f-number (aperture), the longer the focal length, and the closer the subject. Focus on what you want to show and blur the foreground and background a little, and the eye naturally goes to it (Fig. 3).</p>
+  <figure class="fig render" aria-label="The same scene rendered at f-numbers of 0.1 and 1">
+    <div class="shots c2 wide"><div class="shot"><img src="../img/blender/51_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/0.1</span></div><div class="shot"><img src="../img/blender/51_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/1</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>A scene of a glowing orb floating above a hand, rendered with only the f-number changed, keeping the focus point and focal length (18mm) the same. At f/0.1, the glass shards and fine particles behind melt into blur, leaving only the hand and orb as shapes. At f/1, the shards and fine particles behind become visible. Wide lenses like 18mm normally blur little, but a 3DCG camera can be set to extreme values like f/0.1 that no real lens has.</figcaption>
+  </figure>
+  <p>The amount of blur changes with the size of things. Getting very close to a small object blurs a lot, so match object sizes to reality (<a href="#cg-2">8G.2</a>). If sizes are arbitrary, even a plausible f-number gives an unnatural, miniature-like blur.</p>
+
+  <h2>Composition patterns (the rule of thirds and others)</h2>
+  <p>Decide where to place the hero in the camera frame. The rule of thirds, which draws lines dividing the frame into thirds vertically and horizontally and places the hero on those lines or their intersections, is a guide to placement (<a href="#visual-1">2.1</a>). Leave space in front of people and moving things, that is, in the direction they face or travel. Horizons and the edge of the floor look settled when kept off the center and aligned with the upper or lower line.</p>
+  <p>In 3DCG, you can move not only the camera but the arrangement of objects itself to fit the composition (Fig. 4). Make adjustments while looking through the camera, such as nudging something cut off at the frame edge inward, or moving a background object so it doesn't overlap the hero's head. An arrangement that looks odd from directly above is fine if it looks good from the camera. Shifting objects to suit the camera is normal on film sets and photo shoots too.</p>
+  <figure class="fig" aria-label="A frame with the hero placed on a rule-of-thirds intersection, and the arrangement of objects seen from directly above">
+    <svg viewBox="0 0 720 270" role="img">
+      <rect x="40" y="20" width="400" height="225" fill="#F2F2F2"/>
+      <rect x="40" y="170" width="400" height="75" fill="#D9D9D9"/>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"><line x1="173.3" y1="20" x2="173.3" y2="245"/><line x1="306.7" y1="20" x2="306.7" y2="245"/><line x1="40" y1="95" x2="440" y2="95"/><line x1="40" y1="170" x2="440" y2="170"/></g>
+      <ellipse cx="306.7" cy="171" rx="34" ry="6" fill="#000" opacity=".25"/>
+      <path d="M286.7,170 L286.7,120 Q306.7,82 326.7,120 L326.7,170 Z" fill="#32006A"/>
+      <circle cx="306.7" cy="95" r="17" fill="#32006A"/>
+      <rect x="80" y="130" width="40" height="40" fill="#9F86BC"/>
+      <path d="M284,95 L198,95" stroke="#BFBF00" stroke-width="3"/><polygon points="198,89 186,95 198,101" fill="#BFBF00"/>
+      <text x="235" y="84" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Lead room</text>
+      <rect x="40" y="20" width="400" height="225" fill="none" stroke="#000" stroke-width="2"/>
+      <text x="240" y="264" font-size="13" text-anchor="middle">Frame from the camera</text>
+      <rect x="500" y="40" width="190" height="190" fill="#F2F2F2" stroke="#000" stroke-width="2"/>
+      <polygon points="595,215 530,55 660,55" fill="#00BFBF" opacity=".25"/>
+      <rect x="585" y="205" width="20" height="18" fill="#000"/>
+      <circle cx="612" cy="115" r="10" fill="#32006A"/>
+      <rect x="524" y="148" width="14" height="14" fill="none" stroke="#9F86BC" stroke-width="2" stroke-dasharray="3 2"/>
+      <rect x="562" y="112" width="14" height="14" fill="#9F86BC"/>
+      <path d="M539,147 L559,127" stroke="#9F86BC" stroke-width="1.5" stroke-dasharray="3 2"/><polygon points="555,125 563,123 561,131" fill="#9F86BC"/>
+      <text x="595" y="252" font-size="13" text-anchor="middle">Layout from above</text>
+      <text x="595" y="34" font-size="12" text-anchor="middle" style="fill:#5C5C5C">Box moved into frame</text>
+    </svg>
+    <figcaption><span class="no">Fig. 4</span>On the left, the frame seen from the camera. The hero's (purple figure's) head is on the upper-right intersection, the floor edge on the lower line, with space left where they're looking. On the right, the layout from directly above. The box on the left was shifted to suit the camera so it falls within the frame (dotted line is the original position).</figcaption>
+  </figure>
+
+  <h2>Where people get stuck</h2>
+  <p>As you add lights, shadows tend to disappear and the picture goes flat. Before adding a light, ask whether you really need it, and whether keeping the shadow would make what you want to show stand out more. Viewing the render in black and white makes the balance of light and dark easy to see. Check that the brightest area is what you want to show and that there's somewhere properly dark in the frame.</p>
+  <p>Another common mistake is placing lights without deciding the camera, trying to make it look good from every angle. Place light for the picture as seen from the camera. Refining the light after the camera is decided gets you a better picture faster.</p>
 </template>
 
 <template id="body-cg-7">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-7" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Rendering is the step of writing a 3DCG scene out as images. All the work before it exists for this output. The higher the quality, the longer it takes, so you have to judge where to strike the balance between look and time.</p>
+
+  <h2>Two ways of calculating</h2>
+  <p>There are two broad ways rendering is calculated (Fig. 1). One is rasterization, which paints color onto the faces the camera sees and fakes shadows and reflections with shortcut calculations. It's the same idea as games, and very fast. In Blender, EEVEE does this. The other is path tracing, which repeatedly follows the route light takes as it leaves a lamp, hits an object and bounces off to light another. Shadows, reflections and light that wraps from one object to another come out accurately, but it takes time. In Blender, Cycles does this.</p>
+  <figure class="fig" aria-label="The difference between rasterization and path tracing: on the left, faces are just painted with color; on the right, light bounces are followed">
+    <svg viewBox="0 0 720 250" role="img">
+      <rect x="20" y="20" width="320" height="190" fill="#F2F2F2"/>
+      <rect x="380" y="20" width="320" height="190" fill="#F2F2F2"/>
+      <g fill="#9F86BC"><rect x="200" y="120" width="80" height="80"/><rect x="560" y="120" width="80" height="80"/></g>
+      <rect x="20" y="200" width="320" height="10" fill="#D9D9D9"/><rect x="380" y="200" width="320" height="10" fill="#D9D9D9"/>
+      <g fill="#000"><rect x="40" y="90" width="24" height="18"/><rect x="400" y="90" width="24" height="18"/></g>
+      <g stroke="#32006A" stroke-width="2"><line x1="64" y1="95" x2="200" y2="140"/><line x1="64" y1="100" x2="200" y2="170"/><line x1="64" y1="104" x2="200" y2="195"/></g>
+      <circle cx="270" cy="50" r="10" fill="#BFBF00"/>
+      <g stroke="#BFBF00" stroke-width="1.5" stroke-dasharray="4 3"><line x1="262" y1="58" x2="230" y2="120"/></g>
+      <text x="180" y="236" font-size="13" text-anchor="middle">Rasterization (EEVEE etc.)</text>
+      <text x="130" y="44" font-size="11" text-anchor="middle" style="fill:#5C5C5C">Paint faces; fake shadows and reflections</text>
+      <circle cx="630" cy="50" r="10" fill="#BFBF00"/>
+      <g fill="none" stroke="#32006A" stroke-width="2"><polyline points="424,96 560,150 470,200 630,58"/><polyline points="424,102 520,200 600,120 630,58"/><polyline points="424,106 460,200 380,140"/></g>
+      <g fill="none" stroke="#000" stroke-width="1.5"><rect x="20" y="20" width="320" height="190"/><rect x="380" y="20" width="320" height="190"/></g>
+      <text x="540" y="236" font-size="13" text-anchor="middle">Path tracing (Cycles etc.)</text>
+      <text x="392" y="44" font-size="11" style="fill:#5C5C5C">Follow light paths through bounces</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>Rasterization, on the left, paints color onto the faces visible from the camera and adds shadows with a shortcut calculated from the light's point of view. Path tracing, on the right, follows a line sent from the camera as it hits objects and bounces until it reaches a light, and repeats this many times for each pixel.</figcaption>
+  </figure>
+  <p>For checking animation, cel-look with outlines, or motion graphics with simple shapes, EEVEE is often enough. For pictures where reflections in glass, water and metal, or soft light wrapping around a room matter, Cycles looks more real. If in doubt, render one frame of the same scene with each and decide by comparing time and look (Fig. 2).</p>
+  <figure class="fig render" aria-label="The same scene rendered with EEVEE and with Cycles">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/45_eevee.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">EEVEE (0.3 s)</span></div><div class="shot"><img src="../img/blender/45_cycles.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Cycles (3.4 s)</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>The same scene rendered with EEVEE on the left and Cycles on the right. Times are for one 1200×675 frame on a home PC (GPU: RTX 5070); for EEVEE, the second run (the first was 1.4 seconds including setup calculations). EEVEE is on default settings: the metal sphere doesn't reflect the objects around it, and the glowing ring doesn't light the box below. In Cycles, the sphere reflects the statue and box, and the ring's light casts a bluish-white glow on top of the box. Turning on ray tracing in EEVEE's settings brings the reflections much closer.</figcaption>
+  </figure>
+
+  <h2>Balancing quality and time</h2>
+  <p>The higher the quality, the longer each frame takes. Video renders dozens of frames per second, so a small difference per frame becomes a big difference overall. In path tracing, how many light paths are followed per pixel (the sample count) has a big effect on both quality and time. Lower the sample count, resolution, number of light bounces and so on as far as the look allows, to balance against time.</p>
+  <figure class="fig render" aria-label="Four renders of the same scene with different sample counts">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/32_samples_16_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16 samples (0.7 s)</span></div><div class="shot"><img src="../img/blender/32_samples_128_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">128 samples (2.6 s)</span></div><div class="shot"><img src="../img/blender/32_samples_1024_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">1024 samples (18.2 s)</span></div><div class="shot"><img src="../img/blender/32_samples_16_denoise_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16 samples + denoising (2.7 s)</span></div></div>
+    <figcaption><span class="no">Fig. 3</span>Part of the same scene rendered with only the sample count changed. Times are for one 1600×900 frame on a home PC (GPU: RTX 5070). The fewer the samples, the more grainy noise remains; more samples make it cleaner but take longer. Noise removal (denoising) makes even a low sample count quite clean.</figcaption>
+  </figure>
+  <p>Denoising is very powerful and lets you cut the sample count drastically. But in animation, each frame is denoised slightly differently, so fine details can appear to flicker. Check it in motion, not just as a single still frame.</p>
+
+  <h2>Estimating the time</h2>
+  <p>Before you start rendering, calculate how long the whole thing will take. With settings that take 30 seconds per frame, a one-minute video at 24fps is 24 × 60 = 1,440 frames, and 1,440 × 30 seconds = 43,200 seconds: 12 hours. <strong>Cutting just 10 seconds per frame saves 4 hours overall.</strong> Working back from the deadline, deciding first how much time you can spend per frame and then finding the best-looking settings within it is faster in the end.</p>
+  <p>Before the final render, halve the resolution, lower the sample count, and render the whole thing once to watch through. This is where you find and fix odd motion or scenes where the light is missing. A feature that renders only a part of the frame you're concerned about (region render) cuts checking time even further.</p>
+
+  <h2>Deciding how color looks</h2>
+  <p>Inside 3DCG, sunlight and light bulbs are calculated with values close to their real difference in brightness. The view transform is the setting that fits that wide range of brightness into what a screen can show. Since Blender 4.0, AgX has been the default for new files. Its hallmark is that bright colors roll off naturally toward white, as with a real camera. With the old default, bright colors can look garish and flatly filled in (Fig. 4). Before you start adjusting color, check which setting you're viewing with.</p>
+  <figure class="fig render" aria-label="The same scene rendered with the Standard and AgX view transforms">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/44_standard.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Standard</span></div><div class="shot"><img src="../img/blender/44_agx.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">AgX</span></div></div>
+    <figcaption><span class="no">Fig. 4</span>A scene with the brightness raised one stop and the ring glowing strong blue, rendered with only the view transform changed. In Standard, on the left, the blue ring shifts to light cyan and the statue's bright faces blow out flat white. In AgX, on the right, the ring heads toward white as with a real camera, and the statue keeps its shading.</figcaption>
+  </figure>
+
+  <h2>Rendering as an image sequence</h2>
+  <p>For long animations, rendering one image per frame (an image sequence) is better than rendering straight to a video file. If the computer stops partway, you can resume from the next number. You can also re-render only the scenes you want to fix. Combine them into a video at the end in your editor (<a href="#cg-8">8G.8</a>).</p>
+  <p>For format, PNG is common if you'll use the frames as they are, and OpenEXR if you'll composite later. OpenEXR keeps brightness information without clipping it and can hold several passes in one file (<a href="#composite-4">6.4</a>).</p>
+
+  <h2>Rendering in passes</h2>
+  <p>To allow adjustments in compositing later, you sometimes render separate elements such as color, shadow, reflection and light. These are render passes. Also rendering selection images for each object (ID) and images representing distance from the camera (depth) makes it easier to adjust only specific objects in compositing, or to add blur or fog afterwards. The idea and example renders are covered in <a href="#composite-4">"Compositing render passes"</a> in the Compositing part.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>If a long render fails partway, redoing it costs a lot of time. Render as an image sequence, and before starting, set your computer so sleep or automatic updates won't stop it. When rendering overnight, open the first few frames once they're done and check the settings aren't wrong before you walk away.</p>
+  <p>Rendered images can also look different from what you saw in the viewport while working. Viewport display and render settings (sample count, view transform, resolution percentage) are often separate, so render one frame and compare before the final render.</p>
 </template>
 
 <template id="body-cg-8">
-  <p class="tk">The English translation of this chapter is not ready yet. <a href="../#cg-8" hreflang="ja">Read it in Japanese</a>.</p>
+  <p>Compositing is the last step in 3DCG, layering the rendered images to finish them. You can use the render as the finished product, but layering and adjusting passes and adding the feel of footage shot with a camera changes the impression a lot. The basics of compositing are left to the Compositing part (<a href="#composite-4">6.4</a>, <a href="#composite-5">6.5</a>); here we organize it along the 3DCG workflow.</p>
+
+  <h2>The flow of layering passes</h2>
+  <p>Layer the rendered passes in compositing software to finish the picture, using Blender's compositor, After Effects, DaVinci Resolve's Fusion or similar. The flow is easier to organize in three stages: layer and fix the passes, add camera character, then finish the overall color (Fig. 1). Light and reflection passes are added; shadow passes are multiplied. The idea is covered in <a href="#composite-4">"Compositing render passes"</a> in the Compositing part.</p>
+  <figure class="fig" aria-label="The 3DCG compositing flow: layer and fix the passes, add camera character, finish the color">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="20" y="20" width="120" height="34"/><rect x="20" y="64" width="120" height="34"/><rect x="20" y="108" width="120" height="34"/><rect x="20" y="152" width="120" height="34"/></g>
+      <g font-size="13" text-anchor="middle"><text x="80" y="42">Color, light passes</text><text x="80" y="86">Reflection pass</text><text x="80" y="130">ID</text><text x="80" y="174">Depth</text></g>
+      <g stroke="#5C5C5C" stroke-width="1.5" fill="none"><path d="M140,37 L200,90"/><path d="M140,81 L200,95"/><path d="M140,125 L200,100"/><path d="M140,169 L200,105"/></g>
+      <g fill="#32006A"><rect x="200" y="70" width="110" height="56"/><rect x="340" y="70" width="110" height="56"/><rect x="480" y="70" width="110" height="56"/></g>
+      <g font-size="13" text-anchor="middle"><text style="fill:#fff" x="255" y="94">Layer</text><text style="fill:#fff" x="255" y="112">and fix</text><text style="fill:#fff" x="395" y="94">Add camera</text><text style="fill:#fff" x="395" y="112">character</text><text style="fill:#fff" x="535" y="94">Finish</text><text style="fill:#fff" x="535" y="112">the color</text></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="310" y1="98" x2="336" y2="98"/><line x1="450" y1="98" x2="476" y2="98"/><line x1="590" y1="98" x2="616" y2="98"/></g>
+      <g fill="#5C5C5C"><polygon points="334,93 342,98 334,103"/><polygon points="474,93 482,98 474,103"/><polygon points="614,93 622,98 614,103"/></g>
+      <rect x="622" y="70" width="80" height="56" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <text x="662" y="102" font-size="13" text-anchor="middle">Done</text>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="255" y="148">Boost only reflections</text><text style="fill:#5C5C5C" x="255" y="164">Recolor one object</text><text style="fill:#5C5C5C" x="395" y="148">Blur, glow</text><text style="fill:#5C5C5C" x="395" y="164">Vignette, grain</text><text style="fill:#5C5C5C" x="535" y="148">Overall tint</text><text style="fill:#5C5C5C" x="535" y="164">Match across scenes</text></g>
+      <text x="360" y="210" font-size="12" text-anchor="middle" style="fill:#5C5C5C">When combining with live action, put the footage at the bottom and layer on top</text>
+    </svg>
+    <figcaption><span class="no">Fig. 1</span>The 3DCG compositing flow (this site's breakdown). Keeping to this order makes it easy to see what you fixed at which stage.</figcaption>
+  </figure>
+
+  <h2>Adjusting color and light afterwards</h2>
+  <p>With separate passes, you can make adjustments such as boosting only the reflections or changing the color of a specific object, without re-rendering. You can also select an object with the ID pass and brighten just that object slightly to draw the eye. The longer a frame takes to render, the more valuable it is to leave room for fixes in compositing.</p>
+
+  <h2>Adding camera character</h2>
+  <p>A raw 3DCG render tends to look endlessly sharp and slick. Footage shot with a real camera has blur outside the focus, light bleeding around bright objects (glow), a vignette darkening the frame edges, color fringing (chromatic aberration) and fine grain. <strong>Adding these camera quirks a little at a time makes a 3DCG picture start to look like shot footage.</strong> Fig. 2 shows, step by step, adjusting the color and then adding light effects. Blur can be added at render time or in compositing using the depth pass.</p>
+  <figure class="fig render" aria-label="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render">
+    <div class="shots c2"><div class="shot"><img src="../img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 Raw render</span></div><div class="shot"><img src="../img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 Adjust the color</span></div><div class="shot"><img src="../img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 Add light streaks</span></div><div class="shot"><img src="../img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 Add bloom. Done</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>Effects added one at a time to a single render in Blender's compositor. In 2, saturation is raised to strengthen the yellow of the walls and floor. In 3, thin light streaks extend from the lamps; in 4, light bleeds around the lamps and the ceiling looks bright and hazy. All four come from the same render, with no re-rendering.</figcaption>
+  </figure>
+  <p>But add too much and the effects are all anyone notices. Add them one at a time, compare with the effect switched off each time, and remove any effect you wouldn't miss. How to finish and how to spot overdoing it are covered in <a href="#composite-5">"Finishing"</a> in the Compositing part.</p>
+
+  <h2>Matching live action</h2>
+  <p>When compositing 3DCG objects into live-action footage, match the live action's light direction, color, blur, noise and camera movement. Read the camera movement with camera tracking, covered in <a href="#composite-3">"Tracking"</a> in the Compositing part, and copy it to the 3DCG camera. Render the shadow an object casts on the floor using an invisible floor that catches only shadows (a shadow catcher), and layer it on (<a href="#composite-4">6.4</a>). Without a shadow, the object looks as if it's floating.</p>
+  <p>To match the light, you can shoot the surroundings of the location with a 360-degree camera and apply that image to the 3DCG space as an HDRI (<a href="#cg-6">8G.6</a>). Finally, match the density of the darkest areas and the amount of noise between the live action and the 3DCG. If these are off, the 3DCG object alone looks pasted on, however good the shape and light.</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/DRGGxYOIcGo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】初めてのVFX！モーショントラッキング〜コンポジット〜書き出しまで解説【VFX初心者向け】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX! From motion tracking to compositing to export [for VFX beginners]" (Kasahara CG). Reads the camera movement in live-action footage, composites 3DCG and exports it, all in Blender. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=DRGGxYOIcGo" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Export, then on to editing</h2>
+  <p>Combine the finished image sequence into a video in your editor and put it together with sound and music. Sound effects and music change the impression of the same footage a lot, so don't leave sound until the very end; put in even temporary sound early and watch. Export settings and notes for each platform are the same as in other genres (<a href="#vlog-6">8A.6</a>).</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Just because you can adjust in compositing, sloppy work at the 3DCG stage can leave problems compositing can't fix. Fix problems with light direction or shape at the 3DCG stage. Limit what you fix in compositing to brightness and color balance and adding or removing effects.</p>
+  <p>If you decide the final color while looking only at the same scene, your eyes adapt and you stop noticing color casts. Making three habits of comparing scenes side by side, looking again after a break, and checking on another screen such as a phone helps keep the overall color consistent.</p>
 </template>
 <template id="tipfig-ngon">
-  <svg viewBox="0 0 360 140" role="img" aria-label="三角ポリゴン、四角ポリゴン、Nゴンを並べた図">
+  <svg viewBox="0 0 360 140" role="img" aria-label="A triangle, a quad and an n-gon side by side">
     <polygon points="22,96 98,96 60,22" fill="#E4DCEC" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
     <polygon points="140,28 216,22 222,98 134,94" fill="#E4DCEC" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
     <polygon points="268,40 304,20 342,38 346,82 306,104 266,86" fill="#F6D9D9" stroke="#BF0000" stroke-width="2.5" stroke-linejoin="round"/>
     <g fill="#000"><circle cx="22" cy="96" r="4.5"/><circle cx="98" cy="96" r="4.5"/><circle cx="60" cy="22" r="4.5"/><circle cx="140" cy="28" r="4.5"/><circle cx="216" cy="22" r="4.5"/><circle cx="222" cy="98" r="4.5"/><circle cx="134" cy="94" r="4.5"/></g>
     <g fill="#BF0000"><circle cx="268" cy="40" r="4.5"/><circle cx="304" cy="20" r="4.5"/><circle cx="342" cy="38" r="4.5"/><circle cx="346" cy="82" r="4.5"/><circle cx="306" cy="104" r="4.5"/><circle cx="266" cy="86" r="4.5"/></g>
-    <text x="60" y="128" font-size="16" text-anchor="middle">頂点3</text>
-    <text x="178" y="128" font-size="16" text-anchor="middle">頂点4</text>
-    <text x="306" y="128" font-size="16" text-anchor="middle" style="fill:#BF0000">頂点5以上</text>
+    <text x="60" y="128" font-size="16" text-anchor="middle">3 vertices</text>
+    <text x="178" y="128" font-size="16" text-anchor="middle">4 vertices</text>
+    <text x="306" y="128" font-size="16" text-anchor="middle" style="fill:#BF0000">5 or more</text>
   </svg>
 </template>
 <template id="tipfig-loop">
-  <svg viewBox="0 0 360 150" role="img" aria-label="エッジループがNゴンの所で途切れる様子">
+  <svg viewBox="0 0 360 150" role="img" aria-label="An edge loop breaking at an n-gon">
     <rect x="180" y="55" width="120" height="40" fill="#F6D9D9"/>
     <g stroke="#000" stroke-width="2" fill="none">
       <line x1="20" y1="15" x2="340" y2="15"/><line x1="20" y1="55" x2="340" y2="55"/><line x1="20" y1="95" x2="340" y2="95"/><line x1="20" y1="135" x2="340" y2="135"/>
       <line x1="20" y1="15" x2="20" y2="135"/><line x1="80" y1="15" x2="80" y2="135"/><line x1="120" y1="15" x2="120" y2="135"/><line x1="180" y1="15" x2="180" y2="135"/>
       <line x1="240" y1="15" x2="240" y2="55"/><line x1="240" y1="95" x2="240" y2="135"/><line x1="300" y1="15" x2="300" y2="135"/><line x1="340" y1="15" x2="340" y2="135"/>
     </g>
-    <text x="240" y="80" font-size="14" text-anchor="middle" style="fill:#BF0000">Nゴン</text>
+    <text x="240" y="80" font-size="14" text-anchor="middle" style="fill:#BF0000">N-gon</text>
     <line class="draw" pathLength="1" x1="80" y1="15" x2="80" y2="135" stroke="#32006A" stroke-width="6" stroke-linecap="round"/>
     <line class="draw" pathLength="1" x1="240" y1="15" x2="240" y2="55" stroke="#BF0000" stroke-width="6" stroke-linecap="round"/>
     <line class="draw" pathLength="1" x1="240" y1="135" x2="240" y2="95" stroke="#BF0000" stroke-width="6" stroke-linecap="round"/>
@@ -5284,14 +5861,14 @@ var PARTS = [
    {id:"cut-6",pub:true,body:"body-cut-6",mins:9,title:"Sources and rights",sub:"What to check before you post",summary:"Copyright and quotation as they apply to clips; the hololive and NIJISANJI guidelines as examples; other rights inside the original stream, such as games and songs; YouTube's \"reused content\" rule; the fast-movie ruling; consideration for the people who appear; and how to decide when you're unsure.",outline:["Rights basics for clips", "Reading streamers' guidelines", "Other rights inside the original stream", "YouTube's monetization rules", "What happens if you use material without permission", "Consideration for the people who appear", "Deciding when you're unsure"],further:["mad-6", "yukkuri-1", "vlog-1"]}
   ]},
   {id:"genre-3dcg",k:"G",title:"3DCG",sub:"You decide everything",summary:"3D computer graphics, where every shape, material, light and camera is your choice.",articles:[
-   {id:"cg-1",pub:true,body:"body-cg-1",mins:12,title:"What 3DCG captivates with",sub:"An overview of the genre",summary:"",further:["visual-5", "motion-3", "composite-4"]},
-   {id:"cg-2",pub:true,body:"body-cg-2",mins:6,title:"Modeling",sub:"Making shapes",summary:"",further:["visual-1", "mg-3", "cg-3"]},
-   {id:"cg-3",pub:true,body:"body-cg-3",mins:4,title:"Materials and textures",sub:"Deciding the surface",summary:"",further:["prep-3", "visual-3", "cg-6"]},
-   {id:"cg-4",pub:true,body:"body-cg-4",mins:5,title:"Rigging",sub:"Building the controls for movement",summary:"",further:["mg-3", "motion-1", "cg-5"]},
-   {id:"cg-5",pub:true,body:"body-cg-5",mins:6,title:"Animation",sub:"Weight and satisfying motion",summary:"",further:["motion-2", "motion-4", "motion-3"]},
-   {id:"cg-6",pub:true,body:"body-cg-6",mins:6,title:"Lighting and camera",sub:"Lighting what you want to show",summary:"",further:["visual-5", "visual-1", "motion-3"]},
-   {id:"cg-7",pub:true,body:"body-cg-7",mins:6,title:"Rendering",sub:"Writing it out as images",summary:"",further:["prep-2", "composite-4", "cg-8"]},
-   {id:"cg-8",pub:true,body:"body-cg-8",mins:4,title:"Compositing",sub:"Finishing in compositing",summary:"",further:["composite-4", "composite-5", "composite-3"]}
+   {id:"cg-1",pub:true,body:"body-cg-1",mins:12,title:"What 3DCG captivates with",sub:"An overview of the genre",summary:"How the field grew, from Sketchpad and the Utah teapot through Luxo Jr. and Lasseter's paper, Jurassic Park and Toy Story, to Blender going open source and MikuMikuDance; three uses (worlds that don't exist, adding to reality, showing things at their best); the key elements (image, motion, compositing); the production flow; suitable tools (Blender, Maya, 3ds Max, Cinema 4D); division of labor in professional work; previs, trying shots in 3DCG before a shoot; and an exercise turning an object on your desk into a single image.",outline:["Where 3DCG came from", "What 3DCG captivates with", "Key elements: image, motion, compositing", "The production flow", "Suitable tools", "3DCG as a job", "Previs: trying it in 3DCG before the shoot", "What to use as reference", "Try it: turn one object on your desk into a single image"],further:["visual-5", "motion-3", "composite-4"]},
+   {id:"cg-2",pub:true,body:"body-cg-2",mins:6,title:"Modeling",sub:"Making shapes",summary:"Deciding what's in frame from a rough camera; building from big shapes with a blockout; three ways of building (polygons, sculpting, modifiers); matching real-world size; deciding how much detail; quads, n-gons and edge loops; using distributed assets and their terms; and flipped faces and rounded corners.",outline:["Build what the camera sees", "From big shapes to details", "Ways of building shapes", "Matching real-world size", "Deciding how much detail", "Triangles, quads and n-gons", "Borrowing assets", "Where people get stuck"],further:["visual-1", "mg-3", "cg-3"]},
+   {id:"cg-3",pub:true,body:"body-cg-3",mins:4,title:"Materials and textures",sub:"Deciding the surface",summary:"PBR and its three values (base color, roughness, metallic); keeping metallic at 0 or 1; color, roughness and normal-map textures; UV unwrapping and seams; variation in sheen and dirt; and temporary lighting and texture color settings.",outline:["Color and sheen", "Adding information with textures", "UV unwrapping", "Variation and dirt", "Where people get stuck"],further:["prep-3", "visual-3", "cg-6"]},
+   {id:"cg-4",pub:true,body:"body-cg-4",mins:5,title:"Rigging",sub:"Building the controls for movement",summary:"Putting bones at the joints; binding bones to the shape with weights; when to use FK and IK; controllers; facial expressions with shape keys; automatic rigging with Rigify and Mixamo; rigs for wheels and doors; and testing with extreme poses.",outline:["Putting in bones", "Binding bones to the shape (weights)", "Two ways to move: FK and IK", "Building easy-to-use controls", "Making facial expressions", "Putting in bones automatically", "Rigs for things other than characters", "Where people get stuck"],further:["mg-3", "motion-1", "cg-5"]},
+   {id:"cg-5",pub:true,body:"body-cg-5",mins:6,title:"Animation",sub:"Weight and satisfying motion",summary:"Keyframes and graph editor curves; working from poses, starting with blocking; showing weight in how motion starts and stops; the 12 principles to keep in mind in 3DCG; camera moves; filming yourself for reference; frame rate and motion blur; and sliding feet.",outline:["Keyframes and the graph editor", "Starting from poses", "Conveying weight", "What to use from the 12 principles of animation", "Moving the camera too", "Film yourself for reference", "Frame rate and motion blur", "Where people get stuck"],further:["motion-2", "motion-4", "motion-3"]},
+   {id:"cg-6",pub:true,body:"body-cg-6",mins:6,title:"Lighting and camera",sub:"Lighting what you want to show",summary:"Adding three-point lights one at a time; HDRIs and the sun; light size and color; adding atmosphere with fog; camera position and focal length; depth of field; the rule of thirds and arranging objects for the camera; and checking light and dark in black and white.",outline:["Light what you want to show", "Sky light and the sun", "Light size and color", "Adding atmosphere", "Camera position and lens", "Blur (depth of field)", "Composition patterns (the rule of thirds and others)", "Where people get stuck"],further:["visual-5", "visual-1", "motion-3"]},
+   {id:"cg-7",pub:true,body:"body-cg-7",mins:6,title:"Rendering",sub:"Writing it out as images",summary:"Rasterization (EEVEE) and path tracing (Cycles); sample counts and denoising; estimating render time; view transforms and AgX; image sequences and OpenEXR; rendering in passes; and precautions for overnight renders.",outline:["Two ways of calculating", "Balancing quality and time", "Estimating the time", "Deciding how color looks", "Rendering as an image sequence", "Rendering in passes", "Where people get stuck"],further:["prep-2", "composite-4", "cg-8"]},
+   {id:"cg-8",pub:true,body:"body-cg-8",mins:4,title:"Compositing",sub:"Finishing in compositing",summary:"A three-stage flow (layer and fix passes, add camera character, finish the color); fixing one object with ID; blur, glow, vignette and grain; compositing with live action (tracking, shadow catchers, 360-degree HDRIs); and putting it together with sound in the editor.",outline:["The flow of layering passes", "Adjusting color and light afterwards", "Adding camera character", "Matching live action", "Export, then on to editing", "Where people get stuck"],further:["composite-4", "composite-5", "composite-3"]}
   ]}
  ]}
 ];
@@ -5469,6 +6046,40 @@ var GLOSSARY=[
  {"t": "Pinterest", "d": "A service for collecting and browsing images such as posters, logos, diagrams and color palettes. Saved images can be organized into boards.", "l": "mg-1", "u": "https://www.pinterest.com/", "un": "Pinterest"},
  {"t": "HDRI", "d": "An image that contains lighting information from all around. In 3DCG it is used to light the whole scene.", "l": "cg-6"},
  {"t": "rendered", "a": ["rendering"], "d": "Rendering: the step of writing a 3DCG scene out as images.", "l": "cg-7"},
+ {"t": "polygon", "a": ["polygons"], "img": "tipfig-ngon", "d": "One of the faces that make up a 3DCG shape. By number of vertices they're called triangles, quads and n-gons.", "l": "cg-2"},
+ {"t": "n-gon", "a": ["n-gons", "N-gon"], "img": "tipfig-ngon", "d": "A face with five or more vertices. When bent or smoothed, it tends to cause creases and messy shading.", "l": "cg-2"},
+ {"t": "edge loop", "a": ["edge loops"], "img": "tipfig-loop", "d": "A line of quad edges connected continuously across or down. You can select it all at once, or add one to tighten the shape.", "l": "cg-2"},
+ {"t": "subdivision", "d": "Splitting faces finely to make a shape smooth. Models built from quads subdivide most cleanly.", "l": "cg-2"},
+ {"t": "modeling", "a": ["Modeling"], "d": "The step of building the shapes of things in 3DCG.", "l": "cg-2"},
+ {"t": "materials", "a": ["Materials"], "d": "In 3DCG, the setting for how an object's surface returns light (color, sheen, whether it's metal).", "l": "cg-3"},
+ {"t": "texture", "a": ["textures"], "d": "An image applied to the surface of a 3DCG object to show patterns, dirt and fine bumps.", "l": "cg-3"},
+ {"t": "UV unwrapping", "d": "Flattening the surface of a 3DCG shape so textures can be applied to it.", "l": "cg-3"},
+ {"t": "rigging", "a": ["Rigging"], "d": "The step of building the skeleton and controls for moving 3DCG characters and objects.", "l": "cg-4"},
+ {"t": "bone", "a": ["bones"], "d": "A bone placed inside a shape during rigging. When the bone moves, the shape around it moves too.", "l": "cg-4"},
+ {"t": "IK", "d": "Inverse kinematics: move the hand or foot, and the whole arm or leg follows naturally.", "l": "cg-4"},
+ {"t": "focal length", "img": "tipfig-lens", "d": "The number that sets a lens's angle of view. To frame something at the same size, a smaller number means getting closer, so perspective looks stronger; a larger number means standing farther away, so perspective looks weaker.", "l": "cg-6"},
+ {"t": "Utah teapot", "d": "Coordinate data of a teapot's shape made by Martin Newell at the University of Utah in 1975. It became the standard subject for testing ways of showing light and shadow.", "l": "cg-1"},
+ {"t": "MikuMikuDance", "a": ["MMD"], "d": "Free software released by Yu Higuchi in 2008. It lets you make models such as Hatsune Miku dance by moving their bones.", "l": "cg-1"},
+ {"t": "cel-look", "d": "Making 3DCG look like hand-drawn anime, with outlines and shadows in two or three flat steps.", "l": "cg-1"},
+ {"t": "blockout", "d": "The first stage, deciding an object's size and proportions with rough masses such as boxes and cylinders.", "l": "cg-2"},
+ {"t": "sculpting", "d": "Building 3DCG shapes by stroking with a brush, as if adding and carving clay.", "l": "cg-2"},
+ {"t": "retopology", "d": "Tracing the surface of a finely built shape and rebuilding it with four-sided faces that are easy to animate.", "l": "cg-2"},
+ {"t": "PBR", "d": "Physically based rendering: calculating materials to be close to how real light behaves.", "l": "cg-3"},
+ {"t": "roughness", "d": "How rough a surface is. Low means glossy with sharp reflections; high means matte with blurry reflections.", "l": "cg-3"},
+ {"t": "metallic", "d": "The setting for whether something is metal. As a rule, set it to either 0 (not metal) or 1 (metal).", "l": "cg-3"},
+ {"t": "normal map", "a": ["normal maps"], "d": "A texture that keeps the shape flat and uses an image to tilt only the direction the surface faces, so it looks bumpy.", "l": "cg-3"},
+ {"t": "weights", "d": "Values that decide how much each vertex of a shape is pulled by which bone. Around joints, two bones share them.", "l": "cg-4"},
+ {"t": "FK", "d": "Forward kinematics: moving a limb by rotating bones one at a time from the root, shoulder, elbow, then wrist.", "l": "cg-4"},
+ {"t": "shape keys", "a": ["blend shapes"], "d": "Prepared variations of a shape, such as an open mouth, blended with the original shape to make expressions.", "l": "cg-4"},
+ {"t": "blocking", "d": "The stage of animation where you place only the important poses of a motion first to check them.", "l": "cg-5"},
+ {"t": "depth of field", "d": "The range of distances that appears in focus. It's narrower the smaller the f-number, the longer the focal length, and the closer the subject.", "l": "cg-6"},
+ {"t": "rasterization", "d": "A rendering method that paints color onto the faces the camera sees and creates shadows and reflections with shortcut calculations. Fast.", "l": "cg-7"},
+ {"t": "path tracing", "d": "A rendering method that calculates by following the route of light as it hits objects and bounces. Accurate but slow.", "l": "cg-7"},
+ {"t": "denoising", "a": ["Denoising"], "d": "Processing that removes the grainy noise left in a render, making it clean even with a low sample count.", "l": "cg-7"},
+ {"t": "view transform", "d": "The setting that fits the wide range of brightness inside 3DCG into what a screen can show. AgX is the default since Blender 4.0.", "l": "cg-7"},
+ {"t": "image sequence", "d": "A video written out as one image per frame, numbered. Easy to resume partway.", "l": "cg-7"},
+ {"t": "previs", "a": ["previsualization"], "d": "Trying out camera positions, lenses, moves and how cuts join with simple 3DCG before a shoot. Used like a moving storyboard.", "l": "cg-1"},
+ {"t": "shadow catcher", "d": "An invisible floor that catches only shadows, used to lay a 3DCG object's shadow onto a live-action floor.", "l": "cg-8"},
  {"t": "authorized clips", "d": "An arrangement where a streamer officially approves clips and shares ad revenue with the people who make them. How revenue is split and how to apply differ by streamer.", "l": "cut-1"},
  {"t": "transcription", "a": ["transcribe"], "d": "Writing spoken words out as text. An editor's automatic feature can draft on-screen text, but it easily gets names and terms wrong.", "l": "cut-4"},
  {"t": "public transmission", "d": "Delivering a work to many people online or by broadcast. Under Japanese copyright law it needs the rights holder's permission; posting a video counts.", "l": "cut-6"},

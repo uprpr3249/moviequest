@@ -1,0 +1,350 @@
+{
+ "translated": false,
+ "articles": {
+  "cg-1": {
+   "summary": "How the field grew, from Sketchpad and the Utah teapot through Luxo Jr. and Lasseter's paper, Jurassic Park and Toy Story, to Blender going open source and MikuMikuDance; three uses (worlds that don't exist, adding to reality, showing things at their best); the key elements (image, motion, compositing); the production flow; suitable tools (Blender, Maya, 3ds Max, Cinema 4D); division of labor in professional work; previs, trying shots in 3DCG before a shoot; and an exercise turning an object on your desk into a single image.",
+   "outline": [
+    "Where 3DCG came from",
+    "What 3DCG captivates with",
+    "Key elements: image, motion, compositing",
+    "The production flow",
+    "Suitable tools",
+    "3DCG as a job",
+    "Previs: trying it in 3DCG before the shoot",
+    "What to use as reference",
+    "Try it: turn one object on your desk into a single image"
+   ]
+  },
+  "cg-2": {
+   "summary": "Deciding what's in frame from a rough camera; building from big shapes with a blockout; three ways of building (polygons, sculpting, modifiers); matching real-world size; deciding how much detail; quads, n-gons and edge loops; using distributed assets and their terms; and flipped faces and rounded corners.",
+   "outline": [
+    "Build what the camera sees",
+    "From big shapes to details",
+    "Ways of building shapes",
+    "Matching real-world size",
+    "Deciding how much detail",
+    "Triangles, quads and n-gons",
+    "Borrowing assets",
+    "Where people get stuck"
+   ]
+  },
+  "cg-3": {
+   "summary": "PBR and its three values (base color, roughness, metallic); keeping metallic at 0 or 1; color, roughness and normal-map textures; UV unwrapping and seams; variation in sheen and dirt; and temporary lighting and texture color settings.",
+   "outline": [
+    "Color and sheen",
+    "Adding information with textures",
+    "UV unwrapping",
+    "Variation and dirt",
+    "Where people get stuck"
+   ]
+  },
+  "cg-4": {
+   "summary": "Putting bones at the joints; binding bones to the shape with weights; when to use FK and IK; controllers; facial expressions with shape keys; automatic rigging with Rigify and Mixamo; rigs for wheels and doors; and testing with extreme poses.",
+   "outline": [
+    "Putting in bones",
+    "Binding bones to the shape (weights)",
+    "Two ways to move: FK and IK",
+    "Building easy-to-use controls",
+    "Making facial expressions",
+    "Putting in bones automatically",
+    "Rigs for things other than characters",
+    "Where people get stuck"
+   ]
+  },
+  "cg-5": {
+   "summary": "Keyframes and graph editor curves; working from poses, starting with blocking; showing weight in how motion starts and stops; the 12 principles to keep in mind in 3DCG; camera moves; filming yourself for reference; frame rate and motion blur; and sliding feet.",
+   "outline": [
+    "Keyframes and the graph editor",
+    "Starting from poses",
+    "Conveying weight",
+    "What to use from the 12 principles of animation",
+    "Moving the camera too",
+    "Film yourself for reference",
+    "Frame rate and motion blur",
+    "Where people get stuck"
+   ]
+  },
+  "cg-6": {
+   "summary": "Adding three-point lights one at a time; HDRIs and the sun; light size and color; adding atmosphere with fog; camera position and focal length; depth of field; the rule of thirds and arranging objects for the camera; and checking light and dark in black and white.",
+   "outline": [
+    "Light what you want to show",
+    "Sky light and the sun",
+    "Light size and color",
+    "Adding atmosphere",
+    "Camera position and lens",
+    "Blur (depth of field)",
+    "Composition patterns (the rule of thirds and others)",
+    "Where people get stuck"
+   ]
+  },
+  "cg-7": {
+   "summary": "Rasterization (EEVEE) and path tracing (Cycles); sample counts and denoising; estimating render time; view transforms and AgX; image sequences and OpenEXR; rendering in passes; and precautions for overnight renders.",
+   "outline": [
+    "Two ways of calculating",
+    "Balancing quality and time",
+    "Estimating the time",
+    "Deciding how color looks",
+    "Rendering as an image sequence",
+    "Rendering in passes",
+    "Where people get stuck"
+   ]
+  },
+  "cg-8": {
+   "summary": "A three-stage flow (layer and fix passes, add camera character, finish the color); fixing one object with ID; blur, glow, vignette and grain; compositing with live action (tracking, shadow catchers, 360-degree HDRIs); and putting it together with sound in the editor.",
+   "outline": [
+    "The flow of layering passes",
+    "Adjusting color and light afterwards",
+    "Adding camera character",
+    "Matching live action",
+    "Export, then on to editing",
+    "Where people get stuck"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "t": "polygon",
+   "a": [
+    "polygons"
+   ],
+   "img": "tipfig-ngon",
+   "d": "One of the faces that make up a 3DCG shape. By number of vertices they're called triangles, quads and n-gons.",
+   "l": "cg-2"
+  },
+  {
+   "t": "n-gon",
+   "a": [
+    "n-gons",
+    "N-gon"
+   ],
+   "img": "tipfig-ngon",
+   "d": "A face with five or more vertices. When bent or smoothed, it tends to cause creases and messy shading.",
+   "l": "cg-2"
+  },
+  {
+   "t": "edge loop",
+   "a": [
+    "edge loops"
+   ],
+   "img": "tipfig-loop",
+   "d": "A line of quad edges connected continuously across or down. You can select it all at once, or add one to tighten the shape.",
+   "l": "cg-2"
+  },
+  {
+   "t": "subdivision",
+   "d": "Splitting faces finely to make a shape smooth. Models built from quads subdivide most cleanly.",
+   "l": "cg-2"
+  },
+  {
+   "t": "modeling",
+   "a": [
+    "Modeling"
+   ],
+   "d": "The step of building the shapes of things in 3DCG.",
+   "l": "cg-2"
+  },
+  {
+   "t": "materials",
+   "a": [
+    "Materials"
+   ],
+   "d": "In 3DCG, the setting for how an object's surface returns light (color, sheen, whether it's metal).",
+   "l": "cg-3"
+  },
+  {
+   "t": "texture",
+   "a": [
+    "textures"
+   ],
+   "d": "An image applied to the surface of a 3DCG object to show patterns, dirt and fine bumps.",
+   "l": "cg-3"
+  },
+  {
+   "t": "UV unwrapping",
+   "d": "Flattening the surface of a 3DCG shape so textures can be applied to it.",
+   "l": "cg-3"
+  },
+  {
+   "t": "rigging",
+   "a": [
+    "Rigging"
+   ],
+   "d": "The step of building the skeleton and controls for moving 3DCG characters and objects.",
+   "l": "cg-4"
+  },
+  {
+   "t": "bone",
+   "a": [
+    "bones"
+   ],
+   "d": "A bone placed inside a shape during rigging. When the bone moves, the shape around it moves too.",
+   "l": "cg-4"
+  },
+  {
+   "t": "IK",
+   "d": "Inverse kinematics: move the hand or foot, and the whole arm or leg follows naturally.",
+   "l": "cg-4"
+  },
+  {
+   "t": "focal length",
+   "img": "tipfig-lens",
+   "d": "The number that sets a lens's angle of view. To frame something at the same size, a smaller number means getting closer, so perspective looks stronger; a larger number means standing farther away, so perspective looks weaker.",
+   "l": "cg-6"
+  },
+  {
+   "t": "Utah teapot",
+   "d": "Coordinate data of a teapot's shape made by Martin Newell at the University of Utah in 1975. It became the standard subject for testing ways of showing light and shadow.",
+   "l": "cg-1"
+  },
+  {
+   "t": "MikuMikuDance",
+   "a": [
+    "MMD"
+   ],
+   "d": "Free software released by Yu Higuchi in 2008. It lets you make models such as Hatsune Miku dance by moving their bones.",
+   "l": "cg-1"
+  },
+  {
+   "t": "cel-look",
+   "d": "Making 3DCG look like hand-drawn anime, with outlines and shadows in two or three flat steps.",
+   "l": "cg-1"
+  },
+  {
+   "t": "blockout",
+   "d": "The first stage, deciding an object's size and proportions with rough masses such as boxes and cylinders.",
+   "l": "cg-2"
+  },
+  {
+   "t": "sculpting",
+   "d": "Building 3DCG shapes by stroking with a brush, as if adding and carving clay.",
+   "l": "cg-2"
+  },
+  {
+   "t": "retopology",
+   "d": "Tracing the surface of a finely built shape and rebuilding it with four-sided faces that are easy to animate.",
+   "l": "cg-2"
+  },
+  {
+   "t": "PBR",
+   "d": "Physically based rendering: calculating materials to be close to how real light behaves.",
+   "l": "cg-3"
+  },
+  {
+   "t": "roughness",
+   "d": "How rough a surface is. Low means glossy with sharp reflections; high means matte with blurry reflections.",
+   "l": "cg-3"
+  },
+  {
+   "t": "metallic",
+   "d": "The setting for whether something is metal. As a rule, set it to either 0 (not metal) or 1 (metal).",
+   "l": "cg-3"
+  },
+  {
+   "t": "normal map",
+   "a": [
+    "normal maps"
+   ],
+   "d": "A texture that keeps the shape flat and uses an image to tilt only the direction the surface faces, so it looks bumpy.",
+   "l": "cg-3"
+  },
+  {
+   "t": "weights",
+   "d": "Values that decide how much each vertex of a shape is pulled by which bone. Around joints, two bones share them.",
+   "l": "cg-4"
+  },
+  {
+   "t": "FK",
+   "d": "Forward kinematics: moving a limb by rotating bones one at a time from the root, shoulder, elbow, then wrist.",
+   "l": "cg-4"
+  },
+  {
+   "t": "shape keys",
+   "a": [
+    "blend shapes"
+   ],
+   "d": "Prepared variations of a shape, such as an open mouth, blended with the original shape to make expressions.",
+   "l": "cg-4"
+  },
+  {
+   "t": "blocking",
+   "d": "The stage of animation where you place only the important poses of a motion first to check them.",
+   "l": "cg-5"
+  },
+  {
+   "t": "depth of field",
+   "d": "The range of distances that appears in focus. It's narrower the smaller the f-number, the longer the focal length, and the closer the subject.",
+   "l": "cg-6"
+  },
+  {
+   "t": "rasterization",
+   "d": "A rendering method that paints color onto the faces the camera sees and creates shadows and reflections with shortcut calculations. Fast.",
+   "l": "cg-7"
+  },
+  {
+   "t": "path tracing",
+   "d": "A rendering method that calculates by following the route of light as it hits objects and bounces. Accurate but slow.",
+   "l": "cg-7"
+  },
+  {
+   "t": "denoising",
+   "a": [
+    "Denoising"
+   ],
+   "d": "Processing that removes the grainy noise left in a render, making it clean even with a low sample count.",
+   "l": "cg-7"
+  },
+  {
+   "t": "view transform",
+   "d": "The setting that fits the wide range of brightness inside 3DCG into what a screen can show. AgX is the default since Blender 4.0.",
+   "l": "cg-7"
+  },
+  {
+   "t": "image sequence",
+   "d": "A video written out as one image per frame, numbered. Easy to resume partway.",
+   "l": "cg-7"
+  },
+  {
+   "t": "previs",
+   "a": [
+    "previsualization"
+   ],
+   "d": "Trying out camera positions, lenses, moves and how cuts join with simple 3DCG before a shoot. Used like a moving storyboard.",
+   "l": "cg-1"
+  },
+  {
+   "t": "shadow catcher",
+   "d": "An invisible floor that catches only shadows, used to lay a 3DCG object's shadow onto a live-action floor.",
+   "l": "cg-8"
+  }
+ ],
+ "tipfigs": {
+  "tipfig-ngon": [
+   [
+    ">頂点3<",
+    ">3 vertices<"
+   ],
+   [
+    ">頂点4<",
+    ">4 vertices<"
+   ],
+   [
+    ">頂点5以上<",
+    ">5 or more<"
+   ],
+   [
+    "aria-label=\"三角ポリゴン、四角ポリゴン、Nゴンを並べた図\"",
+    "aria-label=\"A triangle, a quad and an n-gon side by side\""
+   ]
+  ],
+  "tipfig-loop": [
+   [
+    ">Nゴン<",
+    ">N-gon<"
+   ],
+   [
+    "aria-label=\"エッジループがNゴンの所で途切れる様子\"",
+    "aria-label=\"An edge loop breaking at an n-gon\""
+   ]
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+
+  <p>Compositing is the last step in 3DCG, layering the rendered images to finish them. You can use the render as the finished product, but layering and adjusting passes and adding the feel of footage shot with a camera changes the impression a lot. The basics of compositing are left to the Compositing part (<a href="#composite-4">6.4</a>, <a href="#composite-5">6.5</a>); here we organize it along the 3DCG workflow.</p>
+
+  <h2>The flow of layering passes</h2>
+  <p>Layer the rendered passes in compositing software to finish the picture, using Blender's compositor, After Effects, DaVinci Resolve's Fusion or similar. The flow is easier to organize in three stages: layer and fix the passes, add camera character, then finish the overall color (Fig. 1). Light and reflection passes are added; shadow passes are multiplied. The idea is covered in <a href="#composite-4">"Compositing render passes"</a> in the Compositing part.</p>
+  <figure class="fig" aria-label="The 3DCG compositing flow: layer and fix the passes, add camera character, finish the color">
+    <!--SVG 1 | 色と光のパス=>Color, light passes | 反射のパス=>Reflection pass | 深度=>Depth | 重ねる=>Layer | 直す=>and fix | カメラらしさ=>Add camera | を足す=>character | 色を=>Finish | 仕上げる=>the color | 完成=>Done | 反射だけ強める=>Boost only reflections | 1つの物だけ色を変える=>Recolor one object | ボケ、グロー=>Blur, glow | ビネット、グレイン=>Vignette, grain | 全体の色味=>Overall tint | 場面ごとにそろえる=>Match across scenes | 実写と合わせるときは、実写の映像を一番下に敷いてから重ねる=>When combining with live action, put the footage at the bottom and layer on top-->
+    <figcaption><span class="no">Fig. 1</span>The 3DCG compositing flow (this site's breakdown). Keeping to this order makes it easy to see what you fixed at which stage.</figcaption>
+  </figure>
+
+  <h2>Adjusting color and light afterwards</h2>
+  <p>With separate passes, you can make adjustments such as boosting only the reflections or changing the color of a specific object, without re-rendering. You can also select an object with the ID pass and brighten just that object slightly to draw the eye. The longer a frame takes to render, the more valuable it is to leave room for fixes in compositing.</p>
+
+  <h2>Adding camera character</h2>
+  <p>A raw 3DCG render tends to look endlessly sharp and slick. Footage shot with a real camera has blur outside the focus, light bleeding around bright objects (glow), a vignette darkening the frame edges, color fringing (chromatic aberration) and fine grain. <strong>Adding these camera quirks a little at a time makes a 3DCG picture start to look like shot footage.</strong> Fig. 2 shows, step by step, adjusting the color and then adding light effects. Blur can be added at render time or in compositing using the depth pass.</p>
+  <figure class="fig render" aria-label="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render">
+    <div class="shots c2"><div class="shot"><img src="img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 Raw render</span></div><div class="shot"><img src="img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 Adjust the color</span></div><div class="shot"><img src="img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 Add light streaks</span></div><div class="shot"><img src="img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 Add bloom. Done</span></div></div>
+    <figcaption><span class="no">Fig. 2</span>Effects added one at a time to a single render in Blender's compositor. In 2, saturation is raised to strengthen the yellow of the walls and floor. In 3, thin light streaks extend from the lamps; in 4, light bleeds around the lamps and the ceiling looks bright and hazy. All four come from the same render, with no re-rendering.</figcaption>
+  </figure>
+  <p>But add too much and the effects are all anyone notices. Add them one at a time, compare with the effect switched off each time, and remove any effect you wouldn't miss. How to finish and how to spot overdoing it are covered in <a href="#composite-5">"Finishing"</a> in the Compositing part.</p>
+
+  <h2>Matching live action</h2>
+  <p>When compositing 3DCG objects into live-action footage, match the live action's light direction, color, blur, noise and camera movement. Read the camera movement with camera tracking, covered in <a href="#composite-3">"Tracking"</a> in the Compositing part, and copy it to the 3DCG camera. Render the shadow an object casts on the floor using an invisible floor that catches only shadows (a shadow catcher), and layer it on (<a href="#composite-4">6.4</a>). Without a shadow, the object looks as if it's floating.</p>
+  <p>To match the light, you can shoot the surroundings of the location with a 360-degree camera and apply that image to the 3DCG space as an HDRI (<a href="#cg-6">8G.6</a>). Finally, match the density of the darkest areas and the amount of noise between the live action and the 3DCG. If these are off, the 3DCG object alone looks pasted on, however good the shape and light.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX! From motion tracking to compositing to export [for VFX beginners]" (Kasahara CG). Reads the camera movement in live-action footage, composites 3DCG and exports it, all in Blender. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=DRGGxYOIcGo" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Export, then on to editing</h2>
+  <p>Combine the finished image sequence into a video in your editor and put it together with sound and music. Sound effects and music change the impression of the same footage a lot, so don't leave sound until the very end; put in even temporary sound early and watch. Export settings and notes for each platform are the same as in other genres (<a href="#vlog-6">8A.6</a>).</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Just because you can adjust in compositing, sloppy work at the 3DCG stage can leave problems compositing can't fix. Fix problems with light direction or shape at the 3DCG stage. Limit what you fix in compositing to brightness and color balance and adding or removing effects.</p>
+  <p>If you decide the final color while looking only at the same scene, your eyes adapt and you stop noticing color casts. Making three habits of comparing scenes side by side, looking again after a break, and checking on another screen such as a phone helps keep the overall color consistent.</p>

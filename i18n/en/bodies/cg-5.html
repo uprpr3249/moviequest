@@ -1,0 +1,47 @@
+
+  <p>Animation is the step of giving objects and characters motion. In 3DCG, instead of drawing frames one by one, you record key poses and let the software calculate what's in between. That makes smooth motion easier than drawing by hand, but if you leave everything to the software, the motion tends to look weightless and mechanical.</p>
+
+  <h2>Keyframes and the graph editor</h2>
+  <p>3DCG animation also works by recording a pose or position at certain moments as keyframes and having the software interpolate between them. The graph editor shows, as curves, how position and rotation values change over time (Fig. 1). The slope of the curve is the speed: the steeper, the faster it moves. Change the shape of the curve and the feel of the motion changes completely, even between the same two poses. The idea is covered under easing in the Motion part (<a href="#motion-2">3.2</a>).</p>
+  <figure class="fig" aria-label="Three example curves in the graph editor: a straight line, a curve that starts and stops slowly, and a curve that overshoots and comes back">
+    <!--SVG 1 | 直線：一定の速さ=>Straight: constant speed | ゆっくり出て、ゆっくり止まる=>Slow start, slow stop | 行きすぎて戻る=>Overshoot and return | 機械的に見える=>Looks mechanical | 補間の初期の形に近い=>Close to the default interpolation | 止まる所に勢いが出る=>Adds energy to the stop | 位置=>Position | 時間=>Time-->
+    <figcaption><span class="no">Fig. 1</span>Three kinds of motion between the same two points (red dots), as seen in the graph editor. Horizontal is time, vertical is position. On the right, the motion passes the stopping position (dotted line) once and comes back.</figcaption>
+  </figure>
+
+  <h2>Starting from poses</h2>
+  <p>Character motion is usually made in stages rather than trying to make it smooth from the start. First, place only the most important poses in the motion (blocking). For a jump, that's about four: crouch, stretch up, highest point, landing. At this stage, turn interpolation off so it snaps from pose to pose; that lets you concentrate only on how good the poses and timing are.</p>
+  <p>Once you're happy with the poses and timing, turn interpolation back on to connect them, and add poses where the connections look wrong. Finally, add details such as fingertips, swaying hair and blinks. It's the "pose to pose" method from the 12 principles, done with 3DCG tools.</p>
+
+  <h2>Conveying weight</h2>
+  <p>Left to interpolation, 3DCG motion tends to look weightless and floaty, because the software tries to connect every pair of keyframes equally smoothly. Heavy things start moving slowly and stop short and hard. At the moment of landing they sink a little, then recover. Light things start quickly and keep wobbling a bit after they stop. <strong>Weight shows less in the middle of a move than in how it starts and stops.</strong> Adjust in the graph editor while comparing the start and stop curves.</p>
+
+  <h2>What to use from the 12 principles of animation</h2>
+  <p>As John Lasseter showed in 1987 (<a href="#cg-1">8G.1</a>), the 12 principles of animation work just as well in 3DCG. The ones to keep especially in mind in 3DCG are these. The full list of the 12 principles and their history are in "<a href="#motion-4">History: the principles of motion</a>" in the Motion part.</p>
+  <ul>
+    <li>Anticipation: crouching before a jump, pulling the arm back before a throw. Easily lost when left to interpolation.</li>
+    <li>Follow-through and overlapping action: after the body stops, hair, clothes and tails move a little later and stop later. Offset the start and stop of each part.</li>
+    <li>Arcs: arms and heads move in arcs, not straight lines. Interpolation tends to connect two poses in a straight line, so display the motion path and check.</li>
+    <li>Squash and stretch: squashing and stretching things that bounce. In 3DCG too, widen things as you squash them so the volume appears unchanged.</li>
+    <li>Timing: even with the same poses, how many frames you spend changes the weight and mood.</li>
+  </ul>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"The 12 principles of animation for creating appealing motion" (Putti Monkey Wrench). Explains the 12 principles in Japanese, showing an example of each. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=5CGKVZaofwI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"[Blender] I want to make appealing motion: basic use of the Graph Editor" (Akari Note, Blender Girl). Explains the basics of adjusting motion by changing curves in Blender's Graph Editor. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=DptvZpOewrk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Moving the camera too</h2>
+  <p>A 3DCG camera has no weight or size, so it can make any move. That's exactly why sticking to moves a real camera can make, namely dolly, crane, pan and handheld (<a href="#motion-3">3.3</a>), tends to give a familiar, settled picture. Save cameras that fly around at impossible speeds for a moment of spectacle. When you want handheld shake, add small wobbles (noise) to the camera's position and rotation.</p>
+
+  <h2>Film yourself for reference</h2>
+  <p>When animating human motion, it helps to act out the same motion yourself and film it with your phone. Put the phone on a tripod or shelf and film from the camera angle you want to create. The more everyday the motion, like walking, sitting or picking something up, the more the picture in your head differs from how the body actually moves. Watching frame by frame shows clearly where the weight shifts and which part moves first.</p>
+
+  <h2>Frame rate and motion blur</h2>
+  <p>Decide the export frame rate (<a href="#prep-1">1.1</a>) before you start. Changing from 24fps to 30fps partway shifts the keyframe positions, and you end up redoing the timing. Adding motion blur to fast-moving things gives the smoothness of footage shot with a real camera. For how much to add, the same thinking as the 180-degree shutter in live action (<a href="#vlog-3">8A.3</a>) works.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>When every part of the body starts and stops at the same time, it looks like a robot. Offsetting the start and stop of each part slightly makes it look alive.</p>
+  <p>It's also common for feet to slide over the ground when walking. While a foot is on the ground, pin its position with IK (<a href="#cg-4">8G.4</a>) and carry only the body forward. When checking motion, look not just from one angle but also from the side and above. It may look fine from the front, but from the side the body may be walking while leaning back the whole time.</p>

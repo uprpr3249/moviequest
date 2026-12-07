@@ -1,0 +1,46 @@
+
+  <p>Rigging is the step of building the mechanism for moving characters and objects. A model that has only been shaped is frozen like a clay statue. Only after you put in bones, bind the bones to the shape and set up easy-to-use controls can it be moved in the next step, animation.</p>
+
+  <h2>Putting in bones</h2>
+  <p>For a human body, you put bones at the joints and bind them so that when a bone moves, the shape around it moves with it. Bones are connected in parent-child relationships (<a href="#mg-3">8C.3</a>), so rotating the shoulder bone carries everything from the elbow down with it. Place the root of each bone at the real joint position. If the elbow bone is off from the middle of the arm, the arm deforms as if snapping when it bends.</p>
+  <p>Before putting in bones, check that several lines of faces run through the places where the model bends: elbows, knees, the bases of the fingers. If a bending area doesn't have enough faces, the shape won't bend cleanly however well you place the bones (<a href="#cg-2">8G.2</a>).</p>
+
+  <h2>Binding bones to the shape (weights)</h2>
+  <p>The values that decide how much each vertex of the shape is pulled by which bone are called weights (Fig. 1). Upper-arm vertices are bound to the upper-arm bone and forearm vertices to the forearm bone, but around the elbow the two bones share them. If the shared range is too narrow, the shape folds at the elbow; if too wide, the whole arm bends like rubber.</p>
+  <figure class="fig" aria-label="The two bones of an arm with the area each bone moves shown in color, alongside the arm with the elbow bent">
+    <!--SVG 1 | 上腕の骨が動かす所=>Upper-arm bone | 前腕の骨が動かす所=>Forearm bone | 肘の周りは両方の骨で分け合う=>Both bones share around the elbow | 肘を曲げると、外側が自然に回り込む=>Bend the elbow and the outside wraps around naturally-->
+    <figcaption><span class="no">Fig. 1</span>On the left, the arm straight. Red is the area the upper-arm bone moves and blue the area the forearm bone moves; around the elbow the colors blend, shared by both bones. On the right, the elbow bent. When the shared range is just right, the outside of the elbow wraps around naturally.</figcaption>
+  </figure>
+  <p>Software has a feature that assigns weights automatically by distance from the bones. The quick way is to assign them automatically first, then bend the limb and paint fixes with a brush only where it breaks.</p>
+
+  <h2>Two ways to move: FK and IK</h2>
+  <p>There are two ways to move bones (Fig. 2). FK rotates bones one at a time from the root: shoulder, then elbow, then wrist. It makes arc-shaped moves easy, like swinging an arm or turning a wrist. IK lets you set the position of the hand or foot first, and the software calculates the joint angles in between. It suits moves where the end is fixed to something, like moving the body with a hand on a desk, or walking with feet planted on the ground.</p>
+  <figure class="fig" aria-label="The difference between FK and IK: FK rotates from the root in order; IK sets the hand position and the elbow follows automatically">
+    <!--SVG 2 | FK：肩、肘、手首の順に回す=>FK: rotate shoulder, elbow, wrist | 腕を振る、手を回す動きに向く=>Suits swinging arms, turning hands | 肘は自動で決まる=>Elbow set automatically | IK：手先（紫の四角）の位置を決める=>IK: set the hand (purple square) | 手を机に置く、足を地面に付ける動きに向く=>Suits hands on desks, feet on the ground-->
+    <figcaption><span class="no">Fig. 2</span>FK on the left, IK on the right. The dotted lines are the arm before moving. In IK, placing the purple square (the hand control) on the desk sets the elbow position automatically.</figcaption>
+  </figure>
+  <p>Humanoid rigs usually provide both FK and IK for arms and legs so you can switch scene by scene: IK for walking feet, FK for swinging arms, for example.</p>
+
+  <h2>Building easy-to-use controls</h2>
+  <p>Selecting and moving bones one by one is tedious. So you place control markers shaped like rings or arrows outside the bones (controllers), and moving them moves the bones. Moving one ring on the hand curls all the fingers; lifting the ring on the foot bends it naturally from heel to toe. <strong>A rig is a tool for the person animating.</strong> Build it by thinking about what you'd touch, and how, to get the pose you want when animating, and the next step gets much faster.</p>
+
+  <h2>Making facial expressions</h2>
+  <p>Facial expressions are usually made with shape variations rather than bones. You make separate shapes with the mouth open, eyes closed, smiling and so on, and change how much each is blended with the original shape on a value from 0 to 1. Blender calls these shape keys; other software calls them blend shapes or morphs. With several mouth shapes ready, you can also move the mouth in time with audio.</p>
+
+  <h2>Putting in bones automatically</h2>
+  <p>For humanoid characters, you can also use tools that build the skeleton automatically. Blender has Rigify, a standard add-on that builds a humanoid skeleton and controllers together. With Mixamo, Adobe's web service, uploading a humanoid model puts in bones automatically, and you can apply motion data such as walking, running and dancing. For your first character, getting it moving with tools like these and fixing only what doesn't work helps you grasp the mechanism faster.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"[Blender] Intro to rigging: parent-child relationships, building rigs, IK and FK for beginners" (Katsu Natsumori). Explains in order, for first-timers, from parent-child relationships to placing bones, IK and FK. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=Y7HVmRkbleE" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"[Rigify] Intro to character rigging with Rigify [Blender]" (Dokuroya). Explains how to put bones into a humanoid character with Rigify. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ZvM61aOSv-k" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Rigs for things other than characters</h2>
+  <p>Rigging also builds mechanisms other than characters: a car's wheels turning to match the distance traveled, a door opening on its hinge, a clock's hour hand turning one-twelfth when the minute hand goes around once. If you build the rules of motion as a mechanism first, you can just move the car and the wheels turn on their own.</p>
+
+  <h2>Where people get stuck</h2>
+  <p>Shoulders and elbows easily collapse or twist when bent far. After rigging, put the character in extreme poses, such as arms straight up, knees deeply bent and the body strongly twisted, and check for anything that breaks. Saving these test poses lets you recheck right away each time you fix the weights.</p>
+  <p>It's also common for a bone to twist in an unexpected direction when rotated. Bones have orientation too, and if their axis rotation (roll in Blender) isn't consistent, the same operation turns the left and right arms differently. Using the symmetry features to build one side and mirror it to the other keeps them consistent.</p>
