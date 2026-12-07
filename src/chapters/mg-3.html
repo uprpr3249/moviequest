@@ -1,0 +1,59 @@
+  <p>スタイルフレームが決まったら、その絵を動かせる部品の集まりとして作り直す。同じ見た目の絵でも、部品の分け方や回る中心の位置、部品同士のつながり方で動かしやすさは大きく変わる。動かす単位での分け方から、アンカーポイント、親子関係、ベクターとラスターの使い分け、レイヤー整理まで、作業前の下ごしらえを順に確認していこう。</p>
+
+  <h2>動かす単位で分ける</h2>
+  <p><strong>部品は別々に動かしたい単位で分ける。</strong>キャラクターの腕を振りたいなら、腕は体と別の部品にする。棒グラフの棒を1本ずつ伸ばしたいなら、棒は1本ずつ別にする。1枚の絵として作ってしまうと、あとから切り分けるのに手間がかかる。どこを分けるかはコンテ（<a href="#mg-2">8C.2</a>）に書いた動きから決める。動かさない所まで細かく分けると、部品が増えて扱いにくくなるので、分けすぎにも気をつける。</p>
+  <p>好きな作品の動きを、どの部品がどう動いているかに分けて見ると、自分の作品の分け方の参考になる。動画1は1つのモーショングラフィックスを部品と動きに分解して、作り方を探る手順を見せている。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/75h1AA9Ywvc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="モーショングラフィックス『要素の分解』を覚えて再現方法を探ろう！【AfterEffects/チュートリアル】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>モーショングラフィックス『要素の分解』を覚えて再現方法を探ろう！【AfterEffects/チュートリアル】（Putti Monkey Wrench）。参考にしたい作品を、形の部品と動きに分けて、作り方を探る手順を説明している。<a class="yt" href="https://www.youtube.com/watch?v=75h1AA9Ywvc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>アンカーポイントを決める</h2>
+  <p>部品を回したり、大きくしたりするときの中心になる点を、アンカーポイントと呼ぶ。同じ棒を同じ角度だけ回しても、中心が真ん中にあればその場でくるりと回り、端にあれば付け根から振れる（図1）。時計の針、ドア、腕は端を中心に回る物だ。<strong>物の付け根がどこにあるかを考えて、動かす前にアンカーポイントを置いておく。</strong></p>
+  <p>大きくするときも同じだ。中心が真ん中にあれば四方へ広がり、下の端にあれば床から伸び上がるように大きくなる。グラフの棒を下から伸ばしたいなら、棒の下の端にアンカーポイントを置く。</p>
+  <figure class="fig" aria-label="同じ棒を同じ角度だけ回した2つの例。中心が真ん中だとその場で回り、中心が端だと付け根から振れる">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="140" y="98" width="120" height="24" rx="12" fill="#32006A" opacity=".25" transform="rotate(-30 200 110)"/>
+      <rect x="140" y="98" width="120" height="24" rx="12" fill="#32006A"/>
+      <rect x="454" y="98" width="132" height="24" rx="12" fill="#32006A" opacity=".25" transform="rotate(-30 466 110)"/>
+      <rect x="454" y="98" width="132" height="24" rx="12" fill="#32006A"/>
+      <g fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"><path d="M260,110 A60,60 0 0,0 251.96,80"/><path d="M140,110 A60,60 0 0,0 148.04,140"/><path d="M586,110 A120,120 0 0,0 569.92,50"/></g>
+      <g stroke="#000" stroke-width="1.5"><circle cx="200" cy="110" r="5" fill="#fff"/><circle cx="466" cy="110" r="5" fill="#fff"/></g>
+      <g font-size="13" text-anchor="middle"><text x="200" y="186">中心が真ん中</text><text x="520" y="186">中心が端</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="200" y="206">その場で回る（プロペラ）</text><text style="fill:#5C5C5C" x="520" y="206">付け根から振れる（時計の針）</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>同じ棒を、同じ30度だけ回した。白い丸がアンカーポイント、薄い棒が回したあとの位置。</figcaption>
+  </figure>
+
+  <h2>親子関係でまとめて動かす</h2>
+  <p>部品同士をつないで、片方を動かすともう片方がついてくるようにする仕組みを、親子関係（ペアレント）と呼ぶ。腕なら、上腕を親、前腕を子、手を孫としてつなぐ（図2）。上腕を肩で回すと、前腕と手も一緒に回る。そのうえで前腕だけをひじで曲げれば、手もついてくる。1つずつ位置を合わせなくても、体の動きのつながりが自然に作れる。</p>
+  <p>親子関係はキャラクター以外にも使える。いくつもの図形をまとめて動かしたいときは、画面に映らない目印の部品（After Effectsではヌルと呼ぶ）を親にして、その目印を動かす。まとまり全体の動きと、部品ごとの細かい動きを分けて調整できるので、修正も楽になる。</p>
+  <figure class="fig" aria-label="腕の親子関係。上腕が親、前腕が子、手が孫。親の上腕を肩で回すと、前腕と手も一緒に回る">
+    <svg viewBox="0 0 720 240" role="img">
+      <g opacity=".25" transform="rotate(25 130 90)"><rect x="120" y="80" width="120" height="20" rx="10" fill="#32006A"/><rect x="220" y="80" width="100" height="20" rx="10" fill="#32006A"/><circle cx="330" cy="90" r="14" fill="#32006A"/></g>
+      <rect x="120" y="80" width="120" height="20" rx="10" fill="#32006A"/><rect x="220" y="80" width="100" height="20" rx="10" fill="#32006A" opacity=".7"/><circle cx="330" cy="90" r="14" fill="#32006A" opacity=".45"/>
+      <g stroke="#000" stroke-width="1.5" fill="#fff"><circle cx="130" cy="90" r="5"/><circle cx="230" cy="90" r="5"/><circle cx="310" cy="90" r="5"/></g>
+      <path d="M344,90 A214,214 0 0,1 323.95,180.44" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="66">肩</text><text style="fill:#5C5C5C" x="230" y="66">ひじ</text><text style="fill:#5C5C5C" x="310" y="66">手首</text></g>
+      <g fill="#fff" stroke="#32006A" stroke-width="2"><rect x="460" y="40" width="160" height="34"/><rect x="460" y="98" width="160" height="34"/><rect x="460" y="156" width="160" height="34"/></g>
+      <g font-size="14" text-anchor="middle"><text x="540" y="62">上腕（親）</text><text x="540" y="120">前腕（子）</text><text x="540" y="178">手（孫）</text></g>
+      <g stroke="#32006A" stroke-width="2"><line x1="540" y1="74" x2="540" y2="92"/><line x1="540" y1="132" x2="540" y2="150"/></g>
+      <g fill="#32006A"><polygon points="534,90 546,90 540,98"/><polygon points="534,148 546,148 540,156"/></g>
+      <text x="230" y="224" font-size="12" text-anchor="middle" style="fill:#5C5C5C">親を肩で回すと、子と孫も一緒に回る（薄い腕）</text>
+    </svg>
+    <figcaption><span class="no">図2</span>腕の親子関係。白い丸はそれぞれの部品のアンカーポイント。肩の点を中心に上腕を25度回すと、つながった前腕と手が同じだけついてくる。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/koBN3NQO9VI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="after effects　超初心者講座 11　アンカーポイント と 親子" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>after effects　超初心者講座 11　アンカーポイント と 親子（スタジオしいな AE Tube）。アンカーポイントの動かし方と親子関係を、初めての人向けに順を追って説明している。<a class="yt" href="https://www.youtube.com/watch?v=koBN3NQO9VI" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>ベクターで作る</h2>
+  <p>図形の作り方には点と線の位置を数式で持つベクターと、細かい色の点（ピクセル）の並びで持つラスターがある。ベクターの図形は、どれだけ大きくしても輪郭がぼやけない。モーショングラフィックスでは図形を画面いっぱいに拡大したり、寄って中に入ったりすることが多いので、図形やロゴはベクターで作るのが基本だ。写真や手描きの質感のようにラスターでしか作れない素材は、使う一番大きなサイズより大きく作っておく（<a href="#prep-2">1.2</a>）。</p>
+
+  <h2>レイヤーと名前を整理する</h2>
+  <p>部品が増えるほど、レイヤーの数も増える。レイヤーには「背景」「棒グラフ_1本目」のように、見ただけで何か分かる名前を付け、場面ごと、まとまりごとにまとめておく。IllustratorやPhotoshopで作った素材を読み込む場合は、元のファイルの時点で、動かす単位でレイヤーを分け、名前を付けておくと、読み込んだあとにそのまま使える。</p>
+  <p>色も整理しておく。スタイルフレームで決めた色（<a href="#mg-2">8C.2</a>）を、色の名前と値の一覧にしておき、部品にはその色だけを使う。あとで全体の色を変えたくなったとき、一覧の色を差し替えるだけで済むように作れるツールもある。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>動かし始めてからアンカーポイントのずれや部品の不足に気づくことはよくある。素材を読み込んだら、本格的に動かす前に各部品を少しずつ動かしたり回したりして、思った所で曲がるかを確かめておきたい。また、作業の途中で部品の大きさを変えてしまうのもつまずきやすい。親子関係でつないだあとに親の大きさを変えると子も一緒に変わってしまうので、大きさはつなぐ前に決めておく。</p>

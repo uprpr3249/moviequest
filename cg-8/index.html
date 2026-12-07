@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -70,7 +70,7 @@
   <h2>カメラらしさを足す</h2>
   <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>図2は、色を整えてから光の効果を足していく様子を、段階で見せたものだ。ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
   <figure class="fig render" aria-label="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="/img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 色を整える</span></div><div class="shot"><img src="/img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 光の筋（ストリーク）を足す</span></div><div class="shot"><img src="/img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 光のにじみ（ブルーム）を足す。完成</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階：1 素のレンダー"><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="/img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階：2 色を整える"><span class="lb">2 色を整える</span></div><div class="shot"><img src="/img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階：3 光の筋（ストリーク）を足す"><span class="lb">3 光の筋（ストリーク）を足す</span></div><div class="shot"><img src="/img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階：4 光のにじみ（ブルーム）を足す。完成"><span class="lb">4 光のにじみ（ブルーム）を足す。完成</span></div></div>
     <figcaption><span class="no">図2</span>Blenderのコンポジターで、1枚のレンダーに処理を1つずつ足していった。2では彩度を上げて、壁と床の黄色を強めている。3では照明から細い光の筋が伸び、4では照明の周りに光がにじんで、天井が明るく霞んで見える。4つとも同じレンダーから作っていて、書き出し直しはしていない。</figcaption>
   </figure>
   <p>ただし、足しすぎると、今度は効果ばかりが目立つ。1つずつ足し、足すたびに外した状態と見比べて、なくても気にならない効果は外す。仕上げの考え方とやりすぎの見分け方は、合成編の<a href="/composite-5/">「仕上げ」</a>で扱っている。</p>

@@ -1,0 +1,80 @@
+  <p>マテリアルとテクスチャは、物の質感を決める工程だ。同じ球でも、表面のつやを変えるだけでビー玉にもゴムボールにも見える。</p>
+
+  <h2>色とつや</h2>
+  <p>マテリアルは、物の表面がどう光を返すかの設定だ。いまの3DCGでは、現実の光の返り方に近づけて計算するPBR（物理ベースレンダリング）という考え方が主流で、Blenderの「プリンシプルドBSDF」もこれに沿っている。基本になるのは、表面の色（ベースカラー）、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つだ。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
+  <figure class="fig render" aria-label="ラフネスとメタリックを変えた10個の球を並べた図">
+    <div class="shots c1"><div class="shot"><img src="img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <figcaption><span class="no">図1</span>上の段は金属でない物、下の段は金属。左から右へ、ラフネスを0から1まで上げた。ラフネスが低いほど周りがくっきり映り込み、高いほど映り込みがぼやける。金属は、映り込みに自分の色が付く。</figcaption>
+  </figure>
+  <p>メタリックは、基本的に0か1のどちらかにする。現実の物は金属か金属でないかのどちらかで、中間の値を使うのは、錆やペンキがはがれかけた境目くらいだ。色も、真っ白や真っ黒は避ける。現実には光を全部返す物も全部吸う物もほとんどないので、PBRの手引きでは、色の明るさを真っ白と真っ黒の少し手前に収めるよう勧めることが多い。</p>
+
+  <h2>テクスチャで情報を足す</h2>
+  <p>テクスチャは、表面に貼る画像で、色の模様や汚れ、細かい凹凸、つやのむらを表現する。よく使うのは、色を決めるテクスチャ、ラフネスを場所ごとに変えるテクスチャ、凹凸に見せるテクスチャ（ノーマルマップ）の3つだ。木の床やレンガの壁のような素材は、この3つを1組にしたものが配布されていて（Poly Havenなど）、貼るだけでかなり本物らしくなる。</p>
+  <p>ノーマルマップは、形は平らなまま、面が向いている方向だけを画像で傾けて、光の当たり方を変える仕組みだ（図2）。細かい凹凸を全部形で作ると面の数が増えて重くなるが、ノーマルマップなら軽いまま凹凸に見せられる。ただし形は平らなので、横から見ると輪郭はまっすぐのままだ。輪郭まで変えたいときは、形そのものを変える（ディスプレイスメント）。</p>
+  <figure class="fig" aria-label="形で作った凹凸と、平らな面にノーマルマップで凹凸を見せた場合の比較">
+    <svg viewBox="0 0 720 250" role="img">
+      <defs><marker id="cgnm" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#0000BF"/></marker></defs>
+      <g stroke="#000" stroke-width="2" fill="#E4DCEC">
+        <path d="M30,150 L80,150 L80,110 L130,110 L130,150 L200,150 L200,110 L250,110 L250,150 L300,150 L300,190 L30,190 Z"/>
+      </g>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="50" y1="150" x2="50" y2="124"/><line x1="80" y1="130" x2="60" y2="130"/><line x1="105" y1="110" x2="105" y2="84"/><line x1="130" y1="130" x2="150" y2="130"/>
+        <line x1="165" y1="150" x2="165" y2="124"/><line x1="200" y1="130" x2="180" y2="130"/><line x1="225" y1="110" x2="225" y2="84"/><line x1="250" y1="130" x2="270" y2="130"/><line x1="282" y1="150" x2="282" y2="124"/>
+      </g>
+      <text x="165" y="222" font-size="14" text-anchor="middle">形で作った凹凸（面が多い）</text>
+      <rect x="400" y="150" width="270" height="40" fill="#E4DCEC" stroke="#000" stroke-width="2"/>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="422" y1="150" x2="422" y2="124"/><line x1="452" y1="150" x2="434" y2="132"/><line x1="475" y1="150" x2="475" y2="124"/><line x1="498" y1="150" x2="516" y2="132"/>
+        <line x1="535" y1="150" x2="535" y2="124"/><line x1="572" y1="150" x2="554" y2="132"/><line x1="595" y1="150" x2="595" y2="124"/><line x1="618" y1="150" x2="636" y2="132"/><line x1="650" y1="150" x2="650" y2="124"/>
+      </g>
+      <text x="535" y="222" font-size="14" text-anchor="middle">平らな面＋ノーマルマップ</text>
+      <text x="360" y="40" font-size="13" text-anchor="middle" style="fill:#0000BF">青い矢印：面がどちらを向いているか（光の返り方を決める）</text>
+      <text x="535" y="108" font-size="12" text-anchor="middle" style="fill:#5C5C5C">形は平らなまま、向きだけ傾ける</text>
+    </svg>
+    <figcaption><span class="no">図2</span>左は形そのものに凹凸を作った面。右は形は平らなまま、ノーマルマップで面の向きだけを傾けた面。正面から光を当てると、どちらも凹凸があるように見える。</figcaption>
+  </figure>
+
+  <h2>UV展開</h2>
+  <p>立体の表面に画像を貼るには、その表面を平らに開いた展開図が要る。これを作る作業がUV展開だ（図3）。箱なら6枚の四角に開くだけだが、複雑な形は、どこで切り開くか（シーム）を決めてから開く。切れ目は、継ぎ目が見えても目立たない所、たとえば物の裏側や、服の縫い目のように現実にも継ぎ目がある所に入れる。</p>
+  <figure class="fig" aria-label="立体の箱を赤い線で切り開いて、平らな展開図にする様子">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2" stroke-linejoin="round">
+        <polygon points="70,90 150,60 230,90 150,120" fill="#E4DCEC"/>
+        <polygon points="70,90 150,120 150,210 70,180" fill="#C9B8DB"/>
+        <polygon points="150,120 230,90 230,180 150,210" fill="#9F86BC"/>
+      </g>
+      <g stroke="#BF0000" stroke-width="4" stroke-linecap="round"><line x1="150" y1="120" x2="150" y2="210"/><line x1="70" y1="90" x2="150" y2="60"/><line x1="150" y1="60" x2="230" y2="90"/><line x1="70" y1="180" x2="150" y2="210"/></g>
+      <text x="150" y="240" font-size="14" text-anchor="middle">立体の箱</text>
+      <path d="M262,135 L330,135" stroke="#5C5C5C" stroke-width="2"/><polygon points="330,128 342,135 330,142" fill="#5C5C5C"/>
+      <text x="300" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">切り開く</text>
+      <g stroke="#000" stroke-width="2">
+        <rect x="430" y="20" width="56" height="56" fill="#E4DCEC"/>
+        <rect x="374" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="430" y="76" width="56" height="56" fill="#9F86BC"/><rect x="486" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="542" y="76" width="56" height="56" fill="#9F86BC"/>
+        <rect x="430" y="132" width="56" height="56" fill="#E4DCEC"/>
+      </g>
+      <text x="486" y="240" font-size="14" text-anchor="middle">平らに開いた展開図（UV）</text>
+      <text x="486" y="214" font-size="12" text-anchor="middle" style="fill:#BF0000">赤い線（シーム）で切った</text>
+    </svg>
+    <figcaption><span class="no">図3</span>箱を赤い線（シーム）などで切り開くと、6枚の四角が並んだ展開図になる。この展開図の上に画像を描いたり貼ったりすると、立体の表面に映る。</figcaption>
+  </figure>
+  <p>展開図の上で、面の大きさの比率が立体と違っていると、画像が伸びたり縮んだりして貼られる。開いたら、市松模様のテスト用の画像を貼り、マス目がどこも同じ大きさの正方形に見えるかを確かめる。</p>
+
+  <h2>むらと汚れ</h2>
+  <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。よく触る所はすり減ってつやが出て、くぼみには汚れやほこりがたまり、角は擦れて色が薄くなる。<strong>3DCGの物が作り物っぽく見えるときは、色より先に、つやのむらを足してみるとよい。</strong>ラフネスに薄い汚れや指紋の模様を混ぜるだけで（図4）、映り込みが場所ごとに変わり、ぐっと本物に近づく。</p>
+  <figure class="fig render" aria-label="つやが均一な黒い板と、つやにむらを足した黒い板の比較">
+    <div class="shots c2"><div class="shot"><img src="img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">つやが均一</span></div><div class="shot"><img src="img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">ラフネスにむらを足した</span></div></div>
+    <figcaption><span class="no">図4</span>同じ黒い板に、上から四角い照明を映り込ませた。右はラフネスに薄いむら（指紋や拭き跡のような模様）を混ぜただけで、色は変えていない。映り込みの中にむらが浮かび、触られてきた物らしく見える。</figcaption>
+  </figure>
+  <p>むらは、やりすぎると汚い物に見える。何年使われた物なのか、どんな場所に置いてある物なのか、という物の来歴を決めてから付けると、どこを汚すべきかが自然に決まる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/-gVHgBqI4fQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="マテリアルの超基本！設定と使い方【Blender初心者】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>マテリアルの超基本！設定と使い方【Blender初心者】（サルでもわかるBlender【サルブレ】）。Blenderでマテリアルを付ける基本の操作を、はじめての人向けに解説している。<a class="yt" href="https://www.youtube.com/watch?v=-gVHgBqI4fQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/CYDBZY5OrCE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blenderであらゆる「質感」を再現する方法" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>Blenderであらゆる「質感」を再現する方法（kinoko）。いろいろな質感を、どの値を変えて作るかの考え方を解説している。<a class="yt" href="https://www.youtube.com/watch?v=CYDBZY5OrCE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>詰まりやすい所</h2>
+  <p>マテリアルは、光の当て方で見え方が大きく変わる。仮の光だけで調整すると、本番のライティングで違って見えることがある。ライティングをある程度決めてから、マテリアルを最終調整するとよい。HDRI（<a href="#cg-6">8G.6</a>）を仮の光にしておくと、本番に近い条件で確かめやすい。</p>
+  <p>テクスチャを貼ったのに色が白っぽい、凹凸が変になる、というときは、画像の色の扱いの設定を確かめる。色を決めるテクスチャは色として（Blenderでは「sRGB」）、ラフネスやノーマルマップは色ではない数値として（「非カラー」）読み込む必要がある。</p>

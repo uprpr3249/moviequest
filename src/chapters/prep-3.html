@@ -1,0 +1,57 @@
+  <h2>色の三属性</h2>
+  <p><strong>色は色相・明度・彩度の3つで言い表せる。</strong>色相は、赤、黄、緑、青といった色の種類。明度は明るさ。彩度は鮮やかさで、低くすると灰色に近づく。</p>
+  <figure class="fig" aria-label="色相、明度、彩度をそれぞれ1列に並べて変化させた図">
+    <svg viewBox="0 0 720 220" role="img">
+      <g font-size="16"><text x="0" y="44">色相</text><text x="0" y="114">明度</text><text x="0" y="184">彩度</text></g>
+      <g stroke="#fff" stroke-width="2">
+        <rect x="80" y="16" width="80" height="44" fill="#BF0000"/><rect x="160" y="16" width="80" height="44" fill="#BF6000"/><rect x="240" y="16" width="80" height="44" fill="#BFBF00"/><rect x="320" y="16" width="80" height="44" fill="#00BF00"/><rect x="400" y="16" width="80" height="44" fill="#00BFBF"/><rect x="480" y="16" width="80" height="44" fill="#0000BF"/><rect x="560" y="16" width="80" height="44" fill="#BF00BF"/>
+        <rect x="80" y="86" width="80" height="44" fill="#2B2B00"/><rect x="160" y="86" width="80" height="44" fill="#555500"/><rect x="240" y="86" width="80" height="44" fill="#808000"/><rect x="320" y="86" width="80" height="44" fill="#AAAA00"/><rect x="400" y="86" width="80" height="44" fill="#D4D400"/><rect x="480" y="86" width="80" height="44" fill="#FFFF40"/><rect x="560" y="86" width="80" height="44" fill="#FFFFA6"/>
+        <rect x="80" y="156" width="80" height="44" fill="#9A9A9A"/><rect x="160" y="156" width="80" height="44" fill="#A2A27E"/><rect x="240" y="156" width="80" height="44" fill="#A9A962"/><rect x="320" y="156" width="80" height="44" fill="#B0B046"/><rect x="400" y="156" width="80" height="44" fill="#B8B82A"/><rect x="480" y="156" width="80" height="44" fill="#BFBF0E"/><rect x="560" y="156" width="80" height="44" fill="#CCCC00"/>
+      </g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="648" y="44">種類</text><text x="648" y="104">暗い</text><text x="648" y="124">→明るい</text><text x="648" y="174">くすむ</text><text x="648" y="194">→鮮やか</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>上の段は色の種類だけを変えた。中の段は同じ黄色の明るさだけ、下の段は鮮やかさだけを変えている。</figcaption>
+  </figure>
+  <p>この3つの言葉があると、「なんか派手すぎる」を「彩度が高すぎる」と言い換えられる。「暗くて見づらい」なら明度、「色がちぐはぐ」なら色相の組み合わせを疑う。言い換えられると、どこを直せばいいかが分かる。配色の考え方は画編の「色」で扱う。</p>
+
+  <h2>画面の色は光の三原色でできている</h2>
+  <p>スマホやモニターの画面は、赤（R）、緑（G）、青（B）の3色の光を混ぜて、すべての色を作っている。これを光の三原色と呼ぶ。光は混ぜるほど明るくなり、3色を全部重ねると白になる。絵の具が混ぜるほど暗く濁っていくのとは、ちょうど逆の性質だ。</p>
+  <figure class="fig" aria-label="赤、緑、青の光の円を重ねると、重なった所が黄、シアン、マゼンタになり、中央が白になる図">
+    <svg viewBox="0 0 720 300" role="img">
+      <rect x="190" y="0" width="340" height="300" fill="#000"/>
+      <g style="mix-blend-mode:screen;isolation:isolate">
+        <circle cx="315" cy="115" r="85" fill="#FF0000" style="mix-blend-mode:screen"/>
+        <circle cx="405" cy="115" r="85" fill="#00FF00" style="mix-blend-mode:screen"/>
+        <circle cx="360" cy="190" r="85" fill="#0000FF" style="mix-blend-mode:screen"/>
+      </g>
+      <g font-size="15"><text x="176" y="80" text-anchor="end">赤（R）</text><text x="544" y="80">緑（G）</text><text x="544" y="250">青（B）</text>
+      <text x="176" y="250" text-anchor="end">重なると明るくなり、</text><text x="176" y="272" text-anchor="end">3色で白になる</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>赤と緑が重なると黄、緑と青でシアン、青と赤でマゼンタになる。</figcaption>
+  </figure>
+  <p>このサイトの編の色はテレビの試験用の図「カラーバー」から取っている。カラーバーの色も、この三原色の組み合わせだ。準備編の黄は赤と緑、画編のシアンは緑と青、音編のマゼンタは赤と青の光を混ぜた色になっている。</p>
+  <p>映像を作るソフトの中でも、色は赤・緑・青の3つの数値で扱われることが多い。色を数値で指定するときに出てくる #BFBF00 のような書き方も、赤・緑・青の強さを順に並べたものだ。</p>
+
+  <h2>光の向きと影の出方</h2>
+  <p>被写体のどこが明るく、どこに影が落ちるかは、光の向きで決まる。正面からの光を順光、横からの光をサイド光、被写体の後ろからの光を逆光と呼ぶ。</p>
+  <figure class="fig render" aria-label="同じ胸像に、正面、横、後ろから光を当てて3DCGでレンダリングした3枚">
+    <div class="shots c3"><div class="shot"><img src="img/blender/01_light_front.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">順光</span></div><div class="shot"><img src="img/blender/01_light_side.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">サイド光</span></div><div class="shot"><img src="img/blender/01_light_back.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">逆光</span></div></div>
+    <figcaption><span class="no">図3</span>同じ胸像に、正面、横、後ろから光を当てた。順光は影が少なく、形が平らに見える。サイド光は明るい面と暗い面に分かれ、丸みや凹凸が強く出る。逆光は手前が暗くなり、髪や肩の輪郭だけが光る。</figcaption>
+  </figure>
+  <p>順光は顔や商品をはっきり見せたいときに、サイド光は立体感や緊張感を出したいときに、逆光はシルエットや空気感を見せたいときによく使われる。</p>
+  <p>合成や3DCGで素材が浮いて見えるとき、原因の一つは、素材ごとに光の向きがそろっていないことだ。左から光が当たっている背景に、右から光が当たった人物を重ねると、見る人は理由が分からなくても違和感を覚える。<strong>光の向きを意識するだけで、画面全体のまとまりは変わる。</strong>光の質や当て方は、画編の「光とライティング」で扱う。</p>
+
+  <h2>色温度とホワイトバランス</h2>
+  <p>光には色がある。電球の光や夕日はオレンジ寄りで、曇りの日や日陰は青寄りだ。この光の色をケルビン（K）という単位の数字で表したものを、色温度と呼ぶ。数字が低いほどオレンジ寄り、高いほど青寄りになる。</p>
+  <figure class="fig" aria-label="色温度の数字が低いとオレンジ、高いと青になることを、横長の帯と光源の目安で示した図">
+    <svg viewBox="0 0 720 150" role="img">
+      <defs><linearGradient id="mq-ct" x1="0" x2="1"><stop offset="0" stop-color="#FF8A1E"/><stop offset=".1" stop-color="#FFB46B"/><stop offset=".375" stop-color="#FFF4E6"/><stop offset=".6" stop-color="#E6EEFF"/><stop offset="1" stop-color="#9DB8FF"/></linearGradient></defs>
+      <rect x="20" y="40" width="680" height="44" fill="url(#mq-ct)" stroke="#000" stroke-width="2"/>
+      <g font-size="14" style="fill:#5C5C5C"><text x="20" y="28">2000K</text><text x="700" y="28" text-anchor="end">10000K</text></g>
+      <g stroke="#000" stroke-width="2"><line x1="88" y1="84" x2="88" y2="100"/><line x1="275" y1="84" x2="275" y2="100"/><line x1="428" y1="84" x2="428" y2="100"/></g>
+      <g font-size="14" text-anchor="middle"><text x="88" y="120">電球</text><text x="88" y="140">約2800K</text><text x="275" y="120">晴れた日の太陽</text><text x="275" y="140">約5000K</text><text x="428" y="120">曇り空</text><text x="428" y="140">約6800K</text></g>
+    </svg>
+    <figcaption><span class="no">図4</span>数字はおおよその目安。同じ「白い光」に見えても、光源によって色はかなり違う。</figcaption>
+  </figure>
+  <p>人の目は、光の色が変わっても白いものを白く感じるように、自然に補正している。カメラはそうはいかないので、光の色に合わせて「どの色を白として写すか」を設定する。これがホワイトバランスだ。電球の部屋で撮った映像がオレンジっぽくなったり、日陰で撮った映像が青っぽくなったりするのは、ホワイトバランスが光に合っていないからだ。</p>
+  <p>場所を変えて撮った素材をつなぐと、カットごとに色味が飛ぶことがある。撮るときにホワイトバランスをそろえておくか、編集で色を合わせる必要がある。逆に、あえてオレンジ寄りや青寄りに振って、時間帯や気分を伝えることもできる。夕方の温かさや、夜の冷たさは、色温度でかなり表現できる。</p>

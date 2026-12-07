@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the multipage site from src/index.html (Japanese) and i18n/en/ (English).
+"""Build the multipage site from src/ (Japanese: index.html + chapters/<id>.html) and i18n/en/ (English).
 
     python3 tools/build.py
 
@@ -10,7 +10,7 @@ Writes, at the repository root (served by GitHub Pages):
   assets/site-ja.css, assets/site-en.css, assets/ja.js, assets/en.js, assets/search-ja.json, assets/search-en.json
   404.html, sitemap.xml, robots.txt
 Generated files are listed in tools/generated.txt; the next build removes them first.
-Edit src/index.html and i18n/en/, never the generated files.
+Edit src/index.html, src/chapters/ and i18n/en/, never the generated files.
 
 Each page carries its own title, description, canonical URL, hreflang, OGP and
 JSON-LD, and its content as plain HTML. The page script (assets/<lang>.js) then
@@ -21,7 +21,7 @@ import hashlib, html, json, os, re, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://movienote.net"
-OG_IMAGE = SITE + "/img/og/ogp-1.png"
+OG_IMAGE = {"ja": SITE + "/img/og/ogp-1.png", "en": SITE + "/img/og/ogp-en-1.png"}
 MANIFEST = os.path.join(ROOT, "tools", "generated.txt")
 LANGS = {"ja": {"base": "/", "locale": "ja_JP"}, "en": {"base": "/en/", "locale": "en_US"}}
 SPECIAL = ["troubles", "glossary", "about", "privacy"]
@@ -58,7 +58,9 @@ def esc(s):
 
 
 # ---------- 1. the two single-page sources ----------
-src_ja = read(os.path.join(ROOT, "src", "index.html"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from srcdoc import load_ja
+src_ja = load_ja()
 tmp = tempfile.mkdtemp()
 r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_en.py"), os.path.join(tmp, "en.html")],
                    capture_output=True, text=True)
@@ -93,7 +95,21 @@ def fix_links(h, base):
     h = re.sub(r'href="(?:\.\./)?#([a-z0-9-]+)"',
                lambda m: 'href="%s"' % ((base if not m.group(0).startswith('href="../') else "/") +
                                         ("" if m.group(1) == "top" else m.group(1) + "/")), h)
-    return re.sub(r'(src|href|poster)="(?:\.\./)?img/', r'\1="/img/', h)
+    h = re.sub(r'(src|href|poster)="(?:\.\./)?img/', r'\1="/img/', h)
+    return add_alt(h)
+
+
+def add_alt(h):
+    """Images in figures get alt text from the figure's label and their own caption label."""
+    def fig(m):
+        label = html.unescape(m.group(1))
+        def img(mi):
+            lb = re.search(r'<span class="lb">(.*?)</span>', h2[mi.end():mi.end() + 300])
+            t = label + ("：" if re.search(r"[\u3040-\u9fff]", label) else ": ") + strip_tags(lb.group(1)) if lb else label
+            return mi.group(0).replace('alt=""', 'alt="%s"' % esc(t), 1)
+        h2 = m.group(0)
+        return re.sub(r'<img [^>]*alt=""[^>]*>', img, h2)
+    return re.sub(r'<figure [^>]*aria-label="([^"]*)"[^>]*>.*?</figure>', fig, h, flags=re.S)
 
 
 # ---------- 2. render every page with the page script (node) ----------
@@ -229,7 +245,7 @@ def build_lang(d, other):
             head.append('<link rel="alternate" hreflang="x-default" href="%s">' % url("en", pid))
             og = [("og:type", typ), ("og:site_name", site_name + (" — " + site_sub if site_sub else "")),
                   ("og:title", title if pid == "top" else title.split(sep)[0]), ("og:description", desc),
-                  ("og:url", url(lang, pid)), ("og:image", OG_IMAGE), ("og:image:width", "1200"),
+                  ("og:url", url(lang, pid)), ("og:image", OG_IMAGE[lang]), ("og:image:width", "1200"),
                   ("og:image:height", "630"), ("og:locale", LANGS[lang]["locale"]),
                   ("og:locale:alternate", LANGS[other]["locale"])]
             head += ['<meta property="%s" content="%s">' % (k, esc(v)) for k, v in og]
@@ -244,7 +260,7 @@ def build_lang(d, other):
                     {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
             if typ == "article":
                 ld.append({"@context": "https://schema.org", "@type": "Article", "headline": flat[pid]["title"],
-                           "description": desc, "inLanguage": lang, "url": url(lang, pid), "image": OG_IMAGE,
+                           "description": desc, "inLanguage": lang, "url": url(lang, pid), "image": OG_IMAGE[lang],
                            "isPartOf": {"@type": "WebSite", "name": site_name, "url": url(lang, "top")},
                            "publisher": {"@type": "Organization", "name": site_name, "url": SITE + "/"}})
             for x in ld:
@@ -256,7 +272,7 @@ def build_lang(d, other):
         head.append('<link rel="stylesheet" href="%s">' % css_url)
         if d["after_style"]:
             head.append(d["after_style"])
-        page = ('<!DOCTYPE html>\n<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->\n'
+        page = ('<!DOCTYPE html>\n<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->\n'
                 '<html lang="%s">\n<head>\n%s\n</head>\n<body data-page="%s">\n<div id="app">%s</div>\n'
                 '<script src="%s"></script>\n</body>\n</html>\n') % (lang, "\n".join(head), pid, body, js_url)
         if pid == "404":

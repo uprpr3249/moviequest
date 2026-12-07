@@ -1,0 +1,75 @@
+  <p>音MADの音作りは、素材から音を切り出し、曲の旋律の高さとリズムに合わせて並べる作業だ。素材の声が楽器として気持ちよく鳴るかどうかは、この工程で決まる。切り出し方、音程の合わせ方、MIDIを使った並べ方、声で歌わせる方法、リズムへの合わせ方を順に見ていこう。</p>
+
+  <h2>使える音を切り出す</h2>
+  <p>素材から、曲の中で使う音を短く切り出す。<strong>音の頭は、鳴り始める直前で切る</strong>（図1）。頭の前に余分な無音や息が残っていると、拍の位置に置いても音が遅れて聞こえる。終わりは、波が鳴っている途中で切ると「プツッ」という小さなノイズが出るので、数ミリ秒ほどの短いフェードで消す。</p>
+  <figure class="fig" aria-label="素材の波形から音を切り出す位置。音の頭の直前で切り、終わりに短いフェードをかける。音の途中で切るとプツッというノイズが出る">
+    <svg viewBox="0 0 720 210" role="img">
+      <line x1="40" y1="90" x2="680" y2="90" stroke="#D9D9D9" stroke-width="1"/>
+      <path d="M40,90 L120,90 L124,84 L128,95 L132,88 L140,90 L180,90 L184,40 L190,140 L196,50 L202,132 L208,58 L214,124 L220,64 L226,118 L232,68 L238,112 L244,72 L250,108 L256,76 L262,104 L268,80 L274,100 L280,82 L286,98 L292,84 L298,96 L304,86 L310,94 L316,87 L322,93 L328,88 L334,92 L340,90 L420,90 L424,60 L430,122 L436,64 L442,116 L448,70 L454,110 L460,74 L466,106 L472,78 L478,102 L484,82 L490,98 L496,86 L502,94 L508,88 L514,92 L520,90 L680,90" fill="none" stroke="#000" stroke-width="1.5"/>
+      <rect x="176" y="30" width="170" height="120" fill="#32006A" opacity=".12"/>
+      <line x1="176" y1="24" x2="176" y2="156" stroke="#32006A" stroke-width="3"/>
+      <line x1="346" y1="24" x2="346" y2="156" stroke="#32006A" stroke-width="3"/>
+      <path d="M316,32 L346,88" fill="none" stroke="#32006A" stroke-width="2"/>
+      <line x1="452" y1="24" x2="452" y2="156" stroke="#BF0000" stroke-width="3" stroke-dasharray="6 4"/>
+      <g font-size="12"><text x="176" y="176">音の頭の直前で切る</text><text x="290" y="20" style="fill:#5C5C5C">終わりに短いフェード</text><text x="420" y="176" style="fill:#BF0000">音の途中で切るとプツッと鳴る</text></g>
+      <text x="40" y="200" font-size="12" style="fill:#5C5C5C">黒い線が声の波形。紫の範囲が切り出す音</text>
+    </svg>
+    <figcaption><span class="no">図1</span>音を切り出す位置。頭は、音が鳴り始める直前で切ると、拍に合わせたときに音の出だしがそろう。終わりは、波が鳴っている途中で切ると小さなノイズが出るので、短いフェードで消す。</figcaption>
+  </figure>
+  <p>同じ言葉が素材の中に何度も出てくるなら、一番はっきり聞こえるものを選ぶ。後ろにBGMや別の声が重なっている所は避ける。切り出した音は、言葉や役割ごとに名前を付けて1か所にまとめておくと、並べる作業が速くなる。</p>
+
+  <h2>音程を合わせる</h2>
+  <p>切り出した声の高さを、曲の旋律に合わせて変える。音の高さは半音ごとに決まっていて、半音1つ上げると周波数は約1.06倍、12上げる（1オクターブ上げる）と2倍になる（図2）。DAWの多くは、切った音ごとに「何半音上げる・下げる」を指定できる。</p>
+  <figure class="fig" aria-label="半音ごとに音の高さを上げたときの周波数の比。半音1つで約1.06倍、7つで約1.5倍、12で2倍になる">
+    <svg viewBox="0 0 720 240" role="img">
+      <rect x="80" y="110.0" width="36" height="70.0" fill="#32006A"/><rect x="124" y="105.8" width="36" height="74.2" fill="#9A9A9A"/><rect x="168" y="101.4" width="36" height="78.6" fill="#9A9A9A"/><rect x="212" y="96.8" width="36" height="83.2" fill="#9A9A9A"/><rect x="256" y="91.8" width="36" height="88.2" fill="#9A9A9A"/><rect x="300" y="86.6" width="36" height="93.4" fill="#9A9A9A"/><rect x="344" y="81.0" width="36" height="99.0" fill="#9A9A9A"/><rect x="388" y="75.1" width="36" height="104.9" fill="#00BFBF"/><rect x="432" y="68.9" width="36" height="111.1" fill="#9A9A9A"/><rect x="476" y="62.3" width="36" height="117.7" fill="#9A9A9A"/><rect x="520" y="55.3" width="36" height="124.7" fill="#9A9A9A"/><rect x="564" y="47.9" width="36" height="132.1" fill="#9A9A9A"/><rect x="608" y="40.0" width="36" height="140.0" fill="#32006A"/>
+      <line x1="70" y1="180" x2="660" y2="180" stroke="#000" stroke-width="1.5"/>
+      <g stroke="#9A9A9A" stroke-width="1"><line x1="142" y1="92" x2="142" y2="104"/><line x1="406" y1="62" x2="406" y2="73"/></g>
+      <g font-size="12" text-anchor="middle"><text x="98" y="198">0</text><text x="142" y="198">+1</text><text x="406" y="198">+7</text><text x="626" y="198">+12</text></g>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="98" y="102">1倍</text><text x="142" y="86">約1.06倍</text><text x="406" y="56">約1.5倍</text><text x="626" y="32">2倍</text></g>
+      <text x="70" y="226" font-size="13">上げる半音の数。棒の高さは、元の音に対する周波数の比</text>
+    </svg>
+    <figcaption><span class="no">図2</span>半音ごとの高さの変化。半音1つで周波数は約1.06倍になり、7つ上げると約1.5倍（完全5度）、12上げると2倍（1オクターブ）になる。紫が元の高さと1オクターブ上、水色が5度上。</figcaption>
+  </figure>
+  <p>セリフの声は、歌と違って高さが揺れている。言葉のうち、一番高さを感じる母音の部分（「あー」の「あ」の伸びた所）を基準にして、その高さが旋律の音に合うように上げ下げする。基準の高さが分からないときは、伴奏と一緒に鳴らし、半音ずつ動かして一番なじむ所を探す。</p>
+  <p>高さを大きく変えるほど、声の質も変わる。声には、口や喉の形で決まる響きの山（フォルマント）があり、高さと一緒にこれも動くと、上げたときに子どものような声、下げたときにこもった声になる。DAWの音程を変える機能には、フォルマントを元のまま保つ設定があるものが多い。<strong>元の高さに近い旋律に声を当てるのが、一番自然に聞こえる方法だ。</strong></p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/eTeRPYFK1TE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="誰でも出来る音MADの作り方~音声基礎編~(音合わせ、歌わせ方、シンセの作り方)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>誰でも出来る音MADの作り方~音声基礎編~(音合わせ、歌わせ方、シンセの作り方)（るくしあ）。音合わせ、歌わせ方、素材の声から音色を作る方法までを、作り手が自分の画面で説明している。<a class="yt" href="https://www.youtube.com/watch?v=eTeRPYFK1TE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>MIDIで旋律を打ち込んで並べる</h2>
+  <p>旋律が長くなると、1音ずつ耳で合わせるのは大変だ。そこで、先に曲の旋律をMIDI（音の高さと長さと位置を記録したデータ）で打ち込み、そのノートの位置と高さに合わせて素材の声を並べるやり方がよく使われる（図3）。耳コピで旋律を打ち込むのは時間がかかるが、一度打ち込めば、同じ旋律に別の素材を当て直すのも簡単になる。</p>
+  <figure class="fig" aria-label="MIDIのノートの位置と高さに合わせて、切り出した素材の声を並べたピアノロール">
+    <svg viewBox="0 0 720 220" role="img">
+      <rect x="90" y="40" width="560" height="26" fill="#F2F2F2"/><text x="80" y="58" font-size="12" text-anchor="end">ソ</text><rect x="90" y="66" width="560" height="26" fill="#fff"/><text x="80" y="84" font-size="12" text-anchor="end">ファ</text><rect x="90" y="92" width="560" height="26" fill="#F2F2F2"/><text x="80" y="110" font-size="12" text-anchor="end">ミ</text><rect x="90" y="118" width="560" height="26" fill="#fff"/><text x="80" y="136" font-size="12" text-anchor="end">レ</text><rect x="90" y="144" width="560" height="26" fill="#F2F2F2"/><text x="80" y="162" font-size="12" text-anchor="end">ド</text><line x1="90" y1="40" x2="90" y2="170" stroke="#9A9A9A" stroke-width="1.5"/><line x1="125" y1="40" x2="125" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="160" y1="40" x2="160" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="195" y1="40" x2="195" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="230" y1="40" x2="230" y2="170" stroke="#9A9A9A" stroke-width="1.5"/><line x1="265" y1="40" x2="265" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="300" y1="40" x2="300" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="335" y1="40" x2="335" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="370" y1="40" x2="370" y2="170" stroke="#9A9A9A" stroke-width="1.5"/><line x1="405" y1="40" x2="405" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="440" y1="40" x2="440" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="475" y1="40" x2="475" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="510" y1="40" x2="510" y2="170" stroke="#9A9A9A" stroke-width="1.5"/><line x1="545" y1="40" x2="545" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="580" y1="40" x2="580" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="615" y1="40" x2="615" y2="170" stroke="#D9D9D9" stroke-width="1"/><line x1="650" y1="40" x2="650" y2="170" stroke="#9A9A9A" stroke-width="1.5"/><rect x="92" y="147" width="66" height="20" fill="#32006A"/><path d="M96,157 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="162" y="147" width="66" height="20" fill="#32006A"/><path d="M166,157 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="232" y="95" width="66" height="20" fill="#32006A"/><path d="M236,105 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="302" y="69" width="66" height="20" fill="#32006A"/><path d="M306,79 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="372" y="43" width="136" height="20" fill="#32006A"/><path d="M376,53 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="512" y="95" width="66" height="20" fill="#32006A"/><path d="M516,105 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="582" y="121" width="66" height="20" fill="#32006A"/><path d="M586,131 l4,-6 l3,12 l3,-9 l3,6 l3,-3" fill="none" stroke="#fff" stroke-width="1.2"/>
+      <g font-size="12" style="fill:#5C5C5C"><text x="90" y="190">1拍目</text><text x="230" y="190">2拍目</text><text x="370" y="190">3拍目</text><text x="510" y="190">4拍目</text></g>
+      <text x="90" y="212" font-size="12" style="fill:#5C5C5C">縦が音の高さ、横が時間。紫の四角1つが、高さを合わせた素材の声1つ</text>
+    </svg>
+    <figcaption><span class="no">図3</span>MIDIで打ち込んだ旋律に、素材の声を当てはめる。ノートの位置に声の頭を置き、ノートの高さに声の音程を合わせる。ノートの長さより声が短いときは伸ばし、長いときは切る。</figcaption>
+  </figure>
+  <p>素材の声を、高さを変えて弾けるようにする方法もある。声をDAWのサンプラー（音を鍵盤に割り当てて鳴らす機能）に読み込むと、鍵盤を押した高さで声が鳴る。旋律だけでなく、和音や伴奏のフレーズも素材の声で鳴らせるので、原曲不使用の作品で伴奏を作るときに使われる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/580M51jzwa8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="REAPERとMIDIで音MADを作るチュートリアル" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>REAPERとMIDIで音MADを作るチュートリアル（ネオン）。REAPERで、打ち込んだMIDIのノートに合わせて素材の音を並べる手順。<a class="yt" href="https://www.youtube.com/watch?v=580M51jzwa8" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>声で歌わせる</h2>
+  <p>人力ボーカロイドでは、素材の声を1音ずつ切り、歌詞の音に並べ替えて歌わせる。歌詞の「き」「ら」「き」「ら」が必要なら、素材の中から「き」と「ら」をそれぞれ探して切り出す。同じ音が見つからないときは、子音と母音を別の言葉から取ってつなぐ（「き」の頭の子音と「あ」の母音を合わせて「か」を作る、など）。</p>
+  <p>並べたあとに、1音ずつ高さと長さを旋律に合わせる。歌の伸ばす所は、母音の真ん中を少し繰り返したり、伸ばす機能を使ったりして長くする。自然に歌っているように聞こえるまでには根気が要るが、うまくいくと、素材の人物が本当に歌っているように聞こえる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/pp74u_4Ic3g?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【音MAD解説】人力ボカロのやり方" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>【音MAD解説】人力ボカロのやり方（鳩ヶ谷）。素材の声を1音ずつ切って並べ、歌詞を歌わせる手順。<a class="yt" href="https://www.youtube.com/watch?v=pp74u_4Ic3g" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/m-hN8OUZUSk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【講座】比較的楽な歌わせ方について！【REAPER・Vocal Shifter】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【講座】比較的楽な歌わせ方について！【REAPER・Vocal Shifter】（彩音）。REAPERと音程を編集するソフトを組み合わせて、歌わせる手間を減らすやり方。<a class="yt" href="https://www.youtube.com/watch?v=m-hN8OUZUSk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>リズムに合わせる</h2>
+  <p>高さを合わせた音を、曲の拍に合わせて並べる。DAWでBPMを曲と同じにしておけば、拍や16分音符の目盛り（<span class="noterm">グリッド</span>）に音の頭を吸い付けて置ける。音MADは、あとで画をこの音の位置に合わせるので、ここで音の頭がそろっていると、画の作業もそろう。拍をフレームに直す考え方は<a href="#sound-2">4.2</a>で扱った。</p>
+  <p>すべてを<span class="noterm">グリッド</span>にぴったり置くと、機械的に聞こえることもある。打楽器に使う音は目盛りにそろえ、旋律に使う声は言葉の聞こえ方を優先して少し前後させる、というように使い分ける。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>音程を合わせたつもりでも、曲と並べると少しずれて聞こえることがある。1音ずつ伴奏と一緒に聞き、外れて聞こえる所だけを直す。半音の単位では合わないときは、セント（半音の100分の1）単位で細かく動かせる設定を使う。</p>
+  <p>素材の声が速すぎたり遅すぎたりして、ノートの長さに収まらないこともある。長さを変える機能で伸ばし縮みさせると、変えすぎた所で声がにじむ。そのときは、同じ言葉で長さの合う別の箇所を素材から探すほうが早い。</p>

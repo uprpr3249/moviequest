@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -30,14 +30,14 @@
 <meta property="og:title" content="Compositing (8G.8)">
 <meta property="og:description" content="A three-stage flow (layer and fix passes, add camera character, finish the color); fixing one object with ID; blur, glow, vignette and grain; compositing with…">
 <meta property="og:url" content="https://movienote.net/en/cg-8/">
-<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-en-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/en/"}, {"@type": "ListItem", "position": 2, "name": "Part 8: Genres", "item": "https://movienote.net/en/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/en/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "Compositing", "item": "https://movienote.net/en/cg-8/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Compositing", "description": "A three-stage flow (layer and fix passes, add camera character, finish the color); fixing one object with ID; blur, glow, vignette and grain; compositing with…", "inLanguage": "en", "url": "https://movienote.net/en/cg-8/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Compositing", "description": "A three-stage flow (layer and fix passes, add camera character, finish the color); fixing one object with ID; blur, glow, vignette and grain; compositing with…", "inLanguage": "en", "url": "https://movienote.net/en/cg-8/", "image": "https://movienote.net/img/og/ogp-en-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
 <link rel="stylesheet" href="/assets/site-en.css?v=738981ca67">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -70,7 +70,7 @@
   <h2>Adding camera character</h2>
   <p>A raw 3DCG render tends to look endlessly sharp and slick. Footage shot with a real camera has blur outside the focus, light bleeding around bright objects (glow), a vignette darkening the frame edges, color fringing (chromatic aberration) and fine grain. <strong>Adding these camera quirks a little at a time makes a 3DCG picture start to look like shot footage.</strong> Fig. 2 shows, step by step, adjusting the color and then adding light effects. Blur can be added at render time or in compositing using the depth pass.</p>
   <figure class="fig render" aria-label="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 Raw render</span></div><div class="shot"><img src="/img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 Adjust the color</span></div><div class="shot"><img src="/img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 Add light streaks</span></div><div class="shot"><img src="/img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 Add bloom. Done</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render: 1 Raw render"><span class="lb">1 Raw render</span></div><div class="shot"><img src="/img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render: 2 Adjust the color"><span class="lb">2 Adjust the color</span></div><div class="shot"><img src="/img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render: 3 Add light streaks"><span class="lb">3 Add light streaks</span></div><div class="shot"><img src="/img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Four stages adding color adjustment, light streaks and light bloom in turn to a raw render: 4 Add bloom. Done"><span class="lb">4 Add bloom. Done</span></div></div>
     <figcaption><span class="no">Fig. 2</span>Effects added one at a time to a single render in Blender's compositor. In 2, saturation is raised to strengthen the yellow of the walls and floor. In 3, thin light streaks extend from the lamps; in 4, light bleeds around the lamps and the ceiling looks bright and hazy. All four come from the same render, with no re-rendering.</figcaption>
   </figure>
   <p>But add too much and the effects are all anyone notices. Add them one at a time, compare with the effect switched off each time, and remove any effect you wouldn't miss. How to finish and how to spot overdoing it are covered in <a href="/en/composite-5/">"Finishing"</a> in the Compositing part.</p>

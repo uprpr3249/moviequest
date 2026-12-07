@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -48,7 +48,7 @@
   <h2>1枚の画を光の種類ごとに分ける</h2>
   <p>3DCGの物に当たった光は、物の表面の色として広く散る光（拡散）、つやのある所に光る反射、物そのものが光る発光、物に跳ね返って周りを照らす間接の光、といった種類に分けられる。レンダラーは、これらを別々の画像として書き出せる。</p>
   <figure class="fig render" aria-label="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図">
-    <div class="shots c3"><div class="shot"><img src="/img/blender/13b_diffuse.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">拡散</span></div><div class="shot"><img src="/img/blender/13b_glossy.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">反射</span></div><div class="shot"><img src="/img/blender/13b_emission.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">発光</span></div><div class="shot"><img src="/img/blender/13b_sum.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">3枚を足した結果</span></div><div class="shot"><img src="/img/blender/13b_ao.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">遮蔽（AO）</span></div></div>
+    <div class="shots c3"><div class="shot"><img src="/img/blender/13b_diffuse.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図：拡散"><span class="lb">拡散</span></div><div class="shot"><img src="/img/blender/13b_glossy.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図：反射"><span class="lb">反射</span></div><div class="shot"><img src="/img/blender/13b_emission.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図：発光"><span class="lb">発光</span></div><div class="shot"><img src="/img/blender/13b_sum.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図：3枚を足した結果"><span class="lb">3枚を足した結果</span></div><div class="shot"><img src="/img/blender/13b_ao.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の拡散、反射、発光のパスと、3枚を足した結果、遮蔽のパスを並べた図：遮蔽（AO）"><span class="lb">遮蔽（AO）</span></div></div>
     <figcaption><span class="no">図1</span>同じ場面を光の種類ごとに書き出した。拡散、反射、発光の3枚を足すと、4枚目の完成の画になる。遮蔽（AO）は物の隅や接する所を暗くするパスで、足すのではなく掛けて使う。どのパスをどう分けるか、何という名前で呼ぶかは、ソフトによって違う。</figcaption>
   </figure>
   <p>多くのレンダラーでは、光のパスを全部足すと、完成の画にほぼ戻るように作られている。足して戻るなら、足す前にどれか1枚だけを強めたり、色を変えたりできる。反射だけを少し強めて、金属のつやを出す。発光だけを明るくして、看板のネオンを目立たせる。<strong>レンダリングをやり直すと何分も何時間もかかる調整が、合成の段階なら数秒で試せる。</strong></p>
@@ -61,7 +61,7 @@
   <h2>色ではないパス：深度、法線、ID</h2>
   <p>パスには、光のかわりに情報を記録するものもある。</p>
   <figure class="fig render" aria-label="同じ場面の深度、法線、IDのパスを並べた図">
-    <div class="shots c3"><div class="shot"><img src="/img/blender/14b_depth.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">深度</span></div><div class="shot"><img src="/img/blender/14b_normal.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">法線</span></div><div class="shot"><img src="/img/blender/14b_id.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ID</span></div></div>
+    <div class="shots c3"><div class="shot"><img src="/img/blender/14b_depth.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の深度、法線、IDのパスを並べた図：深度"><span class="lb">深度</span></div><div class="shot"><img src="/img/blender/14b_normal.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の深度、法線、IDのパスを並べた図：法線"><span class="lb">法線</span></div><div class="shot"><img src="/img/blender/14b_id.webp" width="1600" height="900" loading="lazy" decoding="async" alt="同じ場面の深度、法線、IDのパスを並べた図：ID"><span class="lb">ID</span></div></div>
     <figcaption><span class="no">図2</span>図1と同じ場面の情報のパス。深度はカメラに近いほど白い。法線は面の向きを色で記録している。IDは物ごとに別の色で塗り分けて、合成で1つだけ選べるようにしたもの（この図の色は見やすく塗り直してある）。</figcaption>
   </figure>
   <p>深度のパスは、カメラからの距離を明るさで記録したものだ。これを使うと、奥ほど霧を濃くする、ピントの合う距離を後から決めてボケを付ける、といったことが合成でできる。法線のパスは、物の表面がどの方向を向いているかを色で記録したもので、合成の段階で光の当たり方を少し変えたいときに使える。</p>
@@ -75,7 +75,7 @@
   <p>3DCGを実写の映像に置く場合も、<a href="/composite-1/">6.1</a>の6つの項目（光の向き、明るさの幅、色味、ボケ、粒子、動き）がそのまま当てはまる。動きはカメラトラッキング（<a href="/composite-3/">6.3</a>）で実写のカメラに合わせ、光は撮影場所で撮った全方向の写真（HDRI）を3DCGの照明に使うと、実写と同じ向きと色の光を当てやすい。</p>
   <p>見落としやすいのが、3DCGの物が実写の床や机に落とす影だ。影がないと、物が宙に浮いて見える。3DCGの側で、床の形だけを持った見えない板を置き、そこに落ちる影だけを別のパスとして書き出す。その影のパスを実写の床に掛け合わせると、物が床に乗って見える。</p>
   <figure class="fig render" aria-label="実写の背景に置いた3DCGの胸像を、床の影なしとありで比べた図">
-    <div class="shots c2 wide"><div class="shot"><img src="/img/blender/16_no_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">影なし</span></div><div class="shot"><img src="/img/blender/16_with_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">影あり</span></div></div>
+    <div class="shots c2 wide"><div class="shot"><img src="/img/blender/16_no_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt="実写の背景に置いた3DCGの胸像を、床の影なしとありで比べた図：影なし"><span class="lb">影なし</span></div><div class="shot"><img src="/img/blender/16_with_catcher.webp" width="1200" height="675" loading="lazy" decoding="async" alt="実写の背景に置いた3DCGの胸像を、床の影なしとありで比べた図：影あり"><span class="lb">影あり</span></div></div>
     <figcaption><span class="no">図3</span>実写の駐車場の写真（HDRI）を背景と光に使い、3DCGの胸像を置いた。左は床に落ちる影がないので、像が宙に浮いて見える。右は見えない床に落ちた影だけを重ねたので、像が地面に乗って見える。</figcaption>
   </figure>
 

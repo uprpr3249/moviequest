@@ -1,0 +1,46 @@
+  <p>コンポジットは、書き出した画を重ねて仕上げる、3DCGの最後の工程だ。レンダーをそのまま完成にすることもできるが、パスを重ねて調整し、カメラで撮ったような手触りを足すと、画の印象は大きく変わる。合成の基本は合成編（<a href="#composite-4">6.4</a>、<a href="#composite-5">6.5</a>）に譲り、3DCGの作業の流れに沿って整理する。</p>
+
+  <h2>パスを重ねる流れ</h2>
+  <p>書き出したレンダーパスを、合成ソフトで重ねて画を仕上げる。BlenderのコンポジターやAfter Effects、DaVinci ResolveのFusionなどを使う。流れは、パスを重ねて直す、カメラらしさを足す、全体の色を仕上げる、の3段に分けると整理しやすい（図1）。光や反射のパスは足し、影のパスは掛け合わせて重ねる。考え方は合成編の<a href="#composite-4">「レンダーパス合成」</a>で扱っている。</p>
+  <figure class="fig" aria-label="3DCGのコンポジットの流れ。パスを重ねて直し、カメラらしさを足し、色を仕上げる">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="20" y="20" width="120" height="34"/><rect x="20" y="64" width="120" height="34"/><rect x="20" y="108" width="120" height="34"/><rect x="20" y="152" width="120" height="34"/></g>
+      <g font-size="13" text-anchor="middle"><text x="80" y="42">色と光のパス</text><text x="80" y="86">反射のパス</text><text x="80" y="130">ID</text><text x="80" y="174">深度</text></g>
+      <g stroke="#5C5C5C" stroke-width="1.5" fill="none"><path d="M140,37 L200,90"/><path d="M140,81 L200,95"/><path d="M140,125 L200,100"/><path d="M140,169 L200,105"/></g>
+      <g fill="#32006A"><rect x="200" y="70" width="110" height="56"/><rect x="340" y="70" width="110" height="56"/><rect x="480" y="70" width="110" height="56"/></g>
+      <g font-size="13" text-anchor="middle"><text style="fill:#fff" x="255" y="94">重ねる</text><text style="fill:#fff" x="255" y="112">直す</text><text style="fill:#fff" x="395" y="94">カメラらしさ</text><text style="fill:#fff" x="395" y="112">を足す</text><text style="fill:#fff" x="535" y="94">色を</text><text style="fill:#fff" x="535" y="112">仕上げる</text></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="310" y1="98" x2="336" y2="98"/><line x1="450" y1="98" x2="476" y2="98"/><line x1="590" y1="98" x2="616" y2="98"/></g>
+      <g fill="#5C5C5C"><polygon points="334,93 342,98 334,103"/><polygon points="474,93 482,98 474,103"/><polygon points="614,93 622,98 614,103"/></g>
+      <rect x="622" y="70" width="80" height="56" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <text x="662" y="102" font-size="13" text-anchor="middle">完成</text>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="255" y="148">反射だけ強める</text><text style="fill:#5C5C5C" x="255" y="164">1つの物だけ色を変える</text><text style="fill:#5C5C5C" x="395" y="148">ボケ、グロー</text><text style="fill:#5C5C5C" x="395" y="164">ビネット、グレイン</text><text style="fill:#5C5C5C" x="535" y="148">全体の色味</text><text style="fill:#5C5C5C" x="535" y="164">場面ごとにそろえる</text></g>
+      <text x="360" y="210" font-size="12" text-anchor="middle" style="fill:#5C5C5C">実写と合わせるときは、実写の映像を一番下に敷いてから重ねる</text>
+    </svg>
+    <figcaption><span class="no">図1</span>3DCGのコンポジットの流れ（このサイトの整理）。順番を守ると、どの段で何を直したかが分かりやすい。</figcaption>
+  </figure>
+
+  <h2>色と光を後から整える</h2>
+  <p>パスに分けておくと、反射だけを強める、特定の物の色だけを変える、といった調整を、レンダリングをやり直さずにできる。IDのパスで物を選び、その物だけを少し明るくして視線を集める、といった使い方もできる。1枚に何十分もかかる場面ほど、合成で直せる幅を残しておく価値は大きい。</p>
+
+  <h2>カメラらしさを足す</h2>
+  <p>3DCGのレンダーは、そのままだと、どこまでもくっきりして、つるつるに見えやすい。現実のカメラで撮った映像には、ピントの外のボケ、明るい物の周りの光のにじみ（グロー）、画面の端が暗くなるビネット、色のずれ（色収差）、細かい粒（グレイン）がある。<strong>こうしたカメラの癖を少しずつ足すと、3DCGの画が撮った映像のように見えてくる。</strong>図2は、色を整えてから光の効果を足していく様子を、段階で見せたものだ。ボケは、レンダーのときに付けることも、深度のパスを使って合成で付けることもできる。</p>
+  <figure class="fig render" aria-label="素のレンダーに、色の調整、光の筋、光のにじみを順に足した4段階">
+    <div class="shots c2"><div class="shot"><img src="img/blender/47_comp_step1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">1 素のレンダー</span></div><div class="shot"><img src="img/blender/47_comp_step2.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">2 色を整える</span></div><div class="shot"><img src="img/blender/47_comp_step3.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">3 光の筋（ストリーク）を足す</span></div><div class="shot"><img src="img/blender/47_comp_step4.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">4 光のにじみ（ブルーム）を足す。完成</span></div></div>
+    <figcaption><span class="no">図2</span>Blenderのコンポジターで、1枚のレンダーに処理を1つずつ足していった。2では彩度を上げて、壁と床の黄色を強めている。3では照明から細い光の筋が伸び、4では照明の周りに光がにじんで、天井が明るく霞んで見える。4つとも同じレンダーから作っていて、書き出し直しはしていない。</figcaption>
+  </figure>
+  <p>ただし、足しすぎると、今度は効果ばかりが目立つ。1つずつ足し、足すたびに外した状態と見比べて、なくても気にならない効果は外す。仕上げの考え方とやりすぎの見分け方は、合成編の<a href="#composite-5">「仕上げ」</a>で扱っている。</p>
+
+  <h2>実写と合わせる</h2>
+  <p>3DCGの物を実写の映像に合成する場合は、実写の光の向き、色、ボケ、ノイズ、カメラの動きに合わせる。カメラの動きは、合成編の<a href="#composite-3">「トラッキング」</a>で扱っているカメラトラッキングで読み取り、3DCGのカメラに写す。物が床に落とす影は、影だけを受け止める見えない床（シャドウキャッチャー）で書き出して重ねる（<a href="#composite-4">6.4</a>）。影がないと、物は宙に浮いて見える。</p>
+  <p>光を合わせるには、撮影した場所の周りを360度カメラで撮り、その画像をHDRI（<a href="#cg-6">8G.6</a>）として3DCGの空間に貼る方法がある。最後に、実写の一番暗い所と3DCGの一番暗い所の濃さ、ノイズの量をそろえる。ここがずれていると、どれだけ形と光が良くても、3DCGの物だけが浮いて見える。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/DRGGxYOIcGo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】初めてのVFX！モーショントラッキング〜コンポジット〜書き出しまで解説【VFX初心者向け】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【Blender】初めてのVFX！モーショントラッキング〜コンポジット〜書き出しまで解説【VFX初心者向け】（カサハラ CG）。実写の映像のカメラの動きを読み取り、3DCGを合成して書き出すまでを、Blenderだけで行っている。<a class="yt" href="https://www.youtube.com/watch?v=DRGGxYOIcGo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>書き出して、編集へ</h2>
+  <p>仕上げた連番画像は、編集ソフトで動画にまとめ、音や曲と合わせる。効果音と曲が入ると、同じ映像でも印象が大きく変わるので、音は最後まで後回しにせず、仮の音でもいいので早めに当てて見る。書き出しの設定や投稿先ごとの注意は、ほかのジャンルと同じだ（<a href="#vlog-6">8A.6</a>）。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>合成で調整できるからといって、3DCGの段階の作業を雑にすると、合成で直しきれないことがある。光の向きや形の問題は、3DCGの段階で直しておく。合成で直すのは、明るさや色の加減、効果の足し引きくらいにとどめる。</p>
+  <p>仕上げの色を、ずっと同じ場面だけ見て決めていると、目が慣れて色の偏りに気づかなくなる。場面を並べて見比べる、時間をおいて見直す、スマホなど別の画面でも見る、の3つを習慣にしておくと、全体の色がそろいやすい。</p>

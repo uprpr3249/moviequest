@@ -1,0 +1,51 @@
+  <p>モーショングラフィックスは場面が次々に切り替わるので、毎回画面がばらばらだと話の流れが途切れてしまう。前の場面の形や色、動きを引き継ぐことで、場面が変わっても1本の流れとして見せられる。形でつなぐ4つの型と、つなぎ方が伝える意味、動きの向きや長さを整理しよう。要素・動き・カメラの動きを引き継ぐ3つのつなぎ方は、文字PVの「文字を動かす」（<a href="#moji-5">8B.5</a>）の「場面をつなぐ」でも扱っているので合わせて読んでほしい。</p>
+
+  <h2>形でつなぐ4つの型</h2>
+  <p>モーショングラフィックスでよく使われるつなぎ方には、次のような型がある（図1）。1つ目は色の面で覆う方法で、丸や帯が広がって画面を埋め、その色がそのまま次の場面の背景になる。2つ目は寄って中に入る方法で、画面の中の小さな窓や形に寄っていき、その中が次の場面になる。3つ目は形を変える方法で、前の場面の四角が丸に変わり、その丸が次の場面の主役になる（<a href="#mg-4">8C.4</a>）。4つ目は形の中から見せる方法で、斜めの帯や図形の形をしたマスク（<a href="#composite-2">6.2</a>）が動き、その中から次の場面が現れる。</p>
+  <figure class="fig" aria-label="形でつなぐ4つの型。色の面で覆う、寄って中に入る、形を変える、形の中から見せる">
+    <svg viewBox="0 0 720 190" role="img">
+      <defs><clipPath id="mq-mgtr1"><rect x="20" y="40" width="155" height="87"/></clipPath></defs>
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="20" y="40" width="155" height="87"/><rect x="195" y="40" width="155" height="87"/><rect x="370" y="40" width="155" height="87"/><rect x="545" y="40" width="155" height="87"/></g>
+      <circle cx="97.5" cy="83.5" r="28" fill="#32006A"/>
+      <circle cx="97.5" cy="83.5" r="48" fill="none" stroke="#32006A" stroke-width="1.5" stroke-dasharray="4 3" clip-path="url(#mq-mgtr1)"/>
+      <rect x="250.5" y="71.1" width="44" height="24.8" fill="#32006A"/>
+      <g stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"><line x1="250.5" y1="71.1" x2="199" y2="44"/><line x1="294.5" y1="71.1" x2="346" y2="44"/><line x1="250.5" y1="95.9" x2="199" y2="123"/><line x1="294.5" y1="95.9" x2="346" y2="123"/></g>
+      <rect x="395.5" y="66.5" width="34" height="34" fill="#32006A"/>
+      <circle cx="482.5" cy="83.5" r="17" fill="#32006A"/>
+      <line x1="436" y1="83.5" x2="452" y2="83.5" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="459,83.5 450,78.5 450,88.5" fill="#5C5C5C"/>
+      <polygon points="637.5,40 700,40 700,127 607.5,127" fill="#32006A"/>
+      <line x1="614" y1="83.5" x2="594" y2="83.5" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="587,83.5 596,78.5 596,88.5" fill="#5C5C5C"/>
+      <g font-size="13" text-anchor="middle"><text x="97.5" y="152">色の面で覆う</text><text x="272.5" y="152">寄って中に入る</text><text x="447.5" y="152">形を変える</text><text x="622.5" y="152">形の中から見せる</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="97.5" y="172">広がって次の背景になる</text><text style="fill:#5C5C5C" x="272.5" y="172">窓の中が次の場面</text><text style="fill:#5C5C5C" x="447.5" y="172">四角が丸になって次へ</text><text style="fill:#5C5C5C" x="622.5" y="172">帯の向こうに次の場面</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>形でつなぐ4つの型（このサイトの整理）。どの型も図形の中心か境目を画面の真ん中に置いて描いている。実際の作品では、覆いながら形を変える、のように組み合わせることが多い。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/iTsm-DBjGtM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="トランジションについて学ぼう-シェイプアニメーション編-【AfterEffects/チュートリアル】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>トランジションについて学ぼう-シェイプアニメーション編-【AfterEffects/チュートリアル】（Putti Monkey Wrench）。図形の動きで画面を覆って場面を切り替えるトランジションを、作りながら説明している。<a class="yt" href="https://www.youtube.com/watch?v=iTsm-DBjGtM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>つなぎ方が伝える意味</h2>
+  <p><strong>つなぎ方を選ぶときは、2つの場面がどんな関係にあるかを考える。</strong>形を変えてつなぐと、前の場面のものが次の場面のものになった、という続きの関係が伝わる。寄って中に入ると、次の場面は前の場面の中身、くわしい話だ、と伝わる。色の面で覆う切り替えは話題をはっきり変えたいときに向く。同じ関係の場面には同じつなぎ方を使うと、見る人はつなぎ方だけで、話がどこへ進んだかをつかめるようになる。</p>
+
+  <h2>動きの向きをそろえる</h2>
+  <p>動きの向きがつなぎの前後でそろっていると、流れが途切れずに見える（図2）。右へ流れて抜けた形の後は、次の形も左から入って右へ進む。向きを急に逆にすると、そこで区切りが生まれる。章が変わる所のように、区切りを見せたいときは、あえて逆にする。作品全体で、話が進むときは右へ、戻るときは左へ、と決めておくと、見る人も向きで話の流れを読める。</p>
+  <figure class="fig" aria-label="つなぎの前後で動きの向きをそろえた例と、逆にした例">
+    <svg viewBox="0 0 720 220" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="170" y="30" width="120" height="67.5"/><rect x="330" y="30" width="120" height="67.5"/><rect x="170" y="130" width="120" height="67.5"/><rect x="330" y="130" width="120" height="67.5"/></g>
+      <g stroke="#9A9A9A" stroke-width="1.2" stroke-dasharray="4 3"><line x1="310" y1="24" x2="310" y2="104"/><line x1="310" y1="124" x2="310" y2="204"/></g>
+      <g fill="#32006A"><circle cx="250" cy="63.75" r="14"/><circle cx="370" cy="63.75" r="14"/><circle cx="250" cy="163.75" r="14"/><circle cx="410" cy="163.75" r="14"/></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="268" y1="63.75" x2="279" y2="63.75"/><line x1="388" y1="63.75" x2="399" y2="63.75"/><line x1="268" y1="163.75" x2="279" y2="163.75"/><line x1="392" y1="163.75" x2="381" y2="163.75"/></g>
+      <g fill="#5C5C5C"><polygon points="286,63.75 277,58.75 277,68.75"/><polygon points="406,63.75 397,58.75 397,68.75"/><polygon points="286,163.75 277,158.75 277,168.75"/><polygon points="374,163.75 383,158.75 383,168.75"/></g>
+      <g font-size="13" text-anchor="end" dominant-baseline="central"><text x="150" y="63.75">そろえる</text><text x="150" y="163.75">逆にする</text></g>
+      <g font-size="12" dominant-baseline="central"><text style="fill:#5C5C5C" x="470" y="63.75">続いて見える</text><text style="fill:#5C5C5C" x="470" y="163.75">そこで区切りに見える</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="230" y="20">前の場面</text><text style="fill:#5C5C5C" x="390" y="20">次の場面</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>点線がつなぎ目。上は前の場面で右へ抜けた丸に続いて、次の場面でも丸が左から右へ進む。下は、次の場面の丸が右から左へ戻る。矢印はどれも丸の進む側に置いている。</figcaption>
+  </figure>
+
+  <h2>つなぎの長さ</h2>
+  <p>つなぎにかける時間は見せたい場面の時間を削って作られる。つなぎが長いほど、場面そのものを見せる時間は短くなる。つなぎは前の場面の中身を見終わったあとに始め、次の場面の主役が落ち着いて見える所で終わるように長さを決める。曲に合わせる作品では、つなぎの真ん中、つまり画面が入れ替わる瞬間を、拍や小節の頭に合わせると、音と画が一緒に切り替わる（<a href="#sound-2">4.2</a>）。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>トランジションに凝りすぎると、つなぎの動きばかりが目立って本来見せたい画面が短くなってしまう。<strong>トランジションは見せたい画面を引き立てるためのものと考えて長さを決めたい。</strong>また、場面ごとに違う型を使って全体の統一感が崩れるのもよくある失敗だ。使う型は2〜3種類に絞り、どの関係の場面にどの型を使うかを決めておくとまとまって見える。</p>

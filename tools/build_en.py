@@ -15,7 +15,9 @@ Run alone: python3 tools/build_en.py OUT.html
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I = os.path.join(ROOT, "i18n", "en")
-s = open(os.path.join(ROOT, "src", "index.html"), encoding="utf-8").read()
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from srcdoc import load_ja
+s = load_ja()
 meta = json.load(open(os.path.join(I, "meta.json"), encoding="utf-8"))
 ui = json.load(open(os.path.join(I, "ui.json"), encoding="utf-8"))
 # per-part files: i18n/en/parts/<part>.json = {translated, articles:{id:{summary,outline}}, glossary:[...], tipfigs:{id:[[ja,en]]}}

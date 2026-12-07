@@ -1,0 +1,90 @@
+  <h2>動きはコマとコマの間で生まれる</h2>
+  <p><a href="#intro-1">0.1</a>で書いた通り、映像は静止画の連続だ。画編では1枚ずつの絵の良さを見てきたが、ここからは絵と絵の間、つまり1コマ目から2コマ目へ何がどれだけ変わるかに目を向ける。同じ絵を並べても、変化の付け方しだいで動きは重くも軽くも、気持ちよくもぎこちなくもなる。</p>
+  <p>0.1では、止めると崩れて見えるのに動かすと気持ちいいコマがあることにも触れた。そう感じられるのは、気持ちよさが1枚の絵そのものよりも、コマ同士の変化のほうにあるからだ。まずはその変化の組み立て方を見ていこう。</p>
+
+  <h2>動きを3つに分けて考える</h2>
+  <p>動きは、次の3つに分けて考えると整理しやすい。</p>
+  <ol>
+    <li>速さの変化：どこで速くなり、どこで遅くなり、どこで止まるか。次の章「<a href="#motion-2">イージング</a>」で詳しく扱う。</li>
+    <li>方向と軌道：どちらへ向かい、どんな線を描いて動くか。</li>
+    <li>タイミング：何コマかけて動くか。何と同時に、何より後に動くか。</li>
+  </ol>
+  <p>動きがぎこちないと感じたら、この3つのどれがずれているかを探すと、直す場所が見つけやすい。</p>
+
+  <h2>軌道は弧を描く</h2>
+  <p>腕を振るときも首を振るときも、ボールを投げるときも、生き物の動きや投げた物の動きはほとんどが関節や重力のせいで弧を描く。2点の間をまっすぐ結んで動かすと、機械が動いているように見えやすい。アニメーションの12原則でも、弧（アーク）は原則の一つに数えられている（12原則は「<a href="#motion-4">歴史：動きの原則</a>」で一覧にしている）。</p>
+  <figure class="fig" aria-label="同じ2点の間を、左は直線で、右は弧を描いて移動する玉の軌跡を、コマごとの位置で比べた図">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#00BF00">
+        <circle cx="50" cy="170" r="12" opacity=".25"/><circle cx="105" cy="148" r="12" opacity=".35"/><circle cx="160" cy="126" r="12" opacity=".45"/><circle cx="215" cy="104" r="12" opacity=".6"/><circle cx="270" cy="82" r="12" opacity=".75"/><circle cx="325" cy="60" r="12"/>
+        <circle cx="400" cy="170" r="12" opacity=".25"/><circle cx="441" cy="114" r="12" opacity=".35"/><circle cx="490" cy="76" r="12" opacity=".45"/><circle cx="545" cy="54" r="12" opacity=".6"/><circle cx="606" cy="48" r="12" opacity=".75"/><circle cx="675" cy="60" r="12"/>
+      </g>
+      <g fill="none" stroke="#D9D9D9" stroke-width="2"><line x1="50" y1="170" x2="325" y2="60"/><path d="M400 170 Q495 10 675 60"/></g>
+      <g font-size="16" text-anchor="middle"><text x="190" y="218">直線：まっすぐ結ぶ</text><text x="540" y="218">弧：曲線を描く</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>薄い玉ほど前のコマ。同じ始点と終点でも、弧を描くと、投げた物や振った手のような自然さが出る。直線はレールの上を動く機械のような印象になる。</figcaption>
+  </figure>
+  <p>文字が画面の端から滑り込んだり、図形がグリッドに沿って並び替わったりするように、機械らしさや整然とした感じを出したいときは直線を選ぶ。<strong>直線にするか弧にするかは、出したい印象に合わせて使い分ける。</strong></p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/I1_tZ9LhJD4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="7. Arcs - 12 Principles of Animation" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>7. Arcs - 12 Principles of Animation（AlanBeckerTutorials）。弧を描く動きと、まっすぐな動きの違いを、短いアニメで見せる（英語）。<a class="yt" href="https://www.youtube.com/watch?v=I1_tZ9LhJD4" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>予備動作とフォロースルー</h2>
+  <p>ボールを投げる前には、腕を一度後ろへ引く。止まった後も、髪や服は少し遅れて揺れる。動きの前の溜めを予備動作、止まった後の余韻をフォロースルーと呼ぶ。</p>
+  <p>予備動作があると、見る人は次に何が起きるかを一瞬早く察知でき、動きを見逃しにくい。溜めが長いほど、その後の動きは強く、速く感じられる。フォロースルーがあると、物に重さや柔らかさが感じられ、動きがぷつりと切れずに収まる。</p>
+  <figure class="fig" aria-label="四角形が右へ動く前に少し左へ下がり、右へ大きく動いて、止まる位置を少し行き過ぎてから戻る様子を、コマごとの位置で示した図">
+    <svg viewBox="0 0 720 200" role="img">
+      <line x1="30" y1="120" x2="690" y2="120" stroke="#D9D9D9" stroke-width="2"/>
+      <g fill="#00BF00">
+        <rect x="120" y="80" width="40" height="40" fill="none" stroke="#00BF00" stroke-width="2"/><rect x="70" y="80" width="40" height="40" opacity=".55"/>
+        <rect x="200" y="80" width="40" height="40" opacity=".3"/><rect x="340" y="80" width="40" height="40" opacity=".4"/><rect x="480" y="80" width="40" height="40" opacity=".5"/>
+        <rect x="620" y="80" width="40" height="40" opacity=".45"/><rect x="580" y="80" width="40" height="40"/>
+      </g>
+      <g stroke="#000" stroke-width="2" fill="none"><path d="M70 150 L70 160 L160 160 L160 150"/><path d="M190 150 L190 160 L530 160 L530 150"/><path d="M570 150 L570 160 L660 160 L660 150"/></g>
+      <g font-size="15" text-anchor="middle"><text x="115" y="184">予備動作（溜め）</text><text x="360" y="184">本体の動き</text><text x="615" y="184">行き過ぎて戻る</text></g>
+      <path d="M140 50 L80 50 M80 50 L88 44 M80 50 L88 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+      <path d="M220 50 L560 50 M560 50 L552 44 M560 50 L552 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+      <path d="M645 50 L595 50 M595 50 L603 44 M595 50 L603 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+    </svg>
+    <figcaption><span class="no">図2</span>右へ動く前に一度左へ下がり（予備動作）、止まる位置を少し行き過ぎてから戻る（次章で扱うオーバーシュート。止まり際の余韻としてフォロースルーと合わせて使われる）。枠だけの四角が動き出す前の位置。どちらも数コマで十分に伝わる。</figcaption>
+  </figure>
+  <p>1つの物の中でも、部分ごとに止まる時間をずらすと、さらに柔らかく見える。人が走って止まったとき、体が止まっても、髪や腕は少し遅れて止まる。モーショングラフィックスでも、四角形が止まった後に、中の文字や付属の線が数コマ遅れて止まるようにすると、1つの物としてのまとまりと重さが出る。</p>
+
+  <h2>動きの主役を1つにする</h2>
+  <p><a href="#visual-1">2.1</a>で、1つの画面に主役を1つ決めると書いた。動きにも同じことが言える。目は止まっているものより動いているものに引かれる。画面の中で同時にたくさんのものが動くと、どれを見ればいいか分からなくなる。</p>
+  <p>たくさんの要素を出すときは、出す順番を決めて、動き出しを少しずつずらす。<strong>ずらす順番が、見てほしい順番になる。</strong></p>
+  <figure class="fig" aria-label="3本の棒が同時に出てくる場合と、少しずつずれて出てくる場合を並べた動く図">
+    <svg viewBox="0 0 720 220" role="img">
+      <g fill="#00BF00">
+        <rect class="mv-in" x="40" y="40" width="260" height="30"/><rect class="mv-in" x="40" y="90" width="260" height="30"/><rect class="mv-in" x="40" y="140" width="260" height="30"/>
+        <rect class="mv-in mv-d1" x="420" y="40" width="260" height="30"/><rect class="mv-in mv-d2" x="420" y="90" width="260" height="30"/><rect class="mv-in mv-d3" x="420" y="140" width="260" height="30"/>
+      </g>
+      <g font-size="16" text-anchor="middle"><text x="170" y="210">同時に出る</text><text x="550" y="210">少しずつずらす</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>左は3本が一度に出るので、どれから見ればいいかの手がかりがない。右は上から順に出るので、目が上から下へ導かれる。動きを減らす設定にしている場合は、出そろった形だけを表示している。</figcaption>
+  </figure>
+  <p>止まっている時間も動きの一部だ。全部が動き続けていると、どこが大事な動きか分からなくなる。大事な動きの前後に、何も動かない時間を少し置くと、その動きが際立つ。</p>
+
+  <h2>止めると崩れるコマの役割</h2>
+  <p>速い動きを表すために、アニメでは、ブレた絵や、極端に引き伸ばした絵を1コマだけ入れることがある。止めて見ると崩れているが、流れの中では速さとして感じられる。実写のカメラでも、シャッターが開いている間に被写体が動けば、その軌跡がブレとして写る。モーショングラフィックスや3DCGでは、このブレを計算で付けるモーションブラーがある。</p>
+  <figure class="fig" aria-label="左から右へ動く玉のコマの並びで、真ん中の最も速いコマだけが横に長く引き伸ばされている図">
+    <svg viewBox="0 0 720 160" role="img">
+      <g fill="#00BF00">
+        <circle cx="60" cy="70" r="26" opacity=".35"/><circle cx="130" cy="70" r="26" opacity=".5"/>
+        <ellipse cx="300" cy="70" rx="110" ry="18" opacity=".75"/>
+        <circle cx="560" cy="70" r="26" opacity=".85"/><circle cx="640" cy="70" r="26"/>
+      </g>
+      <text x="300" y="140" font-size="16" text-anchor="middle">一番速いコマだけ、引き伸ばした形にする</text>
+    </svg>
+    <figcaption><span class="no">図4</span>このコマだけを止めて見ると、玉には見えない。前後のコマと続けて見ると、一瞬で大きく動いた速さとして受け取られる。</figcaption>
+  </figure>
+  <p>肝心なのは、その崩れが偶然ではなく、速さを伝えるために狙って置かれている点だ。0.1で触れた通り、崩れた1コマにもはっきりとした意図がある。</p>
+
+  <h2>実写では撮る前に動きを決める</h2>
+  <p>実写やVlogでは、被写体の動きを後から作り直すことは難しい。そのぶん、撮る前に動きを決めておく。人がどちらから画面に入り、どちらへ歩いて、どこで止まるか。手前から奥へ歩くのか、横切るのか。画面の外から入ってくるのか、最初から画面の中にいるのか。</p>
+  <p>同じ「歩く」でも、画面の端から入って中央で止まれば、そこに着いたことが伝わる。画面の中を横切って反対側へ抜ければ、通り過ぎていく途中の一場面に見える。動きの方向と、止まる位置を決めることは、実写での動きの設計になる。カメラ自体の動きは、3.3の「<a href="#motion-3">カメラワーク</a>」で扱う。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/myEGCd7r3OM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="スマホもOK！シネマティックな映像に一歩近づく おすすめの撮影テクニック5選" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>スマホもOK！シネマティックな映像に一歩近づく おすすめの撮影テクニック5選（JEMMA's style.）。被写体やカメラの動き方を、撮る前に決めておく例として。<a class="yt" href="https://www.youtube.com/watch?v=myEGCd7r3OM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>

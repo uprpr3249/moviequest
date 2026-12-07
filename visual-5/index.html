@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -51,7 +51,7 @@
   <h2>硬い光と柔らかい光</h2>
   <p>光には、向きのほかに質がある。質を決めるのは、被写体から見た光源の大きさだ。晴れた日の太陽や裸の電球のように、小さな光源から届く光は、影の境目がくっきりした硬い光になる。曇り空や、カーテン越しの窓のように、大きな面から届く光は、影の境目がなだらかにぼける柔らかい光になる。</p>
   <figure class="fig render" aria-label="同じ胸像を、小さな光源と大きな光源で照らして比べたレンダー2枚">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/02b_hard.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">硬い光（小さな光源）</span></div><div class="shot"><img src="/img/blender/02_soft.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">柔らかい光（大きな光源）</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/02b_hard.webp" width="720" height="900" loading="lazy" decoding="async" alt="同じ胸像を、小さな光源と大きな光源で照らして比べたレンダー2枚：硬い光（小さな光源）"><span class="lb">硬い光（小さな光源）</span></div><div class="shot"><img src="/img/blender/02_soft.webp" width="720" height="900" loading="lazy" decoding="async" alt="同じ胸像を、小さな光源と大きな光源で照らして比べたレンダー2枚：柔らかい光（大きな光源）"><span class="lb">柔らかい光（大きな光源）</span></div></div>
     <figcaption><span class="no">図1</span>光源の位置と明るさは同じで、大きさだけを変えた。左は明るい面と影の境目がくっきり分かれ、床に落ちる影も濃い。右は明るい所から暗い所へなだらかに移り、影もぼやける。</figcaption>
   </figure>
   <p>同じライトでも、白い布や紙越しに当てれば光源が大きくなって柔らかくなる。被写体に近づけても、被写体から見た光源が大きくなるので柔らかくなる。硬い光は緊張感や強さ、真昼の暑さを出しやすく、柔らかい光は穏やかさや親しみを出しやすい。人の顔を撮るときに柔らかい光がよく選ばれるのは、肌の凹凸の影が目立ちにくいからだ。</p>
@@ -75,13 +75,13 @@
     <figcaption><span class="no">図2</span>真上から見た三点照明の配置。キーで形を作り、フィルで影の濃さを決め、リムで輪郭を背景から切り離す。</figcaption>
   </figure>
   <figure class="fig render" aria-label="胸像にキーライトだけ、フィルを足した場合、リムも足した場合の3枚">
-    <div class="shots c3"><div class="shot"><img src="/img/blender/03b_key.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キーだけ</span></div><div class="shot"><img src="/img/blender/03b_key_fill.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル</span></div><div class="shot"><img src="/img/blender/03b_key_fill_rim.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">キー＋フィル＋リム</span></div></div>
+    <div class="shots c3"><div class="shot"><img src="/img/blender/03b_key.webp" width="720" height="900" loading="lazy" decoding="async" alt="胸像にキーライトだけ、フィルを足した場合、リムも足した場合の3枚：キーだけ"><span class="lb">キーだけ</span></div><div class="shot"><img src="/img/blender/03b_key_fill.webp" width="720" height="900" loading="lazy" decoding="async" alt="胸像にキーライトだけ、フィルを足した場合、リムも足した場合の3枚：キー＋フィル"><span class="lb">キー＋フィル</span></div><div class="shot"><img src="/img/blender/03b_key_fill_rim.webp" width="720" height="900" loading="lazy" decoding="async" alt="胸像にキーライトだけ、フィルを足した場合、リムも足した場合の3枚：キー＋フィル＋リム"><span class="lb">キー＋フィル＋リム</span></div></div>
     <figcaption><span class="no">図3</span>図2の配置で、ライトを1つずつ足した。キーだけだと影の側が暗く沈む。フィルを足すと影が和らぐ。リムを足すと頭や肩の輪郭が光り、背景から離れて見える。</figcaption>
   </figure>
   <p>三点照明のライトを毎回すべてそろえる必要はなく、ライトが1つしかなければキーライトの位置だけ決めればいい。<strong>まずはどこから光が来ているかを決めることから始める。</strong></p>
   <p>キーとフィルの明るさの比で、画の気分は大きく変わる。フィルを強くして影を薄くすると、画面全体が明るいハイキーになり、軽さや清潔さ、楽しさが出る。フィルを弱くするか無くして暗い部分を多く残すと、ローキーになり、緊張感や秘密めいた空気が出る。</p>
   <figure class="fig render" aria-label="同じ胸像のハイキーとローキーを並べたレンダー2枚">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/04_highkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ハイキー</span></div><div class="shot"><img src="/img/blender/04_lowkey.webp" width="720" height="900" loading="lazy" decoding="async" alt=""><span class="lb">ローキー</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/04_highkey.webp" width="720" height="900" loading="lazy" decoding="async" alt="同じ胸像のハイキーとローキーを並べたレンダー2枚：ハイキー"><span class="lb">ハイキー</span></div><div class="shot"><img src="/img/blender/04_lowkey.webp" width="720" height="900" loading="lazy" decoding="async" alt="同じ胸像のハイキーとローキーを並べたレンダー2枚：ローキー"><span class="lb">ローキー</span></div></div>
     <figcaption><span class="no">図4</span>同じ胸像でも、フィルライトの強さと背景の明るさで、受け取る気分が変わる。左はフィルを強くして背景も明るくしたハイキー、右はフィルをなくして背景を暗く落としたローキー。</figcaption>
   </figure>
   <figure class="ref">

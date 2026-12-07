@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -30,14 +30,14 @@
 <meta property="og:title" content="Lighting and camera (8G.6)">
 <meta property="og:description" content="Adding three-point lights one at a time; HDRIs and the sun; light size and color; adding atmosphere with fog; camera position and focal length; depth of field;…">
 <meta property="og:url" content="https://movienote.net/en/cg-6/">
-<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-en-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/en/"}, {"@type": "ListItem", "position": 2, "name": "Part 8: Genres", "item": "https://movienote.net/en/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/en/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "Lighting and camera", "item": "https://movienote.net/en/cg-6/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Lighting and camera", "description": "Adding three-point lights one at a time; HDRIs and the sun; light size and color; adding atmosphere with fog; camera position and focal length; depth of field;…", "inLanguage": "en", "url": "https://movienote.net/en/cg-6/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Lighting and camera", "description": "Adding three-point lights one at a time; HDRIs and the sun; light size and color; adding atmosphere with fog; camera position and focal length; depth of field;…", "inLanguage": "en", "url": "https://movienote.net/en/cg-6/", "image": "https://movienote.net/img/og/ogp-en-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
 <link rel="stylesheet" href="/assets/site-en.css?v=738981ca67">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -59,7 +59,7 @@
   <h2>Adding atmosphere</h2>
   <p>By default, 3DCG space is perfectly clear, like a vacuum. In reality, distant things look hazier, and light coming through a window shows up as shafts in the dust in the air. Adding a thin fog (volume) to the space makes distant things slightly paler, adding depth (Fig. 1), and makes light shafts visible. But it's heavy to calculate, so weigh it against render time (<a href="/en/cg-7/">8G.7</a>).</p>
   <figure class="fig render" aria-label="Comparing an outdoor scene without fog and with a thin fog added">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/41_nofog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">No fog</span></div><div class="shot"><img src="/img/blender/41_fog.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Thin fog added</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/41_nofog.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Comparing an outdoor scene without fog and with a thin fog added: No fog"><span class="lb">No fog</span></div><div class="shot"><img src="/img/blender/41_fog.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Comparing an outdoor scene without fog and with a thin fog added: Thin fog added"><span class="lb">Thin fog added</span></div></div>
     <figcaption><span class="no">Fig. 1</span>On the right, a thin fog (volume) was added to the space. The more distant the mountains, the whiter and hazier they get, making the difference in distance between the statue in front, the trees in the middle and the mountains behind clear. It's thin enough that objects in front barely change.</figcaption>
   </figure>
   <figure class="ref">
@@ -71,14 +71,14 @@
   <p>The camera's position and height change how the subject looks. Looking up from low makes it look big and strong; looking down from high makes it look small. The lens's focal length matters too: to frame something at the same size, a wider lens has to get closer, so perspective looks stronger, and a longer lens stays farther away, so perspective looks weaker. <strong>Choosing focal lengths and heights that real cameras use tends to give a familiar, natural picture.</strong> Start at human eye level and around 35–50mm, and depart from that only when you have a reason.</p>
   <p>You can also try out these camera positions and lenses in 3DCG before a live-action shoot (previs, <a href="/en/cg-1/">8G.1</a>). 3DCG cameras can be set to the same sensor size and focal length as real cameras, so the picture you decide in 3DCG can serve directly as a guide for the shoot.</p>
   <figure class="fig render" aria-label="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm">
-    <div class="shots c3 wide"><div class="shot"><img src="/img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">18mm</span></div><div class="shot"><img src="/img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">50mm</span></div><div class="shot"><img src="/img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">135mm</span></div></div>
+    <div class="shots c3 wide"><div class="shot"><img src="/img/blender/28_lens_18mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm: 18mm"><span class="lb">18mm</span></div><div class="shot"><img src="/img/blender/28_lens_50mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm: 50mm"><span class="lb">50mm</span></div><div class="shot"><img src="/img/blender/28_lens_135mm.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Three renders with the statue at the same size, shot at focal lengths of 18mm, 50mm and 135mm: 135mm"><span class="lb">135mm</span></div></div>
     <figcaption><span class="no">Fig. 2</span>Shot with the camera distance changed so the statue stays the same size. With the 18mm wide angle, the trees and mountains behind look small and far away; with the 135mm telephoto, they loom large. 50mm gives the familiar look in between.</figcaption>
   </figure>
 
   <h2>Blur (depth of field)</h2>
   <p>By default, a 3DCG camera has everything in focus from front to back. With a real camera, things blur the farther they are from the focus distance. The range that appears in focus is called depth of field, and it gets narrower the smaller the f-number (aperture), the longer the focal length, and the closer the subject. Focus on what you want to show and blur the foreground and background a little, and the eye naturally goes to it (Fig. 3).</p>
   <figure class="fig render" aria-label="The same scene rendered at f-numbers of 0.1 and 1">
-    <div class="shots c2 wide"><div class="shot"><img src="/img/blender/51_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/0.1</span></div><div class="shot"><img src="/img/blender/51_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">f/1</span></div></div>
+    <div class="shots c2 wide"><div class="shot"><img src="/img/blender/51_dof_f0_1.webp" width="1200" height="675" loading="lazy" decoding="async" alt="The same scene rendered at f-numbers of 0.1 and 1: f/0.1"><span class="lb">f/0.1</span></div><div class="shot"><img src="/img/blender/51_dof_f1.webp" width="1200" height="675" loading="lazy" decoding="async" alt="The same scene rendered at f-numbers of 0.1 and 1: f/1"><span class="lb">f/1</span></div></div>
     <figcaption><span class="no">Fig. 3</span>A scene of a glowing orb floating above a hand, rendered with only the f-number changed, keeping the focus point and focal length (18mm) the same. At f/0.1, the glass shards and fine particles behind melt into blur, leaving only the hand and orb as shapes. At f/1, the shards and fine particles behind become visible. Wide lenses like 18mm normally blur little, but a 3DCG camera can be set to extreme values like f/0.1 that no real lens has.</figcaption>
   </figure>
   <p>The amount of blur changes with the size of things. Getting very close to a small object blurs a lot, so match object sizes to reality (<a href="/en/cg-2/">8G.2</a>). If sizes are arbitrary, even a plausible f-number gives an unnatural, miniature-like blur.</p>

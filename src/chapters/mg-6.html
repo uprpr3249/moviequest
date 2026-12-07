@@ -1,0 +1,80 @@
+  <p>音と画面の仕上げ、書き出しについてまとめる。並びとしては最後に置いたが、実際のモーショングラフィックス制作では音が先にあることがほとんどだ。BGMやナレーションを先に決め（曲の探し方は「コンテとスタイルフレーム」（<a href="#mg-2">8C.2</a>）を参照）、映像はその音に合わせて作り、効果音だけ動きができてから足して整えることが多い。音の置き方や効果音に加え、モーションブラー、色と質感、グラデーションの段差対策、納品形式まで押さえておく。</p>
+
+  <h2>音を先に決める</h2>
+  <p>モーショングラフィックスの多くは、音に合わせて映像を作る。仕事では、使う曲やナレーションの原稿と録音が先に渡されるか、最初に決めることがほとんどだ。<strong>音が決まると、尺、場面の区切り、どこで何が動くかが決まる。</strong>映像を作ってから曲を探すと、動きの区切りと曲の区切りがずれ、合わせるために動きを作り直すことになる。</p>
+  <p>作り始める前に、音を作業の画面に読み込み、拍や小節の頭、ナレーションの言葉の区切りにマーカー（目印）を打っておく。動きのキーフレームは、そのマーカーを見ながら置いていく。ナレーションの録音がまだなら、原稿を読み上げた仮の声で始め、本番の声に差し替えたら区切りを合わせ直す。アニマティック（<a href="#mg-2">8C.2</a>）の段階から、この音を付けておく。</p>
+
+
+  <h2>拍と言葉に合わせる</h2>
+  <p>BGMが中心の作品では、動きの区切りを拍に合わせると、画と音が一体に感じられる。形が止まる瞬間、場面が入れ替わる瞬間を、拍や小節の頭に置く。曲が盛り上がる所では動きを増やし、静かになる所では動きを減らす。1拍が何フレームになるかの計算と、合わせる所と外す所の選び方は、音編の「タイミングと音ハメ」（<a href="#sound-2">4.2</a>）で扱った。説明動画ではナレーションが主役になるので、図や文字は、その言葉が読まれる瞬間に出す。BGMは小さめにして、言葉の邪魔をしない音量にする（<a href="#sound-3">4.3</a>）。</p>
+
+  <h2>あとから効果音を足す</h2>
+  <p>効果音は、曲や声に合わせて動きを付けたあとに足すことが多い。形が出る、弾む、消える、つながる瞬間に、短い効果音を付けると、形に重さや手触りが出る。空気を切るような「シュッ」は速く動く形に、軽い「ポン」は小さな丸が現れる所に、低い「ドン」は大きな形が着地する所に合わせる、というように、音の高さと重さを形の大きさと速さにそろえる。大きな形に高く軽い音を付けると、見た目と音の重さが食い違って見える。どんな音を、どこに足すかの考え方は音編の「雰囲気と沈黙」（<a href="#sound-4">4.4</a>）で扱った。</p>
+  <p>効果音には強弱を付ける（図1）。<strong>一番見せたい動きに一番強い音を付け、小さな動きには控えめな音を付けるか、何も付けない。</strong>全部の動きに同じ強さの音を付けると、どれが大事な動きかが音から分からなくなる。</p>
+  <figure class="fig" aria-label="拍、動き、効果音を並べたタイムライン。一番見せたい動きに強い音、小さな動きに控えめな音、付けない動きもある">
+    <svg viewBox="0 0 720 230" role="img">
+      <g font-size="13" text-anchor="end" dominant-baseline="central"><text x="62" y="50">拍</text><text x="62" y="96">動き</text><text x="62" y="160">効果音</text></g>
+      <line x1="80" y1="50" x2="680" y2="50" stroke="#D9D9D9" stroke-width="1.5"/>
+      <g stroke="#5C5C5C" stroke-width="2"><line x1="80" y1="42" x2="80" y2="58"/><line x1="155" y1="42" x2="155" y2="58"/><line x1="230" y1="42" x2="230" y2="58"/><line x1="305" y1="42" x2="305" y2="58"/><line x1="380" y1="42" x2="380" y2="58"/><line x1="455" y1="42" x2="455" y2="58"/><line x1="530" y1="42" x2="530" y2="58"/><line x1="605" y1="42" x2="605" y2="58"/><line x1="680" y1="42" x2="680" y2="58"/></g>
+      <g stroke="#9A9A9A" stroke-width="1" stroke-dasharray="3 3"><line x1="155" y1="58" x2="155" y2="180"/><line x1="230" y1="58" x2="230" y2="180"/><line x1="380" y1="58" x2="380" y2="180"/><line x1="530" y1="58" x2="530" y2="180"/><line x1="605" y1="58" x2="605" y2="180"/><line x1="680" y1="58" x2="680" y2="180"/></g>
+      <g fill="#32006A"><polygon points="155,86 165,96 155,106 145,96"/><polygon points="230,86 240,96 230,106 220,96"/><polygon points="380,80 396,96 380,112 364,96"/><polygon points="530,86 540,96 530,106 520,96"/><polygon points="605,86 615,96 605,106 595,96"/><polygon points="680,86 690,96 680,106 670,96"/></g>
+      <line x1="80" y1="180" x2="680" y2="180" stroke="#5C5C5C" stroke-width="1.5"/>
+      <g fill="#BF00BF"><rect x="147" y="166" width="16" height="14"/><rect x="222" y="166" width="16" height="14"/><rect x="368" y="130" width="24" height="50"/><rect x="522" y="166" width="16" height="14"/><rect x="597" y="166" width="16" height="14"/></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="192.5" y="204">小さな動き：控えめ</text><text style="fill:#5C5C5C" x="380" y="204">一番見せたい動き：強い音</text><text style="fill:#5C5C5C" x="567.5" y="204">小さな動き：控えめ</text><text style="fill:#5C5C5C" x="680" y="204">付けない</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>拍、動き、効果音を並べたタイムライン。◆が動きの瞬間、紫の棒の高さが効果音の強さ。どの動きも拍の上に置き、効果音は動きの瞬間にそろえている。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/duryIPdNVY8?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="How To Edit Sounds Effects To Motion Graphics | Tutorial" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>How To Edit Sounds Effects To Motion Graphics | Tutorial（SonduckFilm）。モーショングラフィックスの動きに、効果音を選んで合わせていく手順を見せている。英語。<a class="yt" href="https://www.youtube.com/watch?v=duryIPdNVY8" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/rzOkHC5tZyA?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Basic SOUND DESIGN for Animation in 90 sec (types of sounds, keywords, websites)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>Basic SOUND DESIGN for Animation in 90 sec (types of sounds, keywords, websites)（Kristina ExplainersEasy）。アニメーションに付ける音の種類と、効果音を探すときの言葉を90秒でまとめている。英語。<a class="yt" href="https://www.youtube.com/watch?v=rzOkHC5tZyA" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>モーションブラー</h2>
+  <p>速く動く形の軌跡を、少しぼかして残す効果をモーションブラーと呼ぶ。実際のカメラで速い物を撮ると、シャッターが開いている間に物が動くので、自然にぶれが写る。コンピューターで作る図形にはこのぶれがないので、速い動きがカクカクと飛んで見えることがある。モーションブラーを入れると、動きがなめらかにつながって見える。</p>
+  <p>ぶれの量は実写の180度シャッター（<a href="#vlog-3">8A.3</a>）と同じ考え方で決められる。多くのソフトでは、シャッターの開く角度を設定でき、180度にすると実写に近い量になる。ただし、細い線や小さな文字は、ぶれると読めなくなる。読ませたい形は、止まり際にぶれが残らないように、減速して止めておく。</p>
+
+  <h2>色と質感の仕上げ</h2>
+  <p>最後に、全体の色味と明るさの差を整え、必要なら粒子（グレイン）やノイズ、光のにじみ（グロー）などの質感を加える。平らな色の図形だけの画面は、質感を少し足すと、印刷物や紙のような手触りが出る。質感は作品を通して1種類にそろえ、文字にも図形にも同じものをかける。考え方は文字PVの「背景と仕上げ」（<a href="#moji-6">8B.6</a>）、何のためにかけるか、やりすぎをどう見分けるかは合成編の「仕上げ」（<a href="#composite-5">6.5</a>）で扱っている。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/_adsiabGQNo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CG感を消す。グレインの効果的な使い方【After Effects】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>CG感を消す。グレインの効果的な使い方【After Effects】（STUDIO PEAR by リーススケ）。コンピューターで作った画面に粒子を足して、平らな見た目をやわらげる使い方を説明している。<a class="yt" href="https://www.youtube.com/watch?v=_adsiabGQNo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/XC7NjTOKGyw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【After Effects チュートリアル】ノイズの質感を作る" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【After Effects チュートリアル】ノイズの質感を作る（IEMON. TV (3DCG、モーショングラフィックス)）。図形や背景にノイズの質感を加える作り方を紹介している。<a class="yt" href="https://www.youtube.com/watch?v=XC7NjTOKGyw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>グラデーションの段に気をつける</h2>
+  <p>モーショングラフィックスでは、色が少しずつ変わるグラデーションの背景がよく使われる。なだらかなはずのグラデーションに、等高線のような段が見えてしまうことがあり、これをバンディングと呼ぶ（図2）。色の変化がゆるやかで、使える色の段階が足りないときに起きやすい。作業中の画面ではなめらかでも、書き出して圧縮されると段が出ることも多い。</p>
+  <p>段を目立たなくするには、グラデーションの上にごく細かい粒子やノイズを薄く重ねる方法がよく使われる。色の境目が粒で細かく混ざり、段が見えにくくなる。作業のときの色の細かさ（ビット数）を上げられるソフトなら、上げておくのも一つの方法だ。書き出したら、暗い背景のグラデーションの所を投稿先の画質で見て、段が出ていないかを確かめる。</p>
+  <figure class="fig" aria-label="段の見えるグラデーションと、細かい粒を重ねたなめらかなグラデーションの比較">
+    <svg viewBox="0 0 720 200" role="img">
+      <defs>
+        <linearGradient id="mq-mggrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#32006A"/><stop offset="1" stop-color="#E8E0F0"/></linearGradient>
+        <filter id="mq-mgnoise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0" intercept=".22"/></feComponentTransfer></filter>
+      </defs>
+      <g><rect x="30" y="30" width="38.75" height="100" fill="#32006A"/><rect x="68.75" y="30" width="38.75" height="100" fill="#4C207D"/><rect x="107.5" y="30" width="38.75" height="100" fill="#664090"/><rect x="146.25" y="30" width="38.75" height="100" fill="#8060A3"/><rect x="185" y="30" width="38.75" height="100" fill="#9A80B7"/><rect x="223.75" y="30" width="38.75" height="100" fill="#B4A0CA"/><rect x="262.5" y="30" width="38.75" height="100" fill="#CEC0DD"/><rect x="301.25" y="30" width="38.75" height="100" fill="#E8E0F0"/></g>
+      <rect x="30" y="30" width="310" height="100" fill="none" stroke="#000" stroke-width="1.5"/>
+      <rect x="380" y="30" width="310" height="100" fill="url(#mq-mggrad)"/>
+      <rect x="380" y="30" width="310" height="100" filter="url(#mq-mgnoise)"/>
+      <rect x="380" y="30" width="310" height="100" fill="none" stroke="#000" stroke-width="1.5"/>
+      <g font-size="13" text-anchor="middle"><text x="185" y="156">段が見える（バンディング）</text><text x="535" y="156">細かい粒を重ねる</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="185" y="176">色の段階が足りず、境目が線に見える</text><text style="fill:#5C5C5C" x="535" y="176">境目が粒で混ざり、段が見えにくい</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>左は、わかりやすいように段を8つに強調した。実際のバンディングはもっと細かい段で、暗い色や彩度の低い色のグラデーションで目立ちやすい。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/5h2lg7iO_SE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="How To Remove Colour Banding In Your After Effects Gradients" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画5</span>How To Remove Colour Banding In Your After Effects Gradients（Motion Caddy）。After Effectsのグラデーションに出る段を、設定とノイズで目立たなくする方法を説明している。英語。<a class="yt" href="https://www.youtube.com/watch?v=5h2lg7iO_SE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>書き出しと納品</h2>
+  <p>書き出しは投稿先が勧める解像度、fps、ビットレートを目安にする（<a href="#vlog-6">8A.6</a>）。細い線、小さな文字、細かいグラデーションは圧縮で崩れやすいので、書き出したあとに、投稿先の画質で一度見て確かめる。</p>
+  <p>仕事では、同じ映像を何種類かの形で納めることが多い。15秒と30秒の版、横型と縦型の版、繰り返し流すためのループの版などだ（<a href="#mg-1">8C.1</a>）。ロゴのアニメーションや画面に重ねる文字のように、ほかの映像に重ねて使う素材は、背景を透明にしたまま書き出す。透明の情報（アルファチャンネル、<a href="#composite-1">6.1</a>）を持てる形式でないと、透明だった所が黒や白で埋まるので、納める形式を先に確かめておく。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>音が決まる前に動きを作り込むと、あとで曲や声に合わせて全部ずらす羽目になる。仮の音でもいいので、音を先に置いてから動かし始めたい。また、効果音をすべての動きに付けるとうるさくなるので、一番見せたい動きに強い音を当て、ほかは控えめにするか省く。仕上げの効果を重ねるほど編集中の再生も書き出しも重くなるため、作業中は質感やモーションブラーを切っておき、確認するときだけオンにするとタイミングを調整しやすい。</p>

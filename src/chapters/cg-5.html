@@ -1,0 +1,56 @@
+  <p>アニメーションは、物やキャラクターに動きを付ける工程だ。3DCGでは、コマを1枚ずつ描く代わりに、要所のポーズを記録し、その間をソフトに計算させて動かす。手描きより手軽に滑らかな動きが作れる一方で、任せきりにすると重さのない、機械のような動きになりやすい。</p>
+
+  <h2>キーフレームとグラフエディタ</h2>
+  <p>3DCGのアニメーションも、ある時点のポーズや位置をキーフレームとして記録し、その間をソフトに補間させて作る。グラフエディタでは、位置や回転の値が時間とともにどう変わるかが曲線で表示される（図1）。曲線の傾きが速さで、傾きが急な所ほど速く動いている。曲線の形を変えると、同じ2つのポーズの間でも、動きの印象ががらりと変わる。考え方は動き編の「イージング」（<a href="#motion-2">3.2</a>）で扱っている。</p>
+  <figure class="fig" aria-label="グラフエディタの曲線の3つの例。直線、ゆっくり出てゆっくり止まる曲線、行きすぎて戻る曲線">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="1.5"><line x1="40" y1="200" x2="220" y2="200"/><line x1="40" y1="40" x2="40" y2="200"/><line x1="270" y1="200" x2="450" y2="200"/><line x1="270" y1="40" x2="270" y2="200"/><line x1="500" y1="200" x2="680" y2="200"/><line x1="500" y1="40" x2="500" y2="200"/></g>
+      <polyline points="50,190 210,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <path d="M280,190 C340,190 380,60 440,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <path d="M510,190 C560,190 580,30 625,40 C650,46 655,62 670,60" fill="none" stroke="#32006A" stroke-width="3"/>
+      <line x1="500" y1="60" x2="680" y2="60" stroke="#9A9A9A" stroke-width="1" stroke-dasharray="4 3"/>
+      <g fill="#BF0000"><circle cx="50" cy="190" r="5"/><circle cx="210" cy="60" r="5"/><circle cx="280" cy="190" r="5"/><circle cx="440" cy="60" r="5"/><circle cx="510" cy="190" r="5"/><circle cx="670" cy="60" r="5"/></g>
+      <g font-size="14" text-anchor="middle"><text x="130" y="228">直線：一定の速さ</text><text x="360" y="228">ゆっくり出て、ゆっくり止まる</text><text x="590" y="228">行きすぎて戻る</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="248">機械的に見える</text><text style="fill:#5C5C5C" x="360" y="248">補間の初期の形に近い</text><text style="fill:#5C5C5C" x="590" y="248">止まる所に勢いが出る</text></g>
+      <text x="30" y="34" font-size="11" style="fill:#5C5C5C">位置</text><text x="214" y="216" font-size="11" style="fill:#5C5C5C">時間</text>
+    </svg>
+    <figcaption><span class="no">図1</span>グラフエディタで見た、同じ2点（赤い点）の間の3種類の動き。横が時間、縦が位置。右は、止まる位置（点線）を一度通りすぎてから戻っている。</figcaption>
+  </figure>
+
+  <h2>ポーズから作る</h2>
+  <p>キャラクターの動きは、いきなり滑らかに作ろうとせず、段階を分けて作ることが多い。最初は、動きの中で一番大事なポーズだけを置く（ブロッキング）。ジャンプなら、しゃがむ、伸び上がる、一番高い所、着地、の4つくらいだ。この段階では補間を切って、ポーズからポーズへパッと切り替わるようにしておくと、ポーズの良し悪しとタイミングだけに集中できる。</p>
+  <p>ポーズとタイミングに納得したら、補間を戻して間をつなぎ、つながりの悪い所にポーズを足していく。最後に、指先や髪の揺れ、まばたきなどの細部を足して仕上げる。12原則でいう「ポーズ・トゥ・ポーズ」の作り方を、3DCGの道具で行う形だ。</p>
+
+  <h2>重さを感じさせる</h2>
+  <p>3DCGの動きは、補間に任せると、重さのない、ふわふわした動きになりやすい。ソフトの補間は、どのキーフレームの間も同じようになだらかにつなごうとするからだ。重い物はゆっくり動き出して、止まるときは短く強く止まる。着地の瞬間には少し沈み込み、そこから戻る。軽い物は動き出しが速く、止まった後も少し揺れが残る。<strong>重さは、動いている途中より、動き出しと止まり方に出る。</strong>グラフエディタで、出だしと止まりの曲線を見比べながら調整する。</p>
+
+  <h2>アニメーションの12原則から使えるもの</h2>
+  <p>1987年にジョン・ラセターが示したように（<a href="#cg-1">8G.1</a>）、アニメーションの12原則は3DCGでもそのまま役立つ。とくに3DCGで意識したいのは、次のようなものだ。12原則の一覧と成り立ちは、動き編の「<a href="#motion-4">歴史：動きの原則</a>」にまとめている。</p>
+  <ul>
+    <li>予備動作：跳ぶ前にしゃがむ、投げる前に腕を引く。補間任せだと抜けやすい。</li>
+    <li>フォロースルーとオーバーラッピング：体が止まった後も、髪や服や尻尾は少し遅れて動き、遅れて止まる。部位ごとに動き出しと止まりをずらす。</li>
+    <li>弧（アーク）：腕や頭は、まっすぐではなく弧を描いて動く。補間は2つのポーズをまっすぐ結びやすいので、軌跡を表示して確かめる。</li>
+    <li>スクワッシュ＆ストレッチ：弾む物を潰したり伸ばしたりする。3DCGでも、潰すときは横に広げて、体積が変わらないように見せる。</li>
+    <li>タイミング：同じポーズでも、何コマかけるかで重さや気分が変わる。</li>
+  </ul>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/5CGKVZaofwI?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="魅力ある動きを作るための「アニメーションの12の原則」" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>魅力ある動きを作るための「アニメーションの12の原則」（Putti Monkey Wrench）。12原則を、日本語で1つずつ例を見せながら解説している。<a class="yt" href="https://www.youtube.com/watch?v=5CGKVZaofwI" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/DptvZpOewrk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】魅力的な動きをつくりたい ～グラフエディターの基本的な使い方～" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【Blender】魅力的な動きをつくりたい ～グラフエディターの基本的な使い方～（あかりノート【Blender Girl】）。Blenderのグラフエディターで、曲線を変えて動きを調整する基本を解説している。<a class="yt" href="https://www.youtube.com/watch?v=DptvZpOewrk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>カメラも動かす</h2>
+  <p>3DCGのカメラは、重さも大きさもないので、どんな動きでもできる。だからこそ、現実のカメラにできる動き、つまりドリー、クレーン、パン、手持ち（<a href="#motion-3">3.3</a>）に寄せると、見慣れた落ち着いた画になりやすい。ありえない速さで飛び回るカメラは、見せ場の一瞬に取っておく。手持ちの揺れが欲しいときは、カメラの位置と回転に小さな揺れ（ノイズ）を足す。</p>
+
+  <h2>自分を撮って参考にする</h2>
+  <p>人の動きを作るときは、同じ動きを自分でやって、スマホで撮っておくと参考になる。三脚や棚にスマホを置いて、作りたいカメラの向きから撮る。歩く、座る、物を拾う、といった普段の動きほど、頭の中の想像と実際の体の動きはずれている。コマ送りで見ると、どこで体重が移っているか、どの部位が先に動いているかがよく分かる。</p>
+
+  <h2>フレームレートとモーションブラー</h2>
+  <p>書き出すときのフレームレート（<a href="#prep-1">1.1</a>）は、作り始める前に決めておく。途中で24fpsから30fpsに変えると、キーフレームの位置がずれて、タイミングを作り直すことになる。速く動く物には、モーションブラーを付けると、実写のカメラで撮ったような滑らかさが出る。付ける量の目安は、実写の180度シャッター（<a href="#vlog-3">8A.3</a>）と同じ考え方でよい。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>体の全ての部位が同時に動き出して、同時に止まると、ロボットのように見える。部位ごとに動き出しと止まりを少しずらすと、生き物らしくなる。</p>
+  <p>歩かせると足が地面の上を滑ってしまう、ということもよくある。地面に付いている間の足は、IK（<a href="#cg-4">8G.4</a>）で位置を固定し、体だけを前に運ぶ。動きを確かめるときは、1つの角度からだけでなく、横や上からも見る。正面からは良く見えても、横から見ると体が後ろに傾いたまま歩いていることがある。</p>

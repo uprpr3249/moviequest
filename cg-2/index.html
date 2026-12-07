@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -103,7 +103,7 @@
     <figcaption><span class="no">図2</span>四角ポリゴンを並べた面に、1か所だけNゴン（四角2つ分をつないだ面、頂点6）を置いた図。紫の線は上から下まで一続きのエッジループとして選べる。赤の線は、Nゴンにぶつかった所で途切れる。</figcaption>
   </figure>
   <figure class="fig render" aria-label="四角ポリゴンだけの形と、Nゴンを含む形を、滑らかにした後の映り込みで比べた図">
-    <div class="shots c1"><div class="shot"><img src="/img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">元の形。左は四角ポリゴンだけ、右は紫の所がNゴン</span></div><div class="shot"><img src="/img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">滑らかにした後。縞模様を映り込ませている</span></div></div>
+    <div class="shots c1"><div class="shot"><img src="/img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt="四角ポリゴンだけの形と、Nゴンを含む形を、滑らかにした後の映り込みで比べた図：元の形。左は四角ポリゴンだけ、右は紫の所がNゴン"><span class="lb">元の形。左は四角ポリゴンだけ、右は紫の所がNゴン</span></div><div class="shot"><img src="/img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt="四角ポリゴンだけの形と、Nゴンを含む形を、滑らかにした後の映り込みで比べた図：滑らかにした後。縞模様を映り込ませている"><span class="lb">滑らかにした後。縞模様を映り込ませている</span></div></div>
     <figcaption><span class="no">図3</span>右の形は、正面の4枚の四角を1枚のNゴン（頂点8）にしてある。どちらも滑らかにする処理をかけ、縞模様を映り込ませた。右はNゴンのあった所で縞がうねり、面がゆがんでいるのが分かる。</figcaption>
   </figure>
   <p>曲げることも滑らかにすることもない平らな面なら、Nゴンのままでも問題が出にくい。動かす予定や仕上げ方に合わせて、必要な範囲を四角ポリゴンにそろえれば十分だ。</p>
@@ -128,7 +128,7 @@
   <p>面の向きが裏返っている、同じ位置に頂点や面が重なっている、といった形の乱れは、後の工程で表示やレンダリングの不具合になりやすい。Blenderなら、裏返った面を赤く表示する機能（面の向き）で裏返りを見つけ、近すぎる頂点をまとめる機能で重なりを消せる。作業の区切りごとに確かめておく。</p>
   <p>角が鋭すぎて作り物っぽく見えることも多い。現実の物の角は、机でもスマホでも、ほとんどが少しだけ丸い。角を少し丸めると、そこに光が当たって細いハイライトが出て、形が締まって見える（図4）。</p>
   <figure class="fig render" aria-label="角が鋭い箱と、角を少し丸めた箱の比較">
-    <div class="shots c1"><div class="shot"><img src="/img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">左は角が鋭いまま、右は角を少し丸めた</span></div></div>
+    <div class="shots c1"><div class="shot"><img src="/img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt="角が鋭い箱と、角を少し丸めた箱の比較：左は角が鋭いまま、右は角を少し丸めた"><span class="lb">左は角が鋭いまま、右は角を少し丸めた</span></div></div>
     <figcaption><span class="no">図4</span>左は角が鋭いままの箱、右は角をわずかに丸めた（ベベル）箱。同じ光でも、右は角に細いハイライトが出て、形の輪郭がはっきりする。</figcaption>
   </figure>
 </article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/visual-1/"><span class="n">2.1</span><span class="t">構図<span class="s">止めてもいい絵は、どう作るか</span></span></a></li><li><a class="pub" href="/mg-3/"><span class="n">8C.3</span><span class="t">アセットを作る<span class="s">動かしやすく組む</span></span></a></li><li><a class="pub" href="/cg-3/"><span class="n">8G.3</span><span class="t">マテリアルとテクスチャ<span class="s">質感を決める</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/cg-1/"><small>前の章　8G.1</small><b>3DCGで何を魅せるか</b></a><a class="nx" href="/cg-3/"><small>次の章　8G.3</small><b>マテリアルとテクスチャ</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>

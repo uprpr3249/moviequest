@@ -1,0 +1,65 @@
+  <h2>コマ（フレーム）とは何か</h2>
+  <p>0.1で、映像は静止画の連続だと書いた。その1枚1枚の静止画を、コマまたはフレームと呼ぶ。少しずつ違う絵を素早く切り替えて見せると、人の目にはつながった動きに見える。映像の時間は、このコマの積み重ねでできている。</p>
+  <figure class="fig" aria-label="ボールが左から右へ進む様子を、6枚のコマに分けて並べた図">
+    <svg viewBox="0 0 720 170" role="img">
+      <rect x="10" y="20" width="700" height="120" fill="#000"/>
+      <g fill="#fff">
+        <rect x="18" y="28" width="8" height="6"/><rect x="18" y="126" width="8" height="6"/>
+        <rect x="694" y="28" width="8" height="6"/><rect x="694" y="126" width="8" height="6"/>
+      </g>
+      <g fill="#fff">
+        <rect x="33" y="40" width="104" height="80"/><rect x="143" y="40" width="104" height="80"/><rect x="253" y="40" width="104" height="80"/>
+        <rect x="363" y="40" width="104" height="80"/><rect x="473" y="40" width="104" height="80"/><rect x="583" y="40" width="104" height="80"/>
+      </g>
+      <g fill="#BFBF00">
+        <circle cx="51" cy="100" r="11"/><circle cx="175" cy="82" r="11"/><circle cx="299" cy="68" r="11"/>
+        <circle cx="423" cy="68" r="11"/><circle cx="547" cy="82" r="11"/><circle cx="671" cy="100" r="11"/>
+      </g>
+      <text x="85" y="162" font-size="15" text-anchor="middle">1</text><text x="195" y="162" font-size="15" text-anchor="middle">2</text><text x="305" y="162" font-size="15" text-anchor="middle">3</text>
+      <text x="415" y="162" font-size="15" text-anchor="middle">4</text><text x="525" y="162" font-size="15" text-anchor="middle">5</text><text x="635" y="162" font-size="15" text-anchor="middle">6</text>
+    </svg>
+    <figcaption><span class="no">図1</span>1コマずつ見ると、ボールの位置が少しずつ違うだけの止まった絵だ。これを素早く切り替えると、ボールが弧を描いて飛ぶように見える。</figcaption>
+  </figure>
+  <p>編集で「1フレームずらす」と言うとき、それは映像の時間の最小単位を1つ動かすことを指す。カットの位置や音との合わせ方を詰めていくと、最後はこの1コマ単位の調整になる。</p>
+
+  <h2>24、30、60という数字</h2>
+  <p>1秒間に何コマを見せるかを、fps（frames per second）で表す。よく使われる数字は、映画の24fps、日本や北米のテレビ放送の約30fps、滑らかさを重視する映像の60fpsだ。</p>
+  <p>映画の24fpsは、音の付いた映画（トーキー）が広まった1920年代後半に定着した。それより前のサイレント映画は16〜18fps前後で撮られることが多く、上映の速さもまちまちだったとされる。フィルムに音を記録して一緒に流すには、速さを一定に決める必要がある。音をきれいに再生できて、しかもフィルムを使いすぎない最低限の速さとして選ばれたのが24fpsだった。</p>
+  <p>テレビの数字が30ちょうどでなく29.97fpsなのにも、歴史上の理由がある。1953年にアメリカで白黒放送がカラー放送へ移るとき、色の信号を、それまでの映像や音と干渉させずに載せるため、コマ数を30fpsからほんの少し下げた。日本も同じ方式を使ったので、今でも動画の設定に29.97という数字が残っている。</p>
+  <p>数字は技術の都合で決まったものが多い。それでも、長く使われるうちに、その数字自体が見た目の印象を持つようになった。</p>
+
+  <h2>滑らかさと質感は別のもの</h2>
+  <p>fpsの数字が大きいほど、動きは滑らかになる。ただ、滑らかなほど良い映像になるとは限らない。24fpsの映像には、多くの人が映画らしさを感じる。同じ素材を60fpsにすると、生々しく、ホームビデオやテレビの中継のように見えることがある。</p>
+  <p>この違いがはっきり表に出たのが、2012年の映画『ホビット 思いがけない冒険』だ。この作品は映画で一般的な24fpsの倍の48fpsで撮影され、48fpsで上映する劇場もあった。動きは滑らかになったが、批評家の多くは否定的で、「80年代のホームビデオのようだ」という評も出た。滑らかさが増したことで、かえってセットや衣装の作り物らしさが見えてしまった、という受け止め方だ。</p>
+  <p>ゲームの実況やスポーツのように動きを正確に追いたい映像なら、60fpsの滑らかさが向いている。逆に映画のような空気を出したいなら、24fpsを選ぶ人が多い。<strong>fpsは画質だけでなく、作品の質感にも関わる設定だ。</strong></p>
+
+  <h2>アニメの「コマ打ち」</h2>
+  <p>日本のアニメでは、24fpsの中で同じ絵を何コマ続けて見せるかを決める。毎コマ違う絵にするのが1コマ打ち、同じ絵を2コマ続けるのが2コマ打ち、3コマ続けるのが3コマ打ちだ。2コマ打ちなら、1秒に描く絵は12枚になる。</p>
+  <figure class="fig" aria-label="24fpsの1秒を24マスで表し、1コマ打ち・2コマ打ち・3コマ打ちで新しい絵が入るマスを色で示した図">
+    <svg viewBox="0 0 740 210" role="img">
+      <text x="0" y="22" font-size="14" style="fill:#5C5C5C">1秒（24コマ）</text>
+      <text x="0" y="66" font-size="15">1コマ打ち</text><text x="0" y="122" font-size="15">2コマ打ち</text><text x="0" y="178" font-size="15">3コマ打ち</text>
+      <g stroke="#fff" stroke-width="2">
+        <g fill="#BFBF00">
+          <rect x="96" y="44" width="24" height="34"/><rect x="120" y="44" width="24" height="34"/><rect x="144" y="44" width="24" height="34"/><rect x="168" y="44" width="24" height="34"/><rect x="192" y="44" width="24" height="34"/><rect x="216" y="44" width="24" height="34"/><rect x="240" y="44" width="24" height="34"/><rect x="264" y="44" width="24" height="34"/><rect x="288" y="44" width="24" height="34"/><rect x="312" y="44" width="24" height="34"/><rect x="336" y="44" width="24" height="34"/><rect x="360" y="44" width="24" height="34"/><rect x="384" y="44" width="24" height="34"/><rect x="408" y="44" width="24" height="34"/><rect x="432" y="44" width="24" height="34"/><rect x="456" y="44" width="24" height="34"/><rect x="480" y="44" width="24" height="34"/><rect x="504" y="44" width="24" height="34"/><rect x="528" y="44" width="24" height="34"/><rect x="552" y="44" width="24" height="34"/><rect x="576" y="44" width="24" height="34"/><rect x="600" y="44" width="24" height="34"/><rect x="624" y="44" width="24" height="34"/><rect x="648" y="44" width="24" height="34"/>
+        </g>
+        <g fill="#BFBF00">
+          <rect x="96" y="100" width="48" height="34"/><rect x="144" y="100" width="48" height="34"/><rect x="192" y="100" width="48" height="34"/><rect x="240" y="100" width="48" height="34"/><rect x="288" y="100" width="48" height="34"/><rect x="336" y="100" width="48" height="34"/><rect x="384" y="100" width="48" height="34"/><rect x="432" y="100" width="48" height="34"/><rect x="480" y="100" width="48" height="34"/><rect x="528" y="100" width="48" height="34"/><rect x="576" y="100" width="48" height="34"/><rect x="624" y="100" width="48" height="34"/>
+        </g>
+        <g fill="#BFBF00">
+          <rect x="96" y="156" width="72" height="34"/><rect x="168" y="156" width="72" height="34"/><rect x="240" y="156" width="72" height="34"/><rect x="312" y="156" width="72" height="34"/><rect x="384" y="156" width="72" height="34"/><rect x="456" y="156" width="72" height="34"/><rect x="528" y="156" width="72" height="34"/><rect x="600" y="156" width="72" height="34"/>
+        </g>
+      </g>
+      <text x="684" y="66" font-size="15">24枚</text><text x="684" y="122" font-size="15">12枚</text><text x="684" y="178" font-size="15">8枚</text>
+    </svg>
+    <figcaption><span class="no">図2</span>黄色の1マスが1枚の絵。時間の長さは同じ1秒でも、描く枚数は24枚、12枚、8枚と変わる。</figcaption>
+  </figure>
+  <p>コマ打ちは作画の手間を減らすだけでなく、動きの質感を変える演出としても使われる。速い動きは1コマ打ちで滑らかに、決めのポーズは3コマ打ちでかっちり見せる、というように1本の中で使い分けるわけだ。モーショングラフィックスや3DCGであえてコマを落として手描きのような感触を出す手法も、同じ考え方から来ている。動きの設計は動き編で扱う。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/R3hmanT7qvk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="フルコマ、２コマ、３コマ、１-３コマのアニメーション比較動画" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>フルコマ、２コマ、３コマ、１-３コマのアニメーション比較動画（スタジオなななほし）。同じ動きをコマ打ちを変えて並べたもの。1本の中で混ぜた例も入っている。<a class="yt" href="https://www.youtube.com/watch?v=R3hmanT7qvk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>作る前にfpsを1つ決める</h2>
+  <p>作業の途中でfpsの違う素材が混ざると、動きがカクついたり、音とずれたりしやすい。24fpsで作るのか、30fpsか60fpsかを、作り始める前に決めておく。迷ったら、どこで見せる映像で、どんな質感にしたいかから決めるといい。</p>
+  <p>決めたfpsは、撮影、素材作り、編集、書き出しまで通してそろえる。違うfpsの素材を使うときは、それを承知のうえで、どう変換するかを選ぶ。</p>

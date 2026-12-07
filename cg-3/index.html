@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -48,7 +48,7 @@
   <h2>色とつや</h2>
   <p>マテリアルは、物の表面がどう光を返すかの設定だ。いまの3DCGでは、現実の光の返り方に近づけて計算するPBR（物理ベースレンダリング）という考え方が主流で、Blenderの「プリンシプルドBSDF」もこれに沿っている。基本になるのは、表面の色（ベースカラー）、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つだ。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
   <figure class="fig render" aria-label="ラフネスとメタリックを変えた10個の球を並べた図">
-    <div class="shots c1"><div class="shot"><img src="/img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <div class="shots c1"><div class="shot"><img src="/img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt="ラフネスとメタリックを変えた10個の球を並べた図"></div></div>
     <figcaption><span class="no">図1</span>上の段は金属でない物、下の段は金属。左から右へ、ラフネスを0から1まで上げた。ラフネスが低いほど周りがくっきり映り込み、高いほど映り込みがぼやける。金属は、映り込みに自分の色が付く。</figcaption>
   </figure>
   <p>メタリックは、基本的に0か1のどちらかにする。現実の物は金属か金属でないかのどちらかで、中間の値を使うのは、錆やペンキがはがれかけた境目くらいだ。色も、真っ白や真っ黒は避ける。現実には光を全部返す物も全部吸う物もほとんどないので、PBRの手引きでは、色の明るさを真っ白と真っ黒の少し手前に収めるよう勧めることが多い。</p>
@@ -107,7 +107,7 @@
   <h2>むらと汚れ</h2>
   <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。よく触る所はすり減ってつやが出て、くぼみには汚れやほこりがたまり、角は擦れて色が薄くなる。<strong>3DCGの物が作り物っぽく見えるときは、色より先に、つやのむらを足してみるとよい。</strong>ラフネスに薄い汚れや指紋の模様を混ぜるだけで（図4）、映り込みが場所ごとに変わり、ぐっと本物に近づく。</p>
   <figure class="fig render" aria-label="つやが均一な黒い板と、つやにむらを足した黒い板の比較">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">つやが均一</span></div><div class="shot"><img src="/img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">ラフネスにむらを足した</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt="つやが均一な黒い板と、つやにむらを足した黒い板の比較：つやが均一"><span class="lb">つやが均一</span></div><div class="shot"><img src="/img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt="つやが均一な黒い板と、つやにむらを足した黒い板の比較：ラフネスにむらを足した"><span class="lb">ラフネスにむらを足した</span></div></div>
     <figcaption><span class="no">図4</span>同じ黒い板に、上から四角い照明を映り込ませた。右はラフネスに薄いむら（指紋や拭き跡のような模様）を混ぜただけで、色は変えていない。映り込みの中にむらが浮かび、触られてきた物らしく見える。</figcaption>
   </figure>
   <p>むらは、やりすぎると汚い物に見える。何年使われた物なのか、どんな場所に置いてある物なのか、という物の来歴を決めてから付けると、どこを汚すべきかが自然に決まる。</p>

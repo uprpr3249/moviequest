@@ -1,0 +1,108 @@
+  <p>合成の多くは、素材のいらない所を取り除くことから始まる。人物だけを残して背景を消したり、文字の形の中にだけ映像を見せたり、空だけを別の空に差し替えたりと、どこを残してどこを消すかを決める技術がマスクとキーイングだ。形で切る方法、色や明るさで抜く方法、切った境目を自然に見せる方法の順に見ていこう。</p>
+
+  <h2>マスクは白黒の型紙</h2>
+  <p>マスクはレイヤーのどこを見せて、どこを隠すかを決める型紙だ。<a href="#composite-1">6.1</a>のアルファチャンネルと同じく、白い所が見え、黒い所が隠れ、灰色の所は半透明になる。</p>
+  <figure class="fig" aria-label="左に素材の画、中央に白黒のマスク、右にマスクで切り抜いた結果。マスクの縁をぼかすと、結果の縁もやわらかくなる">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="20" y="30" width="180" height="140" fill="#0000BF"/>
+      <g fill="#BFBF00"><circle cx="80" cy="80" r="16"/><circle cx="150" cy="120" r="22"/><circle cx="60" cy="145" r="10"/><circle cx="170" cy="55" r="9"/></g>
+      <rect x="270" y="30" width="180" height="140" fill="#000"/>
+      <defs><filter id="c2f"><feGaussianBlur stdDeviation="5"/></filter></defs>
+      <polygon points="320,150 360,55 400,150" fill="#fff" filter="url(#c2f)"/>
+      <rect x="520" y="30" width="180" height="140" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <defs><mask id="c2m"><rect x="520" y="30" width="180" height="140" fill="#000"/><polygon points="570,150 610,55 650,150" fill="#fff" filter="url(#c2f)"/></mask></defs>
+      <g mask="url(#c2m)"><rect x="520" y="30" width="180" height="140" fill="#0000BF"/><circle cx="650" cy="120" r="22" fill="#BFBF00"/></g>
+      <g font-size="22" text-anchor="middle"><text x="235" y="108">＋</text><text x="485" y="108">＝</text></g>
+      <g font-size="14" text-anchor="middle"><text x="110" y="200">素材</text><text x="360" y="200">マスク（縁をぼかした）</text><text x="610" y="200">見える所だけ残る</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>マスクの白い所だけ、素材が見える。マスクの縁をぼかす（フェザーをかける）と、切り抜いた縁もやわらかくなる。</figcaption>
+  </figure>
+  <p>マスクの形は、四角や円、自分で点を打って描いた線で作れる。別のレイヤーの形をそのままマスクにすることもできる。文字の形をマスクにすれば、文字の中にだけ映像が見える。文字PVやモーショングラフィックスでよく見る、文字が窓になって奥の映像がのぞく見せ方は、この仕組みでできている。</p>
+  <p>マスクの縁をどれだけぼかすかを、フェザーと呼ぶ。ぼかしが0だと縁はくっきりし、大きくするとふわっと溶ける。空を差し替えるときのように、境目を目立たせたくない所では大きめにし、文字の窓のように形を見せたい所では小さくする。</p>
+
+  <h2>描いて切る：ロトスコープ</h2>
+  <p>動く人物をマスクで切り抜くには、人物の動きに合わせてマスクの形を変えていく必要がある。何コマかおきに形を描き直し、その間はソフトに補ってもらい、ずれた所を直す。この作業をロトスコープ（ロト）と呼ぶ。</p>
+  <p>ロトスコープという言葉はもともとアニメの技法の名前だ。1915年にアニメーターのマックス・フライシャーが、撮影した人の動きを1コマずつなぞって絵にする方法として考え出した。のちにVFXでは、実写の素材に手でマスクを作る作業を指すようにもなった。『スター・ウォーズ』の最初の3部作では、役者が持つ棒の位置を1コマずつなぞって線を引き、そこに光を足して、光る剣を作った（英語版ウィキペディア「Rotoscoping」による）。</p>
+  <p>人物を1つの形で追うと、腕が動くたびに全体を描き直すことになる。頭、胴、腕のように動き方の違う部分ごとにマスクを分けると、直す所が少なくて済む。まずは動きの大きい部分から分けていくのがおすすめだ。</p>
+  <p>最近は、人物などを自動で切り抜く機能を持つ編集ソフトやアプリも多い。手早く切り抜けて便利だが、髪の毛、透ける物、速い動きでブレた所は崩れやすい。自動で切った後も、1コマずつ見て、崩れた所は手で直す。</p>
+
+  <h2>色や明るさで抜く：キーイング</h2>
+  <p>形を描くかわりに、色や明るさを手がかりに自動で切り抜く方法がある。これがキーイングだ。緑や青の幕の前で撮り、その色の所だけを抜くのがクロマキー。明るさを手がかりに、暗い所（または明るい所）だけを抜くのがルミナンスキーで、黒い背景で撮った炎、煙、水しぶきの素材を抜くときなどに使う。</p>
+  <figure class="fig" aria-label="左はクロマキー。緑の幕の前の人物から緑だけを抜く。右はルミナンスキー。黒い背景の炎から黒い所だけを抜く">
+    <svg viewBox="0 0 720 230" role="img">
+      <rect x="20" y="30" width="150" height="130" fill="#00BF00"/>
+      <circle cx="95" cy="75" r="16" fill="#000"/><rect x="78" y="93" width="34" height="67" fill="#000"/>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="180" y1="95" x2="210" y2="95"/><polygon points="210,88 222,95 210,102"/></g>
+      <rect x="230" y="30" width="150" height="130" fill="#D9D9D9"/>
+      <circle cx="305" cy="75" r="16" fill="#000"/><rect x="288" y="93" width="34" height="67" fill="#000"/>
+      <rect x="390" y="30" width="150" height="130" fill="#000"/>
+      <path d="M465 150 C440 120 450 95 465 60 C470 85 490 100 480 150 Z" fill="#BFBF00"/>
+      <path d="M465 150 C455 130 460 115 468 95 C472 115 480 125 474 150 Z" fill="#fff"/>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="545" y1="95" x2="560" y2="95"/><polygon points="560,88 572,95 560,102"/></g>
+      <rect x="580" y="30" width="130" height="130" fill="#D9D9D9"/>
+      <path d="M645 150 C620 120 630 95 645 60 C650 85 670 100 660 150 Z" fill="#BFBF00"/>
+      <path d="M645 150 C635 130 640 115 648 95 C652 115 660 125 654 150 Z" fill="#fff"/>
+      <g font-size="14" text-anchor="middle"><text x="200" y="190">クロマキー：緑だけを抜く</text><text x="550" y="190">ルミナンスキー：暗い所を抜く</text></g>
+      <g font-size="12" style="fill:#5C5C5C" text-anchor="middle"><text x="200" y="212">灰色＝差し替えた背景</text><text x="550" y="212">（明るい所ほど濃く残る）</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>クロマキーは決まった色で、ルミナンスキーは明るさで抜く。炎や煙は縁が半透明なので、明るさで抜くと薄い所が薄いまま残り、自然に重なる。</figcaption>
+  </figure>
+
+  <h2>緑と青の使い分け</h2>
+  <p>背景の幕に緑や青が使われるのは、人の肌の色から遠く、分けやすいからだ。フィルムの時代には青が主に使われた。肌の色から最も遠く、3本のフィルムに分けて撮る当時のテクニカラー方式では青に割り当てたフィルムの粒子が細かかったからだ。デジタルのカメラが広まると、緑が多く使われるようになった。多くのカメラの撮像素子は、緑を受け取る点が赤や青の2倍あるので、緑は少ない光でも明るく、きれいに写る。衣装や小道具に緑が少ないことも理由に挙げられている（Lensrentals「A Brief History of Chromakeying」による）。</p>
+  <figure class="fig" aria-label="カメラの撮像素子の色の並びを4行4列で表した図。16マスのうち8マスが緑、赤と青は4マスずつ">
+    <svg viewBox="0 0 720 220" role="img">
+      <g stroke="#fff" stroke-width="2">
+        <rect x="240" y="20" width="40" height="40" fill="#00BF00"/><rect x="280" y="20" width="40" height="40" fill="#BF0000"/><rect x="320" y="20" width="40" height="40" fill="#00BF00"/><rect x="360" y="20" width="40" height="40" fill="#BF0000"/>
+        <rect x="240" y="60" width="40" height="40" fill="#0000BF"/><rect x="280" y="60" width="40" height="40" fill="#00BF00"/><rect x="320" y="60" width="40" height="40" fill="#0000BF"/><rect x="360" y="60" width="40" height="40" fill="#00BF00"/>
+        <rect x="240" y="100" width="40" height="40" fill="#00BF00"/><rect x="280" y="100" width="40" height="40" fill="#BF0000"/><rect x="320" y="100" width="40" height="40" fill="#00BF00"/><rect x="360" y="100" width="40" height="40" fill="#BF0000"/>
+        <rect x="240" y="140" width="40" height="40" fill="#0000BF"/><rect x="280" y="140" width="40" height="40" fill="#00BF00"/><rect x="320" y="140" width="40" height="40" fill="#0000BF"/><rect x="360" y="140" width="40" height="40" fill="#00BF00"/>
+      </g>
+      <g font-size="15"><text x="430" y="70">緑 8マス</text><text x="430" y="100">赤 4マス</text><text x="430" y="130">青 4マス</text></g>
+      <text x="320" y="208" font-size="13" style="fill:#5C5C5C" text-anchor="middle">多くのデジタルカメラの撮像素子の色の並び（ベイヤー配列）</text>
+    </svg>
+    <figcaption><span class="no">図3</span>緑を受け取る点が、赤や青の2倍ある。緑の幕は少ない光でも明るく写り、抜きやすい。</figcaption>
+  </figure>
+  <p>どちらを選ぶかは、写す物で決める。服や小道具に緑が入るなら青、青いジーンズや青い物を写すなら緑。植物のように緑の物を残したい場面も青が向く。ただ、学校や家で手に入る布や紙の色で決まることも多い。大事なのは、写す物に背景と同じ色が入っていないことだ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/PkrWAZsHO4Q?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blue Screen vs Green Screen - Is one better than the other?" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>Blue Screen vs Green Screen - Is one better than the other?（Filmmakers Academy）。青と緑の幕の違いと、どんな場面でどちらを選ぶかを解説している。英語。<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>きれいに抜けるかは撮影でほぼ決まる</h2>
+  <p><strong>キーイングのきれいさは撮影の段階でほぼ決まる。</strong>後からの調整で取り返せる量には限りがあるので、撮る前に次のことを確かめておきたい。</p>
+  <figure class="fig" aria-label="上から見た撮影の配置図。奥に緑の幕、幕の左右に幕を照らすライト。人物は幕から離れて立ち、人物用のライトが前にある。カメラは手前">
+    <svg viewBox="0 0 720 280" role="img">
+      <rect x="160" y="24" width="400" height="16" fill="#00BF00"/>
+      <text x="360" y="16" font-size="13" text-anchor="middle" style="fill:#5C5C5C">緑の幕</text>
+      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="120,74 150,64 150,94"/><polygon points="600,74 570,64 570,94"/></g>
+      <g stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"><line x1="150" y1="76" x2="260" y2="40"/><line x1="570" y1="76" x2="460" y2="40"/></g>
+      <g font-size="13"><text x="40" y="114">幕用のライト</text><text x="580" y="114">幕用のライト</text></g>
+      <circle cx="360" cy="150" r="18" fill="#000"/>
+      <text x="386" y="155" font-size="13">人物</text>
+      <line x1="360" y1="44" x2="360" y2="130" stroke="#0000BF" stroke-width="2"/>
+      <g fill="#0000BF"><polygon points="352,52 360,42 368,52"/><polygon points="352,122 360,132 368,122"/></g>
+      <text x="372" y="92" font-size="13" style="fill:#0000BF">離す</text>
+      <g fill="#BFBF00" stroke="#000" stroke-width="1.5"><polygon points="250,200 270,180 285,205"/></g>
+      <line x1="272" y1="192" x2="342" y2="158" stroke="#BFBF00" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="170" y="228" font-size="13">人物用のライト</text>
+      <rect x="345" y="235" width="30" height="20" fill="#000"/><polygon points="352,235 360,222 368,235" fill="#000"/>
+      <text x="390" y="252" font-size="13">カメラ</text>
+    </svg>
+    <figcaption><span class="no">図4</span>幕と人物を別々のライトで照らし、人物は幕から離して立たせる。幕にむらがなく、人物の影が幕に落ちず、幕の緑の照り返しも人物に届かないほど抜きやすい。</figcaption>
+  </figure>
+  <p>1つ目は、幕にむらなく光を当てることだ。しわや影で明るさがまだらになると、暗い所だけ抜け残る。布はなるべくぴんと張る。2つ目は、人物を幕から離すことだ。近いと人物の影が幕に落ち、幕の緑が人物に照り返して、髪や肩が緑っぽくなる。3つ目は、写す物に背景の色を入れないこと。緑の服はもちろん、眼鏡や光る物に幕が映り込むと、その部分が抜けてしまう。4つ目は、動きのブレを減らすことだ。ブレた所は背景の色と混ざって半透明になり、抜きにくい。</p>
+  <p>もう1つ、人物に当てる光の向きを、合成先の背景に合わせておく。<a href="#composite-1">6.1</a>の「光の向きと影」は、後から直すのが一番難しい項目だからだ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/LNvof0GZd8E?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="グリーンバックで大切なのは人物ライティング【クロマキー合成】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>グリーンバックで大切なのは人物ライティング【クロマキー合成】（ETCFILM）。幕の照らし方だけでなく、人物の照らし方を合成先に合わせる話。<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>境界の処理で自然さが決まる</h2>
+  <p><strong>切り抜いた素材が自然に見えるかどうかは、輪郭の扱いで大きく変わる。</strong>境界がくっきりしすぎると切り紙のように見え、ぼかしすぎると被写体が溶けて見える。髪の毛や、動きでブレた所は特に難しい。</p>
+  <p>難しい所を1つのマスクで済ませようとすると、どこかが崩れる。体の芯はかっちり抜くマスク、髪の毛の縁だけはやわらかく抜くマスク、と分けて作り、重ねるやり方がある。</p>
+  <p>幕の緑が被写体の縁に照り返した色かぶりを、スピルと呼ぶ。キーイングの後、縁に残った緑みを消す処理（スピル除去）をすると、輪郭の色が自然になる。</p>
+  <p>最後の仕上げに、ライトラップという処理がある。現実では、明るい背景の前に立つ人の輪郭には、背景の光が少し回り込んで見える。合成先の背景の明るさを、切り抜いた素材の縁にほんの少しにじませると、背景の光の中に立っているように見える。どれも、かけすぎると縁が光ったり溶けたりするので、元の素材と見比べながら少しずつ足す。</p>
+
+  <h2>やってみよう：黒い紙で素材を作る</h2>
+  <p>幕がなくても、ルミナンスキーなら試せる。黒い紙や布の前で、スマホのライトを当てた白い物（紙を切った形、湯気、こぼした粉など）を撮る。明るさで抜いて別の映像に重ねると、自分だけの光や煙の素材になる。抜いた素材を<a href="#composite-1">6.1</a>のスクリーンや加算で重ねたときと見比べて、違いを確かめてみよう。</p>

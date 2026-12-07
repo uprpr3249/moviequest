@@ -1,0 +1,115 @@
+  <p>3DCGは、コンピューターの中の空間に形を作り、質感、光、カメラ、動きを決めて映像にするジャンルだ。映画やアニメのキャラクター、ゲーム、実写に合成する視覚効果、CM、製品の紹介、ミュージックビデオなど、使われる場所は広い。現実にない物も、カメラが入れない場所も作れる。まずは3DCGの成り立ちから、何を魅せるのか、本編のどの軸が特に大事か、作り方の流れ、向いているツール、仕事で作るときの進め方までを見ていく。</p>
+
+  <h2>3DCGの成り立ち</h2>
+  <p>コンピューターの画面に図形を描いて動かす研究は、1960年代に始まった。1963年にアイヴァン・サザランドが作ったSketchpadは、画面の図形をペンで直接描いて操作できるプログラムで、コンピューターグラフィックスの出発点の一つとされる。</p>
+  <p>1970年代には、サザランドもいたユタ大学が、立体を光と影で描く研究の中心になった。1975年、そこにいたマーティン・ニューエルは、手元のティーポットの形を方眼紙に写し取り、座標のデータにした。この「ユタ・ティーポット」は、その後20年ほど、光や影や色を表す新しい方法を試すときの定番の題材として使われ続けた。いまも3DCGの世界では、試しに置く物の代名詞になっている。</p>
+  <p>映画では、1980年代から使われ始める。1986年、ジョン・ラセター監督の短編『ルクソーJr.』が、学会のSIGGRAPHで上映された。親子の電気スタンドがボールで遊ぶだけの2分ほどの作品だが、3DCGのアニメーションの短編として初めてアカデミー賞の候補になり、スタンドはピクサーの看板になった。翌1987年、ラセターはSIGGRAPHで、手描きのアニメーションの原則を3DCGのアニメーションに当てはめる論文を発表している。動きを作る原則は、道具が変わってもそのまま使えると示したわけだ（<a href="#cg-5">8G.5</a>）。</p>
+  <p>1993年の『ジュラシック・パーク』では、ILMが3DCGで作った恐竜が実写の中を歩き、いまの映画の視覚効果の転換点と広く見なされている。1995年11月22日に公開された『トイ・ストーリー』は、全編を3DCGで作った初めての長編映画だ。</p>
+  <p>個人の手に届くようになったのは、そのあとだ。オランダのトン・ローセンダール氏が作り始めたBlenderは、開発会社の行き詰まりを経て、2002年7月にソースコードを買い取るための募金を呼びかけ、7週間で11万ユーロを集めた。同じ年の10月13日に、誰でも無料で使えるオープンソースのソフトとして公開されている。2011年には光を正確に計算するレンダラーのCycles、2019年7月の2.8では速く描けるEEVEEと新しい画面が入り、個人の作り手が一気に増えた。日本では2008年2月24日に、樋口優氏が無料のMikuMikuDance（MMD）を公開した。初音ミクのモデルの骨をマウスで動かして踊らせられるソフトで、すぐに動画サイトで広まり、3DCGで動きを作る入り口になった人も多い。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/UXqq0ZvbOnk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CHARGE - Blender Open Movie" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>CHARGE - Blender Open Movie（Blender Studio）。Blenderの開発を支えるBlender Studioが作った短編（オープンムービー）。3DCGでここまでの画と動きを作れる、という見本として。<a class="yt" href="https://www.youtube.com/watch?v=UXqq0ZvbOnk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>3DCGで魅せるもの</h2>
+  <p>3DCGで魅せたいものは、何に使うかによって大きく3つに分けられる（図1）。1つ目は、現実にない世界を作ることで、キャラクターのアニメーションやゲーム、架空の街や生き物がこれに当たる。2つ目は、現実に足すことで、実写の映像に3DCGの物や背景を合成する視覚効果がこれに当たる。3つ目は、物をよく見せることで、製品の紹介、建てる前の建物の完成予想、仕組みの図解、ミュージックビデオの立体の演出などがこれに当たる。</p>
+  <p><a href="#intro-1">0.1</a>の定義で言えば、どの使い方でも、見る人に何を受け取ってほしいかを決め、形と光とカメラをそこへ向けるのが3DCGの設計だ。3DCGは自由度が高く、作ろうと思えばどこまでも作り込める。<strong>作る前に「一番見せたい物」と「それをどの角度から見せるか」を決めておかないと、作業はいつまでも終わらない。</strong></p>
+  <figure class="fig" aria-label="3DCGの3つの使い方。現実にない世界を作る、現実に足す、物をよく見せる">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#fff"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
+      <polygon points="60,130 100,70 130,105 160,60 205,130" fill="#32006A" opacity=".85"/>
+      <circle cx="185" cy="58" r="12" fill="#BFBF00"/>
+      <rect x="260" y="110" width="200" height="40" fill="#D9D9D9"/>
+      <g stroke="#5C5C5C" stroke-width="2" fill="#fff"><rect x="282" y="66" width="34" height="44"/><rect x="398" y="56" width="40" height="54"/></g>
+      <ellipse cx="357" cy="111" rx="26" ry="5" fill="#000" opacity=".25"/>
+      <circle cx="357" cy="86" r="22" fill="#32006A"/>
+      <rect x="560" y="122" width="60" height="6" fill="#000" opacity=".2"/>
+      <rect x="568" y="56" width="44" height="66" rx="6" fill="#32006A"/>
+      <rect x="574" y="64" width="32" height="44" fill="#E4DCEC"/>
+      <g fill="none" stroke="#000" stroke-width="2"><rect x="30" y="30" width="200" height="120"/><rect x="260" y="30" width="200" height="120"/><rect x="490" y="30" width="200" height="120"/></g>
+      <g font-size="14" text-anchor="middle"><text x="130" y="176">現実にない世界を作る</text><text x="360" y="176">現実に足す</text><text x="590" y="176">物をよく見せる</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="130" y="198">キャラクター、アニメ、ゲーム</text><text style="fill:#5C5C5C" x="360" y="198">実写への合成（VFX）</text><text style="fill:#5C5C5C" x="590" y="198">製品、建築、図解、MV</text></g>
+      <text x="360" y="218" font-size="11" text-anchor="middle" style="fill:#5C5C5C">実写の部屋（灰色）に、3DCGの球と影を置いた</text>
+    </svg>
+    <figcaption><span class="no">図1</span>3DCGの3つの使い方（このサイトの整理）。1本の中で混ざることも多い。たとえばミュージックビデオで、実写の歌手の周りに架空の生き物を飛ばす、など。</figcaption>
+  </figure>
+
+  <h2>重要な軸：画、動き、合成</h2>
+  <p>本編の6つの要素のうち、3DCGで特に比重が大きいのは3つだ（図2）。1つ目は画で、光（<a href="#visual-5">2.5</a>）、色（<a href="#visual-3">2.3</a>）、構図（<a href="#visual-1">2.1</a>）を自分で決める。2つ目は動きで、物やキャラクターの動き（<a href="#motion-2">3.2</a>）と、カメラの動き（<a href="#motion-3">3.3</a>）を決める。3つ目は合成で、書き出した画を重ねて仕上げる（<a href="#composite-4">6.4</a>）。</p>
+  <p>なかでも光の比重は大きい。実写なら、窓や空から勝手に光が入ってきて、何もしなくても物には影ができる。<strong>3DCGでは、自分で置いた光しかない。</strong>光を置かなければ真っ暗で、適当に置けば平らでのっぺりした画になる。画編で見た光の考え方が、3DCGではそのまま腕の差になる。</p>
+  <figure class="fig" aria-label="3DCGでの6つの編の比重。画と動きが大きく、合成と構成が中くらい、音と編集が小さめ">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="146" y="44">画（光・質感・構図）</text><text x="146" y="82">動き（カメラ・動作）</text><text x="146" y="120">合成</text><text x="146" y="158">構成</text><text x="146" y="196">音</text><text x="146" y="234">編集</text></g>
+      <rect x="162" y="26" width="500" height="24" fill="#00BFBF"/>
+      <rect x="162" y="64" width="430" height="24" fill="#00BF00"/>
+      <rect x="162" y="102" width="340" height="24" fill="#0000BF"/>
+      <rect x="162" y="140" width="290" height="24" fill="#00214C"/>
+      <rect x="162" y="178" width="190" height="24" fill="#BF00BF"/>
+      <rect x="162" y="216" width="170" height="24" fill="#BF0000"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="512" y="120">パスを重ねて仕上げる</text><text style="fill:#5C5C5C" x="462" y="158">見せる順番、尺</text><text style="fill:#5C5C5C" x="362" y="196">効果音、曲</text><text style="fill:#5C5C5C" x="342" y="234">カットのつなぎ</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>3DCGでの各編の比重（このサイトの見立てで、測った数字ではない）。物語のある短編なら構成と編集、ミュージックビデオなら音の比重が大きくなる。</figcaption>
+  </figure>
+
+  <h2>作り方の流れ</h2>
+  <p>3DCG作りは、モデリング（<a href="#cg-2">8G.2</a>）→ マテリアルとテクスチャ（<a href="#cg-3">8G.3</a>）→ リギング（<a href="#cg-4">8G.4</a>）→ アニメーション（<a href="#cg-5">8G.5</a>）→ ライティングとカメラ（<a href="#cg-6">8G.6</a>）→ レンダリング（<a href="#cg-7">8G.7</a>）→ コンポジット（<a href="#cg-8">8G.8</a>）の順に進んでいく（図3）。動かない物だけを見せる作品なら、リギングとアニメーションは飛ばしてよい。</p>
+  <p>本の目次のように順番に並べたが、実際には行ったり来たりする。特に大事なのは、最初に仮のカメラを置いておくことだ。どこから見るかが決まれば、作る物と作り込む所が決まり、作業の量がぐっと減る（<a href="#cg-2">8G.2</a>）。動きのある作品では、仮の形と仮のカメラだけで頭から終わりまで並べ、尺と構図を確かめてから作り込む。絵コンテやVコンの考え方（<a href="#structure-1">7.1</a>）がそのまま使える。</p>
+  <figure class="fig" aria-label="3DCGの作り方の流れ。モデリング、質感、リギング、動き、光とカメラ、レンダー、合成。動かない物ならリギングと動きを飛ばす">
+    <svg viewBox="0 0 720 202" role="img">
+      <g fill="#32006A"><rect x="18" y="56" width="88" height="46"/><rect x="118" y="56" width="88" height="46"/><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/><rect x="418" y="56" width="88" height="46"/><rect x="518" y="56" width="88" height="46"/><rect x="618" y="56" width="88" height="46"/></g>
+      <g fill="#755A96"><rect x="218" y="56" width="88" height="46"/><rect x="318" y="56" width="88" height="46"/></g>
+      <g font-size="13" text-anchor="middle"><text style="fill:#fff" x="62" y="84">モデリング</text><text style="fill:#fff" x="162" y="84">質感</text><text style="fill:#fff" x="262" y="84">リギング</text><text style="fill:#fff" x="362" y="84">動き</text><text style="fill:#fff" x="462" y="84">光とカメラ</text><text style="fill:#fff" x="562" y="84">レンダー</text><text style="fill:#fff" x="662" y="84">合成</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="62" y="44">8G.2</text><text style="fill:#5C5C5C" x="162" y="44">8G.3</text><text style="fill:#5C5C5C" x="262" y="44">8G.4</text><text style="fill:#5C5C5C" x="362" y="44">8G.5</text><text style="fill:#5C5C5C" x="462" y="44">8G.6</text><text style="fill:#5C5C5C" x="562" y="44">8G.7</text><text style="fill:#5C5C5C" x="662" y="44">8G.8</text></g>
+      <path d="M162,106 C180,150 440,150 458,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="452,114 458,102 464,114" fill="#5C5C5C"/>
+      <text x="310" y="168" font-size="12" text-anchor="middle" style="fill:#5C5C5C">動かない物だけなら、リギングと動きは飛ばす</text>
+      <text x="360" y="188" font-size="12" text-anchor="middle" style="fill:#5C5C5C">最初に仮のカメラを置いて、映る所を決めておく</text>
+    </svg>
+    <figcaption><span class="no">図3</span>3DCGの作り方の流れ。薄い色の2つ（リギングと動き）は、動かない物だけの作品なら飛ばせる。</figcaption>
+  </figure>
+
+  <h2>向いているツール</h2>
+  <p>3DCGは、形を作る、質感を付ける、骨を入れて動かす、光とカメラを置いて書き出す、という作業を1つのソフトの中で行うことが多い。代表的なのは次の4つだ。</p>
+  <ul>
+    <li><b>Blender</b>：無料のオープンソース。モデリング、スカルプト、リギング、アニメーション、レンダリング（EEVEEとCycles）、合成、動画の編集までそろっている。解説の動画や記事が多く、個人でいちばん始めやすい。</li>
+    <li><b>Maya</b>：Autodeskの有料ソフト（年額などの定額制）。1998年に登場し、映画やアニメ、ゲームのキャラクターのアニメーションで広く使われてきた。日本では、制作による年間の収入が一定額未満の個人向けにMaya Indieがあり、学生向けの教育用ライセンスもある。</li>
+    <li><b>3ds Max</b>：Autodeskの有料ソフトで、Windows専用。ゲーム、建物の完成予想図（建築ビジュアライゼーション）、CMの制作で使われてきた。</li>
+    <li><b>Cinema 4D</b>：Maxonの有料ソフト。たくさんの物を並べて一度に動かすMoGraphという機能があり、モーショングラフィックス（<a href="#mg-1">8C.1</a>）で立体を使うときによく選ばれる。After Effectsと組み合わせて使いやすい。</li>
+  </ul>
+  <p>ここから扱う形、質感、光、カメラ、動きの考え方は、どのツールでも同じように使える。本文で機能の名前を出すときは、無料で試せるBlenderの名前で書く。</p>
+
+  <h2>仕事で作る3DCG</h2>
+  <p>個人で作るときは、モデリングから合成までを全部ひとりでこなす。仕事では工程ごとに担当が分かれ、モデルを作る人、質感を付ける人、骨を入れる人、動かす人、光を当てる人、合成する人、のように一人がどれか1つか2つを受け持つことが多い。前の人のデータを受け取って次の人に渡すので、物の名前の付け方、大きさの単位、ファイルの置き場所を決まりどおりにそろえることが、仕事の質の一部になる。</p>
+  <p>使われる場所によって、求められることも変わる。映画やドラマの視覚効果では、実写と見分けがつかない光と質感が求められる。日本のアニメでは、手描きの絵に見えるように輪郭線を付け、影を2〜3段に塗り分けるセルルックの3DCGもよく使われる。ゲームでは、1秒に何十回も画を作り直すため、形の面の数やテクスチャの大きさに上限がある。CMや製品の映像では、実物の色と形を正確に、きれいに見せることが求められる。</p>
+  <p>進め方は、仮の形と仮のカメラで構図と尺を見る段階、動きを見る段階、光と質感を見る段階、と何度かに分けて確認を取る。後の段階ほど直すのに時間がかかるのは、ほかのジャンルと同じだ。3DCGの仕事を探すときも、作品の見せ場をつないだリール（<a href="#mg-1">8C.1</a>）を見せることが多い。どの工程が得意かが伝わるよう、完成の画に、形の線（ワイヤーフレーム）や光を当てる前の画を添えて見せることもある。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ap8BpRDsPPE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【仕事の裏側】ブランドムービーのメイキング！Blenderを使った撮影シミュレーションも【Behind The Scenes】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【仕事の裏側】ブランドムービーのメイキング！Blenderを使った撮影シミュレーションも【Behind The Scenes】（カサハラ CG）。仕事で作った映像のメイキング。実写の撮影の前に、Blenderでカメラの位置や動きを試す使い方も出てくる。<a class="yt" href="https://www.youtube.com/watch?v=ap8BpRDsPPE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>プリビズ：撮る前に3DCGで試す</h2>
+  <p>実写の映画やCM、ミュージックビデオでも、撮影の前に簡単な形の人物やセットを3DCGで置き、カメラの位置、レンズ、動き、カットのつながりを動く映像で試すことがある。これをプリビズ（プリビジュアライゼーション）と呼ぶ。絵コンテ（<a href="#structure-1">7.1</a>）を、カメラと時間ごと動かして確かめる道具だと考えるといい。</p>
+  <p>現場でカメラを何台も組み替えたり、大がかりなセットを作り直したりするより、3DCGの中で試す方がずっと安く速い。どのレンズなら画面に収まるか、クレーンはどの高さまで要るか、合成する所はどこか、といったことを撮影の前に決めておける。見た目はグレーの箱と人形くらいの簡単なもので十分で、大事なのは構図と動きとタイミングだ。ひとりで作るときも、凝った作品の前に、仮の形と仮のカメラだけで頭から終わりまで動かしてみるのは、プリビズと同じ考え方になる（<a href="#cg-6">8G.6</a>）。上の動画2でも、実写の撮影の前にBlenderでカメラの位置や動きを試している。</p>
+
+  <h2>参考にするもの</h2>
+  <p>参考になるのは、ほかの3DCG作品のほか、写真、映画の撮影と照明、そして現実の物そのものだ。3DCGで本物らしく見えない原因の多くは、現実の物なら当たり前にある小さなことが抜けていることにある。角が少し丸い、よく触る所だけつやが違う、くぼみに汚れがたまっている、床に近い所ほど影が濃い、といったことだ。身の回りの物をじっくり眺め、気になったらスマホで写真を撮って資料にしておく。</p>
+  <p>3DCGの作品を見るときは、一時停止して、光がどこから来ているか、カメラがどの高さにあるか、何が一番明るいかを確かめてみる。好きな作品の光とカメラを真似して置いてみるのは、いい練習になる。</p>
+
+  <h2>やってみよう：机の上の物を1つ、1枚の画にする</h2>
+  <p>最初の1本は、動きのない1枚の画から始めるのがおすすめだ。机の上の物を1つ選ぶ。マグカップ、消しゴム、ペン立てのような、形が単純な物がいい。スマホで正面、横、上から写真を撮り、窓の光が当たった様子も1枚撮っておく。</p>
+  <ol>
+    <li>写真を見ながら、大きな形から作る（<a href="#cg-2">8G.2</a>）。大きさは実物を定規で測って合わせる。</li>
+    <li>色とつやを付ける（<a href="#cg-3">8G.3</a>）。</li>
+    <li>光を1つ置き、写真と同じ向きから照らす。カメラの位置とレンズを決める（<a href="#cg-6">8G.6</a>）。</li>
+    <li>1枚書き出す（<a href="#cg-7">8G.7</a>）。</li>
+  </ol>
+  <p>できたら、撮った写真と並べ、違う所を3つ書き出す。角の丸み、つやの強さ、影の柔らかさのどれかが、たいてい違って見えるはずだ。1日おいてから見直し、一番目立つ違いを1つだけ直して、もう一度書き出す。この比べて直す繰り返しが、3DCGの上達の近道になる。</p>
+  <p>手順を真似しながら一通り覚えたい人には、Blender Guru（アンドリュー・プライス氏）のドーナツのチュートリアルが有名だ。ドーナツとコーヒーカップを題材に、モデリングから書き出しまでを順に作っていく講座で、Blenderの版が新しくなるたびに作り直されている。日本語で同じ流れを解説した動画も多い。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/4haAdmHqGOw?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Beginner Blender 4.0 Tutorial (2023)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>Beginner Blender 4.0 Tutorial (2023)（Blender Guru）。ドーナツのチュートリアル（Blender 4.0版）。英語だが、画面を見ながら手を動かせば流れはつかめる。<a class="yt" href="https://www.youtube.com/watch?v=4haAdmHqGOw" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/S6aAvxUx2ko?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【初心者向け】世界一やさしいBlender入門！使い方＆導入〜画像作成までを徹底解説【最新版対応】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【初心者向け】世界一やさしいBlender入門！使い方＆導入〜画像作成までを徹底解説【最新版対応】（3D Bibi）。Blenderの導入と基本の操作から、1枚の画を書き出すまでを日本語で順に解説している。<a class="yt" href="https://www.youtube.com/watch?v=S6aAvxUx2ko" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>

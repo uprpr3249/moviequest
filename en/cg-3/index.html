@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -30,14 +30,14 @@
 <meta property="og:title" content="Materials and textures (8G.3)">
 <meta property="og:description" content="PBR and its three values (base color, roughness, metallic); keeping metallic at 0 or 1; color, roughness and normal-map textures; UV unwrapping and seams; vari…">
 <meta property="og:url" content="https://movienote.net/en/cg-3/">
-<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-en-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/en/"}, {"@type": "ListItem", "position": 2, "name": "Part 8: Genres", "item": "https://movienote.net/en/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/en/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "Materials and textures", "item": "https://movienote.net/en/cg-3/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Materials and textures", "description": "PBR and its three values (base color, roughness, metallic); keeping metallic at 0 or 1; color, roughness and normal-map textures; UV unwrapping and seams; vari…", "inLanguage": "en", "url": "https://movienote.net/en/cg-3/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Materials and textures", "description": "PBR and its three values (base color, roughness, metallic); keeping metallic at 0 or 1; color, roughness and normal-map textures; UV unwrapping and seams; vari…", "inLanguage": "en", "url": "https://movienote.net/en/cg-3/", "image": "https://movienote.net/img/og/ogp-en-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/en/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
 <link rel="stylesheet" href="/assets/site-en.css?v=738981ca67">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -48,7 +48,7 @@
   <h2>Color and sheen</h2>
   <p>A material is the setting for how an object's surface returns light. Today's 3DCG is dominated by an approach called PBR (physically based rendering), which calculates materials to be close to how real light behaves, and Blender's "Principled BSDF" follows it too. The three basics are the surface color (base color), how glossy it is (roughness), and whether it's metal (metallic). Even with the same shape, changing just the sheen can make it look like plastic or ceramic.</p>
   <figure class="fig render" aria-label="Ten spheres with different roughness and metallic values">
-    <div class="shots c1"><div class="shot"><img src="/img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <div class="shots c1"><div class="shot"><img src="/img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt="Ten spheres with different roughness and metallic values"></div></div>
     <figcaption><span class="no">Fig. 1</span>The top row is non-metal, the bottom row metal. From left to right, roughness rises from 0 to 1. The lower the roughness, the sharper the reflection of the surroundings; the higher, the blurrier. Metals tint their reflections with their own color.</figcaption>
   </figure>
   <p>Set metallic to either 0 or 1, as a rule. Real things are either metal or not, and in-between values are used only for edges like rust or peeling paint. For color, too, avoid pure white and pure black. Almost nothing in reality returns all light or absorbs all of it, so PBR guides usually recommend keeping color brightness a little short of pure white and pure black.</p>
@@ -107,7 +107,7 @@
   <h2>Variation and dirt</h2>
   <p>Look closely at real objects and almost none have perfectly uniform color or sheen. Places touched often wear smooth and shiny, dirt and dust collect in hollows, and edges rub pale. <strong>When a 3DCG object looks fake, try adding variation in sheen before touching the color.</strong> Just mixing a faint smudge or fingerprint pattern into the roughness (Fig. 4) makes reflections change from place to place and brings it much closer to real.</p>
   <figure class="fig render" aria-label="Comparing a black panel with uniform sheen and one with variation added to the sheen">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Uniform sheen</span></div><div class="shot"><img src="/img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">Variation added to roughness</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Comparing a black panel with uniform sheen and one with variation added to the sheen: Uniform sheen"><span class="lb">Uniform sheen</span></div><div class="shot"><img src="/img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Comparing a black panel with uniform sheen and one with variation added to the sheen: Variation added to roughness"><span class="lb">Variation added to roughness</span></div></div>
     <figcaption><span class="no">Fig. 4</span>The same black panel reflecting a square light from above. On the right, only faint variation (a pattern like fingerprints and wipe marks) was mixed into the roughness; the color wasn't changed. The variation shows up within the reflection, making it look like something that has been handled.</figcaption>
   </figure>
   <p>Overdo the variation and it looks dirty. Decide the object's history first, how many years it's been used and where it sits, and where to dirty it follows naturally.</p>

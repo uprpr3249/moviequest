@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<!-- 自動生成ファイル。直すときは src/（章の本文は src/chapters/、英語は i18n/en/）を編集して python3 tools/build.py -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -69,14 +69,14 @@
   </figure>
   <p>アニメーションの確認や、輪郭線を付けたセルルック、シンプルな形のモーショングラフィックスなどは、EEVEEで十分なことが多い。ガラスや水、金属の映り込み、部屋の中に回り込む柔らかい光が大事な画は、Cyclesの方が本物らしくなる。迷ったら、同じ場面を両方で1枚ずつ書き出し、時間と見た目を比べて決める（図2）。</p>
   <figure class="fig render" aria-label="同じ場面をEEVEEとCyclesで書き出した比較">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/45_eevee.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">EEVEE（0.3秒）</span></div><div class="shot"><img src="/img/blender/45_cycles.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Cycles（3.4秒）</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/45_eevee.webp" width="1200" height="675" loading="lazy" decoding="async" alt="同じ場面をEEVEEとCyclesで書き出した比較：EEVEE（0.3秒）"><span class="lb">EEVEE（0.3秒）</span></div><div class="shot"><img src="/img/blender/45_cycles.webp" width="1200" height="675" loading="lazy" decoding="async" alt="同じ場面をEEVEEとCyclesで書き出した比較：Cycles（3.4秒）"><span class="lb">Cycles（3.4秒）</span></div></div>
     <figcaption><span class="no">図2</span>同じ場面を、左はEEVEE、右はCyclesで書き出した。秒数は家庭用のパソコン（GPUはRTX 5070）で1200×675の1枚にかかった時間（EEVEEは2回目。1回目は準備の計算を含めて1.4秒）。EEVEEは初期の設定のままで、金属の球に周りの物が映り込まず、光る輪が下の箱を照らす光も出ていない。Cyclesでは球に像や箱が映り込み、輪の光が箱の上を青白く照らしている。EEVEEでも、設定でレイトレーシングを使うと映り込みはかなり近づく。</figcaption>
   </figure>
 
   <h2>画質と時間の釣り合い</h2>
   <p>画質を上げるほど、1枚にかかる時間は長くなる。映像では1秒に何十枚も書き出すので、1枚の時間の差が全体では大きな差になる。パストレーシングでは、1つの画素について光の通り道を何本追いかけるか（サンプル数）が、画質と時間を大きく左右する。サンプル数、解像度、光の跳ね返りの回数などを、見た目が許せる範囲で下げて、時間との釣り合いを取る。</p>
   <figure class="fig render" aria-label="同じ場面をサンプル数を変えて書き出した4枚の比較">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/32_samples_16_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル（0.7秒）</span></div><div class="shot"><img src="/img/blender/32_samples_128_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">128サンプル（2.6秒）</span></div><div class="shot"><img src="/img/blender/32_samples_1024_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">1024サンプル（18.2秒）</span></div><div class="shot"><img src="/img/blender/32_samples_16_denoise_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt=""><span class="lb">16サンプル＋デノイズ（2.7秒）</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/32_samples_16_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt="同じ場面をサンプル数を変えて書き出した4枚の比較：16サンプル（0.7秒）"><span class="lb">16サンプル（0.7秒）</span></div><div class="shot"><img src="/img/blender/32_samples_128_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt="同じ場面をサンプル数を変えて書き出した4枚の比較：128サンプル（2.6秒）"><span class="lb">128サンプル（2.6秒）</span></div><div class="shot"><img src="/img/blender/32_samples_1024_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt="同じ場面をサンプル数を変えて書き出した4枚の比較：1024サンプル（18.2秒）"><span class="lb">1024サンプル（18.2秒）</span></div><div class="shot"><img src="/img/blender/32_samples_16_denoise_crop.webp" width="700" height="600" loading="lazy" decoding="async" alt="同じ場面をサンプル数を変えて書き出した4枚の比較：16サンプル＋デノイズ（2.7秒）"><span class="lb">16サンプル＋デノイズ（2.7秒）</span></div></div>
     <figcaption><span class="no">図3</span>同じ場面を、サンプル数だけ変えて書き出した画の一部。秒数は、家庭用のパソコン（GPUはRTX 5070）で1600×900の1枚にかかった時間。サンプル数が少ないほど粒状のノイズが残り、多いほどきれいになるが、時間が延びる。ノイズを消す処理（デノイズ）を使うと、少ないサンプル数でもかなりきれいになる。</figcaption>
   </figure>
   <p>ノイズを消す処理（デノイズ）はとても強力で、サンプル数を大きく減らせる。ただしアニメーションでは、1枚ずつ消し方が少しずつ違うため、細かい所がちらついて見えることがある。止めた1枚だけでなく、動かして確かめる。</p>
@@ -88,7 +88,7 @@
   <h2>色の見え方を決める</h2>
   <p>3DCGの中では、太陽の光も電球の光も、実際の明るさの差に近い値で計算されている。その幅の広い明るさを、画面で見られる範囲に収める設定がビュー変換だ。Blenderでは4.0から、AgXが新しく作ったファイルの標準になった。明るい所の色が、実際のカメラのように白へ向かって自然に飛ぶのが特徴だ。古い標準のままだと、明るい所の色がどぎつく、べたっと塗りつぶされたように見えることがある（図4）。色を調整し始める前に、どの設定で見ているかを確かめておく。</p>
   <figure class="fig render" aria-label="同じ場面をビュー変換StandardとAgXで書き出した比較">
-    <div class="shots c2"><div class="shot"><img src="/img/blender/44_standard.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">Standard</span></div><div class="shot"><img src="/img/blender/44_agx.webp" width="1200" height="675" loading="lazy" decoding="async" alt=""><span class="lb">AgX</span></div></div>
+    <div class="shots c2"><div class="shot"><img src="/img/blender/44_standard.webp" width="1200" height="675" loading="lazy" decoding="async" alt="同じ場面をビュー変換StandardとAgXで書き出した比較：Standard"><span class="lb">Standard</span></div><div class="shot"><img src="/img/blender/44_agx.webp" width="1200" height="675" loading="lazy" decoding="async" alt="同じ場面をビュー変換StandardとAgXで書き出した比較：AgX"><span class="lb">AgX</span></div></div>
     <figcaption><span class="no">図4</span>明るさを1段上げ、輪を強い青で光らせた場面を、ビュー変換だけ変えて書き出した。左のStandardでは、青い輪が水色に色が変わり、像の明るい面が白く平らに飛んでいる。右のAgXでは、輪が実際のカメラのように白へ向かい、像の陰影も残っている。</figcaption>
   </figure>
 
