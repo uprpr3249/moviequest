@@ -44,8 +44,8 @@
 "<p>A theory book for people who make video, to read while making. The basics common to all video are divided into parts, ending with how they apply in each genre. You don’t have to read in order: open it wherever you are stuck, and close it after one chapter.</p>"
 ],
 [
-"placeholder=\"章を検索：構図、音ハメ、3DCG\" aria-label=\"章を検索\"",
-"placeholder=\"Search: composition, easing, 3DCG\" aria-label=\"Search chapters\""
+"placeholder=\"章を検索：構図、ライティング、3DCG\" aria-label=\"章を検索\"",
+"placeholder=\"Search: composition, lighting, 3DCG\" aria-label=\"Search chapters\""
 ],
 [
 "<a href=\"#troubles\">困りごとから探す</a><a href=\"#glossary\">用語索引</a>",

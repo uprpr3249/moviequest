@@ -7412,7 +7412,7 @@ function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+'ジャンル':p.articles.length+'章')+'</span></a>'}).join("");
   var h='<nav class="bars'+(firstHome?" intro":"")+'" aria-label="編">'+bars+'</nav>'+
    '<header class="band"><div class="wrap"><h1>MovieNote<span class="sub">作るための映像論</span></h1><p>映像を作る人が、作りながら読むための理論書。全ての映像に共通する基礎を編に分け、最後にジャンルごとの応用へ進む。順番に読まなくていい。詰まった所から開いて、1章読んだら閉じていい。</p>'+
-   '<div class="tools"><input type="search" id="q" placeholder="章を検索：構図、音ハメ、3DCG" aria-label="章を検索"><a href="#troubles">困りごとから探す</a><a href="#glossary">用語索引</a>'+langLink()+'</div></div></header>'+
+   '<div class="tools"><input type="search" id="q" placeholder="章を検索：構図、ライティング、3DCG" aria-label="章を検索"><a href="#troubles">困りごとから探す</a><a href="#glossary">用語索引</a>'+langLink()+'</div></div></header>'+
    '<main class="wrap" id="homeMain"></main>'+FOOT;
   app.innerHTML=h; firstHome=false;
   renderHomeMain("");
