@@ -239,6 +239,13 @@ p,li{text-wrap:pretty}
 .gl dd a{color:var(--gray);font-size:.86rem;margin-left:.4em}
 
 footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);color:var(--gray);font-size:.84rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.fnav{display:flex;gap:18px}.fnav a{color:inherit}
+.page .body{margin-top:0}
+.page h1{font-family:var(--display);font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.2;margin:56px 0 16px}
+.page .lead{color:var(--gray)}
+.page ul{padding-left:1.3em;margin:0 0 1.15em}.page li{margin:0 0 .5em}
+.page .date{color:var(--gray);font-size:.9rem;margin-top:2.4em}
 
 @media (max-width:760px){
   body{font-size:16px}
@@ -280,6 +287,55 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </head>
 <body>
 <div id="app"></div>
+<template id="page-about">
+  <h1>About this site</h1>
+  <p class="lead">MovieNote is a personally run site: a book of video theory for people who make videos, meant to be read while making them.</p>
+  <h2>Contact</h2>
+  <p>A contact channel for corrections, rights-related requests and other inquiries is being prepared.</p>
+  <h2>Copyright and quotations</h2>
+  <p>The text and the figures drawn for this site are copyrighted by MovieNote. You are free to read them for your own learning, use them as a reference for your work, and link to them. If you want to republish text or figures in bulk, please let us know through the contact channel first.</p>
+  <p>When this site introduces someone else’s words or research, the text says whose words they are or where the information comes from. Names of works and people are mentioned for explanation only; their rights holders are not affiliated with this site.</p>
+  <h2>Reference videos</h2>
+  <p>Videos in the chapters are shown with YouTube’s embed feature. The rights to each video belong to its uploader and rights holders. Every video is listed with its title, the uploader’s name and a link to open it on YouTube.</p>
+  <h2>Assets used in the figures</h2>
+  <p>The figures rendered in Blender use CC0 assets (the authors have waived their rights, so anyone may use them freely) from Poly Haven.</p>
+  <ul>
+    <li>Bust: <a href="https://polyhaven.com/a/marble_bust_01" target="_blank" rel="noopener">Marble Bust 01</a> by Rico Cilliers, with its material changed to white plaster.</li>
+    <li>Tree: <a href="https://polyhaven.com/a/jacaranda_tree" target="_blank" rel="noopener">Jacaranda Tree</a> by Rico Cilliers and Rob Tuytel</li>
+    <li>Lighting (HDRI): <a href="https://polyhaven.com/a/abandoned_parking" target="_blank" rel="noopener">Abandoned Parking</a> and <a href="https://polyhaven.com/a/studio_small_09" target="_blank" rel="noopener">Studio Small 09</a>, both by Sergej Majboroda</li>
+  </ul>
+  <p>All other figures and the example practice piece were made for this site.</p>
+  <h2>About the content</h2>
+  <p>Facts are researched and checked before they are written, but errors may remain. This site cannot take responsibility for outcomes of using its content, so please check the original sources before important decisions. If you find a mistake, we would be grateful if you told us through the contact channel.</p>
+  <p>How personal information is handled is described in the <a href="#privacy">Privacy policy</a>.</p>
+</template>
+
+<template id="page-privacy">
+  <h1>Privacy policy</h1>
+  <p class="lead">This page explains what information is sent where when you use MovieNote (“this site”).</p>
+  <h2>Information this site collects</h2>
+  <p>This site has no accounts or input forms, and it does not collect personal information such as names or email addresses.</p>
+  <p>To make the site easier to use, only the following two items are stored inside your browser. Neither is sent to this site’s server, and you can delete them in your browser settings.</p>
+  <ul>
+    <li>The volume of the video player (so the next video plays at the same volume)</li>
+    <li>Where you were reading just before switching between the Japanese and English versions (so the other version opens at the same place; it is deleted when you close the tab)</li>
+  </ul>
+  <h2>External services</h2>
+  <p>This site uses the following external services. When you open a page, your device connects to them, and information such as your IP address and browser type reaches them. That information is handled under each service’s own policy.</p>
+  <ul>
+    <li><b>GitHub Pages</b> (hosting): GitHub logs visitors’ IP addresses for security purposes. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub General Privacy Statement</a></li>
+    <li><b>YouTube</b> (reference videos): When you open a chapter, its video players load from YouTube. This site uses YouTube API Services to control playback. Google may use cookies and similar technologies to collect viewing information. <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>, <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    <li><b>Google Fonts</b> (typefaces): Some typefaces, such as those for headings, load from Google. <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts privacy FAQ</a></li>
+  </ul>
+  <h2>Analytics</h2>
+  <p>This site does not currently use any analytics tool. If it starts using one, this page will say which tool and what it collects.</p>
+  <h2>Information you send us</h2>
+  <p>Names, contact details and messages received through the contact channel are used only to reply and respond. They are not given to third parties without your consent, except where required by law.</p>
+  <h2>Changes to this page</h2>
+  <p>This page may be updated, for example when the services used change. When it is updated, the date below will change.</p>
+  <p class="date">Established December 7, 2026</p>
+</template>
+
 <template id="body-intro-1">
   <h2>Video is a sequence of still images</h2>
   <p>Let's start with how it works. Video is made of a sequence of still images. Film frames, frames in a video file, pages of a flip book: whatever the form, they all appear to move because still pictures are switched at high speed. Each page of a flip book is just a drawing, yet the moment you flip fast enough, the character starts to run. A collection of still pictures turning into motion over time is the basic mechanism of video.</p>
@@ -1715,7 +1771,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>There is an educational video that seriously explains what happens when a meteor hits the Earth. In the original, ominous music plays at the moment of impact (Video 2). Someone clipped just that moment and set it to music from The Drifters, a classic Japanese comedy group whose sketch shows used a famous light, goofy tune (Video 1).</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/OGFbK4hn91o?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="隕石衝突×ドリフのBGM" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>The meteor impact set to The Drifters' music. The picture is the same, yet it looks completely different.<a class="yt" href="https://youtu.be/OGFbK4hn91o" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span><span lang="ja">人類滅亡のBGM</span> ("BGM for the end of humanity," <span lang="ja">音楽などのチャンネルイザナミの</span>). The meteor impact set to The Drifters' music. The picture is the same, yet it looks completely different.<a class="yt" href="https://youtu.be/OGFbK4hn91o" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/bA2afzgT1iM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0&amp;start=60" title="元の隕石衝突の動画" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -2463,7 +2519,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>There are many blend mode names, and they differ a little from software to software. Rather than memorizing them all, check what happens to white and black in each mode. Does white disappear, or black? Once you know that, you can guess which materials it suits.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/ft1qRy8hTe0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="レイヤー結合 加算とか乗算とかスクリーンとかって何？" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"AviUtl course 52: Layer blending: what are Add, Multiply and Screen?" Shows the differences between blend modes in video editing software by actually layering materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"AviUtl course 52: Layer blending: what are Add, Multiply and Screen?" (sapporoedu). Shows the differences between blend modes in video editing software by actually layering materials. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Six reasons a composite looks pasted on</h2>
@@ -2571,7 +2627,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>Choose based on what you are filming. If clothes or props contain green, use blue; if you are filming blue jeans or blue objects, use green. Blue also suits scenes where you want to keep green things, such as plants. Often, though, the choice comes down to what color of cloth or paper you can get at school or at home. What matters is that nothing you film contains the backdrop color.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/PkrWAZsHO4Q?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blue Screen vs Green Screen - Is one better than the other?" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"Blue Screen vs Green Screen - Is one better than the other?" Explains the differences between blue and green backdrops and which to choose when.<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"Blue Screen vs Green Screen - Is one better than the other?" (Filmmakers Academy). Explains the differences between blue and green backdrops and which to choose when.<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>A clean key is mostly decided at the shoot</h2>
@@ -2600,7 +2656,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>One more thing: match the direction of the light on the person to the background you'll composite them into. "Light direction and shadows" from <a href="#composite-1">6.1</a> is the hardest thing to fix afterwards.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/LNvof0GZd8E?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="グリーンバックで大切なのは人物ライティング【クロマキー合成】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 2</span>"What matters with a green screen is lighting the person [chroma key compositing]." About matching the lighting of the person, not just the backdrop, to the destination background. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 2</span>"What matters with a green screen is lighting the person [chroma key compositing]" (ETCFILM). About matching the lighting of the person, not just the backdrop, to the destination background. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Edge handling decides how natural it looks</h2>
@@ -2659,7 +2715,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>That's why distances to objects can't be calculated from footage where the camera only pans left and right on a tripod. The camera's position doesn't change, so near and far things appear to move the same way. Tracking software manuals also say that pans, tilts and zooms alone can't reveal space; the camera has to actually move from place to place (according to the SynthEyes manual, "Shooting Requirements"). <strong>For scenes where you plan to place 3DCG, shoot with the camera itself moving, for example while walking.</strong></p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/EtdXy7kDW04?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="初めてのVFX【モーショントラッキング篇】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX [motion tracking] [beginners welcome]." The process from reading a live-action camera's movement to placing 3DCG. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"[Blender] Your first VFX [motion tracking] [beginners welcome]" (<span lang="ja">カサハラCG</span>). The process from reading a live-action camera's movement to placing 3DCG. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Shooting footage that's easy to track</h2>
@@ -2719,7 +2775,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>The finer you split passes, the more freedom you have to adjust, but files multiply, management gets harder and there are more places to stack them wrongly. Start with three: the finished image, per-object IDs and depth. When you find something you want to adjust but can't reach, add the pass you need at that point.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/UCUXhXKDnWQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CG Compositing Series - 1.2 Categories of Passes" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"CG Compositing Series - 1.2 Categories of Passes." Organizes passes into categories such as light passes, information passes and selection passes.<a class="yt" href="https://www.youtube.com/watch?v=UCUXhXKDnWQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"CG Compositing Series - 1.2 Categories of Passes" (CompositingMentor). Organizes passes into categories such as light passes, information passes and selection passes.<a class="yt" href="https://www.youtube.com/watch?v=UCUXhXKDnWQ" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Try it: boost only the reflections</h2>
@@ -2769,7 +2825,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>Other effects imitate the quirks of real lenses, such as chromatic aberration, where colors shift slightly at the edges of the frame, and the streaks of light (lens flare) when strong light enters the frame. 3DCG images never pass through a lens, so they can look too smooth and perfect. Adding just a little lens character gives them the feel of footage shot with a camera.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/iddqgKIsg38?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="LENS IMPERFECTIONS FOR REALISM IN COMPOSITING" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"LENS IMPERFECTIONS FOR REALISM IN COMPOSITING." About adding lens quirks such as chromatic aberration and vignetting in compositing to make images feel shot.<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"LENS IMPERFECTIONS FOR REALISM IN COMPOSITING" (VFX VIBE). About adding lens quirks such as chromatic aberration and vignetting in compositing to make images feel shot.<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>What is it for?</h2>
@@ -2828,7 +2884,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>To print many strips of film together onto one, an optical printer, combining a projector and a camera, was used. The first commercially sold model appeared in 1927, and during the Second World War Linwood Dunn designed a mass-produced model for the military's film units that could be delivered as soon as it was ordered (according to the English Wikipedia articles "Optical printer" and "Linwood G. Dunn"). Until digital compositing replaced it, most film compositing was done inside this machine.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/PI86SGgOqlc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="VFX History: Optical Printers" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 1</span>"VFX History: Optical Printers." How optical printers work, and the steps of compositing in the film era.<a class="yt" href="https://www.youtube.com/watch?v=PI86SGgOqlc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 1</span>"VFX History: Optical Printers" (ShiveringCactus: VFX). How optical printers work, and the steps of compositing in the film era.<a class="yt" href="https://www.youtube.com/watch?v=PI86SGgOqlc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Keying with colored backdrops (1940–1960s)</h2>
@@ -2836,7 +2892,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>Later, Petro Vlahos improved blue-screen compositing using color differences for <i>Ben-Hur</i> (1959). Vlahos also worked on Disney films with a method using a backdrop lit by yellow sodium lamps, and in <i>Mary Poppins</i> (1964) live-action people and animation were composited into the same frame (according to the English Wikipedia article "Petro Vlahos"). Sodium's yellow light is a narrow color that falls in a gap between the color layers of color film, so it doesn't register on the film recording the people, only on a second, dedicated film. The method began in Britain in the late 1950s and produced less color spill on edges than blue screens (according to the English Wikipedia article "Sodium vapor process").</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/M0SrjccY95U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Sodium Vapor Process Explained" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 2</span>"Sodium Vapor Process Explained {Camera Tuesday Ep274}." Explains how people were separated using a yellow backdrop lit by sodium lamps.<a class="yt" href="https://www.youtube.com/watch?v=M0SrjccY95U" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 2</span>"Sodium Vapor Process Explained {Camera Tuesday Ep274}" (S2T). Explains how people were separated using a yellow backdrop lit by sodium lamps.<a class="yt" href="https://www.youtube.com/watch?v=M0SrjccY95U" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Japanese tokusatsu (1954)</h2>
@@ -2851,7 +2907,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>For the series <i>The Mandalorian</i>, which began in 2019, the walls and ceiling of the studio were surrounded with huge LED screens showing 3DCG backgrounds during filming. The backgrounds were rendered live by a game engine, and their perspective changed with the camera's position (according to the English Wikipedia article "StageCraft"). Filming 3DCG backgrounds shown on screens like this, together with the action in front of the camera, is called virtual production. Instead of imagining in front of a backdrop, actors could perform while seeing the scenery. Like the rear projection in <i>King Kong</i>, the idea of projecting the background in front of the camera and filming it together has come back in a new form.</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/gUnxzVOs3rk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Virtual Production of The Mandalorian Season One" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">Video 3</span>"The Virtual Production of The Mandalorian Season One." Filming in a studio surrounded by LED walls.<a class="yt" href="https://www.youtube.com/watch?v=gUnxzVOs3rk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+    <figcaption><span class="no">Video 3</span>"The Virtual Production of The Mandalorian Season One" (Industrial Light &amp; Magic). Filming in a studio surrounded by LED walls.<a class="yt" href="https://www.youtube.com/watch?v=gUnxzVOs3rk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
   </figure>
 
   <h2>Ideas that haven't changed</h2>
@@ -7362,7 +7418,7 @@ function topBar(a,p,cp){
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
   return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+tnav(a)+langLink()+'</div><div class="snav"><nav class="strip" aria-label="All chapters">'+strip+'</nav><nav class="pmenu" aria-label="Choose a part">'+pm+'</nav></div></div>';
 }
-var FOOT='<footer><div class="wrap">MovieNote — Video theory for makers</div></footer>';
+var FOOT='<footer><div class="wrap"><span>MovieNote — Video theory for makers</span><nav class="fnav" aria-label="Site information"><a href="#about">About this site</a><a href="#privacy">Privacy policy</a></nav></div></footer>';
 
 function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+' genres':p.articles.length+' chapters')+'</span></a>'}).join("");
@@ -7591,12 +7647,16 @@ function viewGlossary(){
   app.innerHTML=topBar(null,null)+'<main class="wrap idx"><h1>Glossary</h1><p>Minimal definitions of the words used in the chapters, in chapter order. In the text, hovering over a word with a dotted underline (tapping it on a phone) shows the same explanation as here. Terms are added here as chapters are translated.</p>'+
    '<dl class="gl">'+GLOSSARY.slice().sort(function(x,y){return BY[x.l].i-BY[y.l].i}).map(function(g){var a=BY[g.l];return '<div><dt>'+esc(g.t)+'</dt><dd>'+esc(g.d)+'<a href="#'+a.id+'">'+a.num+' '+esc(a.title)+'</a></dd></div>'}).join("")+'</dl></main>'+FOOT;
 }
+function viewPage(h){
+  var t=document.getElementById("page-"+h);
+  app.innerHTML=topBar(null,null)+'<main class="wrap page"><article class="body">'+t.innerHTML+'</article></main>'+FOOT;
+}
 function route(){go((location.hash||"#top").slice(1))}
 function go(h){
   hideTip(); TOC=null;
   var part=PARTS.filter(function(p){return p.id===h})[0];
   if(BY[h])viewArticle(BY[h]); else if(GBY[h])viewGroup(GBY[h]); else if(part)viewPart(part);
-  else if(h==="troubles")viewTroubles(); else if(h==="glossary")viewGlossary(); else viewHome();
+  else if(h==="troubles")viewTroubles(); else if(h==="about"||h==="privacy")viewPage(h); else if(h==="glossary")viewGlossary(); else viewHome();
   window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);

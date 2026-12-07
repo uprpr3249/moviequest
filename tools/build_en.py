@@ -63,6 +63,14 @@ def body(m):
     return '<template id="%s">%s</template>' % (tid, en)
 s = re.sub(r'<template id="(body-[^"]+)">(.*?)</template>', body, s, flags=re.S)
 
+# 1b. site pages (about, privacy): i18n/en/pages/<id>.html, required
+def page(m):
+    pid = m.group(1)[len("page-"):]
+    f = os.path.join(I, "pages", pid + ".html")
+    if not os.path.exists(f): errors.append("no English page: " + pid); return m.group(0)
+    return '<template id="%s">\n%s</template>' % (m.group(1), open(f, encoding="utf-8").read())
+s = re.sub(r'<template id="(page-[^"]+)">(.*?)</template>', page, s, flags=re.S)
+
 # 2. PARTS / TROUBLES / GLOSSARY (first <script>)
 i0 = s.index("var PARTS ="); i1 = s.index("var TROUBLES="); i2 = s.index("var GLOSSARY="); i3 = s.index("</script>", i2)
 parts, troubles = s[i0:i1], s[i1:i2]

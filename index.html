@@ -239,6 +239,13 @@ p,li{text-wrap:pretty}
 .gl dd a{color:var(--gray);font-size:.86rem;margin-left:.4em}
 
 footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);color:var(--gray);font-size:.84rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.fnav{display:flex;gap:18px}.fnav a{color:inherit}
+.page .body{margin-top:0}
+.page h1{font-family:var(--display);font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.2;margin:56px 0 16px}
+.page .lead{color:var(--gray)}
+.page ul{padding-left:1.3em;margin:0 0 1.15em}.page li{margin:0 0 .5em}
+.page .date{color:var(--gray);font-size:.9rem;margin-top:2.4em}
 
 @media (max-width:760px){
   body{font-size:16px}
@@ -280,6 +287,55 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 </head>
 <body>
 <div id="app"></div>
+<template id="page-about">
+  <h1>このサイトについて</h1>
+  <p class="lead">MovieNoteは、映像を作る人が作りながら読むための理論書として、個人で運営しているサイトです。</p>
+  <h2>お問い合わせ</h2>
+  <p>内容の誤りのご指摘、権利に関するご連絡、そのほかのお問い合わせの窓口は、ただいま準備中です。</p>
+  <h2>著作権と引用</h2>
+  <p>本文と、このサイトで描いた図の著作権はMovieNoteにあります。個人の学習のために読む、作品作りの参考にする、リンクを張る、といった使い方は自由です。本文や図をまとめて転載するときは、お問い合わせから一言ください。</p>
+  <p>他の人の言葉や研究を紹介するときは、本文の中に誰の言葉か、何による情報かを書いています。作品や人物の名前は、説明のために挙げているもので、それぞれの権利者とこのサイトに関わりはありません。</p>
+  <h2>参考動画</h2>
+  <p>本文の中の動画は、YouTubeの埋め込み機能を使って表示しています。動画の権利は、それぞれの投稿者と権利者にあります。どの動画にも題名と投稿者の名前、YouTubeで開くリンクを付けています。</p>
+  <h2>図に使った素材</h2>
+  <p>Blenderで描いた図には、Poly Havenで配られているCC0（作者が権利を手放し、誰でも自由に使える）の素材を使いました。</p>
+  <ul>
+    <li>胸像：<a href="https://polyhaven.com/a/marble_bust_01" target="_blank" rel="noopener">Marble Bust 01</a>（Rico Cilliers氏）。材質を白い石膏風に変えています。</li>
+    <li>木：<a href="https://polyhaven.com/a/jacaranda_tree" target="_blank" rel="noopener">Jacaranda Tree</a>（Rico Cilliers氏、Rob Tuytel氏）</li>
+    <li>背景の光（HDRI）：<a href="https://polyhaven.com/a/abandoned_parking" target="_blank" rel="noopener">Abandoned Parking</a>、<a href="https://polyhaven.com/a/studio_small_09" target="_blank" rel="noopener">Studio Small 09</a>（どちらもSergej Majboroda氏）</li>
+  </ul>
+  <p>そのほかの図と練習作品の例は、このサイトで作ったものです。</p>
+  <h2>内容について</h2>
+  <p>事実は調べて裏付けを取ってから書いていますが、誤りが残っている可能性はあります。このサイトの内容を使って起きたことについては責任を負いかねますので、大事な判断の前には元の資料も確かめてください。誤りに気付いたら、お問い合わせから教えてもらえると助かります。</p>
+  <p>個人情報の扱いは<a href="#privacy">プライバシーポリシー</a>に書いています。</p>
+</template>
+
+<template id="page-privacy">
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">MovieNote（以下「このサイト」）で、どんな情報がどこに送られるかをまとめます。</p>
+  <h2>このサイトが集める情報</h2>
+  <p>このサイトには会員登録や入力欄がなく、名前やメールアドレスなどの個人情報を集めていません。</p>
+  <p>使いやすくするために、次の2つだけをお使いのブラウザの中に保存します。どちらもこのサイトのサーバーには送られず、ブラウザの設定から消せます。</p>
+  <ul>
+    <li>動画プレイヤーの音量（次に動画を開いたとき、同じ音量で再生するため）</li>
+    <li>日本語版と英語版を切り替える直前に読んでいた位置（切り替え先で同じあたりを開くため。タブを閉じると消えます）</li>
+  </ul>
+  <h2>外部のサービス</h2>
+  <p>このサイトは次の外部サービスを使っています。ページを開くと、お使いの端末からそれぞれのサービスに通信が起き、IPアドレスやブラウザの種類などがそのサービスに届きます。届いた情報の扱いは、各サービスのポリシーに従います。</p>
+  <ul>
+    <li><b>GitHub Pages</b>（サイトの配信）：GitHubは、セキュリティのために訪問者のIPアドレスを記録しています。<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHubのプライバシーに関する声明</a></li>
+    <li><b>YouTube</b>（参考動画の再生）：章を開くと、その章の動画プレイヤーがYouTubeから読み込まれます。このサイトはYouTube APIサービスを使って再生を操作しています。GoogleはCookieなどを使って、視聴の情報を集めることがあります。<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube利用規約</a>、<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Googleプライバシーポリシー</a></li>
+    <li><b>Google Fonts</b>（文字の表示）：見出しなどの書体をGoogleから読み込みます。<a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fontsのプライバシーについて</a></li>
+  </ul>
+  <h2>アクセス解析</h2>
+  <p>今は、アクセス解析のツールを使っていません。使い始めるときは、どのツールで何を集めるかをこのページに書きます。</p>
+  <h2>お問い合わせでいただいた情報</h2>
+  <p>お問い合わせで受け取った名前や連絡先、内容は、返信と対応のためだけに使います。法令にもとづく場合を除いて、本人の同意なく第三者に渡すことはありません。</p>
+  <h2>このページの変更</h2>
+  <p>使うサービスが変わったときなどに、このページを書き換えることがあります。書き換えたときは、下の日付を新しくします。</p>
+  <p class="date">2026年12月7日 制定</p>
+</template>
+
 <template id="body-intro-1">
   <h2>映像は静止画の連続</h2>
   <p>まずは仕組みの話から。映像は、静止画の連続でできている。フィルムのコマや動画ファイルのフレーム、パラパラ漫画のページなど、形は違っても、止まった絵を高速で切り替えることで動いて見える点は同じだ。パラパラ漫画も1枚1枚はただの絵なのに、めくる速さが上がった瞬間にキャラクターが走り出す。止まった絵の集まりが時間の中で動きに変わるのが、映像の基本的な仕組みだ。</p>
@@ -1725,7 +1781,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>隕石が地球に衝突する様子を、真面目に解説する教育動画がある。元の動画では、衝突の瞬間に怖いBGMが流れていた（動画2）。その瞬間だけを切り抜いて、ドリフのBGMを付けた動画がある（動画1）。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/OGFbK4hn91o?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="隕石衝突×ドリフのBGM" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>隕石衝突の映像に、ドリフのBGMを付けた動画。画は同じなのに、見え方が変わる。<a class="yt" href="https://youtu.be/OGFbK4hn91o" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>人類滅亡のBGM（音楽などのチャンネルイザナミの）。隕石衝突の映像に、ドリフのBGMを付けた動画。画は同じなのに、見え方が変わる。<a class="yt" href="https://youtu.be/OGFbK4hn91o" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/bA2afzgT1iM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0&amp;start=60" title="元の隕石衝突の動画" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -2476,7 +2532,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>描画モードの名前はたくさんあり、ソフトによって少しずつ違う。名前を全部覚えるより、そのモードで白と黒がどうなるかを確かめるといい。白が消えるのか、黒が消えるのか。それが分かれば、どの素材に使えばいいかの当たりが付く。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/ft1qRy8hTe0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="レイヤー結合 加算とか乗算とかスクリーンとかって何？" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>AviUtl講座 52 レイヤー結合 加算とか乗算とかスクリーンとかって何？。動画編集ソフトでの描画モードの違いを、実際に重ねて見せている。<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>AviUtl講座 52 レイヤー結合 加算とか乗算とかスクリーンとかって何？（sapporoedu）。動画編集ソフトでの描画モードの違いを、実際に重ねて見せている。<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>合成が浮いて見える6つの原因</h2>
@@ -2585,7 +2641,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>どちらを選ぶかは、写す物で決める。服や小道具に緑が入るなら青、青いジーンズや青い物を写すなら緑。植物のように緑の物を残したい場面も青が向く。ただ、学校や家で手に入る布や紙の色で決まることも多い。大事なのは、写す物に背景と同じ色が入っていないことだ。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/PkrWAZsHO4Q?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blue Screen vs Green Screen - Is one better than the other?" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>Blue Screen vs Green Screen - Is one better than the other?。青と緑の幕の違いと、どんな場面でどちらを選ぶかを解説している。英語。<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>Blue Screen vs Green Screen - Is one better than the other?（Filmmakers Academy）。青と緑の幕の違いと、どんな場面でどちらを選ぶかを解説している。英語。<a class="yt" href="https://www.youtube.com/watch?v=PkrWAZsHO4Q" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>きれいに抜けるかは撮影でほぼ決まる</h2>
@@ -2614,7 +2670,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>もう1つ、人物に当てる光の向きを、合成先の背景に合わせておく。<a href="#composite-1">6.1</a>の「光の向きと影」は、後から直すのが一番難しい項目だからだ。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/LNvof0GZd8E?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="グリーンバックで大切なのは人物ライティング【クロマキー合成】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画2</span>グリーンバックで大切なのは人物ライティング【クロマキー合成】。幕の照らし方だけでなく、人物の照らし方を合成先に合わせる話。<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画2</span>グリーンバックで大切なのは人物ライティング【クロマキー合成】（ETCFILM）。幕の照らし方だけでなく、人物の照らし方を合成先に合わせる話。<a class="yt" href="https://www.youtube.com/watch?v=LNvof0GZd8E" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>境界の処理で自然さが決まる</h2>
@@ -2674,7 +2730,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>このため、三脚の上でカメラを左右に振っただけの映像からは、物までの距離は計算できない。カメラの位置が変わらないので、手前も奥も同じように動いて見えるからだ。トラッキングの道具の説明書にも、パンやチルト、ズームだけでは空間を読み取れず、カメラが実際に場所を移動する必要がある、と書かれている（SynthEyesのマニュアル「Shooting Requirements」による）。<strong>3DCGを置くつもりの場面は、歩きながら撮るなど、カメラ自体を動かして撮っておく。</strong></p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/EtdXy7kDW04?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="初めてのVFX【モーショントラッキング篇】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>【Blender】初めてのVFX【モーショントラッキング篇】【初心者OK】。実写のカメラの動きを読み取り、3DCGを置くまでの流れ。<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>【Blender】初めてのVFX【モーショントラッキング篇】【初心者OK】（カサハラCG）。実写のカメラの動きを読み取り、3DCGを置くまでの流れ。<a class="yt" href="https://www.youtube.com/watch?v=EtdXy7kDW04" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>追いやすい映像を撮る</h2>
@@ -2735,7 +2791,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>パスは細かく分けるほど調整の自由が増えるが、ファイルが増えて管理が大変になり、重ね方を間違える所も増える。最初は完成の画、物ごとのID、深度の3つから始めて、調整したいのに手が届かない所が出てきたら、そのとき必要なパスを足せばいい。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/UCUXhXKDnWQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="CG Compositing Series - 1.2 Categories of Passes" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>CG Compositing Series - 1.2 Categories of Passes。パスを、光のパス、情報のパス、選ぶためのパスなどに分類して整理している。英語。<a class="yt" href="https://www.youtube.com/watch?v=UCUXhXKDnWQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>CG Compositing Series - 1.2 Categories of Passes（CompositingMentor）。パスを、光のパス、情報のパス、選ぶためのパスなどに分類して整理している。英語。<a class="yt" href="https://www.youtube.com/watch?v=UCUXhXKDnWQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>やってみよう：反射だけを強めてみる</h2>
@@ -2786,7 +2842,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>ほかに、画面の端で色が少しずれる色収差、強い光が画面に入ったときの光の筋（レンズフレア）など、現実のレンズの癖をまねる効果がある。3DCGの画はレンズを通っていないので、つるつるで完璧すぎて見えることがある。レンズの癖を少しだけ足すと、カメラで撮った映像のような手触りが出る。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/iddqgKIsg38?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="LENS IMPERFECTIONS FOR REALISM IN COMPOSITING" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>LENS IMPERFECTIONS FOR REALISM IN COMPOSITING。色収差や周辺の暗さなど、レンズの癖を合成で足して、撮った映像らしさを出す話。英語。<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>LENS IMPERFECTIONS FOR REALISM IN COMPOSITING（VFX VIBE）。色収差や周辺の暗さなど、レンズの癖を合成で足して、撮った映像らしさを出す話。英語。<a class="yt" href="https://www.youtube.com/watch?v=iddqgKIsg38" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>何のためにかけるか</h2>
@@ -2846,7 +2902,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>何本ものフィルムを重ねて1本に焼き付けるには、映写機とカメラを組み合わせたオプチカル・プリンターが使われた。初めて商品として売られたものは1927年に登場し、第二次世界大戦中には、リンウッド・ダンが軍の撮影部隊のために、注文すればすぐ届く量産型を設計した（英語版ウィキペディア「Optical printer」「Linwood G. Dunn」による）。デジタル合成に置き換わるまで、映画の合成の多くはこの機械の中で行われた。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/PI86SGgOqlc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="VFX History: Optical Printers" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画1</span>VFX History: Optical Printers。オプチカル・プリンターの仕組みと、フィルムの時代の合成の手順。英語。<a class="yt" href="https://www.youtube.com/watch?v=PI86SGgOqlc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画1</span>VFX History: Optical Printers（ShiveringCactus: VFX）。オプチカル・プリンターの仕組みと、フィルムの時代の合成の手順。英語。<a class="yt" href="https://www.youtube.com/watch?v=PI86SGgOqlc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>色の幕で抜く（1940年〜1960年代）</h2>
@@ -2854,7 +2910,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>その後、ペトロ・ヴラホスが、1959年の『ベン・ハー』のために、青い幕の合成を色の差を使って改良した。ヴラホスは、黄色いナトリウムランプで照らした幕を使う方法でもディズニーの作品に関わり、1964年の『メリー・ポピンズ』では、実写の人物とアニメを同じ画面に合成した（英語版ウィキペディア「Petro Vlahos」による）。ナトリウムの黄色い光は、カラーフィルムの色の層のすき間にあたる狭い色なので、人物の写るフィルムには写らず、もう1本の専用のフィルムにだけ写る。この方法は1950年代末のイギリスで始まり、青い幕のような縁の色かぶりが少なかった（英語版ウィキペディア「Sodium vapor process」による）。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/M0SrjccY95U?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Sodium Vapor Process Explained" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画2</span>Sodium Vapor Process Explained {Camera Tuesday Ep274}。ナトリウムランプの黄色い幕で、どうやって人物を切り分けたのかの解説。英語。<a class="yt" href="https://www.youtube.com/watch?v=M0SrjccY95U" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画2</span>Sodium Vapor Process Explained {Camera Tuesday Ep274}（S2T）。ナトリウムランプの黄色い幕で、どうやって人物を切り分けたのかの解説。英語。<a class="yt" href="https://www.youtube.com/watch?v=M0SrjccY95U" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>日本の特撮（1954年）</h2>
@@ -2869,7 +2925,7 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
   <p>2019年に始まったドラマ『マンダロリアン』では、撮影スタジオの壁と天井を大きなLEDの画面で囲み、そこに3DCGの背景を映して撮影した。背景はゲームエンジンでその場で描かれ、カメラの位置に合わせて見え方が変わる（英語版ウィキペディア「StageCraft」による）。役者は幕の前で想像するかわりに、景色を見ながら演じられる。『キング・コング』のリアプロジェクションと同じく、背景をカメラの前に映して一緒に撮る考え方が、形を変えて戻ってきたとも言える。</p>
   <figure class="ref">
     <div class="frame"><iframe src="https://www.youtube.com/embed/gUnxzVOs3rk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Virtual Production of The Mandalorian Season One" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <figcaption><span class="no">動画3</span>The Virtual Production of The Mandalorian Season One。LEDの壁に囲まれたスタジオでの撮影の様子。英語。<a class="yt" href="https://www.youtube.com/watch?v=gUnxzVOs3rk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+    <figcaption><span class="no">動画3</span>The Virtual Production of The Mandalorian Season One（Industrial Light &amp; Magic）。LEDの壁に囲まれたスタジオでの撮影の様子。英語。<a class="yt" href="https://www.youtube.com/watch?v=gUnxzVOs3rk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
   </figure>
 
   <h2>変わらない考え方</h2>
@@ -7410,7 +7466,7 @@ function topBar(a,p,cp){
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
   return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+tnav(a)+langLink()+'</div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
 }
-var FOOT='<footer><div class="wrap">MovieNote　作るための映像論</div></footer>';
+var FOOT='<footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="#about">このサイトについて</a><a href="#privacy">プライバシーポリシー</a></nav></div></footer>';
 
 function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+'ジャンル':p.articles.length+'章')+'</span></a>'}).join("");
@@ -7639,12 +7695,16 @@ function viewGlossary(){
   app.innerHTML=topBar(null,null)+'<main class="wrap idx"><h1>用語索引</h1><p>章の中で使う言葉の、最小限の定義。章の順に並べている。本文の中で点線の下線が付いた言葉は、カーソルを合わせる（スマホでは押す）と、ここと同じ説明が出る。</p>'+
    '<dl class="gl">'+GLOSSARY.slice().sort(function(x,y){return BY[x.l].i-BY[y.l].i}).map(function(g){var a=BY[g.l];return '<div><dt>'+esc(g.t)+'</dt><dd>'+esc(g.d)+'<a href="#'+a.id+'">'+a.num+' '+esc(a.title)+'</a></dd></div>'}).join("")+'</dl></main>'+FOOT;
 }
+function viewPage(h){
+  var t=document.getElementById("page-"+h);
+  app.innerHTML=topBar(null,null)+'<main class="wrap page"><article class="body">'+t.innerHTML+'</article></main>'+FOOT;
+}
 function route(){go((location.hash||"#top").slice(1))}
 function go(h){
   hideTip(); TOC=null;
   var part=PARTS.filter(function(p){return p.id===h})[0];
   if(BY[h])viewArticle(BY[h]); else if(GBY[h])viewGroup(GBY[h]); else if(part)viewPart(part);
-  else if(h==="troubles")viewTroubles(); else if(h==="glossary")viewGlossary(); else viewHome();
+  else if(h==="troubles")viewTroubles(); else if(h==="about"||h==="privacy")viewPage(h); else if(h==="glossary")viewGlossary(); else viewHome();
   window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);

@@ -178,5 +178,9 @@
 [
 "\"次の章：\",'<span class=\"tl\">次の章</span>›'",
 "\"Next chapter: \",'<span class=\"tl\">Next</span>›'"
+],
+[
+"aria-label=\"サイトの情報\"><a href=\"#about\">このサイトについて</a><a href=\"#privacy\">プライバシーポリシー</a>",
+"aria-label=\"Site information\"><a href=\"#about\">About this site</a><a href=\"#privacy\">Privacy policy</a>"
 ]
 ]
