@@ -1,0 +1,48 @@
+  <p>When the time, place or camera differs, the color and brightness of your footage end up all over the place. If you cut together bluish morning light, red evening light and the yellow lighting inside a shop as they are, every scene change looks like a different video. Let's look at how to keep things consistent while shooting, the order for matching color, how to read skin tones, how to decide the color of the piece, handling Log footage, and export settings. Finishing as a whole is covered in "Finishing" in the Compositing part (<a href="#composite-5">6.5</a>).</p>
+
+  <h2>Keep it consistent while shooting</h2>
+  <p>The easiest way to match color is to match it while shooting. If white balance (<a href="#prep-3">1.3</a>) is left on auto, the color changes with the direction the camera faces, even in the same place. Locking it for each location greatly reduces the work of fixing it later. Locking brightness (<a href="#vlog-3">8A.3</a>) is for the same reason.</p>
+  <p>When you shoot the same scene with two cameras or phones, each model renders color differently. Shooting the same thing on both before you start and comparing makes them easier to match later.</p>
+
+  <h2>The order for matching color</h2>
+  <p>In the edit, first adjust brightness and white balance shot by shot. This work of fixing problems, such as being too dark or white not looking white, is called color correction. Next, match the color between shots in the same scene. Finally, do color grading, which sets the color direction of the whole piece (Fig. 1).</p>
+  <figure class="fig" aria-label="Three stages of matching color: three mismatched shots are corrected, matched, then given a look">
+    <!--SVG 1 | 撮ったまま => As shot | ①直す => ① Correct | ②合わせる => ② Match | ③色を作る => ③ Grade | 朝・夕方・店の中 => Morning, dusk, indoors | 明るさと白を直す => Fix brightness, white | カット同士を近づける => Bring shots together | 作品の空気を足す => Add the mood-->
+    <figcaption><span class="no">Fig. 1</span>Three stages of matching color (colors are schematic). In this example, stage ③ makes the whole piece warm and soft.</figcaption>
+  </figure>
+  <p>If you reverse the order and apply a moody look first, the differences between clips get emphasized along with it and are harder to match later. <strong>Keep to the order: correct, then match, then add flavor last.</strong></p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Seven steps to better color grading" (millioneon <span lang="ja">うえでぃー</span>). Breaks the work of adjusting color into seven stages and explains them in order. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=xwNVYVQz76w" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Reading skin tones</h2>
+  <p><strong>In scenes with people, skin tone is the best guide.</strong> The color of the sky or sea can be a little off without anyone noticing, but greenish or grayish skin looks unnatural at once.</p>
+  <p>Besides judging color by eye, there is a tool for checking it on a graph: the vectorscope (Fig. 2). It shows the colors in the frame as a cloud of points, by which direction they lie from the center of a circle (hue) and how far from the center (saturation). Most vectorscopes have a skin tone line running from the center toward the upper left. Human skin, light or dark, tends to cluster near this line. When you isolate just the skin and look, points far off the line tell you the color is off. That said, depending on lighting color or artistic intent, you may move off it on purpose. Use the line as a guide.</p>
+  <figure class="fig" aria-label="Schematic vectorscope. Red, magenta, blue, cyan, green and yellow sit around a circle, and the skin tone line runs from the center to the upper left. One example has skin points clustered near the line; another has them shifted toward green">
+    <!--SVG 2 | 肌の点が線の近く：自然に見えやすい => Skin near the line: looks natural | 線から黄・緑側へずれた：顔色が悪く見える => Shifted to yellow-green: looks unwell | スキントーンライン => Skin tone line-->
+    <figcaption><span class="no">Fig. 2</span>Schematic vectorscope. The color positions and line angle are rough, to explain the shape, and the display varies a little from tool to tool.</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>The Skin Tone Line (Pull My Focus). Explains how to check skin color with the vectorscope's skin tone line. In English.<a class="yt" href="https://www.youtube.com/watch?v=ArjLBRxudQs" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Deciding the color of the piece</h2>
+  <p>Once the color is matched, decide its direction to suit the air of the whole piece. Warm and soft, quiet and bluish, or desaturated and pale? The "how you want people to feel" part of the sentence you decided on in <a href="#vlog-2">8A.2</a> is the yardstick here. The role of color and how to think about color schemes are covered in "Color" in the Image part (<a href="#visual-3">2.3</a>).</p>
+  <p>A color conversion settings file called a LUT lets you apply a set look in one go. It's convenient, but LUTs are often made for footage shot a particular way, and on footage with different brightness or color they don't give the color you expect. Finish correcting before applying one, and after applying it check the skin tones and the color of white objects.</p>
+
+  <h2>Log footage</h2>
+  <p>Some cameras and phones can shoot in Log. It's a way of recording that deliberately lowers contrast and saturation, giving a grayish picture, to keep plenty of information from the brightest to the darkest areas. As is, it looks flat, so you need to bring contrast and saturation back in the edit. Usually you first return it to a standard look with a conversion LUT supplied by the camera maker, then create the color.</p>
+  <p>Log shines in scenes with a big difference in brightness, such as shooting a sunset sky and a person in the shade together. On the other hand, bringing the color back takes effort, and if you get the exposure wrong the dark areas tend to get noisy. It's fine to shoot with normal settings at first and try Log when a big brightness difference gives you trouble.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 3</span>"The basics of color grading Log footage" (<span lang="ja">くらうどチャンネル</span>). Explains the steps for finishing grayish Log footage by bringing back contrast and saturation. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=U9eiEMxZKqk" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Export settings</h2>
+  <p>Finally, export in the format your destination recommends. YouTube's help recommends an MP4 container with H.264 video and AAC audio (48 kHz). Keep the fps the same as when you shot. If the shooting and export fps differ, motion can stutter (<a href="#prep-1">1.1</a>).</p>
+  <p>It also gives bitrate guidelines (<a href="#prep-2">1.2</a>): for 1080p, 8 Mbps at 24 to 30 fps and 12 Mbps at 48 to 60 fps (as of November 2026). The destination compresses the video it receives again, so if the original has too little information the picture tends to break up. Export vertical shorts at 1080×1920.</p>
+
+  <h2>Common sticking points</h2>
+  <p>Sometimes you overwork the color and the skin tones become unnatural. In scenes with people, use whether the skin looks natural as the standard, and stop before you go too far. Also, colors can look different on your editing screen and on a phone. After exporting, check it once on the screen your audience will use (usually a phone).</p>

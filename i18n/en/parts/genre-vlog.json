@@ -1,0 +1,36 @@
+{
+ "translated": false,
+ "articles": {
+  "vlog-1": {"summary": "How vlogs came about, from Nelson Sullivan to Casey Neistat; the talking, showing and mixed types; the key elements (composition, location sound, tempo, color); how the work flows; suitable tools (DaVinci Resolve, Premiere Pro); and stealth marketing rules and portrait rights when you make vlogs as paid work.", "outline": ["How vlogs came about", "What a vlog captivates with", "Key elements: composition, location sound, tempo and color", "How the work flows", "Suitable tools", "Vlogs made as paid work", "What to use as reference", "Try it: look at one vlog through four elements"]},
+  "vlog-2": {"summary": "Deciding in one sentence what you want to show before you shoot, checking usable footage with three kinds of material (core, linking, opening and closing), making a shot list, the golden hour and scouting locations (drone registration), and planning professional shoots.", "outline": ["Decide in one sentence what you want to show before you shoot", "What usable footage means", "Make a shot list", "Check locations and times in advance", "On professional shoots", "Common sticking points"]},
+  "vlog-3": {"summary": "Reducing handheld shake and using it, shooting B-roll, the five-shot method used in news, framing yourself, locking exposure and the 180-degree shutter, and ND filters.", "outline": ["Reducing shake, and using it", "Shooting B-roll", "Shooting a scene in five shots", "Framing yourself", "Exposure and shutter speed", "Common sticking points"]},
+  "vlog-4": {"summary": "Built-in, lavalier and shotgun mics and their distance from the mouth (the inverse square law), windscreens, recording levels and 32-bit float, recording ambient sound, recording narration, and balancing music and voice, with music rights.", "outline": ["Types of microphone and distance", "Keeping out wind and noise", "Recording levels", "Record ambient sound", "Recording narration", "Balancing music and voice", "Common sticking points"]},
+  "vlog-5": {"summary": "Logging and choosing footage, ordering by time or by theme, when to use jump cuts and when B-roll, J- and L-cuts and cutting to the beat, time-lapse, hyperlapse and slow motion, adding on-screen text, and length and tempo.", "outline": ["Review the footage and choose what to use", "Decide the order", "Jump cuts and B-roll", "Linking with sound", "Techniques for compressing time", "Adding on-screen text", "Length and tempo", "Common sticking points"]},
+  "vlog-6": {"summary": "Matching color while shooting, the order of correcting, matching and grading, reading skin tones with the vectorscope's skin tone line, using LUTs, Log footage, and YouTube's recommended export settings.", "outline": ["Keep it consistent while shooting", "The order for matching color", "Reading skin tones", "Deciding the color of the piece", "Log footage", "Export settings", "Common sticking points"]}
+ },
+ "glossary": [
+  {"t": "stealth marketing", "d": "Advertising that hides the fact that it is advertising. In Japan it has violated the law on misleading representations since October 1, 2023.", "l": "vlog-1"},
+  {"t": "portrait rights", "d": "The right not to have your face or figure filmed or published without good reason. In Japan there is no statute for it; it has been recognized through court rulings.", "l": "vlog-1"},
+  {"t": "usable footage", "d": "How much material you got that can actually go into the piece (toredaka in Japanese).", "l": "vlog-2"},
+  {"t": "shot list", "d": "A list of the shots you want, written with the location and whether each is close or wide.", "l": "vlog-2"},
+  {"t": "golden hour", "d": "The time just after sunrise and before sunset, when the light is low and soft and the colors warm.", "l": "vlog-2"},
+  {"t": "shooting schedule", "d": "A schedule listing the order, times, locations and people for each part of a shoot.", "l": "vlog-2"},
+  {"t": "A-roll", "d": "Footage of people talking or the main events: the core material of a piece. What is cut in between is B-roll.", "l": "vlog-3"},
+  {"t": "B-roll", "d": "Scenery, hands and other material cut in between talk or the main events (A-roll).", "l": "vlog-3"},
+  {"t": "five-shot method", "a": ["five-shot sequence"], "d": "Shooting one scene in five shots: hands close, face close, wide, over the shoulder, and an unusual angle. It spread through news work.", "l": "vlog-3"},
+  {"t": "180-degree shutter", "d": "A guideline of setting the shutter speed to 1 over twice the fps: 1/48 second at 24 fps. It gives movement natural blur.", "l": "vlog-3"},
+  {"t": "ND filter", "d": "A filter that reduces the light entering the lens without changing its color. Used outdoors in bright light when you want a slower shutter.", "l": "vlog-3"},
+  {"t": "lavalier mic", "a": ["pin mic"], "d": "A small microphone clipped to clothing. It stays a constant distance from the mouth, so the voice stays steady even while moving.", "l": "vlog-4"},
+  {"t": "shotgun mic", "d": "A long, thin microphone that picks up sound strongly in the direction it points.", "l": "vlog-4"},
+  {"t": "windscreen", "d": "A foam or furry cover fitted to a microphone to block noise from wind.", "l": "vlog-4"},
+  {"t": "inverse square law", "d": "The intensity of sound or light weakens in inverse proportion to the square of the distance. For sound, doubling the distance lowers it by about 6 dB (in open space).", "l": "vlog-4"},
+  {"t": "logging", "d": "Reviewing shot footage and writing down what appears where.", "l": "vlog-5"},
+  {"t": "time-lapse", "d": "A technique of playing back frames taken at intervals in sequence, showing a long stretch of change in a short time.", "l": "vlog-5"},
+  {"t": "hyperlapse", "d": "A time-lapse shot while moving. It can show a distance traveled in a short time.", "l": "vlog-5"},
+  {"t": "LUT", "d": "A settings file that bundles a color conversion. Applying it gives a set look in one go.", "l": "vlog-6"},
+  {"t": "vectorscope", "d": "A tool that shows the colors in the frame as a cloud of points in a circle: direction for hue, distance for saturation.", "l": "vlog-6"},
+  {"t": "skin tone line", "d": "A line on the vectorscope near which human skin tones tend to cluster. A guide for checking whether skin color is off.", "l": "vlog-6"},
+  {"t": "Log footage", "a": ["shoot in Log"], "d": "Footage recorded with lowered contrast and saturation to keep plenty of information from bright to dark areas. The color is brought back in the edit.", "l": "vlog-6"}
+ ],
+ "tipfigs": {}
+}
