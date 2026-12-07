@@ -1,0 +1,39 @@
+  <p>Once the style frames are set, rebuild those pictures as a collection of parts that can be animated. Even with the same look, how easy a picture is to animate changes a lot with how it's split into parts, where each part rotates from, and how parts are connected. Let's go through the groundwork before animating: splitting by the unit of motion, anchor points, parenting, when to use vector and when raster, and organizing layers.</p>
+
+  <h2>Split by the unit of motion</h2>
+  <p><strong>Split parts into the units you want to move separately.</strong> If you want to swing a character's arm, make the arm a separate part from the body. If you want each bar of a bar chart to grow one at a time, make each bar separate. If you build it as one picture, cutting it apart later takes work. Decide where to split from the motions written in the storyboard (<a href="#mg-2">8C.2</a>). Splitting finely even where nothing moves multiplies parts and makes them hard to handle, so also watch out for splitting too much.</p>
+  <p>Looking at the motion in works you like in terms of which parts move how is a useful reference for splitting your own. Video 1 shows a process of breaking one piece of motion graphics down into parts and motions to work out how it was made.</p>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 1</span>"Learn to 'break down the elements' of motion graphics and work out how to recreate them! [After Effects / tutorial]" (Putti Monkey Wrench). Explains the process of splitting a work you want to learn from into shape parts and motions to figure out how it's made. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=75h1AA9Ywvc" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Set the anchor point</h2>
+  <p>The point a part rotates or scales around is called the anchor point. Rotate the same bar by the same angle, and with the anchor in the middle it spins in place, while with the anchor at one end it swings from its base (Fig. 1). Clock hands, doors and arms all rotate around an end. <strong>Think about where an object's base is, and place the anchor point before animating.</strong></p>
+  <p>Scaling is the same. With the anchor in the middle the part expands in all directions; with it at the bottom edge, it grows as if rising from the floor. If you want a chart bar to grow from the bottom, put the anchor point at its bottom edge.</p>
+  <figure class="fig" aria-label="The same bar rotated by the same angle in two ways. With the center in the middle it spins in place; with the center at one end it swings from its base">
+    <!--SVG 1 | 中心が真ん中 => Anchor in the middle | 中心が端 => Anchor at the end | その場で回る（プロペラ） => Spins in place (propeller) | 付け根から振れる（時計の針） => Swings from the base (clock hand)-->
+    <figcaption><span class="no">Fig. 1</span>The same bar rotated by the same 30 degrees. The white circle is the anchor point; the pale bar is the position after rotating.</figcaption>
+  </figure>
+
+  <h2>Move things together with parenting</h2>
+  <p>Linking parts so that moving one makes the other follow is called parenting (a parent-child relationship). For an arm, link the upper arm as the parent, the forearm as the child and the hand as the grandchild (Fig. 2). Rotate the upper arm at the shoulder, and the forearm and hand rotate with it. Then bend just the forearm at the elbow, and the hand follows. Without lining up each part one by one, you naturally get the chain of movement in a body.</p>
+  <p>Parenting is useful beyond characters too. When you want to move several shapes together, make an invisible marker part (called a null in After Effects) their parent and move the marker. You can adjust the motion of the whole group and the fine motion of each part separately, which also makes revisions easier.</p>
+  <figure class="fig" aria-label="Parenting in an arm: the upper arm is the parent, the forearm the child, the hand the grandchild. Rotating the parent upper arm at the shoulder rotates the forearm and hand with it">
+    <!--SVG 2 | 肩 => Shoulder | ひじ => Elbow | 手首 => Wrist | 上腕（親） => Upper arm (parent) | 前腕（子） => Forearm (child) | 手（孫） => Hand (grandchild) | 親を肩で回すと、子と孫も一緒に回る（薄い腕） => Rotate the parent at the shoulder and the child and grandchild follow (pale arm)-->
+    <figcaption><span class="no">Fig. 2</span>Parenting in an arm. The white circles are each part's anchor point. Rotating the upper arm 25 degrees around the shoulder point makes the connected forearm and hand follow by the same amount.</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"></div>
+    <figcaption><span class="no">Video 2</span>"After Effects for absolute beginners 11: anchor points and parenting" (<span lang="ja">スタジオしいな</span> AE Tube). Explains step by step, for first-timers, how to move anchor points and how parenting works. In Japanese.<a class="yt" href="https://www.youtube.com/watch?v=koBN3NQO9VI" target="_blank" rel="noopener">Open on YouTube</a></figcaption>
+  </figure>
+
+  <h2>Build in vector</h2>
+  <p>Shapes can be built as vector, which stores the positions of points and lines as math, or raster, which stores a grid of tiny colored dots (pixels). Vector shapes never blur at the edges however large you make them. Motion graphics often enlarge shapes to fill the screen or push in through them, so building shapes and logos in vector is the norm. For materials that can only be raster, such as photos or hand-drawn textures, make them larger than the largest size you'll use (<a href="#prep-2">1.2</a>).</p>
+
+  <h2>Organize layers and names</h2>
+  <p>The more parts, the more layers. Give layers names that tell you what they are at a glance, such as "Background" or "Bar_1," and group them by scene and by cluster. When importing material made in Illustrator or Photoshop, splitting layers by the unit of motion and naming them in the original file means you can use them as is after importing.</p>
+  <p>Organize colors too. Make a list of the colors decided in the style frames (<a href="#mg-2">8C.2</a>) with their names and values, and use only those colors for parts. Some tools let you set things up so that if you later want to change the overall color, swapping a color in the list is all it takes.</p>
+
+  <h2>Common sticking points</h2>
+  <p>It's common to notice misplaced anchor points or missing parts only after you've started animating. Once you've imported your material, move and rotate each part a little before animating in earnest, to check it bends where you expect. Changing part sizes midway is another stumbling block. If you change a parent's size after parenting, the children change with it, so decide sizes before linking.</p>
