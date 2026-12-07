@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>音の情報量（4.3）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="場面で入れ替わる音の優先順位、ダッキングと帯域を空けるイコライザー、録る段階で決まること、左右の置き場所、投稿先の音量の基準（ラウドネス）、字幕で補うこと、あえて減らす判断まで。">
+<link rel="canonical" href="https://movienote.net/sound-3/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/sound-3/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/sound-3/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/sound-3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="音の情報量（4.3）">
+<meta property="og:description" content="場面で入れ替わる音の優先順位、ダッキングと帯域を空けるイコライザー、録る段階で決まること、左右の置き場所、投稿先の音量の基準（ラウドネス）、字幕で補うこと、あえて減らす判断まで。">
+<meta property="og:url" content="https://movienote.net/sound-3/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第4編 音編", "item": "https://movienote.net/sound/"}, {"@type": "ListItem", "position": 3, "name": "音の情報量", "item": "https://movienote.net/sound-3/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "音の情報量", "description": "場面で入れ替わる音の優先順位、ダッキングと帯域を空けるイコライザー、録る段階で決まること、左右の置き場所、投稿先の音量の基準（ラウドネス）、字幕で補うこと、あえて減らす判断まで。", "inLanguage": "ja", "url": "https://movienote.net/sound-3/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="sound-3">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/sound/">第4編 音編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/sound-2/" title="前の章：4.2 タイミングと音ハメ" aria-label="前の章：4.2 タイミングと音ハメ">‹<span class="tl">前の章</span></a><a class="nx" href="/sound-4/" title="次の章：4.4 雰囲気と沈黙" aria-label="次の章：4.4 雰囲気と沈黙"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/sound-3/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/sound-3/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub on" style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="on" style="background:#BF00BF;color:#fff" aria-current="true"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="" style="background:#32006A;color:#fff"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#BF00BF;--hl:color-mix(in srgb,#BF00BF 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#BF00BF"></span><a href="/sound/">第4編 音編</a><span>4.3</span></p><h1>音の情報量</h1><p class="sub">聞き取りやすさの設計</p><p class="sum">場面で入れ替わる音の優先順位、ダッキングと帯域を空けるイコライザー、録る段階で決まること、左右の置き場所、投稿先の音量の基準（ラウドネス）、字幕で補うこと、あえて減らす判断まで。</p><p class="meta">読むのに約7分</p></header><div class="cols"><article class="body" id="body">
+  <h2>優先順位は場面で入れ替わる</h2>
+  <p><a href="/sound-1/">4.1</a>で、映像の音を声、効果音、環境音、音楽の4つに分けた。4つを全部同じ大きさで鳴らすと、どれも聞き取りにくくなる。<strong>場面ごとに、どれを一番前に出すかを決める。</strong></p>
+  <p>話を伝える場面では声が一番、場面転換やモンタージュでは音楽が一番、驚きの瞬間では効果音が一番、というように、優先順位は場面で入れ替わる。</p>
+  <figure class="fig" aria-label="3つの場面で、声、効果音、環境音、音楽の大きさを棒の長さで比べた図。話す場面では声、転換では音楽、驚きでは効果音が一番長い">
+    <svg viewBox="0 0 720 250" role="img">
+      <g font-size="15" text-anchor="middle"><text x="140" y="28">話を伝える場面</text><text x="370" y="28">場面転換</text><text x="600" y="28">驚きの瞬間</text></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="0" y="68">声</text><text x="0" y="113">効果音</text><text x="0" y="158">環境音</text><text x="0" y="203">音楽</text></g>
+      <g fill="#BF00BF">
+        <rect x="60" y="52" width="160" height="24"/><rect x="60" y="97" width="30" height="24" opacity=".5"/><rect x="60" y="142" width="40" height="24" opacity=".5"/><rect x="60" y="187" width="50" height="24" opacity=".5"/>
+        <rect x="290" y="52" width="0" height="24"/><rect x="290" y="97" width="40" height="24" opacity=".5"/><rect x="290" y="142" width="30" height="24" opacity=".5"/><rect x="290" y="187" width="160" height="24"/>
+        <rect x="520" y="52" width="40" height="24" opacity=".5"/><rect x="520" y="97" width="160" height="24"/><rect x="520" y="142" width="20" height="24" opacity=".5"/><rect x="520" y="187" width="0" height="24"/>
+      </g>
+      <g stroke="#D9D9D9"><line x1="60" y1="40" x2="60" y2="220"/><line x1="290" y1="40" x2="290" y2="220"/><line x1="520" y1="40" x2="520" y2="220"/></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="60" y="244">棒が長いほど大きく鳴らす。濃い棒がその場面の主役</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>主役の音を1つ決め、ほかの音はその下に置く。驚きの瞬間に音楽を一瞬止めると、効果音がさらに目立つ。</figcaption>
+  </figure>
+
+  <h2>声を主役にする：ダッキング</h2>
+  <p>声とBGMが重なる場面で、よく使われる方法が、話している間だけBGMの音量を下げるダッキングだ。声が終わったらBGMを元の大きさに戻す。編集ソフトの中には、声のトラックを見てBGMを自動で下げる機能を持つものもある。</p>
+  <figure class="fig" aria-label="声のトラックに話している区間が2つあり、その区間だけBGMの音量の線が下がっている図">
+    <svg viewBox="0 0 720 220" role="img">
+      <g font-size="15"><text x="0" y="62">声</text><text x="0" y="152">BGM</text></g>
+      <g fill="#BF00BF"><rect x="170" y="45" width="160" height="30"/><rect x="450" y="45" width="140" height="30"/></g>
+      <rect x="70" y="110" width="630" height="70" fill="#F2F2F2"/>
+      <path d="M70 120 L150 120 L170 160 L330 160 L350 120 L430 120 L450 160 L590 160 L610 120 L700 120" fill="none" stroke="#BF00BF" stroke-width="4"/>
+      <g stroke="#D9D9D9" stroke-dasharray="4 4"><line x1="170" y1="40" x2="170" y2="185"/><line x1="330" y1="40" x2="330" y2="185"/><line x1="450" y1="40" x2="450" y2="185"/><line x1="590" y1="40" x2="590" y2="185"/></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="70" y="208">線の高さがBGMの音量。声の少し前から下げ始め、声が終わってから戻す</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>急に下げ、急に戻すと、音量の変化そのものが耳に付く。下げ始めと戻しには、少し時間をかけるとなじむ。</figcaption>
+  </figure>
+  <p>どれくらい下げるかは、BGMの曲調と声の大きさによる。下げすぎると、BGMが急に消えたように感じられる。声がはっきり聞こえる所まで下げ、それ以上は下げない、という決め方が分かりやすい。</p>
+
+  <h2>帯域を空ける</h2>
+  <p>声が聞き取りにくい原因は、音量が小さいことだけではない。<a href="/prep-4/">1.4</a>で見たように、人の声の主な成分は数百Hzから数千Hzのあたりに集まっている。BGMが同じ帯域で大きく鳴っていると、声とぶつかって聞き取りにくくなる。</p>
+  <p>イコライザーでBGMのうち声とぶつかる帯域だけを少し下げると、BGM全体の音量をあまり下げずに、声を前に出せる。声の帯域を空けておく、という考え方だ。</p>
+  <figure class="fig" aria-label="横軸を周波数とした図。声の成分は真ん中の帯域に山があり、BGMの線はその帯域だけくぼませてある">
+    <svg viewBox="0 0 720 240" role="img">
+      <g stroke="#000" stroke-width="2" fill="none"><path d="M60 30 L60 190 L690 190"/></g>
+      <rect x="250" y="40" width="230" height="150" fill="#BF00BF" opacity=".1"/>
+      <path d="M200 190 C260 190 280 60 365 60 C450 60 470 190 530 190" fill="#BF00BF" opacity=".35"/>
+      <path d="M60 100 L230 100 C270 100 300 150 365 150 C430 150 460 100 500 100 L690 100" fill="none" stroke="#000" stroke-width="3"/>
+      <path d="M230 100 L500 100" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+      <g font-size="14"><text x="66" y="24">大きさ</text><text x="690" y="214" text-anchor="end">周波数（高い →）</text></g>
+      <g font-size="14" style="fill:#5C5C5C"><text x="365" y="214" text-anchor="middle">数百Hz〜数千Hz</text></g>
+      <g font-size="15"><text x="80" y="90">BGM（黒い線）</text><text x="300" y="52">声（紫の山）</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>点線が元のBGM、実線がイコライザーで声の帯域だけ下げたBGM。声の山とBGMが重なる所が減り、声が前に出る。</figcaption>
+  </figure>
+
+  <h2>録る段階で決まること</h2>
+  <p><strong>声の聞き取りやすさの多くは、録る段階で決まる。</strong>あとから直せることは、思ったより少ない。</p>
+  <p>1つ目はマイクとの距離だ。マイクが口から遠いと、声が小さくなるだけでなく、部屋の響きや周りの音が相対的に大きく入る。カメラに付いたマイクで離れた人の声を録ると、こもったように聞こえるのはこのためだ。</p>
+  <p>2つ目は部屋の響きで、何もない部屋や風呂場では声が反射して重なる。カーテンや布団のある部屋で録ると、響きが減る。</p>
+  <p>3つ目はノイズで、エアコン、冷蔵庫、外の車の音は、録っている最中は慣れて気付きにくい。録る前に一度、耳を澄ましてみるといい。屋外では、風がマイクに当たる音にも気を付ける。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/2gYIkCzEMzE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="YouTubeで聴きやすい声の録り方と処理" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>YouTubeで聴きやすい声の録り方と処理（宮崎雄也と音楽の話）。録る段階の工夫と、録った後の処理の考え方。<a class="yt" href="https://youtu.be/2gYIkCzEMzE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>左右の置き場所</h2>
+  <p>左右2つのスピーカーで鳴らすステレオでは、音を左右のどこに置くかも決められる。声は真ん中に置くのが基本になる。BGMは左右に広く、効果音は画面の中で音が出ている側に寄せる、という置き方がある。画面の右から車が来るなら、車の音を右から鳴らし始める。</p>
+  <p>ただし、見る人がどんな環境で聞くかは分からない。イヤホン、スマホのスピーカー、テレビ、パソコンでは、聞こえ方がかなり違う。仕上げの前に、少なくともイヤホンとスマホのスピーカーの両方で聞いて、声が聞き取れるかを確かめておくと安心だ。</p>
+
+  <h2>投稿先の音量の基準：ラウドネス</h2>
+  <p>動画を続けて見ていて、ある動画だけ急に音が大きい、ということがある。それを防ぐために、放送や配信では、耳で感じる音の大きさをそろえる仕組みが使われている。耳で感じる音の大きさを測った値をラウドネスと呼ぶ。</p>
+  <p><a href="/prep-4/">1.4</a>で見た0dBの天井は、波の一番高い所（ピーク）の話だった。ピークが同じでも、大きな音がずっと続く曲と、ときどき大きな音が鳴るだけの曲では、耳で感じる大きさが違う。ラウドネスはその感じ方に近づけて、一定の時間の平均の大きさを測る。単位はLUFS（またはLKFS。同じもの）で、測り方は国際電気通信連合の勧告ITU-R BS.1770で決められている。</p>
+  <figure class="fig" aria-label="縦に音の大きさの目盛りを取り、テレビ放送の基準と配信サイトの基準の高さを示した図">
+    <svg viewBox="0 0 720 260" role="img">
+      <line x1="120" y1="30" x2="120" y2="230" stroke="#000" stroke-width="2"/>
+      <g font-size="14" text-anchor="end"><text x="110" y="35">0</text><text x="110" y="95">-10</text><text x="110" y="155">-20</text><text x="110" y="215">-30</text></g>
+      <g stroke="#D9D9D9"><line x1="120" y1="30" x2="690" y2="30"/><line x1="120" y1="90" x2="690" y2="90"/><line x1="120" y1="150" x2="690" y2="150"/><line x1="120" y1="210" x2="690" y2="210"/></g>
+      <g stroke="#BF00BF" stroke-width="4"><line x1="120" y1="114" x2="560" y2="114"/><line x1="120" y1="168" x2="560" y2="168"/></g>
+      <g font-size="15"><text x="570" y="119">-14前後</text><text x="570" y="173">-23</text></g>
+      <g font-size="14"><text x="140" y="108">配信サイトの多く（音量を自動でそろえる目安）</text><text x="140" y="162">ヨーロッパのテレビ放送（EBU R 128）</text></g>
+      <g font-size="13" style="fill:#5C5C5C"><text x="0" y="252">単位はLUFS。数字が0に近いほど大きい</text></g>
+    </svg>
+    <figcaption><span class="no">図4</span>テレビは放送の基準として、配信サイトは再生時に音量をそろえる目安として、ラウドネスの値を使っている。</figcaption>
+  </figure>
+  <p>テレビ放送では、ラウドネスの値が基準として決められている。ヨーロッパ放送連合の基準（EBU R 128、2010年）は-23 LUFSで、2012年ごろから各国の放送局で使われるようになった（英語版ウィキペディア「EBU R 128」による）。日本では、電波産業会（ARIB）が2011年に運用規定（ARIB TR-B32）を定め、目標の値を-24 LKFS、許される幅を前後1dBとした。民放各局はこれに沿った日本民間放送連盟の技術規準で、2012年10月1日から運用を始めている（日本オーディオ協会の会誌に載った、松永英一の記事（2013年）による）。テレビ局に納める映像を作る仕事では、この値に合わせることが求められる。</p>
+  <p>配信サイトの多くは、大きすぎる動画の音量を再生するときに自動で下げている。YouTubeの目安は-14 LUFS前後とされるが、これはYouTubeが公式に発表した値ではなく、外部の計測による（英語版ウィキペディア「EBU R 128」「Loudness war」による）。また、YouTubeは下げる方向にだけ調整すると報告されている。つまり、必要以上に大きく作っても下げられるだけで、小さすぎる音は大きくしてもらえない。</p>
+  <p>個人の作品で気にするなら、編集ソフトや無料の測定ツールでラウドネスを測り、極端に小さすぎないか、ピークが0dBを超えていないかを確かめるところから始めればいい。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/2IKjyIpJLdk?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="YouTubeで音を大きくする方法／ラウドネスノーマライゼーションのウソとホント" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>YouTubeで音を大きくする方法／ラウドネスノーマライゼーションのウソとホント（宮崎雄也と音楽の話）。よく聞く説明のどこが正しく、どこが誤解かを整理している。<a class="yt" href="https://youtu.be/2IKjyIpJLdk" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>字幕で補う</h2>
+  <p>音だけで全部を伝えようとしなくていい。音を消して見る人や、騒がしい場所で見る人もいる。声の内容をテロップや字幕で見せると、聞き取りにくい所を文字が補う。ゆっくり実況のように、声と文字を同時に出すのが前提のジャンルもある。文字の読みやすさは、<a href="/visual-4/">2.4</a>で扱った。</p>
+  <p>反対に、文字があるからと音の聞き取りやすさを後回しにすると、文字を読まない人には伝わらない。文字は補いとして置き、音は音で整えておく。</p>
+
+  <h2>あえて減らす判断</h2>
+  <p>音を足すより、減らす方が伝わることもある。効果音を全部の動きに付けるとどれが大事な動きなのか分からなくなるし、BGMを止めて声だけにするとその言葉が際立つ。あえて音を鳴らさない時間の使い方については、次の章で扱う。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/prep-4/"><span class="n">1.4</span><span class="t">音の最低限<span class="s">音を言葉で扱うために</span></span></a></li><li><a class="pub" href="/visual-4/"><span class="n">2.4</span><span class="t">文字とタイポグラフィ<span class="s">読ませる速度まで含めて</span></span></a></li><li><a class="pub" href="/yukkuri-1/"><span class="n">8D.1</span><span class="t">ゆっくり実況・解説で何を魅せるか<span class="s">ジャンルの全体像</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/sound-2/"><small>前の章　4.2</small><b>タイミングと音ハメ</b></a><a class="nx" href="/sound-4/"><small>次の章　4.4</small><b>雰囲気と沈黙</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

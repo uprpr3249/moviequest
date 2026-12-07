@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>イージング（3.2）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="等速の動きは機械に見えやすい。加速と減速の付け方、値と速度のグラフの読み方、重い・軽い・弾むの違い、長さと配分の2つのつまみ、実写でのイージングとスピードランプ。">
+<link rel="canonical" href="https://movienote.net/motion-2/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/motion-2/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/motion-2/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/motion-2/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="イージング（3.2）">
+<meta property="og:description" content="等速の動きは機械に見えやすい。加速と減速の付け方、値と速度のグラフの読み方、重い・軽い・弾むの違い、長さと配分の2つのつまみ、実写でのイージングとスピードランプ。">
+<meta property="og:url" content="https://movienote.net/motion-2/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第3編 動き編", "item": "https://movienote.net/motion/"}, {"@type": "ListItem", "position": 3, "name": "イージング", "item": "https://movienote.net/motion-2/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "イージング", "description": "等速の動きは機械に見えやすい。加速と減速の付け方、値と速度のグラフの読み方、重い・軽い・弾むの違い、長さと配分の2つのつまみ、実写でのイージングとスピードランプ。", "inLanguage": "ja", "url": "https://movienote.net/motion-2/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="motion-2">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/motion/">第3編 動き編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/motion-1/" title="前の章：3.1 動きの設計" aria-label="前の章：3.1 動きの設計">‹<span class="tl">前の章</span></a><a class="nx" href="/motion-3/" title="次の章：3.3 カメラワーク" aria-label="次の章：3.3 カメラワーク"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/motion-2/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/motion-2/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub on" style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="on" style="background:#00BF00;color:#000" aria-current="true"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="" style="background:#32006A;color:#fff"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#00BF00;--hl:color-mix(in srgb,#00BF00 40%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#00BF00"></span><a href="/motion/">第3編 動き編</a><span>3.2</span></p><h1>イージング</h1><p class="sub">速度の設計</p><p class="sum">等速の動きは機械に見えやすい。加速と減速の付け方、値と速度のグラフの読み方、重い・軽い・弾むの違い、長さと配分の2つのつまみ、実写でのイージングとスピードランプ。</p><p class="meta">読むのに約4分</p></header><div class="cols"><article class="body" id="body">
+  <h2>等速の動きは機械に見えやすい</h2>
+  <p>現実の物は、急に最高速度で動き出したり、急に止まったりしない。机の上のコップを押せば、ゆっくり動き出して速くなり、摩擦で遅くなって止まる。動き出しの加速と、止まる前の減速を付けることを、イージングと呼ぶ。</p>
+  <p>身近な例はスマホの画面だ。一覧を指ではじくと、指を離した後も画面は滑り続け、だんだん遅くなって止まる。いきなり止まらず、減速しながら止まるので、画面の中の一覧が重さのある物として手の動きを受け止めたように感じられる。もし、はじいた一覧が同じ速さで流れて、ぴたりと止まったら、どこか機械的で、触っている感じが薄くなるはずだ。</p>
+  <p>加速も減速もない等速の動きは、コマごとに同じ距離だけ進む。図1の上の段のように、玉の間隔がすべて同じになる。この動きはベルトコンベアやエスカレーターのような、機械的で硬い印象になりやすい。</p>
+  <figure class="fig" aria-label="上の段は玉が等しい間隔で並び、下の段は両端で間隔が詰まり、真ん中で間隔が広い図">
+    <svg viewBox="0 0 720 200" role="img">
+      <g fill="#00BF00">
+        <circle cx="60" cy="50" r="10"/><circle cx="135" cy="50" r="10"/><circle cx="210" cy="50" r="10"/><circle cx="285" cy="50" r="10"/><circle cx="360" cy="50" r="10"/><circle cx="435" cy="50" r="10"/><circle cx="510" cy="50" r="10"/><circle cx="585" cy="50" r="10"/><circle cx="660" cy="50" r="10"/>
+        <circle cx="60" cy="130" r="10"/><circle cx="74" cy="130" r="10"/><circle cx="116" cy="130" r="10"/><circle cx="196" cy="130" r="10"/><circle cx="360" cy="130" r="10"/><circle cx="524" cy="130" r="10"/><circle cx="604" cy="130" r="10"/><circle cx="646" cy="130" r="10"/><circle cx="660" cy="130" r="10"/>
+      </g>
+      <g font-size="15"><text x="60" y="84">等速：どのコマでも同じ距離だけ進む</text><text x="60" y="168">加速と減速：両端で間隔が詰まり、真ん中で開く</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>どちらも9コマで同じ距離を進む。玉の間隔が広い所ほど、1コマで大きく進む、つまり速い。下の段は、ゆっくり動き出し、真ん中で一番速くなり、ゆっくり止まる。</figcaption>
+  </figure>
+  <p>時計の秒針や流れ続けるテロップ、一定の速さで回る地球儀のように、機械らしさや一定のリズムを出したいときはあえて等速を選ぶ。</p>
+
+  <h2>加速と減速の呼び方</h2>
+  <p>ゆっくり加速して動き出すことと、ゆっくり減速して止まることには、イーズイン、イーズアウトという呼び名がある。ただし、どちらをインと呼ぶかは、ソフトや本によって逆になっていることがある。ある所では「イーズイン」が動き出しのことで、別の所では止まり際のことを指す。</p>
+  <p>ここでは混乱を避けるため、なるべく「加速」「減速」と書くことにする。人と話すときやソフトの設定を見るときも、言葉だけで判断せず実際の動きで確かめるのが確実だ。</p>
+
+  <h2>グラフで速さを読む</h2>
+  <p>動きを作るソフトの多くには、動きをグラフで表示する画面がある。グラフには主に2種類ある。1つは、横軸を時間、縦軸を位置にした「値のグラフ」。もう1つは、横軸を時間、縦軸を速さにした「速度のグラフ」だ。</p>
+  <figure class="fig" aria-label="左に値のグラフ、右に速度のグラフ。等速は値のグラフで斜めの直線、速度のグラフで水平な線。加速と減速を付けた動きは、値のグラフでS字、速度のグラフで山の形になる">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2" fill="none"><path d="M50 30 L50 200 L330 200"/><path d="M400 30 L400 200 L680 200"/></g>
+      <g fill="none" stroke-width="4">
+        <line x1="50" y1="200" x2="320" y2="40" stroke="#D9D9D9"/>
+        <path d="M50 200 C160 200 210 40 320 40" stroke="#00BF00"/>
+        <line x1="400" y1="120" x2="670" y2="120" stroke="#D9D9D9"/>
+        <path d="M400 200 C470 200 480 50 535 50 C590 50 600 200 670 200" stroke="#00BF00"/>
+      </g>
+      <g font-size="15"><text x="58" y="24">位置</text><text x="300" y="222">時間</text><text x="408" y="24">速さ</text><text x="650" y="222">時間</text></g>
+      <g font-size="16" text-anchor="middle"><text x="190" y="252">値のグラフ</text><text x="540" y="252">速度のグラフ</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>灰色が等速、緑が加速と減速を付けた動き。値のグラフでは、線の傾きが急な所ほど速い。速度のグラフでは、線が高い所ほど速い。緑の動きは、真ん中で一番速くなる。</figcaption>
+  </figure>
+  <p>値のグラフは、どこからどこへ動くかが読みやすい。速度のグラフは、どこで一番速くなり、どれだけ長く減速しているかが読みやすい。どちらのグラフでも、確かめているのは速さの変化だ。</p>
+  <p>イージングをソフトに用意された設定だけで付けていると、どの動きも似た感触になりがちだ。グラフを見て、速さの山がどこにあるか、山の形がとがっているかなだらかかを読めるようになると、動きを意図どおりに作り込める。</p>
+
+  <h2>重い、軽い、弾む</h2>
+  <p>同じ距離を同じ時間で動いても、イージングの付け方で、物の重さや勢いの感じ方が変わる。図3の4つの玉は、どれも同じ距離を同じ時間で動いていて、イージングだけを変えている。</p>
+  <figure class="fig" aria-label="4つの玉が同じ距離を同じ時間で右へ動く動く図。上から等速、ゆっくり動き出して急に止まる、素早く出てゆっくり止まる、止まる位置を行き過ぎて戻る">
+    <svg viewBox="0 0 720 300" role="img">
+      <g stroke="#D9D9D9" stroke-width="2"><line x1="120" y1="50" x2="660" y2="50"/><line x1="120" y1="120" x2="660" y2="120"/><line x1="120" y1="190" x2="660" y2="190"/><line x1="120" y1="260" x2="660" y2="260"/><line x1="630" y1="30" x2="630" y2="280" stroke-dasharray="4 4"/></g>
+      <g fill="#00BF00">
+        <circle class="mv-ez mv-lin" cx="150" cy="50" r="16"/>
+        <circle class="mv-ez mv-heavy" cx="150" cy="120" r="16"/>
+        <circle class="mv-ez mv-light" cx="150" cy="190" r="16"/>
+        <circle class="mv-ez mv-bounce" cx="150" cy="260" r="16"/>
+      </g>
+      <g font-size="15"><text x="10" y="55">等速</text><text x="10" y="125">重い</text><text x="10" y="195">軽い</text><text x="10" y="265">弾む</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>点線が止まる位置。「重い」はゆっくり動き出して、勢いのまま急に止まる。「軽い」は素早く飛び出して、ふわっと止まる。「弾む」は止まる位置を一度行き過ぎてから戻る。動きを減らす設定にしている場合は、止まった後の位置だけを表示している。</figcaption>
+  </figure>
+  <p>重い物は、動かすのに力が要るので、動き出しがゆっくりになる。軽い物は、少しの力で飛び出し、空気に押されてふわっと止まる。止まる位置を行き過ぎて戻る動きはオーバーシュートと呼ばれ、ばねのような弾みや、元気のよさが出る。スマホでも、機種によっては、一覧の一番端までスワイプすると、少し行き過ぎてから引き戻される。これも、端に着いたことを弾みで伝えるオーバーシュートだ。何度か行き来してから収まるようにすると、さらに弾んで見える。</p>
+  <p>何を魅せたいかによって、同じ図形にも違うイージングを選ぶ。重みのあるタイトルを置きたいのか、軽やかなアイコンを出したいのか。<strong>画面に出てくる要素ごとに、どんな重さの物として見せたいかを決めてから動かすと、迷いにくい。</strong></p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/X_1CEdQ-M_s?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="アニメーションに緩急をつけよう①イージング" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>アニメーションに緩急をつけよう①イージング（できるネット）。動きに緩急を付ける操作を、画面を見せながら解説する。<a class="yt" href="https://www.youtube.com/watch?v=X_1CEdQ-M_s" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>長さと配分は別のつまみ</h2>
+  <p>動きの印象を決めるつまみは2つある。1つは、動きに何コマかけるかという長さ。もう1つは、その時間の中で速さをどう配分するかというイージングだ。</p>
+  <p>同じイージングでも、12コマで動けばきびきびと、48コマで動けばゆったりと見える。逆に、同じ24コマでも、イージングを変えれば重さが変わる。<strong>動きがしっくりこないときは、どちらのつまみがずれているのかを分けて考えると、直しやすい。</strong>長すぎるのにイージングだけをいじっても、もたつきは消えにくい。</p>
+
+  <h2>実写のイージング</h2>
+  <p>実写でカメラを動かすときにも、イージングの考え方はそのまま当てはまる。三脚の上でパンするとき、いきなり振り始めていきなり止めると画面がガクッと揺れるが、ゆっくり振り始めてゆっくり止めれば滑らかに見える。カメラの動きについては<a href="/motion-3/">3.3</a>で扱う。</p>
+  <p>編集で再生の速さを変えることもできる。1つのカットの中で、速い再生からスローへ、スローから速い再生へと速さを変える手法を、スピードランプと呼ぶ。Vlogやスポーツの映像で、跳んだ瞬間だけゆっくりにして、前後を速く見せるような使い方がある。これも、時間の中で速さをどう配分するかという、イージングの考え方そのものだ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/KNFHcXoSIlE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="速度の調整！スピードランプのやり方" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>速度の調整！スピードランプのやり方（PowerDirector Japan）。実写の動画の中で再生の速さを変える作例と手順。<a class="yt" href="https://www.youtube.com/watch?v=KNFHcXoSIlE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>設定に頼りきると、どれも同じになる</h2>
+  <p>ソフトには、ボタン1つで加速と減速を付ける機能や、名前の付いたイージングの一覧が用意されていることが多い。手早く動きを付けるには便利だが、全部の動きに同じものをかけると、どの要素も同じ重さ、同じ性格に見えてしまう。</p>
+  <p>用意された設定は出発点として使い、要素ごとに「これはどんな重さの物か」を考えて、グラフで山の位置と形を変えていく。名前の付いたイージングが、どんな計算で、どこから広まったかは、「<a href="/motion-4/">歴史：動きの原則</a>」で触れる。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/mg-4/"><span class="n">8C.4</span><span class="t">動きを付ける<span class="s">イージングとタイミング</span></span></a></li><li><a class="pub" href="/moji-5/"><span class="n">8B.5</span><span class="t">文字を動かす<span class="s">出し方と消し方</span></span></a></li><li><a class="pub" href="/cg-5/"><span class="n">8G.5</span><span class="t">アニメーション<span class="s">重さと気持ちよさ</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/motion-1/"><small>前の章　3.1</small><b>動きの設計</b></a><a class="nx" href="/motion-3/"><small>次の章　3.3</small><b>カメラワーク</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

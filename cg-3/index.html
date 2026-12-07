@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>マテリアルとテクスチャ（8G.3）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="PBRとベースカラー・ラフネス・メタリックの3つの値、メタリックは0か1、色・ラフネス・ノーマルマップのテクスチャ、UV展開とシーム、つやのむらと汚れ、仮の光とテクスチャの色の設定まで。">
+<link rel="canonical" href="https://movienote.net/cg-3/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/cg-3/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/cg-3/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/cg-3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="マテリアルとテクスチャ（8G.3）">
+<meta property="og:description" content="PBRとベースカラー・ラフネス・メタリックの3つの値、メタリックは0か1、色・ラフネス・ノーマルマップのテクスチャ、UV展開とシーム、つやのむらと汚れ、仮の光とテクスチャの色の設定まで。">
+<meta property="og:url" content="https://movienote.net/cg-3/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "マテリアルとテクスチャ", "item": "https://movienote.net/cg-3/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "マテリアルとテクスチャ", "description": "PBRとベースカラー・ラフネス・メタリックの3つの値、メタリックは0か1、色・ラフネス・ノーマルマップのテクスチャ、UV展開とシーム、つやのむらと汚れ、仮の光とテクスチャの色の設定まで。", "inLanguage": "ja", "url": "https://movienote.net/cg-3/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="cg-3">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/cg-2/" title="前の章：8G.2 モデリング" aria-label="前の章：8G.2 モデリング">‹<span class="tl">前の章</span></a><a class="nx" href="/cg-4/" title="次の章：8G.4 リギング" aria-label="次の章：8G.4 リギング"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/cg-3/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/cg-3/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub on" style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-3dcg/">3DCG</a><span>8G.3</span></p><h1>マテリアルとテクスチャ</h1><p class="sub">質感を決める</p><p class="sum">PBRとベースカラー・ラフネス・メタリックの3つの値、メタリックは0か1、色・ラフネス・ノーマルマップのテクスチャ、UV展開とシーム、つやのむらと汚れ、仮の光とテクスチャの色の設定まで。</p><p class="meta">読むのに約4分</p></header><div class="cols"><article class="body" id="body">
+  <p>マテリアルとテクスチャは、物の質感を決める工程だ。同じ球でも、表面のつやを変えるだけでビー玉にもゴムボールにも見える。</p>
+
+  <h2>色とつや</h2>
+  <p>マテリアルは、物の表面がどう光を返すかの設定だ。いまの3DCGでは、現実の光の返り方に近づけて計算するPBR（物理ベースレンダリング）という考え方が主流で、Blenderの「プリンシプルドBSDF」もこれに沿っている。基本になるのは、表面の色（ベースカラー）、つやの強さ（ラフネス）、金属かどうか（メタリック）の3つだ。同じ形でも、つやを変えるだけで、プラスチックにも陶器にも見える。</p>
+  <figure class="fig render" aria-label="ラフネスとメタリックを変えた10個の球を並べた図">
+    <div class="shots c1"><div class="shot"><img src="/img/blender/23_rough_metal.webp" width="1600" height="720" loading="lazy" decoding="async" alt=""></div></div>
+    <figcaption><span class="no">図1</span>上の段は金属でない物、下の段は金属。左から右へ、ラフネスを0から1まで上げた。ラフネスが低いほど周りがくっきり映り込み、高いほど映り込みがぼやける。金属は、映り込みに自分の色が付く。</figcaption>
+  </figure>
+  <p>メタリックは、基本的に0か1のどちらかにする。現実の物は金属か金属でないかのどちらかで、中間の値を使うのは、錆やペンキがはがれかけた境目くらいだ。色も、真っ白や真っ黒は避ける。現実には光を全部返す物も全部吸う物もほとんどないので、PBRの手引きでは、色の明るさを真っ白と真っ黒の少し手前に収めるよう勧めることが多い。</p>
+
+  <h2>テクスチャで情報を足す</h2>
+  <p>テクスチャは、表面に貼る画像で、色の模様や汚れ、細かい凹凸、つやのむらを表現する。よく使うのは、色を決めるテクスチャ、ラフネスを場所ごとに変えるテクスチャ、凹凸に見せるテクスチャ（ノーマルマップ）の3つだ。木の床やレンガの壁のような素材は、この3つを1組にしたものが配布されていて（Poly Havenなど）、貼るだけでかなり本物らしくなる。</p>
+  <p>ノーマルマップは、形は平らなまま、面が向いている方向だけを画像で傾けて、光の当たり方を変える仕組みだ（図2）。細かい凹凸を全部形で作ると面の数が増えて重くなるが、ノーマルマップなら軽いまま凹凸に見せられる。ただし形は平らなので、横から見ると輪郭はまっすぐのままだ。輪郭まで変えたいときは、形そのものを変える（ディスプレイスメント）。</p>
+  <figure class="fig" aria-label="形で作った凹凸と、平らな面にノーマルマップで凹凸を見せた場合の比較">
+    <svg viewBox="0 0 720 250" role="img">
+      <defs><marker id="cgnm" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#0000BF"/></marker></defs>
+      <g stroke="#000" stroke-width="2" fill="#E4DCEC">
+        <path d="M30,150 L80,150 L80,110 L130,110 L130,150 L200,150 L200,110 L250,110 L250,150 L300,150 L300,190 L30,190 Z"/>
+      </g>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="50" y1="150" x2="50" y2="124"/><line x1="80" y1="130" x2="60" y2="130"/><line x1="105" y1="110" x2="105" y2="84"/><line x1="130" y1="130" x2="150" y2="130"/>
+        <line x1="165" y1="150" x2="165" y2="124"/><line x1="200" y1="130" x2="180" y2="130"/><line x1="225" y1="110" x2="225" y2="84"/><line x1="250" y1="130" x2="270" y2="130"/><line x1="282" y1="150" x2="282" y2="124"/>
+      </g>
+      <text x="165" y="222" font-size="14" text-anchor="middle">形で作った凹凸（面が多い）</text>
+      <rect x="400" y="150" width="270" height="40" fill="#E4DCEC" stroke="#000" stroke-width="2"/>
+      <g stroke="#0000BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#cgnm)">
+        <line x1="422" y1="150" x2="422" y2="124"/><line x1="452" y1="150" x2="434" y2="132"/><line x1="475" y1="150" x2="475" y2="124"/><line x1="498" y1="150" x2="516" y2="132"/>
+        <line x1="535" y1="150" x2="535" y2="124"/><line x1="572" y1="150" x2="554" y2="132"/><line x1="595" y1="150" x2="595" y2="124"/><line x1="618" y1="150" x2="636" y2="132"/><line x1="650" y1="150" x2="650" y2="124"/>
+      </g>
+      <text x="535" y="222" font-size="14" text-anchor="middle">平らな面＋ノーマルマップ</text>
+      <text x="360" y="40" font-size="13" text-anchor="middle" style="fill:#0000BF">青い矢印：面がどちらを向いているか（光の返り方を決める）</text>
+      <text x="535" y="108" font-size="12" text-anchor="middle" style="fill:#5C5C5C">形は平らなまま、向きだけ傾ける</text>
+    </svg>
+    <figcaption><span class="no">図2</span>左は形そのものに凹凸を作った面。右は形は平らなまま、ノーマルマップで面の向きだけを傾けた面。正面から光を当てると、どちらも凹凸があるように見える。</figcaption>
+  </figure>
+
+  <h2>UV展開</h2>
+  <p>立体の表面に画像を貼るには、その表面を平らに開いた展開図が要る。これを作る作業がUV展開だ（図3）。箱なら6枚の四角に開くだけだが、複雑な形は、どこで切り開くか（シーム）を決めてから開く。切れ目は、継ぎ目が見えても目立たない所、たとえば物の裏側や、服の縫い目のように現実にも継ぎ目がある所に入れる。</p>
+  <figure class="fig" aria-label="立体の箱を赤い線で切り開いて、平らな展開図にする様子">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2" stroke-linejoin="round">
+        <polygon points="70,90 150,60 230,90 150,120" fill="#E4DCEC"/>
+        <polygon points="70,90 150,120 150,210 70,180" fill="#C9B8DB"/>
+        <polygon points="150,120 230,90 230,180 150,210" fill="#9F86BC"/>
+      </g>
+      <g stroke="#BF0000" stroke-width="4" stroke-linecap="round"><line x1="150" y1="120" x2="150" y2="210"/><line x1="70" y1="90" x2="150" y2="60"/><line x1="150" y1="60" x2="230" y2="90"/><line x1="70" y1="180" x2="150" y2="210"/></g>
+      <text x="150" y="240" font-size="14" text-anchor="middle">立体の箱</text>
+      <path d="M262,135 L330,135" stroke="#5C5C5C" stroke-width="2"/><polygon points="330,128 342,135 330,142" fill="#5C5C5C"/>
+      <text x="300" y="122" font-size="12" text-anchor="middle" style="fill:#5C5C5C">切り開く</text>
+      <g stroke="#000" stroke-width="2">
+        <rect x="430" y="20" width="56" height="56" fill="#E4DCEC"/>
+        <rect x="374" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="430" y="76" width="56" height="56" fill="#9F86BC"/><rect x="486" y="76" width="56" height="56" fill="#C9B8DB"/><rect x="542" y="76" width="56" height="56" fill="#9F86BC"/>
+        <rect x="430" y="132" width="56" height="56" fill="#E4DCEC"/>
+      </g>
+      <text x="486" y="240" font-size="14" text-anchor="middle">平らに開いた展開図（UV）</text>
+      <text x="486" y="214" font-size="12" text-anchor="middle" style="fill:#BF0000">赤い線（シーム）で切った</text>
+    </svg>
+    <figcaption><span class="no">図3</span>箱を赤い線（シーム）などで切り開くと、6枚の四角が並んだ展開図になる。この展開図の上に画像を描いたり貼ったりすると、立体の表面に映る。</figcaption>
+  </figure>
+  <p>展開図の上で、面の大きさの比率が立体と違っていると、画像が伸びたり縮んだりして貼られる。開いたら、市松模様のテスト用の画像を貼り、マス目がどこも同じ大きさの正方形に見えるかを確かめる。</p>
+
+  <h2>むらと汚れ</h2>
+  <p>現実の物をよく見ると、完全に均一な色やつやの物はほとんどない。よく触る所はすり減ってつやが出て、くぼみには汚れやほこりがたまり、角は擦れて色が薄くなる。<strong>3DCGの物が作り物っぽく見えるときは、色より先に、つやのむらを足してみるとよい。</strong>ラフネスに薄い汚れや指紋の模様を混ぜるだけで（図4）、映り込みが場所ごとに変わり、ぐっと本物に近づく。</p>
+  <figure class="fig render" aria-label="つやが均一な黒い板と、つやにむらを足した黒い板の比較">
+    <div class="shots c2"><div class="shot"><img src="/img/blender/39_smudge_clean.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">つやが均一</span></div><div class="shot"><img src="/img/blender/39_smudge_dirty.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""><span class="lb">ラフネスにむらを足した</span></div></div>
+    <figcaption><span class="no">図4</span>同じ黒い板に、上から四角い照明を映り込ませた。右はラフネスに薄いむら（指紋や拭き跡のような模様）を混ぜただけで、色は変えていない。映り込みの中にむらが浮かび、触られてきた物らしく見える。</figcaption>
+  </figure>
+  <p>むらは、やりすぎると汚い物に見える。何年使われた物なのか、どんな場所に置いてある物なのか、という物の来歴を決めてから付けると、どこを汚すべきかが自然に決まる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/-gVHgBqI4fQ?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="マテリアルの超基本！設定と使い方【Blender初心者】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>マテリアルの超基本！設定と使い方【Blender初心者】（サルでもわかるBlender【サルブレ】）。Blenderでマテリアルを付ける基本の操作を、はじめての人向けに解説している。<a class="yt" href="https://www.youtube.com/watch?v=-gVHgBqI4fQ" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/CYDBZY5OrCE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="Blenderであらゆる「質感」を再現する方法" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>Blenderであらゆる「質感」を再現する方法（kinoko）。いろいろな質感を、どの値を変えて作るかの考え方を解説している。<a class="yt" href="https://www.youtube.com/watch?v=CYDBZY5OrCE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>詰まりやすい所</h2>
+  <p>マテリアルは、光の当て方で見え方が大きく変わる。仮の光だけで調整すると、本番のライティングで違って見えることがある。ライティングをある程度決めてから、マテリアルを最終調整するとよい。HDRI（<a href="/cg-6/">8G.6</a>）を仮の光にしておくと、本番に近い条件で確かめやすい。</p>
+  <p>テクスチャを貼ったのに色が白っぽい、凹凸が変になる、というときは、画像の色の扱いの設定を確かめる。色を決めるテクスチャは色として（Blenderでは「sRGB」）、ラフネスやノーマルマップは色ではない数値として（「非カラー」）読み込む必要がある。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/prep-3/"><span class="n">1.3</span><span class="t">色と光の最低限<span class="s">画編と合成編のための約束ごと</span></span></a></li><li><a class="pub" href="/visual-3/"><span class="n">2.3</span><span class="t">色<span class="s">配色と色の役割</span></span></a></li><li><a class="pub" href="/cg-6/"><span class="n">8G.6</span><span class="t">ライティングとカメラ<span class="s">何を見せるかを照らす</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/cg-2/"><small>前の章　8G.2</small><b>モデリング</b></a><a class="nx" href="/cg-4/"><small>次の章　8G.4</small><b>リギング</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

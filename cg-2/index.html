@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>モデリング（8G.2）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="仮のカメラから映る所を決める、ブロックアウトで大きな形から作る、ポリゴン・スカルプト・モディファイアーの3つの作り方、大きさを現実に合わせる、作り込む量の判断、四角ポリゴンとNゴンとエッジループ、配布素材の使い方と条件、面の裏返りと角の丸みまで。">
+<link rel="canonical" href="https://movienote.net/cg-2/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/cg-2/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/cg-2/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/cg-2/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="モデリング（8G.2）">
+<meta property="og:description" content="仮のカメラから映る所を決める、ブロックアウトで大きな形から作る、ポリゴン・スカルプト・モディファイアーの3つの作り方、大きさを現実に合わせる、作り込む量の判断、四角ポリゴンとNゴンとエッジループ、配布素材の使い方と条件、面の裏返りと角の丸みまで。">
+<meta property="og:url" content="https://movienote.net/cg-2/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "モデリング", "item": "https://movienote.net/cg-2/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "モデリング", "description": "仮のカメラから映る所を決める、ブロックアウトで大きな形から作る、ポリゴン・スカルプト・モディファイアーの3つの作り方、大きさを現実に合わせる、作り込む量の判断、四角ポリゴンとNゴンとエッジループ、配布素材の使い方と条件、面の裏返りと角の丸みまで。", "inLanguage": "ja", "url": "https://movienote.net/cg-2/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="cg-2">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/cg-1/" title="前の章：8G.1 3DCGで何を魅せるか" aria-label="前の章：8G.1 3DCGで何を魅せるか">‹<span class="tl">前の章</span></a><a class="nx" href="/cg-3/" title="次の章：8G.3 マテリアルとテクスチャ" aria-label="次の章：8G.3 マテリアルとテクスチャ"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/cg-2/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/cg-2/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub on" style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-3dcg/">3DCG</a><span>8G.2</span></p><h1>モデリング</h1><p class="sub">形を作る</p><p class="sum">仮のカメラから映る所を決める、ブロックアウトで大きな形から作る、ポリゴン・スカルプト・モディファイアーの3つの作り方、大きさを現実に合わせる、作り込む量の判断、四角ポリゴンとNゴンとエッジループ、配布素材の使い方と条件、面の裏返りと角の丸みまで。</p><p class="meta">読むのに約6分</p></header><div class="cols"><article class="body" id="body">
+  <p>モデリングは、3DCGで物の形を作る工程だ。キャラクター、建物、小物、地面まで、画面に映る物はすべて何かの形で作る必要がある。カメラに映る所から大きな塊で組み、必要な細部だけを足していくのが基本になる。</p>
+
+  <h2>映る所から作る</h2>
+  <p>最初に、カメラにどう映るかを決めておく。仮の箱を置いて仮のカメラから覗くだけでもいい。<strong>カメラに映らない裏側や、遠くて小さくしか映らない物は、細かく作り込まなくてよい。</strong>映画のセットが、カメラに映る面だけ作られているのと同じだ。どこから見るかが決まらないまま作り始めると、見えない所に時間をかけてしまいやすい。</p>
+
+  <h2>大きな形から細部へ</h2>
+  <p>形は、大まかな塊から作り始める。箱や円柱を組み合わせて全体の大きさと比率だけを決める段階を、ブロックアウトと呼ぶ。このとき、カメラから見て形が何か分かるか、影の形（シルエット）だけでも見分けられるかを確かめる。比率が決まってから、角を丸める、くぼみを付ける、と細部を足していく。</p>
+  <p>最初から細部を作ると、後で全体の比率がおかしいと気づいたときに直すのが大変になる。資料の写真や、正面・横・上から見た図（三面図）を下に敷いて作ると、形を取りやすい。</p>
+
+  <h2>作り方の種類</h2>
+  <p>形の作り方には、大きく3つある。1つ目はポリゴンモデリングで、面を押し出す、切れ目を入れる、頂点を動かす、という操作で形を組む。建物や家具や機械のような、角や平らな面のある物に向いている。2つ目はスカルプトで、粘土を盛ったり削ったりするように、筆でなでて形を作る。顔や体、岩や木の幹のような、なめらかで有機的な形に向いている。3つ目は、曲線を引いて太さを付ける、形を並べて増やす、角を自動で丸める、といった機能（Blenderではモディファイアー）を使う方法で、配線やチェーン、柵のような繰り返しの多い物を速く作れる。</p>
+  <p>スカルプトで作った形は、面の数がとても多くなる。そのままでは動かしたり質感を付けたりしにくいので、仕事では、表面をなぞって四角い面で組み直すリトポロジーという作業を挟むことが多い。最初の1本では、ポリゴンモデリングと、角を丸める機能（ベベル）だけでも、身の回りの物はたいてい作れる。</p>
+
+  <h2>大きさを現実に合わせる</h2>
+  <p>3DCGの空間にも大きさの単位がある。高さ10cmのマグカップなら、ソフトの中でも10cmにしておく。見た目だけなら大きさはどうでもよさそうだが、光の弱まり方、ボケの量（<a href="/cg-6/">8G.6</a>）、物が落ちたり揺れたりする計算は、どれも大きさで変わる。大きさを適当にすると、光が強すぎたり、ボケ方が不自然になったりする。物を拡大・縮小した後は、その大きさを形そのものに反映させておく（Blenderでは「スケールを適用」）。</p>
+
+  <h2>作り込む量の判断</h2>
+  <p>どこまで細かく作るかは、カメラからの距離と、その物が画面の中でどれだけ大事かで決める。主役の物は作り込み、背景の物は簡単な形にとどめる。細かい凹凸は、形で作らずに次の章のテクスチャで表現する方法もある（<a href="/cg-3/">8G.3</a>）。迷ったら、カメラから実際に覗き、画面の上で見分けがつかない細部は作らない。</p>
+
+  <h2>三角形、四角形、Nゴン</h2>
+  <p>3DCGの形は、ポリゴンと呼ばれる面の集まりでできている。面の角（頂点）が3つなら三角ポリゴン、4つなら四角ポリゴン（クアッド）、5つ以上ならNゴンと呼ぶ。</p>
+  <figure class="fig" aria-label="三角ポリゴン、四角ポリゴン、Nゴンを並べた図">
+    <svg viewBox="0 0 720 250" role="img">
+      <polygon points="60,180 180,180 120,60" fill="#E4DCEC" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="300,70 420,62 428,182 292,176" fill="#E4DCEC" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="542,88 600,58 660,86 668,156 604,190 540,160" fill="#F6D9D9" stroke="#BF0000" stroke-width="3" stroke-linejoin="round"/>
+      <g fill="#000"><circle cx="60" cy="180" r="6"/><circle cx="180" cy="180" r="6"/><circle cx="120" cy="60" r="6"/>
+      <circle cx="300" cy="70" r="6"/><circle cx="420" cy="62" r="6"/><circle cx="428" cy="182" r="6"/><circle cx="292" cy="176" r="6"/></g>
+      <g fill="#BF0000"><circle cx="542" cy="88" r="6"/><circle cx="600" cy="58" r="6"/><circle cx="660" cy="86" r="6"/><circle cx="668" cy="156" r="6"/><circle cx="604" cy="190" r="6"/><circle cx="540" cy="160" r="6"/></g>
+      <text x="120" y="226" font-size="19" text-anchor="middle">三角ポリゴン（頂点3）</text>
+      <text x="360" y="226" font-size="19" text-anchor="middle">四角ポリゴン（頂点4）</text>
+      <text x="604" y="226" font-size="19" text-anchor="middle" style="fill:#BF0000">Nゴン（頂点5以上）</text>
+    </svg>
+    <figcaption><span class="no">図1</span>面の頂点の数で呼び方が変わる。右のNゴンは頂点が6つある。</figcaption>
+  </figure>
+  <p>アニメーションで曲げるモデルや、後で面を細かく分けて滑らかにする（サブディビジョン）モデルでは、四角ポリゴンを中心に組むことが多い。Nゴンがあると、曲げたときや滑らかにしたときに、面にしわや影の乱れが出やすい。ソフトは表示やレンダリングのときにNゴンを内部で三角形に分けるが、その分け方を作り手が決められないからだ。</p>
+  <p>もう一つの理由が、エッジループだ。四角ポリゴンが並んでいると、辺が縦や横に一続きの線としてつながる。この線をまとめて選んだり、線を1本足して形を締めたりできるので、形を直すのが楽になる。Nゴンがあると、このつながりはそこで途切れる。</p>
+  <figure class="fig" aria-label="エッジループがNゴンの所で途切れる様子を示す動く図">
+    <svg viewBox="0 0 640 270" role="img">
+      <rect x="320" y="80" width="160" height="50" fill="#F6D9D9"/>
+      <g stroke="#000" stroke-width="2" fill="none">
+        <line x1="80" y1="30" x2="560" y2="30"/><line x1="80" y1="80" x2="560" y2="80"/><line x1="80" y1="130" x2="560" y2="130"/><line x1="80" y1="180" x2="560" y2="180"/>
+        <line x1="80" y1="30" x2="80" y2="180"/><line x1="160" y1="30" x2="160" y2="180"/><line x1="240" y1="30" x2="240" y2="180"/><line x1="320" y1="30" x2="320" y2="180"/>
+        <line x1="400" y1="30" x2="400" y2="80"/><line x1="400" y1="130" x2="400" y2="180"/>
+        <line x1="480" y1="30" x2="480" y2="180"/><line x1="560" y1="30" x2="560" y2="180"/>
+      </g>
+      <text x="400" y="111" font-size="17" text-anchor="middle" style="fill:#BF0000">Nゴン</text>
+      <line class="draw" pathLength="1" x1="240" y1="30" x2="240" y2="180" stroke="#32006A" stroke-width="7" stroke-linecap="round"/>
+      <line class="draw" pathLength="1" x1="400" y1="30" x2="400" y2="80" stroke="#BF0000" stroke-width="7" stroke-linecap="round"/>
+      <line class="draw" pathLength="1" x1="400" y1="180" x2="400" y2="130" stroke="#BF0000" stroke-width="7" stroke-linecap="round"/>
+      <g class="pop" stroke="#BF0000" stroke-width="4" stroke-linecap="round">
+        <line x1="390" y1="70" x2="410" y2="90"/><line x1="410" y1="70" x2="390" y2="90"/>
+        <line x1="390" y1="120" x2="410" y2="140"/><line x1="410" y1="120" x2="390" y2="140"/>
+      </g>
+      <text x="240" y="216" font-size="18" text-anchor="middle" style="fill:#32006A">四角だけの列：上から下までつながる</text>
+      <text x="420" y="246" font-size="18" text-anchor="middle" style="fill:#BF0000">Nゴンのある列：そこで途切れる</text>
+    </svg>
+    <figcaption><span class="no">図2</span>四角ポリゴンを並べた面に、1か所だけNゴン（四角2つ分をつないだ面、頂点6）を置いた図。紫の線は上から下まで一続きのエッジループとして選べる。赤の線は、Nゴンにぶつかった所で途切れる。</figcaption>
+  </figure>
+  <figure class="fig render" aria-label="四角ポリゴンだけの形と、Nゴンを含む形を、滑らかにした後の映り込みで比べた図">
+    <div class="shots c1"><div class="shot"><img src="/img/blender/20_ngon_cage.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">元の形。左は四角ポリゴンだけ、右は紫の所がNゴン</span></div><div class="shot"><img src="/img/blender/20_ngon_shaded.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">滑らかにした後。縞模様を映り込ませている</span></div></div>
+    <figcaption><span class="no">図3</span>右の形は、正面の4枚の四角を1枚のNゴン（頂点8）にしてある。どちらも滑らかにする処理をかけ、縞模様を映り込ませた。右はNゴンのあった所で縞がうねり、面がゆがんでいるのが分かる。</figcaption>
+  </figure>
+  <p>曲げることも滑らかにすることもない平らな面なら、Nゴンのままでも問題が出にくい。動かす予定や仕上げ方に合わせて、必要な範囲を四角ポリゴンにそろえれば十分だ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/eqSjW04DjgY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="脱モデリング素人！トポロジーを理解して最適なモデリング方法を覚えよう！！" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>脱モデリング素人！トポロジーを理解して最適なモデリング方法を覚えよう！！（CG放浪記）。面の組み方（トポロジー）を、四角ポリゴンとNゴンの違いも含めて解説している。<a class="yt" href="https://www.youtube.com/watch?v=eqSjW04DjgY" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>素材を借りる</h2>
+  <p>画面に映る物を全部ひとりで作る必要はない。背景の小物、木や岩、床や壁の素材は、配布されているモデルを使ってもよい。このサイトの図に使っている胸像や木も、Poly Havenで配布されているモデルだ。Poly Havenの素材はCC0という、誰でも自由に使ってよい条件で配られている。</p>
+  <p>ただし、配布サイトによって使っていい条件は違う。作者名を書けば使える、商用では使えない、改変してはいけない、など条件が付いていることも多いので、使う前に必ず確かめる。作り込むのは主役の物だけにして、周りは借りた素材で固めるのも、ひとりで作るときの立派なやり方だ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/q6drI0pQlQY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【背景メイキング】鳥居のある風景を作る／3Dモデリング【blender】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【背景メイキング】鳥居のある風景を作る／3Dモデリング【blender】（sachiko15）。背景のメイキング。大きな形から作り、細部と小物を足していく順番が分かる。<a class="yt" href="https://www.youtube.com/watch?v=q6drI0pQlQY" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/9ZeimGQtAGY?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】部屋背景制作の裏側！（メイキング動画）" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>【Blender】部屋背景制作の裏側！（メイキング動画）（e3D）。部屋の背景を作るメイキング。家具や小物をどこまで作り込むかの参考に。<a class="yt" href="https://www.youtube.com/watch?v=9ZeimGQtAGY" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>詰まりやすい所</h2>
+  <p>面の向きが裏返っている、同じ位置に頂点や面が重なっている、といった形の乱れは、後の工程で表示やレンダリングの不具合になりやすい。Blenderなら、裏返った面を赤く表示する機能（面の向き）で裏返りを見つけ、近すぎる頂点をまとめる機能で重なりを消せる。作業の区切りごとに確かめておく。</p>
+  <p>角が鋭すぎて作り物っぽく見えることも多い。現実の物の角は、机でもスマホでも、ほとんどが少しだけ丸い。角を少し丸めると、そこに光が当たって細いハイライトが出て、形が締まって見える（図4）。</p>
+  <figure class="fig render" aria-label="角が鋭い箱と、角を少し丸めた箱の比較">
+    <div class="shots c1"><div class="shot"><img src="/img/blender/37_bevel.webp" width="1600" height="800" loading="lazy" decoding="async" alt=""><span class="lb">左は角が鋭いまま、右は角を少し丸めた</span></div></div>
+    <figcaption><span class="no">図4</span>左は角が鋭いままの箱、右は角をわずかに丸めた（ベベル）箱。同じ光でも、右は角に細いハイライトが出て、形の輪郭がはっきりする。</figcaption>
+  </figure>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/visual-1/"><span class="n">2.1</span><span class="t">構図<span class="s">止めてもいい絵は、どう作るか</span></span></a></li><li><a class="pub" href="/mg-3/"><span class="n">8C.3</span><span class="t">アセットを作る<span class="s">動かしやすく組む</span></span></a></li><li><a class="pub" href="/cg-3/"><span class="n">8G.3</span><span class="t">マテリアルとテクスチャ<span class="s">質感を決める</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/cg-1/"><small>前の章　8G.1</small><b>3DCGで何を魅せるか</b></a><a class="nx" href="/cg-3/"><small>次の章　8G.3</small><b>マテリアルとテクスチャ</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build en/index.html from index.html plus the English sources in i18n/en/.
+"""Build the English single-page source from src/index.html plus the English sources in i18n/en/.
 
 Per part: i18n/en/parts/<part>.json (summaries, outlines, glossary, tooltip
 figures; set "translated": true when the part is done). Names, titles, subtitles,
@@ -9,12 +9,13 @@ to reuse the n-th SVG of the Japanese chapter with its text labels replaced. In 
 is filled with the matching video frame from the Japanese chapter (in order), and
 href="@IMG" with the matching embedded image. Chapters without a translation show
 a note linking to the Japanese chapter.
-Run: python3 tools/build_en.py
+Normally run through tools/build.py, which writes the multipage site.
+Run alone: python3 tools/build_en.py OUT.html
 """
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I = os.path.join(ROOT, "i18n", "en")
-s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+s = open(os.path.join(ROOT, "src", "index.html"), encoding="utf-8").read()
 meta = json.load(open(os.path.join(I, "meta.json"), encoding="utf-8"))
 ui = json.load(open(os.path.join(I, "ui.json"), encoding="utf-8"))
 # per-part files: i18n/en/parts/<part>.json = {translated, articles:{id:{summary,outline}}, glossary:[...], tipfigs:{id:[[ja,en]]}}
@@ -135,6 +136,5 @@ for attr in ("src", "href", "poster"):
 
 if errors:
     print("\n".join(errors)); sys.exit(1)
-os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
-open(os.path.join(ROOT, "en", "index.html"), "w", encoding="utf-8").write(s)
-print("wrote en/index.html (%d bytes)" % len(s.encode()))
+out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "src", "en.html")
+open(out, "w", encoding="utf-8").write(s)

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>リギング（8G.4）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="関節に骨を入れる、ウェイトで骨と形を結び付ける、FKとIKの使い分け、コントローラー、シェイプキーで表情を作る、RigifyとMixamoで自動で骨を入れる、車輪やドアのリグ、極端なポーズで確かめるまで。">
+<link rel="canonical" href="https://movienote.net/cg-4/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/cg-4/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/cg-4/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/cg-4/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="リギング（8G.4）">
+<meta property="og:description" content="関節に骨を入れる、ウェイトで骨と形を結び付ける、FKとIKの使い分け、コントローラー、シェイプキーで表情を作る、RigifyとMixamoで自動で骨を入れる、車輪やドアのリグ、極端なポーズで確かめるまで。">
+<meta property="og:url" content="https://movienote.net/cg-4/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "3DCG", "item": "https://movienote.net/genre-3dcg/"}, {"@type": "ListItem", "position": 4, "name": "リギング", "item": "https://movienote.net/cg-4/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "リギング", "description": "関節に骨を入れる、ウェイトで骨と形を結び付ける、FKとIKの使い分け、コントローラー、シェイプキーで表情を作る、RigifyとMixamoで自動で骨を入れる、車輪やドアのリグ、極端なポーズで確かめるまで。", "inLanguage": "ja", "url": "https://movienote.net/cg-4/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="cg-4">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/cg-3/" title="前の章：8G.3 マテリアルとテクスチャ" aria-label="前の章：8G.3 マテリアルとテクスチャ">‹<span class="tl">前の章</span></a><a class="nx" href="/cg-5/" title="次の章：8G.5 アニメーション" aria-label="次の章：8G.5 アニメーション"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/cg-4/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/cg-4/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub on" style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-3dcg/">3DCG</a><span>8G.4</span></p><h1>リギング</h1><p class="sub">動かす仕組みを作る</p><p class="sum">関節に骨を入れる、ウェイトで骨と形を結び付ける、FKとIKの使い分け、コントローラー、シェイプキーで表情を作る、RigifyとMixamoで自動で骨を入れる、車輪やドアのリグ、極端なポーズで確かめるまで。</p><p class="meta">読むのに約5分</p></header><div class="cols"><article class="body" id="body">
+  <p>リギングは、キャラクターや物を動かすための仕組みを作る工程だ。形を作っただけのモデルは粘土の像のように固まっている。骨を入れ、骨と形を結び付け、動かしやすい操作を用意して、はじめて次のアニメーションの工程で動かせるようになる。</p>
+
+  <h2>骨を入れる</h2>
+  <p>人の体なら、関節の位置に骨（ボーン）を入れ、骨が動くと周りの形も一緒に動くように結び付ける。骨は親子関係（<a href="/mg-3/">8C.3</a>）でつながっていて、肩の骨を回すと肘から先もついてくる。骨の付け根は、実際の関節の位置に合わせる。肘の骨が腕の真ん中からずれていると、曲げたときに腕が折れ曲がるように変形する。</p>
+  <p>骨を入れる前に、モデルの曲がる所、つまり肘や膝、指の付け根に、面の線が何本か通っているかを確かめておく。曲がる所に面が足りないと、骨をうまく入れても形がきれいに曲がらない（<a href="/cg-2/">8G.2</a>）。</p>
+
+  <h2>骨と形を結び付ける（ウェイト）</h2>
+  <p>形のそれぞれの頂点が、どの骨にどれだけ引っ張られるかを決める値をウェイトと呼ぶ（図1）。上腕の頂点は上腕の骨に、前腕の頂点は前腕の骨に結び付けるが、肘の周りは両方の骨で分け合う。分け合う範囲が狭すぎると肘で形が折れ、広すぎると腕全体がぐにゃりと曲がる。</p>
+  <figure class="fig" aria-label="腕の2本の骨と、それぞれの骨が動かす範囲を色で示した図。肘を曲げたときの様子も並べた">
+    <svg viewBox="0 0 720 250" role="img">
+      <defs><linearGradient id="cgw" x1="0" x2="1"><stop offset="0" stop-color="#BF0000"/><stop offset=".38" stop-color="#BF0000"/><stop offset=".62" stop-color="#0000BF"/><stop offset="1" stop-color="#0000BF"/></linearGradient></defs>
+      <rect x="40" y="70" width="280" height="50" rx="22" fill="url(#cgw)" opacity=".75"/>
+      <g stroke="#000" stroke-width="3" stroke-linecap="round"><line x1="60" y1="95" x2="180" y2="95"/><line x1="180" y1="95" x2="300" y2="95"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="60" cy="95" r="7"/><circle cx="180" cy="95" r="7"/><circle cx="300" cy="95" r="7"/></g>
+      <text x="110" y="150" font-size="13" text-anchor="middle" style="fill:#BF0000">上腕の骨が動かす所</text>
+      <text x="250" y="150" font-size="13" text-anchor="middle" style="fill:#0000BF">前腕の骨が動かす所</text>
+      <text x="180" y="58" font-size="12" text-anchor="middle" style="fill:#5C5C5C">肘の周りは両方の骨で分け合う</text>
+      <path d="M402,95 L560,95" fill="none" stroke="#BF0000" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+      <path d="M560,95 L640,175" fill="none" stroke="#0000BF" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+      <g stroke="#000" stroke-width="3" stroke-linecap="round"><line x1="420" y1="95" x2="560" y2="95"/><line x1="560" y1="95" x2="640" y2="175"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="420" cy="95" r="7"/><circle cx="560" cy="95" r="7"/><circle cx="640" cy="175" r="7"/></g>
+      <text x="530" y="225" font-size="13" text-anchor="middle">肘を曲げると、外側が自然に回り込む</text>
+    </svg>
+    <figcaption><span class="no">図1</span>左は伸ばした腕。赤は上腕の骨、青は前腕の骨が動かす所で、肘の周りは色が混ざって両方の骨に分け合われている。右は肘を曲げた様子。分け合う範囲がちょうどいいと、肘の外側が自然に回り込む。</figcaption>
+  </figure>
+  <p>ソフトには、骨からの距離で自動でウェイトを付ける機能がある。まず自動で付けてから、曲げてみて崩れる所だけを筆で塗って直すのが、手早いやり方だ。</p>
+
+  <h2>2つの動かし方：FKとIK</h2>
+  <p>骨の動かし方には2つある（図2）。FKは、肩、肘、手首の順に、根元から1つずつ回していく動かし方だ。腕を大きく振る、手首を回す、といった弧を描く動きを作りやすい。IKは、手先や足先の位置を先に決めると、その間の関節の角度をソフトが計算する動かし方だ。手を机に置いたまま体を動かす、足を地面に付けたまま歩く、といった、先が何かに固定される動きに向いている。</p>
+  <figure class="fig" aria-label="FKとIKの違いを示す図。FKは根元から順に回し、IKは手先の位置を決めると肘が自動で決まる">
+    <svg viewBox="0 0 720 272" role="img">
+      <g stroke="#9A9A9A" stroke-width="2" stroke-dasharray="4 3" fill="none"><polyline points="80,80 180,80 280,80"/><polyline points="440,80 540,150 640,90"/></g>
+      <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="80" y1="80" x2="160" y2="140"/><line x1="160" y1="140" x2="260" y2="160"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="80" cy="80" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="260" cy="160" r="7"/></g>
+      <path d="M118,60 A50,50 0 0 1 125,118" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="118,122 128,112 131,124" fill="#32006A"/>
+      <path d="M200,118 A40,40 0 0 1 198,158" fill="none" stroke="#32006A" stroke-width="2.5"/><polygon points="192,155 204,155 197,165" fill="#32006A"/>
+      <text x="170" y="232" font-size="14" text-anchor="middle">FK：肩、肘、手首の順に回す</text>
+      <text x="170" y="254" font-size="12" text-anchor="middle" style="fill:#5C5C5C">腕を振る、手を回す動きに向く</text>
+      <rect x="580" y="186" width="120" height="10" fill="#D9D9D9"/>
+      <g stroke="#000" stroke-width="4" stroke-linecap="round"><line x1="440" y1="80" x2="560" y2="110"/><line x1="560" y1="110" x2="630" y2="180"/></g>
+      <g fill="#fff" stroke="#000" stroke-width="2"><circle cx="440" cy="80" r="7"/><circle cx="560" cy="110" r="7"/></g>
+      <rect x="621" y="171" width="18" height="18" fill="#32006A"/>
+      <text x="560" y="88" font-size="12" text-anchor="middle" style="fill:#5C5C5C">肘は自動で決まる</text>
+      <text x="550" y="232" font-size="14" text-anchor="middle">IK：手先（紫の四角）の位置を決める</text>
+      <text x="550" y="254" font-size="12" text-anchor="middle" style="fill:#5C5C5C">手を机に置く、足を地面に付ける動きに向く</text>
+    </svg>
+    <figcaption><span class="no">図2</span>左がFK、右がIK。点線は動かす前の腕。IKでは、紫の四角（手先の操作）を机の上に置くと、肘の位置が自動で決まる。</figcaption>
+  </figure>
+  <p>人型のリグでは、腕と脚にFKとIKの両方を用意し、場面ごとに切り替えられるようにしておくことが多い。歩きの足はIK、振り回す腕はFK、のように使い分ける。</p>
+
+  <h2>動かしやすい操作を作る</h2>
+  <p>骨を1本ずつ選んで動かすのは手間がかかる。そこで、骨の外に、輪や矢印の形をした操作用の目印（コントローラー）を置き、それを動かすと骨が動くようにする。手の輪を1つ動かせば指が全部曲がる、足の輪を持ち上げればかかとからつま先まで自然に曲がる、といった仕組みだ。<strong>リグは、動かす人が使う道具だ。</strong>自分で動かすときに、何をどう触れば欲しいポーズになるかを考えて作ると、次の工程がずっと速くなる。</p>
+
+  <h2>表情を作る</h2>
+  <p>顔の表情は、骨より、形の差分で作ることが多い。口を開けた形、目を閉じた形、笑った形などを別に作っておき、元の形との混ぜ具合を0から1の値で変える。Blenderではシェイプキー、ほかのソフトではブレンドシェイプやモーフと呼ぶ。口の形をいくつか用意しておけば、音声に合わせて口を動かすこともできる。</p>
+
+  <h2>自動で骨を入れる</h2>
+  <p>人型のキャラクターなら、骨組みを自動で作る道具を使う方法もある。Blenderには、人型の骨組みとコントローラーをまとめて作る標準のアドオン、Rigifyがある。Adobeのウェブサービス、Mixamoでは、人型のモデルを上げると骨が自動で入り、歩く、走る、踊るなどの動きのデータも当てはめられる。最初の1体は、こうした道具で動く所まで持っていき、うまくいかない所だけ自分で直す方が、仕組みも早くつかめる。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/Y7HVmRkbleE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Blender】リギング入門講座 ～初心者向けに親子関係、リグの作り方、IKとFKを解説～" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【Blender】リギング入門講座 ～初心者向けに親子関係、リグの作り方、IKとFKを解説～（夏森輝（なつもり かつ））。親子関係から、骨の入れ方、IKとFKまでを、はじめての人向けに順に解説している。<a class="yt" href="https://www.youtube.com/watch?v=Y7HVmRkbleE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ZvM61aOSv-k?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【Rigify】Rigifyを使ったキャラクターリギング入門講座！【Blender】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【Rigify】Rigifyを使ったキャラクターリギング入門講座！【Blender】（どくろ屋【3D専門店】）。Rigifyで人型のキャラクターに骨を入れる手順を解説している。<a class="yt" href="https://www.youtube.com/watch?v=ZvM61aOSv-k" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>キャラクター以外のリグ</h2>
+  <p>車の車輪が進んだ距離に合わせて回る、ドアが蝶番を軸に開く、時計の長針が1周すると短針が12分の1回る、といったキャラクター以外の仕組みもリギングで作る。動きの決まりを先に仕組みとして作っておけば、あとは車を動かすだけで車輪が勝手に回る。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>肩や肘を大きく曲げたときに、形が潰れたり、ねじれたりしやすい。リギングが終わったら、腕を真上に上げる、膝を深く曲げる、体を大きくひねる、といった極端なポーズを取らせて、崩れる所がないかを確かめる。確かめ用のポーズを保存しておくと、ウェイトを直すたびにすぐ見直せる。</p>
+  <p>骨を回したら、思わぬ方向にねじれる、ということもよくある。骨にも向きがあり、軸の回り方（Blenderではロール）がそろっていないと、同じ操作でも左右の腕で回り方が変わる。左右対称の機能を使って、片側を作ってから反対側に写すとそろえやすい。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/mg-3/"><span class="n">8C.3</span><span class="t">アセットを作る<span class="s">動かしやすく組む</span></span></a></li><li><a class="pub" href="/motion-1/"><span class="n">3.1</span><span class="t">動きの設計<span class="s">止めると崩れるのに、なぜ気持ちいいのか</span></span></a></li><li><a class="pub" href="/cg-5/"><span class="n">8G.5</span><span class="t">アニメーション<span class="s">重さと気持ちよさ</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/cg-3/"><small>前の章　8G.3</small><b>マテリアルとテクスチャ</b></a><a class="nx" href="/cg-5/"><small>次の章　8G.5</small><b>アニメーション</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

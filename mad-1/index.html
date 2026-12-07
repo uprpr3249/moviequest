@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>音MADで何を魅せるか（8E.1）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="MADテープから、2ちゃんねるとFlashの時代、ニコニコ動画の「音MAD」、YouTubeのYTPMV、合作までの成り立ち、原曲に重ねる・原曲不使用・人力で歌わせるの3つの作り方、重要な軸（音、素材選び、タイミング）、作り方の流れ、向いているツール（REAPER、AviUtl）、素材の声で1小節を鳴らす練習まで。">
+<link rel="canonical" href="https://movienote.net/mad-1/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/mad-1/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/mad-1/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/mad-1/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="音MADで何を魅せるか（8E.1）">
+<meta property="og:description" content="MADテープから、2ちゃんねるとFlashの時代、ニコニコ動画の「音MAD」、YouTubeのYTPMV、合作までの成り立ち、原曲に重ねる・原曲不使用・人力で歌わせるの3つの作り方、重要な軸（音、素材選び、タイミング）、作り方の流れ、向いているツール（REAPER、AviUtl）、素材の声で1小節を鳴らす練習まで。">
+<meta property="og:url" content="https://movienote.net/mad-1/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "音MAD", "item": "https://movienote.net/genre-mad/"}, {"@type": "ListItem", "position": 4, "name": "音MADで何を魅せるか", "item": "https://movienote.net/mad-1/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "音MADで何を魅せるか", "description": "MADテープから、2ちゃんねるとFlashの時代、ニコニコ動画の「音MAD」、YouTubeのYTPMV、合作までの成り立ち、原曲に重ねる・原曲不使用・人力で歌わせるの3つの作り方、重要な軸（音、素材選び、タイミング）、作り方の流れ、向いているツール（REAPER、AviUtl）、素材の声で1小節を鳴らす練習まで。", "inLanguage": "ja", "url": "https://movienote.net/mad-1/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="mad-1">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/yukkuri-6/" title="前の章：8D.6 素材の録画と編集" aria-label="前の章：8D.6 素材の録画と編集">‹<span class="tl">前の章</span></a><a class="nx" href="/mad-2/" title="次の章：8E.2 素材と曲を選ぶ" aria-label="次の章：8E.2 素材と曲を選ぶ"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/mad-1/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/mad-1/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub on" style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-mad/">音MAD</a><span>8E.1</span></p><h1>音MADで何を魅せるか</h1><p class="sub">ジャンルの全体像</p><p class="sum">MADテープから、2ちゃんねるとFlashの時代、ニコニコ動画の「音MAD」、YouTubeのYTPMV、合作までの成り立ち、原曲に重ねる・原曲不使用・人力で歌わせるの3つの作り方、重要な軸（音、素材選び、タイミング）、作り方の流れ、向いているツール（REAPER、AviUtl）、素材の声で1小節を鳴らす練習まで。</p><p class="meta">読むのに約8分</p></header><div class="cols"><article class="body" id="body">
+  <p>音MADは、アニメやゲーム、番組、配信などの素材から声や音を切り出し、曲に合わせて並べ直すジャンルだ。音が主役で、画は音に合わせて動かす。素材のセリフや物音が楽器のように曲を演奏する気持ちよさと、元ネタを知っている人ほど笑える意外な組み合わせの面白さが魅力だ。まずは成り立ちから入り、魅せるもの、重要な軸、制作の流れ、向いているツール、参考になるものを押さえておこう。</p>
+
+  <h2>音MADの成り立ち</h2>
+  <p>「MAD」という呼び名は、カセットテープの録音をつなぎ合わせて別の意味に聞こえるようにした「MADテープ」に由来するとされる。素材を切り貼りして新しい意味を作る遊びは、ネットより前からあった。</p>
+  <p>音を曲に合わせる今の形の原型は、2000年代前半の2ちゃんねるやFlashの時代に現れた。2002年ごろの「ムネオハウス」が現存する最古の音MADとされることがあるが、それより前の作品を候補に挙げる調査もあり、どれが最初かは定まっていない。</p>
+  <p>2007年にニコニコ動画が広がると、「音MAD」という呼び名とタグのもとで作品が一気に増えた。ニコニコ大百科によると、2008年には作品を持ち寄る「音MAD晒しイベント」が始まり、2009年からは作り手が選ぶ年間の10選、2010年からは週ごとのランキングも続いている。同じ頃、海外のYouTubeでは、素材を切り貼りする「YouTube Poop」から、音を曲に合わせる「YTPMV（YouTube Poop Music Video）」が生まれた。YTPMVは2008年ごろからニコニコ動画でも作られ、今では国をまたいで影響し合っている。</p>
+  <p>音MADには、1曲のメドレーを何人もの作り手がパートごとに分けて作る「合作」の文化もある。生放送で作り手が作品をぶつけ合う企画も開かれていて、2018年8月4日には「音MAD DREAM MATCH」がニコニコ生放送で行われた。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/3v9ihOfcBKs?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="音MADの歴史を専門家と紐解く！！【90年の歴史】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>音MADの歴史を専門家と紐解く！！【90年の歴史】（バキ童チャンネル【ぐんぴぃ】）。音MADに詳しい人を招いて、古い作品から今までの流れを話す1時間ほどの対談。<a class="yt" href="https://www.youtube.com/watch?v=3v9ihOfcBKs" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>音MADで魅せるもの</h2>
+  <p>音MADの作り方は、大きく3つに分けられる（図1）。1つ目は原曲に重ねる作り方で、元の曲を流しながら、旋律や打楽器の一部を素材の音に置き換えたり足したりする。2つ目は原曲不使用で、元の曲は使わず、伴奏まで素材の音だけで組み直す。3つ目は人力で歌わせる作り方で、素材の声を1音ずつ切って並べ、歌詞を歌っているように聞かせる。この形は「人力ボーカロイド」とも呼ばれる。</p>
+  <figure class="fig" aria-label="音MADの3つの作り方。原曲に素材の音を重ねる、原曲を使わず素材の音だけで曲を組み直す、素材の声で歌詞を歌わせる">
+    <svg viewBox="0 0 720 220" role="img">
+      <g font-size="14" text-anchor="middle"><text x="130" y="28">原曲に重ねる</text><text x="360" y="28">原曲不使用</text><text x="590" y="28">人力で歌わせる</text></g>
+      <rect x="30" y="44" width="200" height="22" fill="#D9D9D9"/><text x="130" y="60" font-size="12" text-anchor="middle">原曲（伴奏も歌も）</text>
+      <g fill="#32006A"><rect x="30" y="74" width="30" height="22"/><rect x="80" y="74" width="30" height="22"/><rect x="130" y="74" width="30" height="22"/><rect x="180" y="74" width="30" height="22"/></g>
+      <g fill="#BF00BF"><rect x="45" y="104" width="20" height="22"/><rect x="95" y="104" width="20" height="22"/><rect x="145" y="104" width="20" height="22"/><rect x="195" y="104" width="20" height="22"/></g>
+      <g fill="#32006A"><rect x="260" y="44" width="40" height="22"/><rect x="310" y="44" width="40" height="22"/><rect x="360" y="44" width="40" height="22"/><rect x="410" y="44" width="40" height="22"/></g>
+      <g fill="#BF00BF"><rect x="260" y="74" width="20" height="22"/><rect x="310" y="74" width="20" height="22"/><rect x="360" y="74" width="20" height="22"/><rect x="410" y="74" width="20" height="22"/></g>
+      <g fill="#00BFBF"><rect x="260" y="104" width="90" height="22"/><rect x="360" y="104" width="90" height="22"/></g>
+      <rect x="490" y="44" width="200" height="22" fill="#D9D9D9"/><text x="590" y="60" font-size="12" text-anchor="middle">伴奏（耳コピや原曲）</text>
+      <g fill="#BFBF00"><rect x="490" y="74" width="24" height="22"/><rect x="518" y="74" width="24" height="22"/><rect x="546" y="74" width="44" height="22"/><rect x="594" y="74" width="24" height="22"/><rect x="622" y="74" width="24" height="22"/><rect x="650" y="74" width="40" height="22"/></g>
+      <g font-size="12" text-anchor="middle"><text x="502" y="89">き</text><text x="530" y="89">ら</text><text x="568" y="89">き</text><text x="606" y="89">ら</text><text x="634" y="89">ひ</text><text x="670" y="89">か</text></g>
+      <g font-size="12" text-anchor="middle" style="fill:#5C5C5C"><text x="130" y="150">素材の音で旋律やリズムを足す</text><text x="360" y="150">素材の音だけで伴奏まで作る</text><text x="590" y="150">素材の声を1音ずつ並べて歌にする</text></g>
+      <g font-size="12"><rect x="140" y="182" width="14" height="14" fill="#32006A"/><text x="160" y="194">素材の音（旋律）</text><rect x="290" y="182" width="14" height="14" fill="#BF00BF"/><text x="310" y="194">素材の音（打楽器）</text><rect x="440" y="182" width="14" height="14" fill="#00BFBF"/><text x="460" y="194">素材の音（低音）</text><rect x="570" y="182" width="14" height="14" fill="#BFBF00"/><text x="590" y="194">素材の声（歌詞）</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>音MADの3つの作り方（このサイトの整理）。横の帯はトラック、四角は切り出した素材の音。実際の作品では、1曲の中でこれらを混ぜることも多い。</figcaption>
+  </figure>
+  <p>どの作り方でも、見る人が楽しむのは2つの驚きだ。1つは、ただのセリフや物音がちゃんと曲として鳴っている驚き。もう1つは、その素材とその曲を組み合わせるのかという驚きだ。自分の作品でどちらの驚きを押し出したいのかを先に決め（<a href="/intro-1/">0.1</a>）、素材と曲の選び方、音の合わせ方、画の見せ方をそこへそろえていく。</p>
+
+  <h2>重要な軸：音、素材選び、タイミング</h2>
+  <p>本編の6つの要素のうち、音MADで特に比重が大きいのは3つだ（図2）。1つ目は音で、素材の音を切り出し、高さとリズムを曲に合わせる（<a href="/sound-1/">4.1</a>、<a href="/sound-2/">4.2</a>）。2つ目は素材選びで、どの素材をどの曲に乗せるかが作品の方向を決める（<a href="/mad-2/">8E.2</a>）。3つ目はタイミングで、音が鳴る瞬間と画が切り替わる瞬間をフレーム単位でそろえる（<a href="/edit-2/">5.2</a>）。</p>
+  <p><strong>音MADでは、画がどれだけ凝っていても、音が曲として鳴っていなければ作品として成り立たない。</strong>逆に、画は素材を切って並べただけでも、音がしっかり鳴っていれば最後まで聞いてもらえる。だから画より先に音を合わせる工程（<a href="/mad-3/">8E.3</a>）を押さえる必要がある。</p>
+  <figure class="fig" aria-label="音MADでの6つの編の比重。音が一番大きく、編集が続き、画と動きは中くらい、合成と構成は小さめ">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">画（素材の画）</text><text x="120" y="82">動き（演出）</text><text x="120" y="120">音（音合わせ）</text><text x="120" y="158">編集（同期）</text><text x="120" y="196">合成</text><text x="120" y="234">構成</text></g>
+      <rect x="140" y="26" width="300" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="330" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="540" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="480" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="180" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="220" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="450" y="44">どの場面を素材にするか</text><text style="fill:#5C5C5C" x="480" y="82">反転、拡大、揺れ</text><text style="fill:#5C5C5C" x="330" y="196">枠や図形と重ねる</text><text style="fill:#5C5C5C" x="370" y="234">曲の展開に沿う</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>音MADでの各編の比重（このサイトの見立てで、測った数字ではない）。曲の構成は元の曲がほぼ決めてくれるので、構成の比重は小さめになる。合作や長いメドレーでは構成の比重が上がる。</figcaption>
+  </figure>
+
+  <h2>作り方の流れ</h2>
+  <p>ここからは、曲と素材を選ぶ（<a href="/mad-2/">8E.2</a>）→ 音を切り出して音程を合わせる（<a href="/mad-3/">8E.3</a>）→ 音に合わせて画を切る（<a href="/mad-4/">8E.4</a>）→ ミックスと仕上げ（<a href="/mad-5/">8E.5</a>）→ 素材と権利（<a href="/mad-6/">8E.6</a>）の順に進める（図3）。音MADは先に音を作り、できた音の位置に合わせて画を置いていくのが基本だ。後から音を直すと画も全部ずれてしまうので、音をある程度固めてから画に移る。</p>
+  <figure class="fig" aria-label="音MADの作り方の流れ。曲と素材を選ぶ、音を合わせる、画を切る、ミックス、権利を確かめて投稿。ミックスで気づいた所は音合わせへ戻る">
+    <svg viewBox="0 0 720 170" role="img">
+      <g fill="#32006A"><rect x="20" y="50" width="120" height="50"/><rect x="160" y="50" width="120" height="50"/><rect x="300" y="50" width="120" height="50"/><rect x="440" y="50" width="120" height="50"/><rect x="580" y="50" width="120" height="50"/></g>
+      <polygon points="144,69 156,75 144,81" fill="#5C5C5C"/><polygon points="284,69 296,75 284,81" fill="#5C5C5C"/><polygon points="424,69 436,75 424,81" fill="#5C5C5C"/><polygon points="564,69 576,75 564,81" fill="#5C5C5C"/>
+      <g font-size="14" text-anchor="middle"><text style="fill:#fff" x="80" y="80">曲と素材を選ぶ</text><text style="fill:#fff" x="220" y="80">音を合わせる</text><text style="fill:#fff" x="360" y="80">画を切る</text><text style="fill:#fff" x="500" y="80">ミックス</text><text style="fill:#fff" x="640" y="80">権利と投稿</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="80" y="38">8E.2</text><text style="fill:#5C5C5C" x="220" y="38">8E.3</text><text style="fill:#5C5C5C" x="360" y="38">8E.4</text><text style="fill:#5C5C5C" x="500" y="38">8E.5</text><text style="fill:#5C5C5C" x="640" y="38">8E.6</text></g>
+      <path d="M500,104 C500,150 220,150 220,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="214,114 220,102 226,114" fill="#5C5C5C"/>
+      <text x="360" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">ミックスで鳴りが悪い音に気づいたら、音合わせへ戻る</text>
+    </svg>
+    <figcaption><span class="no">図3</span>音MADの作り方の流れ。音を先に作り、画はできた音に合わせて切る。権利の確認は最後に書いているが、素材を選ぶ時点で一度考えておく（8E.6）。</figcaption>
+  </figure>
+
+  <h2>向いているツール</h2>
+  <p>音MADは音を細かく切って高さを変える作業と、その位置に画を並べる作業が中心になるため、音の編集に強いソフトと画を細かく動かせるソフトを組み合わせるのが定番だ。</p>
+  <ul>
+    <li><b>REAPER</b>：Cockos社の音楽制作ソフト（DAW）。Windows、Mac、Linuxで動く。60日間はすべての機能を試せて、そのあとはライセンスを買う。個人向けには割引のライセンスがある。動作が軽く、切った音の高さを1つずつ変えたり、MIDIのノートに合わせて音を並べたりする作業がしやすい。</li>
+    <li><b>AviUtl</b>：KENくん氏が配布している無料の動画編集ソフトで、Windows専用。拡張編集にスクリプトやプラグインを足していく形で、反転や拡大などの演出を細かく付けられる。AviUtlを作り直した新しい版（AviUtl ExEdit2）も公開されている。</li>
+  </ul>
+  <p>REAPERで音を作り、AviUtlで画を作る組み合わせでは、REAPERで並べた音の位置をAviUtlに写す変換ツール（がれっく氏のRPPtoEXOなど）が作り手の間で使われている。音の位置と画の位置を手でそろえる手間が減る。考え方はどのツールでも使えるので、手元のDAWや編集ソフトで始めてもよい。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/-OjXQvZt1Hs?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【無料】音楽知識０でも出来る音madの作り方！【ゆっくり解説】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>【無料】音楽知識０でも出来る音madの作り方！【ゆっくり解説】（こぉぉぉ）。無料のソフトで、音楽の知識がなくても1本作るまでの流れを説明している。<a class="yt" href="https://www.youtube.com/watch?v=-OjXQvZt1Hs" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>参考にするもの</h2>
+  <p>一番の参考はほかの音MADだ。ニコニコ動画やYouTubeで「音MAD」「YTPMV」のタグを見ると、素材や曲ごとにたくさんの作品が見つかる。合作は1本の中にたくさんの作り手のパートが並ぶので、作り方の違いを比べやすい。どの素材の音を何の楽器に当てているか、音が鳴る瞬間にどの画を出しているか、曲のどこで演出を強めているかに注目して聴くと、手法の整理がしやすい。</p>
+  <p>映像の外では、元になる素材そのものをよく見て聞いておくことが参考になる。どのキャラクターのどのセリフが印象に残っているかを知っていると、見る人が「このセリフをここで使うのか」と気づく組み合わせを作れる。曲の側では、作る曲を何度も聞き、どの楽器がどこで鳴っているかを聞き分けておく。</p>
+  <p>動画3と動画4は、作り手が自分の作り方や練習を見せている動画だ。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/cQ07lwetSQA?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【基礎簡易版】音MADの作り方　※一時停止推奨" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>【基礎簡易版】音MADの作り方　※一時停止推奨（鳩ヶ谷）。音合わせから映像までの基本を1分ほどに詰めた解説。止めながら見るとよい。<a class="yt" href="https://www.youtube.com/watch?v=cQ07lwetSQA" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/X4qhahtzktc?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ガチ検証】1000時間音MADを作り続けたらどのくらい上達する？" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【ガチ検証】1000時間音MADを作り続けたらどのくらい上達する？（やれば多分できる）。作り続けた時間ごとに作品を並べ、どこで上達したかを作り手自身が振り返っている。<a class="yt" href="https://www.youtube.com/watch?v=X4qhahtzktc" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>やってみよう：素材の声で1小節を鳴らす</h2>
+  <p>最初の練習は、好きな曲の1小節を、素材の声だけで鳴らすことだ。長い作品を作り始める前に、音を切って高さを合わせ、画を付けるまでを一度通しておくと、各章の話がつながる。</p>
+  <ol>
+    <li>はっきりした旋律のある曲を選び、サビの最初の1小節を決める（<a href="/mad-2/">8E.2</a>）。</li>
+    <li>その小節の旋律を、音の高さと長さが分かるように書き出す。MIDIで打ち込んでもよい。</li>
+    <li>素材から、声がはっきりした短いセリフを1つ切り出し、旋律の音の数だけ並べて高さを合わせる（<a href="/mad-3/">8E.3</a>）。</li>
+    <li>音が鳴るたびに、そのセリフを言っている画が出るように画を切る。1か所だけ反転を入れる（<a href="/mad-4/">8E.4</a>）。</li>
+    <li>原曲と素材の音量をそろえ、音が割れていないか確かめる（<a href="/mad-5/">8E.5</a>）。</li>
+    <li>音を消して画だけで1回、画を見ずに音だけで1回見る。どちらでも旋律が分かれば成功だ。</li>
+  </ol>
+  <p>この練習作品は手元で見るためのものだ。投稿したくなったら、先に<a href="/mad-6/">8E.6</a>で素材と曲の権利を確かめる。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/sound-2/"><span class="n">4.2</span><span class="t">タイミングと音ハメ<span class="s">拍に合わせる、外す</span></span></a></li><li><a class="pub" href="/edit-2/"><span class="n">5.2</span><span class="t">モンタージュ<span class="s">並べると意味が生まれる</span></span></a></li><li><a class="pub" href="/sound-1/"><span class="n">4.1</span><span class="t">音が映像の読み方を変える<span class="s">隕石×ドリフの実験</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/yukkuri-6/"><small>前の章　8D.6</small><b>素材の録画と編集</b></a><a class="nx" href="/mad-2/"><small>次の章　8E.2</small><b>素材と曲を選ぶ</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

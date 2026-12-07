@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>文字を動かす（8B.5）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="出し方と消し方の型、1文字ずつずらして動かすオーバーラッピング、アニメーションの12原則の文字への使い方、カメラを動かす見せ方、要素・動き・カメラで場面をつなぐ方法、曲に合わせた動きの量まで。">
+<link rel="canonical" href="https://movienote.net/moji-5/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/moji-5/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/moji-5/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/moji-5/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="文字を動かす（8B.5）">
+<meta property="og:description" content="出し方と消し方の型、1文字ずつずらして動かすオーバーラッピング、アニメーションの12原則の文字への使い方、カメラを動かす見せ方、要素・動き・カメラで場面をつなぐ方法、曲に合わせた動きの量まで。">
+<meta property="og:url" content="https://movienote.net/moji-5/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "文字PV", "item": "https://movienote.net/genre-moji/"}, {"@type": "ListItem", "position": 4, "name": "文字を動かす", "item": "https://movienote.net/moji-5/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "文字を動かす", "description": "出し方と消し方の型、1文字ずつずらして動かすオーバーラッピング、アニメーションの12原則の文字への使い方、カメラを動かす見せ方、要素・動き・カメラで場面をつなぐ方法、曲に合わせた動きの量まで。", "inLanguage": "ja", "url": "https://movienote.net/moji-5/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="moji-5">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/moji-4/" title="前の章：8B.4 歌詞のタイミング" aria-label="前の章：8B.4 歌詞のタイミング">‹<span class="tl">前の章</span></a><a class="nx" href="/moji-6/" title="次の章：8B.6 背景と仕上げ" aria-label="次の章：8B.6 背景と仕上げ"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/moji-5/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/moji-5/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub on" style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-moji/">文字PV</a><span>8B.5</span></p><h1>文字を動かす</h1><p class="sub">出し方と消し方</p><p class="sum">出し方と消し方の型、1文字ずつずらして動かすオーバーラッピング、アニメーションの12原則の文字への使い方、カメラを動かす見せ方、要素・動き・カメラで場面をつなぐ方法、曲に合わせた動きの量まで。</p><p class="meta">読むのに約8分</p></header><div class="cols"><article class="body" id="body">
+  <p>文字の動きは言葉に声の調子のような表情を付ける。同じ言葉でも、ふわっと浮かぶか、勢いよく飛び込むかで、受け取る気分が変わる。出し方と消し方の型、文字をずらして動かす工夫、アニメーションの12原則の文字への応用、カメラワーク、曲に合わせた動きの量を順に見ていこう。</p>
+
+  <h2>出し方と消し方の型</h2>
+  <p>文字の出し方には、いくつかの型がある（図1）。透明から現れるフェード、画面の外や近くから滑り込むスライド、小さい所から大きくなる拡大、1文字ずつ順に現れる出し方、形の中にだけ見せるマスク（<a href="/composite-2/">6.2</a>）などだ。消し方にも同じだけの型がある。</p>
+  <p><strong>1本の作品で使う型は数種類に絞る。</strong>型が多いと、言葉より動きの種類に目が行ってしまう。消し方は出し方と対にすると、そろって見えやすい。右から入った文字は左へ抜ける、拡大して出た文字は縮んで消える、といった組み合わせだ。</p>
+  <figure class="fig" aria-label="文字の出し方の5つの型。フェード、スライド、拡大、1文字ずつ、マスク">
+    <svg viewBox="0 0 720 200" role="img">
+      <g fill="#fff" stroke="#000" stroke-width="1.5"><rect x="20" y="40" width="124" height="90"/><rect x="159" y="40" width="124" height="90"/><rect x="298" y="40" width="124" height="90"/><rect x="437" y="40" width="124" height="90"/><rect x="576" y="40" width="124" height="90"/></g>
+      <g font-size="30" text-anchor="middle"><text x="62" y="96" style="fill:#32006A" opacity=".25">駅</text><text x="102" y="96" style="fill:#32006A">駅</text></g>
+      <g font-size="30" text-anchor="middle"><text x="250" y="96" style="fill:#32006A">駅</text></g>
+      <path d="M170,85 h40" stroke="#5C5C5C" stroke-width="1.5"/><polygon points="216,85 206,80 206,90" fill="#5C5C5C"/>
+      <g text-anchor="middle"><text x="330" y="94" font-size="14" style="fill:#32006A">駅</text><text x="380" y="102" font-size="40" style="fill:#32006A">駅</text></g>
+      <g font-size="20" text-anchor="middle"><text x="465" y="94" style="fill:#32006A">よ</text><text x="490" y="94" style="fill:#32006A">あ</text><text x="515" y="94" style="fill:#32006A" opacity=".5">け</text><text x="540" y="94" style="fill:#32006A" opacity=".2">の</text></g>
+      <rect x="600" y="54" width="76" height="26" fill="#5C5C5C" opacity=".25"/>
+      <defs><clipPath id="mq-mojimask"><rect x="600" y="80" width="76" height="44"/></clipPath></defs>
+      <text x="638" y="98" font-size="34" text-anchor="middle" style="fill:#32006A" clip-path="url(#mq-mojimask)">駅</text>
+      <line x1="596" y1="80" x2="680" y2="80" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <g font-size="13" text-anchor="middle"><text x="82" y="156">フェード</text><text x="221" y="156">スライド</text><text x="360" y="156">拡大</text><text x="499" y="156">1文字ずつ</text><text x="638" y="156">マスク</text></g>
+      <g font-size="11" text-anchor="middle"><text style="fill:#5C5C5C" x="82" y="176">透明から現れる</text><text style="fill:#5C5C5C" x="221" y="176">滑り込む</text><text style="fill:#5C5C5C" x="360" y="176">小さい所から</text><text style="fill:#5C5C5C" x="499" y="176">順に現れる</text><text style="fill:#5C5C5C" x="638" y="176">線の下からのぞく</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>出し方の5つの型。実際の作品では、スライドしながらフェードする、のように組み合わせることが多い。</figcaption>
+  </figure>
+
+  <h2>ずらして動かす</h2>
+  <p>1行の文字を一度に同じ動きで出すと、文字の塊が1つの板のように見える。1文字ずつ、または1語ずつ、動き始める時間を数フレームずつずらすと、文字が波のように順に現れ、言葉に流れが生まれる（図2）。ずらす量が少なければ、まとまりのある速い動きになる。多ければ、1文字ずつ読ませるような、ゆっくりした動きになる。</p>
+  <p>このずらし方はアニメーションの12原則の「フォロースルーとオーバーラッピング」のうち、オーバーラッピングの考え方を文字に当てはめたものだ。体の部分ごとに少しずつ遅れて動くことで、動きが固まりに見えなくなる。文字PVでは1文字を体の一部と見立てると分かりやすい。</p>
+  <figure class="fig" aria-label="1行の文字を同時に動かした場合と、1文字ずつ時間をずらして動かした場合の比較">
+    <svg viewBox="0 0 720 240" role="img">
+      <g font-size="13" text-anchor="end"><text x="120" y="64">同時に</text><text x="120" y="158">ずらして</text></g>
+      <g font-size="30" text-anchor="middle"><text x="190" y="72" style="fill:#32006A">さ</text><text x="236" y="72" style="fill:#32006A">よ</text><text x="282" y="72" style="fill:#32006A">な</text><text x="328" y="72" style="fill:#32006A">ら</text></g>
+      <g font-size="30" text-anchor="middle"><text x="190" y="140" style="fill:#32006A">さ</text><text x="236" y="152" style="fill:#32006A" opacity=".8">よ</text><text x="282" y="166" style="fill:#32006A" opacity=".55">な</text><text x="328" y="180" style="fill:#32006A" opacity=".3">ら</text></g>
+      <g stroke="#5C5C5C" stroke-width="1.5"><line x1="400" y1="40" x2="680" y2="40"/><line x1="400" y1="130" x2="680" y2="130"/></g>
+      <g fill="#32006A"><rect x="420" y="50" width="120" height="8"/><rect x="420" y="62" width="120" height="8"/><rect x="420" y="74" width="120" height="8"/><rect x="420" y="86" width="120" height="8"/>
+      <rect x="420" y="140" width="120" height="8"/><rect x="444" y="152" width="120" height="8"/><rect x="468" y="164" width="120" height="8"/><rect x="492" y="176" width="120" height="8"/></g>
+      <g font-size="12"><text style="fill:#5C5C5C" x="560" y="72">4文字が同じ時間に動く</text><text style="fill:#5C5C5C" x="420" y="204">数フレームずつ遅らせる</text></g>
+      <text x="680" y="230" font-size="12" text-anchor="end" style="fill:#5C5C5C">帯は各文字が動いている時間</text>
+    </svg>
+    <figcaption><span class="no">図2</span>右の帯は、各文字が動いている時間。ずらすと、左のように文字が順に落ち着いていく。</figcaption>
+  </figure>
+
+  <h2>アニメーションの12原則を文字に使う</h2>
+  <p>アニメーションの12原則はキャラクターを動かすために整理された原則だが、文字の動きにも当てはめられる。12の原則の成り立ちと一覧は動き編の「歴史：動きの原則」（<a href="/motion-4/">3.4</a>）にまとめたので、ここでは文字PVでの使い方を一つずつ見ていこう。</p>
+  <ul>
+    <li>スクワッシュ＆ストレッチ：落ちてきた文字が着地の瞬間に横に潰れ、跳ね返るときに縦に伸びる。文字に柔らかさと重さが出る。</li>
+    <li>予備動作：文字が飛び出す前に、反対の方向へ少し下がる。次に動くことを、見る人に先に知らせる。</li>
+    <li>ステージング：動かす言葉を1つに絞り、ほかの文字は止めておく。どこを見ればいいかが一目で分かる。</li>
+    <li>ストレートアヘッドとポーズ・トゥ・ポーズ：文字の動きは始まりと終わりの位置と大きさを先に決め、間を埋めるポーズ・トゥ・ポーズで作ることが多い。手書きの文字がうねるような動きは、1コマずつ順に描くストレートアヘッドで作る。</li>
+    <li>フォロースルーとオーバーラッピング：止まった文字が少し行き過ぎて戻る。1文字ずつ遅れて動く（図2）。</li>
+    <li>スローイン・スローアウト：動き出しと止まり際に加速と減速を付ける。動き編の「イージング」（<a href="/motion-2/">3.2</a>）の考え方そのものだ。</li>
+    <li>弧（アーク）：文字を落とすとき、まっすぐではなく弧を描いて落とすと、投げられたような自然な動きになる。</li>
+    <li>副次的な動き：言葉が出た瞬間に、周りに小さな線や粒が飛ぶ。主な動きの勢いを支える。</li>
+    <li>タイミング：同じ距離の動きでも、何フレームかけるかで、軽くも重くも見える。拍の長さ（<a href="/moji-4/">8B.4</a>）と合わせて決める。</li>
+    <li>誇張：曲の頂点の言葉だけ、画面からはみ出すほど大きく動かす。全部を誇張すると、どれも強く見えなくなる。</li>
+    <li>しっかりした絵：文字を立体的に回すときは、厚みや遠近の付け方を作品の中でそろえる。</li>
+    <li>魅力：書体と動きの性格をそろえる。丸い書体は弾むように、細い明朝体はゆっくり、のように合わせると、見ていたくなる動きになりやすい。</li>
+  </ul>
+  <p>12個を全部使う必要はない。どれも、現実の物の動きを観察して、少し誇張して伝えるための工夫だ。文字の動きが固い、軽すぎる、どこを見ればいいか分からない、と感じたときに、どの原則が足りないかを探す一覧として使うといい。たとえば、言葉が飛び込んでくる動きなら、予備動作とオーバーシュートを組み合わせるだけで、勢いが大きく変わる（図3）。</p>
+  <figure class="fig" aria-label="言葉が飛び込んでくる動きの位置のグラフ。一度下がる予備動作、速く動く、行き過ぎるオーバーシュート、戻って止まる">
+    <svg viewBox="0 0 720 240" role="img">
+      <line x1="60" y1="190" x2="680" y2="190" stroke="#5C5C5C" stroke-width="2"/><polygon points="688,190 676,184 676,196" fill="#5C5C5C"/>
+      <line x1="60" y1="190" x2="60" y2="30" stroke="#5C5C5C" stroke-width="2"/><polygon points="60,22 54,34 66,34" fill="#5C5C5C"/>
+      <text x="680" y="214" font-size="12" text-anchor="end" style="fill:#5C5C5C">時間（フレーム）</text><text x="70" y="30" font-size="12" style="fill:#5C5C5C">位置</text>
+      <line x1="60" y1="160" x2="680" y2="160" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/><line x1="60" y1="70" x2="680" y2="70" stroke="#D9D9D9" stroke-width="1" stroke-dasharray="4 4"/>
+      <path d="M60,160 L120,160 C150,160 160,176 190,176 C230,176 250,48 320,44 C360,42 370,78 410,74 C440,72 450,70 480,70 L680,70" fill="none" stroke="#32006A" stroke-width="3.5"/>
+      <g font-size="12" text-anchor="middle"><text style="fill:#32006A" x="190" y="212">予備動作</text><text style="fill:#32006A" x="206" y="108">速く動く</text><text style="fill:#32006A" x="320" y="34">行き過ぎる</text><text style="fill:#32006A" x="430" y="96">戻って止まる</text></g>
+      <g font-size="12"><text style="fill:#5C5C5C" x="560" y="154">動く前の位置</text><text style="fill:#5C5C5C" x="560" y="64">止まる位置</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>言葉が飛び込んでくる動きの位置の変化。止まる位置が拍に来るように、動き出しを早めておく（<a href="/moji-4/">8B.4</a>）。</figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/REpbfslc3rM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="リリックモーションの作り方、全部見せます。【After Effects／文字PV】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>リリックモーションの作り方、全部見せます。【After Effects／文字PV】（ミコンスキー）。1本のリリックモーションを作る過程を、文字の動きの付け方を中心に見せている。<a class="yt" href="https://www.youtube.com/watch?v=REpbfslc3rM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/n7gAGbp6EPE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="初心者さんも安心！リリックビデオの工程全部見せます！【After Effectsで作るリリックビデオ Pt.2 フライイン編】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>初心者さんも安心！リリックビデオの工程全部見せます！【After Effectsで作るリリックビデオ Pt.2 フライイン編】（哲也商店街のAE Lab）。文字が画面の外から飛び込んでくる動きを、作る順番どおりに解説している。<a class="yt" href="https://www.youtube.com/watch?v=n7gAGbp6EPE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/0N0NHlvMEWs?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="The Principles of Motion Design" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画3</span>The Principles of Motion Design（Envato Tuts+）。図形や文字の動きの原則を、短い作例で紹介する。英語。<a class="yt" href="https://www.youtube.com/watch?v=0N0NHlvMEWs" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>カメラを動かす</h2>
+  <p>文字そのものを動かさずに、画面全体を動かす方法もある。立体の空間に歌詞を並べ、仮想のカメラでその間を通り抜けていくと、文字が次々に近づいては後ろへ流れていく。画面全体がゆっくり寄っていくだけでも、止まった文字に緊張感が生まれる。カメラの動きの種類は動き編の「カメラワーク」（<a href="/motion-3/">3.3</a>）で扱った。速いカメラの動きを長く続けると、見る人が酔いやすいので、速く動かすのは短い時間にとどめる。</p>
+
+  <h2>場面をつなぐ</h2>
+  <p>文字PVは、歌詞が変わるたびに画面が切り替わる。切り替えのたびに画面がばらばらに見えると、1本の作品としてのまとまりが弱くなる。前の場面の何かを次の場面に引き継ぐと、場面が変わってもつながって見える。実写の編集でいうマッチカット（<a href="/edit-1/">5.1</a>）を、1つの画面の中で行うと考えると分かりやすい。動画4でZacbaran氏はつなぎ方を次の3つに分けて説明している。</p>
+  <ul>
+    <li>要素つなぎ：形や色など、前の場面にある要素に似たものを次の場面に入れてつなぐ。同じような丸い形のまま色を変える、その色を画面いっぱいに広げて同じ色の背景に切り替える、などだ。同じものをカメラを切り替えて映すだけでもつながる。</li>
+    <li>モーションつなぎ：前の場面の動きの勢いを、次の場面の動きが受け継ぐ。加速しながら抜けていく動きを、同じ向きに減速しながら入ってくる動きで受けると、1つの動きに見える。</li>
+    <li>カメラムーブつなぎ：カメラの動きで次の場面へ移る。つなぎ目ごとにカメラの動く方向をそろえ、緩急をつけて動かせば、基本的にどんな場面からでもつなげられる。カメラを傾けて回転させて切り替える方法もある。</li>
+  </ul>
+  <p>要素つなぎでは要素をどれだけ残すかが分かれ目になる。同じすぎると変化が少なく、違いすぎると途切れた感じがするので、つかず離れずを探る。ただ、完全に同じにしてつなぐ作品もあり、少しでも共通する要素があれば意外とつながる、くらいに考えておけばよい。文字PVは歌詞に合わせて絵を変えるので同じ絵が続くことは少ないが、3Dのオブジェクトや立ち絵を使うと、動きの少ない画面が続きやすいので気をつけたい。</p>
+  <p>モーションつなぎではつなぎ目の1フレームに気をつける。前の動きの終わりの値と、次の動きの始まりの値を同じにすると、一番速く動いているはずのつなぎ目で、1フレームだけ止まって見える。つなぎ目の値を少し飛ばし、次の動きを少し先の値から始めると、止まらずに流れる。なお、モーションつなぎとカメラムーブつなぎは、物を動かすかカメラを動かすかの違いで、見た目はほとんど同じになる。作りやすいほうを選べばよい。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/y1eq8js44kE?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【AviUtl】映像をつないでみる！(文字PV、モーショングラフィックス向け)" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画4</span>【AviUtl】映像をつないでみる！(文字PV、モーショングラフィックス向け)（Zacbaran）。要素つなぎ、モーションつなぎ、カメラムーブつなぎの3つを、作例と作り方で説明している。<a class="yt" href="https://www.youtube.com/watch?v=y1eq8js44kE" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>動きの量を曲で変える</h2>
+  <p>動きの量も曲の展開に合わせて変える。Aメロでは動きを小さく、ゆっくりにして、歌詞を読ませる。サビでは動きを大きく、速くして、曲の盛り上がりと一緒に画面を動かす。構成表（<a href="/moji-2/">8B.2</a>）の盛り上がりの線に、動きの量を重ねて考えるといい。読ませたい言葉が出ている間は、文字の周りの動きも控えめにすると、目が言葉に向かう。</p>
+
+  <h2>詰まりやすい所</h2>
+  <p>覚えた動きを全部使いたくなり、1本の中に動きの種類が増えすぎることがある。種類が多いほど画面は騒がしくなり、歌詞が読みにくくなる。もう1つは、全部の動きに同じイージングを付けて、どの動きも同じ調子に見えることだ。<strong>軽い言葉は速く弾ませ、重い言葉はゆっくり止める、のように、言葉ごとにタイミングとイージングを変えると、動きに表情が出る。</strong></p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/motion-4/"><span class="n">3.4</span><span class="t">歴史：動きの原則<span class="s">初期アニメから</span></span></a></li><li><a class="pub" href="/motion-2/"><span class="n">3.2</span><span class="t">イージング<span class="s">速度の設計</span></span></a></li><li><a class="pub" href="/motion-3/"><span class="n">3.3</span><span class="t">カメラワーク<span class="s">カメラが動く理由</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/moji-4/"><small>前の章　8B.4</small><b>歌詞のタイミング</b></a><a class="nx" href="/moji-6/"><small>次の章　8B.6</small><b>背景と仕上げ</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

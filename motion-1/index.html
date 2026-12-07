@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>動きの設計（3.1）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="動きの気持ちよさは、コマとコマの間の変化から生まれる。速さの変化・方向と軌道・タイミングの3つで動きを考え、弧、予備動作とフォロースルー、動きの主役、止めると崩れるコマ、実写で撮る前に決める動きまで。">
+<link rel="canonical" href="https://movienote.net/motion-1/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/motion-1/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/motion-1/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/motion-1/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="動きの設計（3.1）">
+<meta property="og:description" content="動きの気持ちよさは、コマとコマの間の変化から生まれる。速さの変化・方向と軌道・タイミングの3つで動きを考え、弧、予備動作とフォロースルー、動きの主役、止めると崩れるコマ、実写で撮る前に決める動きまで。">
+<meta property="og:url" content="https://movienote.net/motion-1/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第3編 動き編", "item": "https://movienote.net/motion/"}, {"@type": "ListItem", "position": 3, "name": "動きの設計", "item": "https://movienote.net/motion-1/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "動きの設計", "description": "動きの気持ちよさは、コマとコマの間の変化から生まれる。速さの変化・方向と軌道・タイミングの3つで動きを考え、弧、予備動作とフォロースルー、動きの主役、止めると崩れるコマ、実写で撮る前に決める動きまで。", "inLanguage": "ja", "url": "https://movienote.net/motion-1/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="motion-1">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/motion/">第3編 動き編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/visual-5/" title="前の章：2.5 光とライティング" aria-label="前の章：2.5 光とライティング">‹<span class="tl">前の章</span></a><a class="nx" href="/motion-2/" title="次の章：3.2 イージング" aria-label="次の章：3.2 イージング"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/motion-1/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/motion-1/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub on" style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="on" style="background:#00BF00;color:#000" aria-current="true"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="" style="background:#32006A;color:#fff"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#00BF00;--hl:color-mix(in srgb,#00BF00 40%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#00BF00"></span><a href="/motion/">第3編 動き編</a><span>3.1</span></p><h1>動きの設計</h1><p class="sub">止めると崩れるのに、なぜ気持ちいいのか</p><p class="sum">動きの気持ちよさは、コマとコマの間の変化から生まれる。速さの変化・方向と軌道・タイミングの3つで動きを考え、弧、予備動作とフォロースルー、動きの主役、止めると崩れるコマ、実写で撮る前に決める動きまで。</p><p class="meta">読むのに約4分</p></header><div class="cols"><article class="body" id="body">
+  <h2>動きはコマとコマの間で生まれる</h2>
+  <p><a href="/intro-1/">0.1</a>で書いた通り、映像は静止画の連続だ。画編では1枚ずつの絵の良さを見てきたが、ここからは絵と絵の間、つまり1コマ目から2コマ目へ何がどれだけ変わるかに目を向ける。同じ絵を並べても、変化の付け方しだいで動きは重くも軽くも、気持ちよくもぎこちなくもなる。</p>
+  <p>0.1では、止めると崩れて見えるのに動かすと気持ちいいコマがあることにも触れた。そう感じられるのは、気持ちよさが1枚の絵そのものよりも、コマ同士の変化のほうにあるからだ。まずはその変化の組み立て方を見ていこう。</p>
+
+  <h2>動きを3つに分けて考える</h2>
+  <p>動きは、次の3つに分けて考えると整理しやすい。</p>
+  <ol>
+    <li>速さの変化：どこで速くなり、どこで遅くなり、どこで止まるか。次の章「<a href="/motion-2/">イージング</a>」で詳しく扱う。</li>
+    <li>方向と軌道：どちらへ向かい、どんな線を描いて動くか。</li>
+    <li>タイミング：何コマかけて動くか。何と同時に、何より後に動くか。</li>
+  </ol>
+  <p>動きがぎこちないと感じたら、この3つのどれがずれているかを探すと、直す場所が見つけやすい。</p>
+
+  <h2>軌道は弧を描く</h2>
+  <p>腕を振るときも首を振るときも、ボールを投げるときも、生き物の動きや投げた物の動きはほとんどが関節や重力のせいで弧を描く。2点の間をまっすぐ結んで動かすと、機械が動いているように見えやすい。アニメーションの12原則でも、弧（アーク）は原則の一つに数えられている（12原則は「<a href="/motion-4/">歴史：動きの原則</a>」で一覧にしている）。</p>
+  <figure class="fig" aria-label="同じ2点の間を、左は直線で、右は弧を描いて移動する玉の軌跡を、コマごとの位置で比べた図">
+    <svg viewBox="0 0 720 230" role="img">
+      <g fill="#00BF00">
+        <circle cx="50" cy="170" r="12" opacity=".25"/><circle cx="105" cy="148" r="12" opacity=".35"/><circle cx="160" cy="126" r="12" opacity=".45"/><circle cx="215" cy="104" r="12" opacity=".6"/><circle cx="270" cy="82" r="12" opacity=".75"/><circle cx="325" cy="60" r="12"/>
+        <circle cx="400" cy="170" r="12" opacity=".25"/><circle cx="441" cy="114" r="12" opacity=".35"/><circle cx="490" cy="76" r="12" opacity=".45"/><circle cx="545" cy="54" r="12" opacity=".6"/><circle cx="606" cy="48" r="12" opacity=".75"/><circle cx="675" cy="60" r="12"/>
+      </g>
+      <g fill="none" stroke="#D9D9D9" stroke-width="2"><line x1="50" y1="170" x2="325" y2="60"/><path d="M400 170 Q495 10 675 60"/></g>
+      <g font-size="16" text-anchor="middle"><text x="190" y="218">直線：まっすぐ結ぶ</text><text x="540" y="218">弧：曲線を描く</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>薄い玉ほど前のコマ。同じ始点と終点でも、弧を描くと、投げた物や振った手のような自然さが出る。直線はレールの上を動く機械のような印象になる。</figcaption>
+  </figure>
+  <p>文字が画面の端から滑り込んだり、図形がグリッドに沿って並び替わったりするように、機械らしさや整然とした感じを出したいときは直線を選ぶ。<strong>直線にするか弧にするかは、出したい印象に合わせて使い分ける。</strong></p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/I1_tZ9LhJD4?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="7. Arcs - 12 Principles of Animation" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>7. Arcs - 12 Principles of Animation（AlanBeckerTutorials）。弧を描く動きと、まっすぐな動きの違いを、短いアニメで見せる（英語）。<a class="yt" href="https://www.youtube.com/watch?v=I1_tZ9LhJD4" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>予備動作とフォロースルー</h2>
+  <p>ボールを投げる前には、腕を一度後ろへ引く。止まった後も、髪や服は少し遅れて揺れる。動きの前の溜めを予備動作、止まった後の余韻をフォロースルーと呼ぶ。</p>
+  <p>予備動作があると、見る人は次に何が起きるかを一瞬早く察知でき、動きを見逃しにくい。溜めが長いほど、その後の動きは強く、速く感じられる。フォロースルーがあると、物に重さや柔らかさが感じられ、動きがぷつりと切れずに収まる。</p>
+  <figure class="fig" aria-label="四角形が右へ動く前に少し左へ下がり、右へ大きく動いて、止まる位置を少し行き過ぎてから戻る様子を、コマごとの位置で示した図">
+    <svg viewBox="0 0 720 200" role="img">
+      <line x1="30" y1="120" x2="690" y2="120" stroke="#D9D9D9" stroke-width="2"/>
+      <g fill="#00BF00">
+        <rect x="120" y="80" width="40" height="40" fill="none" stroke="#00BF00" stroke-width="2"/><rect x="70" y="80" width="40" height="40" opacity=".55"/>
+        <rect x="200" y="80" width="40" height="40" opacity=".3"/><rect x="340" y="80" width="40" height="40" opacity=".4"/><rect x="480" y="80" width="40" height="40" opacity=".5"/>
+        <rect x="620" y="80" width="40" height="40" opacity=".45"/><rect x="580" y="80" width="40" height="40"/>
+      </g>
+      <g stroke="#000" stroke-width="2" fill="none"><path d="M70 150 L70 160 L160 160 L160 150"/><path d="M190 150 L190 160 L530 160 L530 150"/><path d="M570 150 L570 160 L660 160 L660 150"/></g>
+      <g font-size="15" text-anchor="middle"><text x="115" y="184">予備動作（溜め）</text><text x="360" y="184">本体の動き</text><text x="615" y="184">行き過ぎて戻る</text></g>
+      <path d="M140 50 L80 50 M80 50 L88 44 M80 50 L88 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+      <path d="M220 50 L560 50 M560 50 L552 44 M560 50 L552 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+      <path d="M645 50 L595 50 M595 50 L603 44 M595 50 L603 56" stroke="#5C5C5C" stroke-width="2" fill="none"/>
+    </svg>
+    <figcaption><span class="no">図2</span>右へ動く前に一度左へ下がり（予備動作）、止まる位置を少し行き過ぎてから戻る（次章で扱うオーバーシュート。止まり際の余韻としてフォロースルーと合わせて使われる）。枠だけの四角が動き出す前の位置。どちらも数コマで十分に伝わる。</figcaption>
+  </figure>
+  <p>1つの物の中でも、部分ごとに止まる時間をずらすと、さらに柔らかく見える。人が走って止まったとき、体が止まっても、髪や腕は少し遅れて止まる。モーショングラフィックスでも、四角形が止まった後に、中の文字や付属の線が数コマ遅れて止まるようにすると、1つの物としてのまとまりと重さが出る。</p>
+
+  <h2>動きの主役を1つにする</h2>
+  <p><a href="/visual-1/">2.1</a>で、1つの画面に主役を1つ決めると書いた。動きにも同じことが言える。目は止まっているものより動いているものに引かれる。画面の中で同時にたくさんのものが動くと、どれを見ればいいか分からなくなる。</p>
+  <p>たくさんの要素を出すときは、出す順番を決めて、動き出しを少しずつずらす。<strong>ずらす順番が、見てほしい順番になる。</strong></p>
+  <figure class="fig" aria-label="3本の棒が同時に出てくる場合と、少しずつずれて出てくる場合を並べた動く図">
+    <svg viewBox="0 0 720 220" role="img">
+      <g fill="#00BF00">
+        <rect class="mv-in" x="40" y="40" width="260" height="30"/><rect class="mv-in" x="40" y="90" width="260" height="30"/><rect class="mv-in" x="40" y="140" width="260" height="30"/>
+        <rect class="mv-in mv-d1" x="420" y="40" width="260" height="30"/><rect class="mv-in mv-d2" x="420" y="90" width="260" height="30"/><rect class="mv-in mv-d3" x="420" y="140" width="260" height="30"/>
+      </g>
+      <g font-size="16" text-anchor="middle"><text x="170" y="210">同時に出る</text><text x="550" y="210">少しずつずらす</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>左は3本が一度に出るので、どれから見ればいいかの手がかりがない。右は上から順に出るので、目が上から下へ導かれる。動きを減らす設定にしている場合は、出そろった形だけを表示している。</figcaption>
+  </figure>
+  <p>止まっている時間も動きの一部だ。全部が動き続けていると、どこが大事な動きか分からなくなる。大事な動きの前後に、何も動かない時間を少し置くと、その動きが際立つ。</p>
+
+  <h2>止めると崩れるコマの役割</h2>
+  <p>速い動きを表すために、アニメでは、ブレた絵や、極端に引き伸ばした絵を1コマだけ入れることがある。止めて見ると崩れているが、流れの中では速さとして感じられる。実写のカメラでも、シャッターが開いている間に被写体が動けば、その軌跡がブレとして写る。モーショングラフィックスや3DCGでは、このブレを計算で付けるモーションブラーがある。</p>
+  <figure class="fig" aria-label="左から右へ動く玉のコマの並びで、真ん中の最も速いコマだけが横に長く引き伸ばされている図">
+    <svg viewBox="0 0 720 160" role="img">
+      <g fill="#00BF00">
+        <circle cx="60" cy="70" r="26" opacity=".35"/><circle cx="130" cy="70" r="26" opacity=".5"/>
+        <ellipse cx="300" cy="70" rx="110" ry="18" opacity=".75"/>
+        <circle cx="560" cy="70" r="26" opacity=".85"/><circle cx="640" cy="70" r="26"/>
+      </g>
+      <text x="300" y="140" font-size="16" text-anchor="middle">一番速いコマだけ、引き伸ばした形にする</text>
+    </svg>
+    <figcaption><span class="no">図4</span>このコマだけを止めて見ると、玉には見えない。前後のコマと続けて見ると、一瞬で大きく動いた速さとして受け取られる。</figcaption>
+  </figure>
+  <p>肝心なのは、その崩れが偶然ではなく、速さを伝えるために狙って置かれている点だ。0.1で触れた通り、崩れた1コマにもはっきりとした意図がある。</p>
+
+  <h2>実写では撮る前に動きを決める</h2>
+  <p>実写やVlogでは、被写体の動きを後から作り直すことは難しい。そのぶん、撮る前に動きを決めておく。人がどちらから画面に入り、どちらへ歩いて、どこで止まるか。手前から奥へ歩くのか、横切るのか。画面の外から入ってくるのか、最初から画面の中にいるのか。</p>
+  <p>同じ「歩く」でも、画面の端から入って中央で止まれば、そこに着いたことが伝わる。画面の中を横切って反対側へ抜ければ、通り過ぎていく途中の一場面に見える。動きの方向と、止まる位置を決めることは、実写での動きの設計になる。カメラ自体の動きは、3.3の「<a href="/motion-3/">カメラワーク</a>」で扱う。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/myEGCd7r3OM?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="スマホもOK！シネマティックな映像に一歩近づく おすすめの撮影テクニック5選" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画2</span>スマホもOK！シネマティックな映像に一歩近づく おすすめの撮影テクニック5選（JEMMA's style.）。被写体やカメラの動き方を、撮る前に決めておく例として。<a class="yt" href="https://www.youtube.com/watch?v=myEGCd7r3OM" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/intro-1/"><span class="n">0.1</span><span class="t">映像とは何か<span class="s">静止画の連続から、意図の設計へ</span></span></a></li><li><a class="pub" href="/prep-1/"><span class="n">1.1</span><span class="t">コマとfps<span class="s">映像の時間の最小単位</span></span></a></li><li><a class="pub" href="/visual-1/"><span class="n">2.1</span><span class="t">構図<span class="s">止めてもいい絵は、どう作るか</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/visual-5/"><small>前の章　2.5</small><b>光とライティング</b></a><a class="nx" href="/motion-2/"><small>次の章　3.2</small><b>イージング</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

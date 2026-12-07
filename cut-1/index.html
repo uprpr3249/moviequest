@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>切り抜きで何を魅せるか（8F.1）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="テレビのダイジェストから、ライブ配信の広がりと公認切り抜き、配信者のガイドラインまでの成り立ち、選ぶことと伝え直すことの2つの作業、重要な軸（構成、フック、編集）、作り方の流れ、向いているツール（Premiere Pro、DaVinci Resolve、AviUtl）、自分の長い動画から1分を切り抜く練習まで。">
+<link rel="canonical" href="https://movienote.net/cut-1/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/cut-1/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/cut-1/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/cut-1/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="切り抜きで何を魅せるか（8F.1）">
+<meta property="og:description" content="テレビのダイジェストから、ライブ配信の広がりと公認切り抜き、配信者のガイドラインまでの成り立ち、選ぶことと伝え直すことの2つの作業、重要な軸（構成、フック、編集）、作り方の流れ、向いているツール（Premiere Pro、DaVinci Resolve、AviUtl）、自分の長い動画から1分を切り抜く練習まで。">
+<meta property="og:url" content="https://movienote.net/cut-1/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第8編 応用編", "item": "https://movienote.net/genres/"}, {"@type": "ListItem", "position": 3, "name": "切り抜き", "item": "https://movienote.net/genre-cut/"}, {"@type": "ListItem", "position": 4, "name": "切り抜きで何を魅せるか", "item": "https://movienote.net/cut-1/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "切り抜きで何を魅せるか", "description": "テレビのダイジェストから、ライブ配信の広がりと公認切り抜き、配信者のガイドラインまでの成り立ち、選ぶことと伝え直すことの2つの作業、重要な軸（構成、フック、編集）、作り方の流れ、向いているツール（Premiere Pro、DaVinci Resolve、AviUtl）、自分の長い動画から1分を切り抜く練習まで。", "inLanguage": "ja", "url": "https://movienote.net/cut-1/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="cut-1">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/genres/">第8編 応用編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/mad-6/" title="前の章：8E.6 素材と権利" aria-label="前の章：8E.6 素材と権利">‹<span class="tl">前の章</span></a><a class="nx" href="/cut-2/" title="次の章：8F.2 見どころを見つける" aria-label="次の章：8F.2 見どころを見つける"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/cut-1/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/cut-1/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub " style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub on" style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="" style="background:#0000BF;color:#fff"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="on" style="background:#32006A;color:#fff" aria-current="true"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#32006A;--hl:color-mix(in srgb,#32006A 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#32006A"></span><a href="/genres/">第8編 応用編</a><a href="/genre-cut/">切り抜き</a><span>8F.1</span></p><h1>切り抜きで何を魅せるか</h1><p class="sub">ジャンルの全体像</p><p class="sum">テレビのダイジェストから、ライブ配信の広がりと公認切り抜き、配信者のガイドラインまでの成り立ち、選ぶことと伝え直すことの2つの作業、重要な軸（構成、フック、編集）、作り方の流れ、向いているツール（Premiere Pro、DaVinci Resolve、AviUtl）、自分の長い動画から1分を切り抜く練習まで。</p><p class="meta">読むのに約7分</p></header><div class="cols"><article class="body" id="body">
+  <p>切り抜きは、長い配信や動画から面白い場面を選び、短く編集し直して届けるジャンルだ。元の動画を全部見る時間のない人に、一番いい瞬間を届ける。すでにある映像の中から何を選び、元の文脈をどう伝え直すかが作品の中心になる。まずは切り抜きの成り立ちや魅せるもの、重要な軸、作り方の流れ、向いているツール、参考にしたいものまで順に押さえていこう。</p>
+
+  <h2>切り抜きの成り立ち</h2>
+  <p>長い番組の名場面だけを集めて見せる編集は、テレビのダイジェストや総集編として前からあった。ネットで「切り抜き」が一つのジャンルになったのは、ライブ配信が広がってからだ。配信は1本が1時間から3時間ほどになることが多く、後から全部を見るのは難しい。そこで、面白かった数分だけを取り出した動画が、元を見ていない人の入口になった。</p>
+  <p>2020年から2021年ごろには、配信者や出演者の発言を切り抜いたチャンネルがYouTubeで一気に増えた。はじめは無断の転載に近い形で広まったが、やがて元の配信者が切り抜きを公式に認め、広告の収益を切り抜いた人と分け合う形（公認切り抜き）が現れた。2022年の記事では、人気の切り抜きは5分から20分ほどの長さで、元の配信より多く見られている例も紹介されている。VTuberの世界では、推しの魅力を広めたいファンが有志で切り抜きを作ることも多い。</p>
+  <p>切り抜きが増えると、元の配信者の側もルールを示すようになった。ホロライブを運営するカバー株式会社は2022年6月15日に切り抜き動画のガイドラインを公開し、にじさんじを運営するANYCOLOR株式会社は2025年5月23日のガイドライン改定で、切り抜きを作る人に事前の登録を求めた。配信者が自分で公式の切り抜きチャンネルを持つ例もある。切り抜きは、元の配信者のルールの中で作るジャンルになっている（<a href="/cut-6/">8F.6</a>）。</p>
+
+  <h2>切り抜きで魅せるもの</h2>
+  <p>切り抜きの作業は、選ぶことと、伝え直すことの2つに分けられる（図1）。選ぶのは、長い元動画の中で、短くしても面白さが伝わる場面だ。伝え直すのは、元を見ていない人にもその場面が分かるよう、前提を補い、順番を組み替え、テロップや効果音を足すことだ。</p>
+  <figure class="fig" aria-label="切り抜きの2つの作業。長い元配信から場面を選び、前提を補って並べ直し、短い動画にする">
+    <svg viewBox="0 0 720 220" role="img">
+      <text x="30" y="30" font-size="13">元の配信（2時間）</text>
+      <rect x="30" y="40" width="660" height="26" fill="#D9D9D9"/>
+      <g fill="#32006A"><rect x="140" y="40" width="26" height="26"/><rect x="330" y="40" width="40" height="26"/><rect x="520" y="40" width="20" height="26"/></g>
+      <g font-size="12" text-anchor="middle"><text x="153" y="84" style="fill:#5C5C5C">前提</text><text x="350" y="84" style="fill:#5C5C5C">一番の見どころ</text><text x="530" y="84" style="fill:#5C5C5C">オチ</text></g>
+      <text x="160" y="30" font-size="12" style="fill:#5C5C5C">① 選ぶ：短くしても伝わる所を探す（8F.2）</text>
+      <path d="M153,94 C153,130 215,130 215,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M350,94 C350,130 170,120 170,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M530,94 C530,130 278,120 278,152" fill="none" stroke="#5C5C5C" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="306" y="173" font-size="12" style="fill:#5C5C5C">② 伝え直す：並べ替え、前提を補う（8F.3、8F.4）</text>
+      <text x="30" y="172" font-size="13">切り抜き（3分）</text>
+      <rect x="150" y="155" width="40" height="26" fill="#32006A" opacity=".55"/>
+      <rect x="190" y="155" width="12" height="26" fill="#BFBF00"/>
+      <rect x="202" y="155" width="26" height="26" fill="#32006A"/>
+      <rect x="228" y="155" width="40" height="26" fill="#32006A"/>
+      <rect x="268" y="155" width="20" height="26" fill="#32006A"/>
+      <g font-size="11" text-anchor="middle"><text x="170" y="200" style="fill:#5C5C5C">先に少し</text><text x="196" y="214" style="fill:#5C5C5C">前提テロップ</text><text x="248" y="200" style="fill:#5C5C5C">本編</text></g>
+    </svg>
+    <figcaption><span class="no">図1</span>切り抜きの2つの作業（このサイトの整理）。元の順番どおりに並べるとは限らず、見どころを先に少し見せてから前提に戻ることも多い。</figcaption>
+  </figure>
+  <p>見る人が楽しむのは、元の配信の一番いい瞬間そのものだ。<strong>元にあった面白さを、短い時間で取りこぼさず届けるのが切り抜きの仕事だ。</strong>序論の中心の定義（<a href="/intro-1/">0.1</a>）で考えれば、その場面のどこが面白いのかをまず決め、選ぶ範囲や前提の補い方、テロップの量をそこへ向けて整えていくことになる。</p>
+
+  <h2>重要な軸：構成、フック、編集</h2>
+  <p>本編の6つの要素のうち、切り抜きで特に比重が大きいのは3つだ（図2）。1つ目は構成で、どの場面を選び、どの順で並べるかを決める（<a href="/structure-1/">7.1</a>）。2つ目はフックで、最初の数秒で続きを見たいと思わせる（<a href="/structure-2/">7.2</a>）。3つ目は編集で、間を詰めてテンポを作る（<a href="/edit-3/">5.3</a>）。並べ方で意味が変わるというモンタージュの考え方（<a href="/edit-2/">5.2</a>）は、切り抜きの面白さにも、危うさにもつながる。</p>
+  <figure class="fig" aria-label="切り抜きでの6つの編の比重。編集と構成が大きく、画（テロップ）と音が中くらい、動きと合成は小さい">
+    <svg viewBox="0 0 720 270" role="img">
+      <g font-size="14" text-anchor="end"><text x="120" y="44">画（テロップ）</text><text x="120" y="82">動き</text><text x="120" y="120">音</text><text x="120" y="158">編集</text><text x="120" y="196">合成</text><text x="120" y="234">構成</text></g>
+      <rect x="140" y="26" width="330" height="24" fill="#00BFBF"/>
+      <rect x="140" y="64" width="120" height="24" fill="#00BF00"/>
+      <rect x="140" y="102" width="270" height="24" fill="#BF00BF"/>
+      <rect x="140" y="140" width="540" height="24" fill="#BF0000"/>
+      <rect x="140" y="178" width="140" height="24" fill="#0000BF"/>
+      <rect x="140" y="216" width="500" height="24" fill="#00214C"/>
+      <g font-size="12"><text style="fill:#5C5C5C" x="480" y="44">発言と強調の文字、サムネイル</text><text style="fill:#5C5C5C" x="270" y="82">拡大、揺れ程度</text><text style="fill:#5C5C5C" x="420" y="120">効果音、音量をそろえる</text><text style="fill:#5C5C5C" x="290" y="196">テロップを重ねる程度</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>切り抜きでの各編の比重（このサイトの見立てで、測った数字ではない）。画は撮らないので、画の比重はテロップとサムネイルの文字が中心になる。</figcaption>
+  </figure>
+
+  <h2>作り方の流れ</h2>
+  <p>ここからは、見どころを見つける（<a href="/cut-2/">8F.2</a>）→ 文脈を切り直す（<a href="/cut-3/">8F.3</a>）→ テロップと効果音（<a href="/cut-4/">8F.4</a>）→ タイトルとサムネイル（<a href="/cut-5/">8F.5</a>）→ 素材と権利（<a href="/cut-6/">8F.6</a>）の順に進んでいく（図3）。ただし、<strong>権利の確認だけは最初にする。</strong>切り抜いてよい配信者か、どんな条件があるかを先に読んでおかないと、作った後で投稿できないと分かることがある。</p>
+  <figure class="fig" aria-label="切り抜きの作り方の流れ。ガイドラインを読む、見どころを見つける、文脈を切り直す、テロップと効果音、タイトルとサムネイル、投稿">
+    <svg viewBox="0 0 720 170" role="img">
+      <rect x="20" y="50" width="100" height="50" fill="#fff" stroke="#32006A" stroke-width="2"/>
+      <g fill="#32006A"><rect x="140" y="50" width="130" height="50"/><rect x="290" y="50" width="130" height="50"/><rect x="440" y="50" width="130" height="50"/><rect x="590" y="50" width="110" height="50"/></g>
+      <polygon points="124,69 136,75 124,81" fill="#5C5C5C"/><polygon points="274,69 286,75 274,81" fill="#5C5C5C"/><polygon points="424,69 436,75 424,81" fill="#5C5C5C"/><polygon points="574,69 586,75 574,81" fill="#5C5C5C"/>
+      <g font-size="13" text-anchor="middle"><text x="70" y="72">ガイドライン</text><text x="70" y="90">を読む</text><text style="fill:#fff" x="205" y="80">見どころを探す</text><text style="fill:#fff" x="355" y="80">文脈を切り直す</text><text style="fill:#fff" x="505" y="80">テロップと効果音</text><text style="fill:#fff" x="645" y="72">タイトル</text><text style="fill:#fff" x="645" y="90">サムネイル</text></g>
+      <g font-size="12" text-anchor="middle"><text style="fill:#5C5C5C" x="70" y="38">8F.6</text><text style="fill:#5C5C5C" x="205" y="38">8F.2</text><text style="fill:#5C5C5C" x="355" y="38">8F.3</text><text style="fill:#5C5C5C" x="505" y="38">8F.4</text><text style="fill:#5C5C5C" x="645" y="38">8F.5</text></g>
+      <path d="M505,104 C505,150 355,150 355,110" fill="none" stroke="#5C5C5C" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <polygon points="349,114 355,102 361,114" fill="#5C5C5C"/>
+      <text x="430" y="160" font-size="12" text-anchor="middle" style="fill:#5C5C5C">通して見て伝わらない所があれば、切り方へ戻る</text>
+    </svg>
+    <figcaption><span class="no">図3</span>切り抜きの作り方の流れ。権利の章（8F.6）は編の最後に置いているが、作業では最初に読む。</figcaption>
+  </figure>
+
+  <h2>向いているツール</h2>
+  <p>切り抜きは長い素材から使う所を探してカットし、発言のテロップを大量に入れる作業が中心なので、長い素材を軽く扱えてテロップを効率よく入れられる編集ソフトが向いている。</p>
+  <ul>
+    <li><b>Premiere Pro</b>：月額制。話し声を文字に起こす機能があり、起こした文字をテロップの下書きに使える。テロップの見た目を保存して使い回しやすい。仕事の現場でも広く使われている。</li>
+    <li><b>DaVinci Resolve</b>：無料版でもカット編集から音の調整まで1本で進められる。長い素材をタイムラインに置いて、使う所だけを手早く切り出す作業がしやすい。</li>
+    <li><b>AviUtl</b>：KENくん氏が配布している無料の動画編集ソフトで、Windows専用。テロップの見た目をスクリプトやプラグインで細かく作り込める。</li>
+  </ul>
+  <p>テロップの下書きには、話し声から字幕を自動で作るソフト（Vrewなど）を組み合わせる作り手もいる。どのツールでも、自動で起こした文字は必ず目で確かめる（<a href="/cut-4/">8F.4</a>）。考え方はどのツールでも使えるので、手元の編集ソフトで始めてもよい。</p>
+
+  <h2>参考にするもの</h2>
+  <p>一番の参考は、ほかの切り抜きと、その元の配信だ。人気の切り抜きを見つけたら、元の配信の同じ場面も見て、どこからどこまでを使い、何を削り、何を足したかを比べる。何を削ったかは切り抜きだけを見ても分からないので、元と並べて見るのが一番の勉強になる。</p>
+  <p>テレビのバラエティ番組の編集も参考になる。長い収録から面白い所を選び、テロップと効果音で笑いどころを伝える技術は、テレビで長く磨かれてきた。ただし、テレビの編集は台本や構成作家を前提にしているので、そのまま真似ると切り抜きには足しすぎになることがある（<a href="/cut-4/">8F.4</a>）。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/tVSb_3m5jLo?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="【ワイテルズ切り抜き】きりやんさん編集動画の魅力✨【#くりっぽ】" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>【ワイテルズ切り抜き】きりやんさん編集動画の魅力✨【#くりっぽ】（WTマニアック切り抜き【ワイテルズ非公式切り抜き】）。非公式の切り抜きチャンネルの作品の例。どこを残し、どんなテロップを足しているかを見る。<a class="yt" href="https://www.youtube.com/watch?v=tVSb_3m5jLo" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>やってみよう：自分の長い動画から1分を切り抜く</h2>
+  <p>最初の練習は、権利の心配がない素材で、選ぶことと伝え直すことを一度通すことだ。</p>
+  <ol>
+    <li>自分がゲームを遊びながら話す様子や、好きな話題について話す様子を、声付きで30分ほど録画する。</li>
+    <li>録画を見ながら、面白かった所の時刻を5つ以上メモする（<a href="/cut-2/">8F.2</a>）。</li>
+    <li>その中から1つ選び、録画を見ていない人にも分かる前提を決めて、1分以内に切る（<a href="/cut-3/">8F.3</a>）。</li>
+    <li>発言テロップを付け、笑いどころに1か所だけ強調を入れる（<a href="/cut-4/">8F.4</a>）。</li>
+    <li>タイトルとサムネイルを作る（<a href="/cut-5/">8F.5</a>）。</li>
+    <li>1日ほどおいてから、録画を見ていないつもりで見直し、何が面白い場面か伝わるかを確かめる。自分の発言が、言っていないことを言ったように見えていないかも確かめる。</li>
+  </ol>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/structure-1/"><span class="n">7.1</span><span class="t">何を魅せるか決める<span class="s">構成の出発点</span></span></a></li><li><a class="pub" href="/edit-2/"><span class="n">5.2</span><span class="t">モンタージュ<span class="s">並べると意味が生まれる</span></span></a></li><li><a class="pub" href="/edit-3/"><span class="n">5.3</span><span class="t">テンポを作る<span class="s">退屈さの正体</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/mad-6/"><small>前の章　8E.6</small><b>素材と権利</b></a><a class="nx" href="/cut-2/"><small>次の章　8F.2</small><b>見どころを見つける</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

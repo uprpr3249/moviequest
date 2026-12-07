@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!-- 自動生成ファイル。直すときは src/index.html（英語は i18n/en/）を編集して python3 tools/build.py -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://static.doubleclick.net">
+<link rel="preconnect" href="https://jnn-pa.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&text=%E6%98%A0%E5%83%8F%E3%81%AE%E6%99%82%E9%96%93&display=swap" rel="stylesheet">
+<title>コンポジット（6.1）｜MovieNote — 作るための映像論</title>
+<meta name="description" content="レイヤーを奥から重ねる考え方、透明な所を持つアルファチャンネル、描画モードの明るくする系と暗くする系、合成が浮いて見える6つの原因（光の向きと影・明るさの幅・色味・ボケ・粒子・動き）、なじませる合成と見せる合成まで。">
+<link rel="canonical" href="https://movienote.net/composite-1/">
+<link rel="alternate" hreflang="ja" href="https://movienote.net/composite-1/">
+<link rel="alternate" hreflang="en" href="https://movienote.net/en/composite-1/">
+<link rel="alternate" hreflang="x-default" href="https://movienote.net/en/composite-1/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MovieNote — 作るための映像論">
+<meta property="og:title" content="コンポジット（6.1）">
+<meta property="og:description" content="レイヤーを奥から重ねる考え方、透明な所を持つアルファチャンネル、描画モードの明るくする系と暗くする系、合成が浮いて見える6つの原因（光の向きと影・明るさの幅・色味・ボケ・粒子・動き）、なじませる合成と見せる合成まで。">
+<meta property="og:url" content="https://movienote.net/composite-1/">
+<meta property="og:image" content="https://movienote.net/img/og/ogp-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MovieNote", "item": "https://movienote.net/"}, {"@type": "ListItem", "position": 2, "name": "第6編 合成編", "item": "https://movienote.net/composite/"}, {"@type": "ListItem", "position": 3, "name": "コンポジット", "item": "https://movienote.net/composite-1/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "コンポジット", "description": "レイヤーを奥から重ねる考え方、透明な所を持つアルファチャンネル、描画モードの明るくする系と暗くする系、合成が浮いて見える6つの原因（光の向きと影・明るさの幅・色味・ボケ・粒子・動き）、なじませる合成と見せる合成まで。", "inLanguage": "ja", "url": "https://movienote.net/composite-1/", "image": "https://movienote.net/img/og/ogp-1.png", "isPartOf": {"@type": "WebSite", "name": "MovieNote", "url": "https://movienote.net/"}, "publisher": {"@type": "Organization", "name": "MovieNote", "url": "https://movienote.net/"}}</script>
+<link rel="stylesheet" href="/assets/site-ja.css?v=050dde354c">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "433aa2239bc147188b91ea4b5cc1a444"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body data-page="composite-1">
+<div id="app"><div class="top"><div class="wrap row"><a class="home" href="/">MovieNote</a><span class="where"><a href="/composite/">第6編 合成編</a></span><nav class="tnav" aria-label="前後の章"><a class="pv" href="/edit-4/" title="前の章：5.4 歴史：編集の発見" aria-label="前の章：5.4 歴史：編集の発見">‹<span class="tl">前の章</span></a><a class="nx" href="/composite-2/" title="次の章：6.2 マスクとキーイング" aria-label="次の章：6.2 マスクとキーイング"><span class="tl">次の章</span>›</a></nav><span class="lang" role="group" aria-label="Language"><a href="/composite-1/" data-l="ja" hreflang="ja" lang="ja" class="on" aria-current="true">JP</a><a href="/en/composite-1/" data-l="en" hreflang="en" lang="en">EN</a></span></div><div class="snav"><nav class="strip" aria-label="全章"><a href="/intro-0/" title="0.0 凡例" aria-label="0.0 凡例" class="pub " style="background:#BFBFBF"></a><a href="/intro-1/" title="0.1 映像とは何か" aria-label="0.1 映像とは何か" class="pub " style="background:#BFBFBF"></a><a href="/intro-2a/" title="0.2a 映像の歴史（通史）前半" aria-label="0.2a 映像の歴史（通史）前半" class="pub " style="background:#BFBFBF"></a><a href="/intro-2b/" title="0.2b 映像の歴史（通史）後半" aria-label="0.2b 映像の歴史（通史）後半" class="pub " style="background:#BFBFBF"></a><a href="/intro-3/" title="0.3 映像理論の流派" aria-label="0.3 映像理論の流派" class="pub " style="background:#BFBFBF"></a><a href="/intro-4/" title="0.4 映像理論を学ぶ意味" aria-label="0.4 映像理論を学ぶ意味" class="pub " style="background:#BFBFBF"></a><a href="/intro-5/" title="0.5 学ぶかどうか、学び方を決める" aria-label="0.5 学ぶかどうか、学び方を決める" class="pub " style="background:#BFBFBF"></a><a href="/intro-6/" title="0.6 ゴールとプランを練る" aria-label="0.6 ゴールとプランを練る" class="pub " style="background:#BFBFBF"></a><a href="/intro-7/" title="0.7 頭の出力とツールの出力" aria-label="0.7 頭の出力とツールの出力" class="pub " style="background:#BFBFBF"></a><a href="/prep-1/" title="1.1 コマとfps" aria-label="1.1 コマとfps" class="pub " style="background:#BFBF00"></a><a href="/prep-2/" title="1.2 解像度とアスペクト比" aria-label="1.2 解像度とアスペクト比" class="pub " style="background:#BFBF00"></a><a href="/prep-3/" title="1.3 色と光の最低限" aria-label="1.3 色と光の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-4/" title="1.4 音の最低限" aria-label="1.4 音の最低限" class="pub " style="background:#BFBF00"></a><a href="/prep-5/" title="1.5 ソフトと機材" aria-label="1.5 ソフトと機材" class="pub " style="background:#BFBF00"></a><a href="/visual-1/" title="2.1 構図" aria-label="2.1 構図" class="pub " style="background:#00BFBF"></a><a href="/visual-2/" title="2.2 デザインとスタイルフレーム" aria-label="2.2 デザインとスタイルフレーム" class="pub " style="background:#00BFBF"></a><a href="/visual-3/" title="2.3 色" aria-label="2.3 色" class="pub " style="background:#00BFBF"></a><a href="/visual-4/" title="2.4 文字とタイポグラフィ" aria-label="2.4 文字とタイポグラフィ" class="pub " style="background:#00BFBF"></a><a href="/visual-5/" title="2.5 光とライティング" aria-label="2.5 光とライティング" class="pub " style="background:#00BFBF"></a><a href="/motion-1/" title="3.1 動きの設計" aria-label="3.1 動きの設計" class="pub " style="background:#00BF00"></a><a href="/motion-2/" title="3.2 イージング" aria-label="3.2 イージング" class="pub " style="background:#00BF00"></a><a href="/motion-3/" title="3.3 カメラワーク" aria-label="3.3 カメラワーク" class="pub " style="background:#00BF00"></a><a href="/motion-4/" title="3.4 歴史：動きの原則" aria-label="3.4 歴史：動きの原則" class="pub " style="background:#00BF00"></a><a href="/sound-1/" title="4.1 音が映像の読み方を変える" aria-label="4.1 音が映像の読み方を変える" class="pub " style="background:#BF00BF"></a><a href="/sound-2/" title="4.2 タイミングと音ハメ" aria-label="4.2 タイミングと音ハメ" class="pub " style="background:#BF00BF"></a><a href="/sound-3/" title="4.3 音の情報量" aria-label="4.3 音の情報量" class="pub " style="background:#BF00BF"></a><a href="/sound-4/" title="4.4 雰囲気と沈黙" aria-label="4.4 雰囲気と沈黙" class="pub " style="background:#BF00BF"></a><a href="/sound-5/" title="4.5 歴史：トーキーと音同期" aria-label="4.5 歴史：トーキーと音同期" class="pub " style="background:#BF00BF"></a><a href="/edit-1/" title="5.1 カットとつなぎ" aria-label="5.1 カットとつなぎ" class="pub " style="background:#BF0000"></a><a href="/edit-2/" title="5.2 モンタージュ" aria-label="5.2 モンタージュ" class="pub " style="background:#BF0000"></a><a href="/edit-3/" title="5.3 テンポを作る" aria-label="5.3 テンポを作る" class="pub " style="background:#BF0000"></a><a href="/edit-4/" title="5.4 歴史：編集の発見" aria-label="5.4 歴史：編集の発見" class="pub " style="background:#BF0000"></a><a href="/composite-1/" title="6.1 コンポジット" aria-label="6.1 コンポジット" class="pub on" style="background:#0000BF"></a><a href="/composite-2/" title="6.2 マスクとキーイング" aria-label="6.2 マスクとキーイング" class="pub " style="background:#0000BF"></a><a href="/composite-3/" title="6.3 トラッキング" aria-label="6.3 トラッキング" class="pub " style="background:#0000BF"></a><a href="/composite-4/" title="6.4 レンダーパス合成" aria-label="6.4 レンダーパス合成" class="pub " style="background:#0000BF"></a><a href="/composite-5/" title="6.5 仕上げ" aria-label="6.5 仕上げ" class="pub " style="background:#0000BF"></a><a href="/composite-6/" title="6.6 歴史：トリック撮影" aria-label="6.6 歴史：トリック撮影" class="pub " style="background:#0000BF"></a><a href="/structure-1/" title="7.1 何を魅せるか決める" aria-label="7.1 何を魅せるか決める" class="pub " style="background:#00214C"></a><a href="/structure-2/" title="7.2 フック" aria-label="7.2 フック" class="pub " style="background:#00214C"></a><a href="/structure-3/" title="7.3 起承転結と情報の出し方" aria-label="7.3 起承転結と情報の出し方" class="pub " style="background:#00214C"></a><a href="/structure-4/" title="7.4 オチへの持って行き方" aria-label="7.4 オチへの持って行き方" class="pub " style="background:#00214C"></a><a href="/vlog-1/" title="8A.1 Vlogで何を魅せるか" aria-label="8A.1 Vlogで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/vlog-2/" title="8A.2 企画と撮れ高" aria-label="8A.2 企画と撮れ高" class="pub " style="background:#32006A"></a><a href="/vlog-3/" title="8A.3 撮影：手持ちとBロール" aria-label="8A.3 撮影：手持ちとBロール" class="pub " style="background:#32006A"></a><a href="/vlog-4/" title="8A.4 現場音とナレーション" aria-label="8A.4 現場音とナレーション" class="pub " style="background:#32006A"></a><a href="/vlog-5/" title="8A.5 編集：日常を退屈させない" aria-label="8A.5 編集：日常を退屈させない" class="pub " style="background:#32006A"></a><a href="/vlog-6/" title="8A.6 色と仕上げ" aria-label="8A.6 色と仕上げ" class="pub " style="background:#32006A"></a><a href="/moji-1/" title="8B.1 文字PVで何を魅せるか" aria-label="8B.1 文字PVで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/moji-2/" title="8B.2 曲を聴き込み、構成を決める" aria-label="8B.2 曲を聴き込み、構成を決める" class="pub " style="background:#32006A"></a><a href="/moji-3/" title="8B.3 書体とレイアウト" aria-label="8B.3 書体とレイアウト" class="pub " style="background:#32006A"></a><a href="/moji-4/" title="8B.4 歌詞のタイミング" aria-label="8B.4 歌詞のタイミング" class="pub " style="background:#32006A"></a><a href="/moji-5/" title="8B.5 文字を動かす" aria-label="8B.5 文字を動かす" class="pub " style="background:#32006A"></a><a href="/moji-6/" title="8B.6 背景と仕上げ" aria-label="8B.6 背景と仕上げ" class="pub " style="background:#32006A"></a><a href="/mg-1/" title="8C.1 モーショングラフィックスで何を魅せるか" aria-label="8C.1 モーショングラフィックスで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mg-2/" title="8C.2 コンテとスタイルフレーム" aria-label="8C.2 コンテとスタイルフレーム" class="pub " style="background:#32006A"></a><a href="/mg-3/" title="8C.3 アセットを作る" aria-label="8C.3 アセットを作る" class="pub " style="background:#32006A"></a><a href="/mg-4/" title="8C.4 動きを付ける" aria-label="8C.4 動きを付ける" class="pub " style="background:#32006A"></a><a href="/mg-5/" title="8C.5 トランジション" aria-label="8C.5 トランジション" class="pub " style="background:#32006A"></a><a href="/mg-6/" title="8C.6 音と仕上げ" aria-label="8C.6 音と仕上げ" class="pub " style="background:#32006A"></a><a href="/yukkuri-1/" title="8D.1 ゆっくり実況・解説で何を魅せるか" aria-label="8D.1 ゆっくり実況・解説で何を魅せるか" class="pub " style="background:#32006A"></a><a href="/yukkuri-2/" title="8D.2 台本を書く" aria-label="8D.2 台本を書く" class="pub " style="background:#32006A"></a><a href="/yukkuri-3/" title="8D.3 音声の調整" aria-label="8D.3 音声の調整" class="pub " style="background:#32006A"></a><a href="/yukkuri-4/" title="8D.4 立ち絵と画面レイアウト" aria-label="8D.4 立ち絵と画面レイアウト" class="pub " style="background:#32006A"></a><a href="/yukkuri-5/" title="8D.5 字幕とテロップ" aria-label="8D.5 字幕とテロップ" class="pub " style="background:#32006A"></a><a href="/yukkuri-6/" title="8D.6 素材の録画と編集" aria-label="8D.6 素材の録画と編集" class="pub " style="background:#32006A"></a><a href="/mad-1/" title="8E.1 音MADで何を魅せるか" aria-label="8E.1 音MADで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/mad-2/" title="8E.2 素材と曲を選ぶ" aria-label="8E.2 素材と曲を選ぶ" class="pub " style="background:#32006A"></a><a href="/mad-3/" title="8E.3 音を切り出して音程を合わせる" aria-label="8E.3 音を切り出して音程を合わせる" class="pub " style="background:#32006A"></a><a href="/mad-4/" title="8E.4 音に合わせて画を切る" aria-label="8E.4 音に合わせて画を切る" class="pub " style="background:#32006A"></a><a href="/mad-5/" title="8E.5 ミックスと仕上げ" aria-label="8E.5 ミックスと仕上げ" class="pub " style="background:#32006A"></a><a href="/mad-6/" title="8E.6 素材と権利" aria-label="8E.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cut-1/" title="8F.1 切り抜きで何を魅せるか" aria-label="8F.1 切り抜きで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cut-2/" title="8F.2 見どころを見つける" aria-label="8F.2 見どころを見つける" class="pub " style="background:#32006A"></a><a href="/cut-3/" title="8F.3 文脈を切り直す" aria-label="8F.3 文脈を切り直す" class="pub " style="background:#32006A"></a><a href="/cut-4/" title="8F.4 テロップと効果音" aria-label="8F.4 テロップと効果音" class="pub " style="background:#32006A"></a><a href="/cut-5/" title="8F.5 タイトルとサムネイル" aria-label="8F.5 タイトルとサムネイル" class="pub " style="background:#32006A"></a><a href="/cut-6/" title="8F.6 素材と権利" aria-label="8F.6 素材と権利" class="pub " style="background:#32006A"></a><a href="/cg-1/" title="8G.1 3DCGで何を魅せるか" aria-label="8G.1 3DCGで何を魅せるか" class="pub " style="background:#32006A"></a><a href="/cg-2/" title="8G.2 モデリング" aria-label="8G.2 モデリング" class="pub " style="background:#32006A"></a><a href="/cg-3/" title="8G.3 マテリアルとテクスチャ" aria-label="8G.3 マテリアルとテクスチャ" class="pub " style="background:#32006A"></a><a href="/cg-4/" title="8G.4 リギング" aria-label="8G.4 リギング" class="pub " style="background:#32006A"></a><a href="/cg-5/" title="8G.5 アニメーション" aria-label="8G.5 アニメーション" class="pub " style="background:#32006A"></a><a href="/cg-6/" title="8G.6 ライティングとカメラ" aria-label="8G.6 ライティングとカメラ" class="pub " style="background:#32006A"></a><a href="/cg-7/" title="8G.7 レンダリング" aria-label="8G.7 レンダリング" class="pub " style="background:#32006A"></a><a href="/cg-8/" title="8G.8 コンポジット" aria-label="8G.8 コンポジット" class="pub " style="background:#32006A"></a></nav><nav class="pmenu" aria-label="編を選ぶ"><a href="/intro/" class="" style="background:#BFBFBF;color:#000"><span class="nm">序論</span><span class="ct">9章</span></a><a href="/prep/" class="" style="background:#BFBF00;color:#000"><span class="nm">1 準備編</span><span class="ct">5章</span></a><a href="/visual/" class="" style="background:#00BFBF;color:#000"><span class="nm">2 画編</span><span class="ct">5章</span></a><a href="/motion/" class="" style="background:#00BF00;color:#000"><span class="nm">3 動き編</span><span class="ct">4章</span></a><a href="/sound/" class="" style="background:#BF00BF;color:#fff"><span class="nm">4 音編</span><span class="ct">5章</span></a><a href="/edit/" class="" style="background:#BF0000;color:#fff"><span class="nm">5 編集編</span><span class="ct">4章</span></a><a href="/composite/" class="on" style="background:#0000BF;color:#fff" aria-current="true"><span class="nm">6 合成編</span><span class="ct">6章</span></a><a href="/structure/" class="" style="background:#00214C;color:#fff"><span class="nm">7 構成編</span><span class="ct">4章</span></a><a href="/genres/" class="" style="background:#32006A;color:#fff"><span class="nm">8 応用編</span><span class="ct">7ジャンル</span></a></nav></div></div><main class="wrap" style="--c:#0000BF;--hl:color-mix(in srgb,#0000BF 20%,#fff)"><header class="ahead"><p class="pn"><span class="sw" style="background:#0000BF"></span><a href="/composite/">第6編 合成編</a><span>6.1</span></p><h1>コンポジット</h1><p class="sub">レイヤーで画を考える</p><p class="sum">レイヤーを奥から重ねる考え方、透明な所を持つアルファチャンネル、描画モードの明るくする系と暗くする系、合成が浮いて見える6つの原因（光の向きと影・明るさの幅・色味・ボケ・粒子・動き）、なじませる合成と見せる合成まで。</p><p class="meta">読むのに約7分</p></header><div class="cols"><article class="body" id="body">
+  <p>合成と聞くとグリーンバックや映画のVFXを思い浮かべるかもしれないが、映像の上に字幕を載せるのも、写真に光の素材を重ねるのも、立ち絵をゲーム画面の隅に置くのも合成だ。複数の素材を重ねて1つの画を作ることをコンポジットと呼ぶ。まずはどのジャンルでも使う重ね方の基本と、合成した物が浮いて見える原因から見ていこう。</p>
+
+  <h2>レイヤーは奥から手前に重ねる</h2>
+  <p>合成では、素材を1枚ずつ別のレイヤー（層）として持ち、奥から手前の順に重ねる。手前のレイヤーは奥のレイヤーを覆い隠す。どの素材をどの順番に置くかで、何が何の前にあるかが決まる。</p>
+  <figure class="fig" aria-label="背景、人物、光、文字の4枚のレイヤーを斜めに離して並べた図。右に、4枚を重ねた完成の画がある">
+    <svg viewBox="0 0 720 260" role="img">
+      <g stroke="#000" stroke-width="2">
+        <polygon points="40,60 200,30 200,170 40,200" fill="#D9D9D9"/>
+        <polygon points="100,70 260,40 260,180 100,210" fill="none"/>
+        <polygon points="160,80 320,50 320,190 160,220" fill="none"/>
+        <polygon points="220,90 380,60 380,200 220,230" fill="none"/>
+      </g>
+      <circle cx="185" cy="105" r="13" fill="#000"/><rect x="172" y="120" width="26" height="55" fill="#000"/>
+      <circle cx="285" cy="95" r="22" fill="#0000BF" opacity=".35"/>
+      <rect x="250" y="175" width="100" height="14" fill="#0000BF"/>
+      <g font-size="13" style="fill:#5C5C5C" text-anchor="middle"><text x="120" y="245">背景</text><text x="180" y="245">人物</text><text x="240" y="245">光</text><text x="300" y="245">文字</text></g>
+      <text x="200" y="20" font-size="13" style="fill:#5C5C5C" text-anchor="middle">奥 ←――――→ 手前</text>
+      <g stroke="#0000BF" stroke-width="3" fill="#0000BF"><line x1="400" y1="130" x2="450" y2="130"/><polygon points="450,122 464,130 450,138"/></g>
+      <rect x="480" y="50" width="220" height="150" fill="#D9D9D9" stroke="#000" stroke-width="2"/>
+      <circle cx="590" cy="95" r="15" fill="#000"/><rect x="575" y="112" width="30" height="88" fill="#000"/>
+      <circle cx="635" cy="85" r="26" fill="#0000BF" opacity=".35"/>
+      <rect x="520" y="170" width="140" height="16" fill="#0000BF"/>
+      <text x="590" y="225" font-size="14" text-anchor="middle">重ねた画</text>
+    </svg>
+    <figcaption><span class="no">図1</span>1つの画を、背景・人物・光・文字の4枚に分けて持つ。分けておけば、文字だけ動かす、光だけ弱める、といった直しが後からできる。</figcaption>
+  </figure>
+  <p>好きな映像を一時停止して、何枚のレイヤーでできていそうか考えてみると、合成を見る目が養われる。背景の上に人物があり、その上に光、一番手前に文字がある、というように分けて見えるようになると、自分で作るときにもどこまでを1枚にし、どこから分けるかを決めやすくなる。</p>
+
+  <h2>透明な所を持つ素材：アルファチャンネル</h2>
+  <p>画像の1つ1つの点（ピクセル）は、ふつう赤・緑・青の3つの値で色を表す。合成で使う素材には、4つ目の値として「どれだけ不透明か」を持たせることがある。これがアルファチャンネルだ。白は不透明、黒は透明、灰色は半透明と考えると分かりやすい。背景が透明な画像や、透明部分付きの動画素材は、この4つ目の値を持っている。</p>
+  <figure class="fig" aria-label="左に色の画、中央に白黒のアルファ、右に背景の上に重ねた結果。アルファの白い所だけが残り、縁の灰色の所は半透明になる">
+    <svg viewBox="0 0 720 220" role="img">
+      <rect x="20" y="30" width="180" height="140" fill="#0000BF"/>
+      <circle cx="110" cy="100" r="52" fill="#BFBF00"/>
+      <rect x="270" y="30" width="180" height="140" fill="#000"/>
+      <defs><radialGradient id="c1a"><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
+      <circle cx="360" cy="100" r="52" fill="url(#c1a)"/>
+      <rect x="520" y="30" width="180" height="140" fill="#D9D9D9"/>
+      <g fill="#fff"><rect x="520" y="30" width="45" height="35"/><rect x="610" y="30" width="45" height="35"/><rect x="565" y="65" width="45" height="35"/><rect x="655" y="65" width="45" height="35"/><rect x="520" y="100" width="45" height="35"/><rect x="610" y="100" width="45" height="35"/><rect x="565" y="135" width="45" height="35"/><rect x="655" y="135" width="45" height="35"/></g>
+      <defs><radialGradient id="c1b"><stop offset=".75" stop-color="#BFBF00"/><stop offset="1" stop-color="#BFBF00" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="610" cy="100" r="52" fill="url(#c1b)"/>
+      <g font-size="22" text-anchor="middle"><text x="235" y="108">＋</text><text x="485" y="108">＝</text></g>
+      <g font-size="14" text-anchor="middle"><text x="110" y="200">色（赤・緑・青）</text><text x="360" y="200">アルファ（白＝見える）</text><text x="610" y="200">重ねた結果</text></g>
+    </svg>
+    <figcaption><span class="no">図2</span>色の情報とは別に、どこを見せるかの白黒の情報を持つ。右の結果では、アルファが白い円の中だけが残り、縁の灰色の所は下が少し透けて見える。</figcaption>
+  </figure>
+  <p>アルファの考え方は次の章で扱うマスクと同じで、素材の中に最初から入っているか、合成するときに後から作るかが違うだけだ。注意したいのは書き出しだ。よく使われる動画の形式の中には、透明な所を持てないものがある。透明のつもりで書き出した素材が、黒や白の背景付きになっていたら、形式を確かめる。</p>
+
+  <h2>描画モード：明るくする系と暗くする系</h2>
+  <p>上のレイヤーを下のレイヤーにどう混ぜるかを決めるのが、描画モードだ。基本の「通常」は、上の画で下を覆う。ほかのモードは、上と下の明るさを計算して混ぜる。</p>
+  <p>明るさを0（黒）から1（白）の数で表すと、仕組みがつかみやすい。「乗算」は掛け算で、0.5と0.5を混ぜると0.25になり、暗くなる。白（1）を掛けても変わらず、黒（0）を掛けると黒になる。「スクリーン」はその逆向きの計算で、0.5と0.5なら0.75になり、明るくなる。黒を重ねても変わらず、白を重ねると白になる。「加算」は単純な足し算で、0.5と0.5で1、つまり真っ白になる。</p>
+  <figure class="fig" aria-label="下の明るさ0.5に上の明るさ0.5を重ねたときの結果を棒で比べた図。通常は0.5、乗算は0.25、スクリーンは0.75、加算は1.0">
+    <svg viewBox="0 0 720 250" role="img">
+      <line x1="60" y1="200" x2="690" y2="200" stroke="#000" stroke-width="2"/>
+      <line x1="60" y1="40" x2="690" y2="40" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+      <line x1="60" y1="120" x2="690" y2="120" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+      <g font-size="13" style="fill:#5C5C5C" text-anchor="end"><text x="52" y="44">1（白）</text><text x="52" y="124">0.5</text><text x="52" y="204">0（黒）</text></g>
+      <rect x="100" y="120" width="90" height="80" fill="#5C5C5C"/>
+      <rect x="250" y="160" width="90" height="40" fill="#0000BF"/>
+      <rect x="400" y="80" width="90" height="120" fill="#0000BF" opacity=".55"/>
+      <rect x="550" y="40" width="90" height="160" fill="#0000BF" opacity=".3"/>
+      <g font-size="15" text-anchor="middle"><text x="145" y="225">通常</text><text x="295" y="225">乗算</text><text x="445" y="225">スクリーン</text><text x="595" y="225">加算</text></g>
+      <g font-size="14" text-anchor="middle"><text x="145" y="112">0.5</text><text x="295" y="152">0.25</text><text x="445" y="72">0.75</text><text x="595" y="32">1.0</text></g>
+    </svg>
+    <figcaption><span class="no">図3</span>下0.5の上に0.5を重ねたとき。乗算は暗くする系、スクリーンと加算は明るくする系だ。加算はすぐに白く飛ぶので、強い光に使うことが多い。</figcaption>
+  </figure>
+  <p>この計算から、使いどころが分かる。黒い背景に炎や光の粒が写った素材は、スクリーンや加算で重ねると黒い所が消えて光だけが残る。白い紙の質感や、紙に描いてスキャンした線画は、乗算で重ねると白い所が消えて線や汚れだけが残る。「オーバーレイ」などは、明るい所をより明るく、暗い所をより暗くする系で、質感を載せたいときによく使われる。</p>
+  <p>描画モードの名前はたくさんあり、ソフトによって少しずつ違う。名前を全部覚えるより、そのモードで白と黒がどうなるかを確かめるといい。白が消えるのか、黒が消えるのか。それが分かれば、どの素材に使えばいいかの当たりが付く。</p>
+  <figure class="ref">
+    <div class="frame"><iframe src="https://www.youtube.com/embed/ft1qRy8hTe0?rel=0&amp;enablejsapi=1&amp;controls=0&amp;disablekb=1&amp;playsinline=1&amp;iv_load_policy=3&amp;fs=0" title="レイヤー結合 加算とか乗算とかスクリーンとかって何？" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <figcaption><span class="no">動画1</span>AviUtl講座 52 レイヤー結合 加算とか乗算とかスクリーンとかって何？（sapporoedu）。動画編集ソフトでの描画モードの違いを、実際に重ねて見せている。<a class="yt" href="https://www.youtube.com/watch?v=ft1qRy8hTe0" target="_blank" rel="noopener">YouTubeで開く</a></figcaption>
+  </figure>
+
+  <h2>合成が浮いて見える6つの原因</h2>
+  <p><strong>合成した物が浮いて見えるとき、たいていは素材と背景の間で何かがそろっていない。</strong>見比べるポイントは、次の6つに絞れる。</p>
+  <figure class="fig" aria-label="合成が浮いて見える6つの原因を並べた表。光の向きと影、明るさの幅、色味、ボケ、粒子、動き">
+    <svg viewBox="0 0 720 270" role="img">
+      <g stroke="#000" stroke-width="1.5" fill="none">
+        <rect x="20" y="20" width="220" height="110"/><rect x="250" y="20" width="220" height="110"/><rect x="480" y="20" width="220" height="110"/>
+        <rect x="20" y="140" width="220" height="110"/><rect x="250" y="140" width="220" height="110"/><rect x="480" y="140" width="220" height="110"/>
+      </g>
+      <g font-size="17" style="fill:#0000BF"><text x="36" y="52">1 光の向きと影</text><text x="266" y="52">2 明るさの幅</text><text x="496" y="52">3 色味</text><text x="36" y="172">4 ボケ</text><text x="266" y="172">5 粒子</text><text x="496" y="172">6 動き</text></g>
+      <g font-size="13">
+        <text x="36" y="80">光が同じ側から来ているか</text><text x="36" y="102">足元に影があるか</text>
+        <text x="266" y="80">一番暗い所と一番明るい所が</text><text x="266" y="102">背景と同じくらいか</text>
+        <text x="496" y="80">白い物が同じ色に</text><text x="496" y="102">写っているか</text>
+        <text x="36" y="200">ピントの合い方、</text><text x="36" y="222">輪郭のくっきり具合が同じか</text>
+        <text x="266" y="200">ざらつき（ノイズ）が</text><text x="266" y="222">同じくらいか</text>
+        <text x="496" y="200">揺れ方とブレ方が</text><text x="496" y="222">背景と同じか</text>
+      </g>
+    </svg>
+    <figcaption><span class="no">図4</span>浮いて見えたら、この6つを1つずつ見比べる。どれか1つずれているだけでも、目は違和感を拾う。</figcaption>
+  </figure>
+  <p>1つ目は光の向きと影だ。背景では左から日が差しているのに、置いた人物は右から照らされている。机に置いたはずの物の下に影がない。光と影の向きは、後から直すのが難しいので、撮影や素材選びの段階で合わせておく。光の言葉は<a href="/prep-3/">1.3</a>と<a href="/visual-5/">2.5</a>で扱った。</p>
+  <p>2つ目は明るさの幅だ。背景の一番暗い所はほぼ黒なのに、置いた素材の一番暗い所は灰色に浮いている。こういうとき、素材だけが白っぽく、霧の中にいるように見える。素材の一番暗い所と一番明るい所を、背景のそれに合わせると、ぐっとなじむ。画面を一度白黒にして見比べると、色に惑わされずに明るさのずれが分かる。</p>
+  <p>3つ目は色味だ。夕方の背景なら、白いシャツも少しオレンジがかって写る。素材だけが昼の白さのままだと、そこだけ別の場所に見える。白や灰色の物が、背景と同じ色に転んでいるかを見る。</p>
+  <p>4つ目はボケだ。背景がぼけているのに、手前に置いた素材だけ輪郭がくっきりしていると、切り抜いた紙のように見える。逆に、くっきりした背景に、ぼけた素材を置いても浮く。ピントの合い方を、置く位置の奥行きに合わせる。</p>
+  <p>5つ目は粒子だ。スマホで暗い所を撮ると画面がざらつくが、3DCGや画像素材はつるつるしている。ざらついた背景につるつるの素材を置くと、そこだけ質が違って見える。素材に背景と同じくらいのノイズを足すと、同じカメラで撮ったように見えやすい。</p>
+  <p>6つ目は動きだ。手持ちで揺れている映像に、ぴたりと止まった文字を置くと、文字が画面に貼ってあるように見える。背景の揺れに合わせて動かすには、<a href="/composite-3/">6.3</a>で扱うトラッキングを使う。速く動く物にはブレ（モーションブラー）も付ける。</p>
+  <p>直すときは、動き、明るさの幅、色味、ボケ、粒子の順に進めるのがやりやすい。位置やブレが合っていないと合成がずれ、明るさがずれたままだと色をどれだけ合わせても浮いて見える。粒子を最後にするのは、その後に変形やぼかしをかけると粒子まで崩れてしまうからだ。光の向きと影は、なるべく合成の前に合わせておく。</p>
+
+  <h2>なじませる合成と見せる合成</h2>
+  <p>ここまでの話は、合成した物を本当にそこにあるように見せたいときの話だ。実写のVFXや、3DCGを実写に置く場面では、合成したことに気付かれないのがゴールになる。</p>
+  <p>一方で、合成したことをわざと見せる作り方もある。文字PVやモーショングラフィックスのコラージュ、白いフチを付けた切り抜き、紙のざらつきをあえて残した画面、ゆっくり実況の立ち絵などでは、素材が浮いていることそのものが見た目の味になっている。先ほどの6つの項目も、そろえる所とわざとずらす所を選ぶ物差しとして使える。たとえば光の向きはばらばらでも、粒子だけは全部の素材にそろえてかけると、ばらばらの素材が1つの作品としてまとまって見える。</p>
+  <p><strong>どちらを狙うかは先に決めておきたい。</strong>なじませたいのか、あえて見せたいのかが決まっていないと、見る人には狙って浮かせたのか、なじませ損ねたのかが分からないからだ。</p>
+
+  <h2>やってみよう：1枚の写真に別の写真の物を置く</h2>
+  <p>机の上をスマホで撮る。別の場所で撮った写真から、マグカップなどの物を1つ切り抜き、机の写真に置く。最初は、ほぼ確実に浮いて見えるはずだ。そこで6つの項目を上から1つずつ確かめ、1つ直すたびに画面を保存しておく。最後に、最初の1枚と並べて見比べると、どの項目がずれていたかがはっきりする。次からは、撮る段階でそこをそろえておけばいい。</p>
+</article><aside class="toc" id="toc"></aside><section class="more"><h2>続けて読む</h2><ul class="chl"><li><a class="pub" href="/prep-3/"><span class="n">1.3</span><span class="t">色と光の最低限<span class="s">画編と合成編のための約束ごと</span></span></a></li><li><a class="pub" href="/composite-2/"><span class="n">6.2</span><span class="t">マスクとキーイング<span class="s">切り抜く、はめ込む</span></span></a></li><li><a class="pub" href="/moji-6/"><span class="n">8B.6</span><span class="t">背景と仕上げ<span class="s">文字を引き立てる</span></span></a></li></ul></section></div><nav class="prevnext" aria-label="前後の章"><a href="/edit-4/"><small>前の章　5.4</small><b>歴史：編集の発見</b></a><a class="nx" href="/composite-2/"><small>次の章　6.2</small><b>マスクとキーイング</b></a></nav></main><footer><div class="wrap"><span>MovieNote　作るための映像論</span><nav class="fnav" aria-label="サイトの情報"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a></nav></div></footer></div>
+<script src="/assets/ja.js?v=7f7891179b"></script>
+</body>
+</html>

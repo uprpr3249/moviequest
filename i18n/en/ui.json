@@ -48,20 +48,20 @@
 "placeholder=\"Search: composition, lighting, 3DCG\" aria-label=\"Search chapters\""
 ],
 [
-"<a href=\"#troubles\">困りごとから探す</a><a href=\"#glossary\">用語索引</a>",
-"<a href=\"#troubles\">Find by problem</a><a href=\"#glossary\">Glossary</a>"
+"<a href=\"'+U(\"troubles\")+'\">困りごとから探す</a><a href=\"'+U(\"glossary\")+'\">用語索引</a>",
+"<a href=\"'+U(\"troubles\")+'\">Find by problem</a><a href=\"'+U(\"glossary\")+'\">Glossary</a>"
 ],
 [
 "hits.length+\"章が該当\":\"該当する章はない\"",
 "hits.length+(hits.length===1?\" chapter found\":\" chapters found\"):\"No matching chapters\""
 ],
 [
-"<p class=\"empty\">別の言葉で探すか、<a href=\"#troubles\">困りごとから探す</a>。</p>",
-"<p class=\"empty\">Try other words, or <a href=\"#troubles\">find by problem</a>.</p>"
+"<p class=\"empty\">別の言葉で探すか、<a href=\"'+U(\"troubles\")+'\">困りごとから探す</a>。</p>",
+"<p class=\"empty\">Try other words, or <a href=\"'+U(\"troubles\")+'\">find by problem</a>.</p>"
 ],
 [
-"<p class=\"k\">このサイトの定義</p><blockquote>良い映像は、どの要素にも「何を魅せたいか」の意図が設計されている。</blockquote><p class=\"src\"><a href=\"#intro-1\">0.1「映像とは何か」で、この定義にたどり着くまでを読む</a></p>",
-"<p class=\"k\">This site’s definition</p><blockquote>In a good video, every element is designed with intent: what do you want to captivate with?</blockquote><p class=\"src\"><a href=\"#intro-1\">Read how we arrive at this definition in 0.1, \"What is video?\"</a></p>"
+"<p class=\"k\">このサイトの定義</p><blockquote>良い映像は、どの要素にも「何を魅せたいか」の意図が設計されている。</blockquote><p class=\"src\"><a href=\"'+U(\"intro-1\")+'\">0.1「映像とは何か」で、この定義にたどり着くまでを読む</a></p>",
+"<p class=\"k\">This site’s definition</p><blockquote>In a good video, every element is designed with intent: what do you want to captivate with?</blockquote><p class=\"src\"><a href=\"'+U(\"intro-1\")+'\">Read how we arrive at this definition in 0.1, \"What is video?\"</a></p>"
 ],
 [
 "'読むのに約'+a.mins+'分'",
@@ -90,10 +90,6 @@
 [
 "<small>次の章　",
 "<small>Next: "
-],
-[
-"\"この章は叩き台。要点と流れだけを先に書いた短い本文で、内容は今後見直す。\"",
-"\"This chapter is a draft: a short text with only the main points and flow, to be revised.\""
 ],
 [
 "aria-label=\"この章の目次\"><p class=\"lab\">この章の目次</p>",
@@ -180,7 +176,15 @@
 "\"Next chapter: \",'<span class=\"tl\">Next</span>›'"
 ],
 [
-"aria-label=\"サイトの情報\"><a href=\"#about\">このサイトについて</a><a href=\"#privacy\">プライバシーポリシー</a>",
-"aria-label=\"Site information\"><a href=\"#about\">About this site</a><a href=\"#privacy\">Privacy policy</a>"
+"aria-label=\"サイトの情報\"><a href=\"'+U(\"about\")+'\">このサイトについて</a><a href=\"'+U(\"privacy\")+'\">プライバシーポリシー</a>",
+"aria-label=\"Site information\"><a href=\"'+U(\"about\")+'\">About this site</a><a href=\"'+U(\"privacy\")+'\">Privacy policy</a>"
+],
+[
+"<h1>ページが見つからない</h1><p>このアドレスのページはない。URLが変わったか、打ち間違いかもしれない。</p>",
+"<h1>Page not found</h1><p>There is no page at this address. The URL may have changed, or it may be mistyped.</p>"
+],
+[
+"\">トップへ戻る</a>　<a href=\"'+U(\"troubles\")+'\">困りごとから探す</a>　<a href=\"'+U(\"glossary\")+'\">用語索引</a>",
+"\">Back to the top</a>　<a href=\"'+U(\"troubles\")+'\">Find by problem</a>　<a href=\"'+U(\"glossary\")+'\">Glossary</a>"
 ]
 ]
