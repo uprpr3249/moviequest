@@ -259,14 +259,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 .zoom button:hover{background:rgba(255,255,255,.25)}
 .zoom .zx{top:12px;right:12px}.zoom .zp{left:12px;top:50%;margin-top:-22px}.zoom .zn{right:12px;top:50%;margin-top:-22px}
 .zoom button[hidden]{display:none}
-.lang{position:fixed;right:14px;bottom:14px;z-index:40;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:8px 12px;text-decoration:none}
+.lang{flex:none;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:6px 10px;text-decoration:none;white-space:nowrap}
 .lang:hover,.lang:focus-visible{background:var(--ink);color:var(--paper)}
-@media (max-width:899px){.lang{position:static;display:block;width:max-content;margin:0 auto 28px}}
+.top .home{margin-right:auto}
+.top .row .where{margin-left:0}
+.band .tools a.lang{border-bottom:2px solid var(--paper);border-color:var(--paper);background:transparent;color:var(--paper)}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<a class="lang" href="en/" hreflang="en" onclick="this.href='en/'+location.hash">English</a>
 <template id="body-intro-1">
   <h2>映像は静止画の連続</h2>
   <p>まずは仕組みの話から。映像は、静止画の連続でできている。フィルムのコマや動画ファイルのフレーム、パラパラ漫画のページなど、形は違っても、止まった絵を高速で切り替えることで動いて見える点は同じだ。パラパラ漫画も1枚1枚はただの絵なのに、めくる速さが上がった瞬間にキャラクターが走り出す。止まった絵の集まりが時間の中で動きに変わるのが、映像の基本的な仕組みだ。</p>
@@ -7301,6 +7302,9 @@ var GLOSSARY=[
 </script>
 <script>
 (function(){
+var LANG={href:"en/",hl:"en",label:"English"};
+function langLink(){return '<a class="lang" href="'+LANG.href+'" hreflang="'+LANG.hl+'" lang="'+LANG.hl+'">'+LANG.label+'</a>'}
+document.addEventListener("click",function(e){var l=e.target.closest&&e.target.closest("a.lang");if(l)l.href=LANG.href+location.hash});
 var COLORS={intro:["#BFBFBF","#000"],prep:["#BFBF00","#000"],visual:["#00BFBF","#000"],motion:["#00BF00","#000"],
   sound:["#BF00BF","#fff"],edit:["#BF0000","#fff"],composite:["#0000BF","#fff"],structure:["#00214C","#fff"],genres:["#32006A","#fff"]};
 var app=document.getElementById("app");
@@ -7333,7 +7337,7 @@ function topBar(a,p,cp){
   cp=cp||p;
   var pm=PARTS.map(function(x){return '<a href="#'+x.id+'" class="'+(cp===x?"on":"")+'" style="background:'+x.c+';color:'+x.ci+'"'+(cp===x?' aria-current="true"':'')+'><span class="nm">'+esc(x.no===0?x.name:x.no+" "+x.name)+'</span><span class="ct">'+(x.groups?x.groups.length+'ジャンル':x.articles.length+'章')+'</span></a>'}).join("");
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
-  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span></div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
+  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+langLink()+'</div><div class="snav"><nav class="strip" aria-label="全章">'+strip+'</nav><nav class="pmenu" aria-label="編を選ぶ">'+pm+'</nav></div></div>';
 }
 var FOOT='<footer><div class="wrap">MovieNote　作るための映像論</div></footer>';
 
@@ -7341,7 +7345,7 @@ function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+'ジャンル':p.articles.length+'章')+'</span></a>'}).join("");
   var h='<nav class="bars'+(firstHome?" intro":"")+'" aria-label="編">'+bars+'</nav>'+
    '<header class="band"><div class="wrap"><h1>MovieNote<span class="sub">作るための映像論</span></h1><p>映像を作る人が、作りながら読むための理論書。全ての映像に共通する基礎を編に分け、最後にジャンルごとの応用へ進む。順番に読まなくていい。詰まった所から開いて、1章読んだら閉じていい。</p>'+
-   '<div class="tools"><input type="search" id="q" placeholder="章を検索：構図、音ハメ、3DCG" aria-label="章を検索"><a href="#troubles">困りごとから探す</a><a href="#glossary">用語索引</a></div></div></header>'+
+   '<div class="tools"><input type="search" id="q" placeholder="章を検索：構図、音ハメ、3DCG" aria-label="章を検索"><a href="#troubles">困りごとから探す</a><a href="#glossary">用語索引</a>'+langLink()+'</div></div></header>'+
    '<main class="wrap" id="homeMain"></main>'+FOOT;
   app.innerHTML=h; firstHome=false;
   renderHomeMain("");

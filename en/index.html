@@ -259,14 +259,15 @@ footer{margin-top:96px;padding:20px 0 48px;border-top:1px solid var(--line);colo
 .zoom button:hover{background:rgba(255,255,255,.25)}
 .zoom .zx{top:12px;right:12px}.zoom .zp{left:12px;top:50%;margin-top:-22px}.zoom .zn{right:12px;top:50%;margin-top:-22px}
 .zoom button[hidden]{display:none}
-.lang{position:fixed;right:14px;bottom:14px;z-index:40;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:8px 12px;text-decoration:none}
+.lang{flex:none;font:600 13px/1 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:6px 10px;text-decoration:none;white-space:nowrap}
 .lang:hover,.lang:focus-visible{background:var(--ink);color:var(--paper)}
-@media (max-width:899px){.lang{position:static;display:block;width:max-content;margin:0 auto 28px}}
+.top .home{margin-right:auto}
+.top .row .where{margin-left:0}
+.band .tools a.lang{border-bottom:2px solid var(--paper);border-color:var(--paper);background:transparent;color:var(--paper)}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<a class="lang" href="../" hreflang="ja" lang="ja" onclick="this.href='../'+location.hash">日本語</a>
 <template id="body-intro-1">
   <h2>Video is a sequence of still images</h2>
   <p>Let's start with how it works. Video is made of a sequence of still images. Film frames, frames in a video file, pages of a flip book: whatever the form, they all appear to move because still pictures are switched at high speed. Each page of a flip book is just a drawing, yet the moment you flip fast enough, the character starts to run. A collection of still pictures turning into motion over time is the basic mechanism of video.</p>
@@ -1770,6 +1771,9 @@ var GLOSSARY=[
 </script>
 <script>
 (function(){
+var LANG={href:"../",hl:"ja",label:"日本語"};
+function langLink(){return '<a class="lang" href="'+LANG.href+'" hreflang="'+LANG.hl+'" lang="'+LANG.hl+'">'+LANG.label+'</a>'}
+document.addEventListener("click",function(e){var l=e.target.closest&&e.target.closest("a.lang");if(l)l.href=LANG.href+location.hash});
 var COLORS={intro:["#BFBFBF","#000"],prep:["#BFBF00","#000"],visual:["#00BFBF","#000"],motion:["#00BF00","#000"],
   sound:["#BF00BF","#fff"],edit:["#BF0000","#fff"],composite:["#0000BF","#fff"],structure:["#00214C","#fff"],genres:["#32006A","#fff"]};
 var app=document.getElementById("app");
@@ -1802,7 +1806,7 @@ function topBar(a,p,cp){
   cp=cp||p;
   var pm=PARTS.map(function(x){return '<a href="#'+x.id+'" class="'+(cp===x?"on":"")+'" style="background:'+x.c+';color:'+x.ci+'"'+(cp===x?' aria-current="true"':'')+'><span class="nm">'+esc(x.no===0?x.name:x.no+" "+x.name)+'</span><span class="ct">'+(x.groups?x.groups.length+' genres':x.articles.length+' chapters')+'</span></a>'}).join("");
   var strip=FLAT.map(function(x){return '<a href="#'+x.id+'" title="'+x.num+' '+esc(x.title)+'" aria-label="'+x.num+' '+esc(x.title)+'" class="'+(x.pub?"pub ":"")+(a&&x===a?"on":"")+'" style="background:'+x.part.c+'"></a>'}).join("");
-  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span></div><div class="snav"><nav class="strip" aria-label="All chapters">'+strip+'</nav><nav class="pmenu" aria-label="Choose a part">'+pm+'</nav></div></div>';
+  return '<div class="top"><div class="wrap row"><a class="home" href="#top">MovieNote</a><span class="where">'+(p?'<a href="#'+p.id+'">'+esc(p.label)+'</a>':'')+'</span>'+langLink()+'</div><div class="snav"><nav class="strip" aria-label="All chapters">'+strip+'</nav><nav class="pmenu" aria-label="Choose a part">'+pm+'</nav></div></div>';
 }
 var FOOT='<footer><div class="wrap">MovieNote — Video theory for makers</div></footer>';
 
@@ -1810,7 +1814,7 @@ function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="#'+p.id+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+' genres':p.articles.length+' chapters')+'</span></a>'}).join("");
   var h='<nav class="bars'+(firstHome?" intro":"")+'" aria-label="Parts">'+bars+'</nav>'+
    '<header class="band"><div class="wrap"><h1>MovieNote<span class="sub">Video theory for makers</span></h1><p>A theory book for people who make video, to read while making. The basics common to all video are divided into parts, ending with how they apply in each genre. You don’t have to read in order: open it wherever you are stuck, and close it after one chapter.</p>'+
-   '<div class="tools"><input type="search" id="q" placeholder="Search: composition, easing, 3DCG" aria-label="Search chapters"><a href="#troubles">Find by problem</a><a href="#glossary">Glossary</a></div></div></header>'+
+   '<div class="tools"><input type="search" id="q" placeholder="Search: composition, easing, 3DCG" aria-label="Search chapters"><a href="#troubles">Find by problem</a><a href="#glossary">Glossary</a>'+langLink()+'</div></div></header>'+
    '<main class="wrap" id="homeMain"></main>'+FOOT;
   app.innerHTML=h; firstHome=false;
   renderHomeMain("");
