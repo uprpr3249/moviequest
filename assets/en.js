@@ -522,7 +522,7 @@ var FOOT='<footer><div class="wrap"><span>MovieNote — Video theory for makers<
 function viewHome(){
   var bars=PARTS.map(function(p){return '<a class="bar" href="'+U(p.id)+'" style="background:'+p.c+';color:'+p.ci+';box-shadow:1px 0 0 '+p.c+';animation-delay:'+(p.no*45)+'ms"><span class="nm">'+esc(p.name)+'</span><span class="ct">'+(p.groups?p.groups.length+' genres':p.articles.length+' chapters')+'</span></a>'}).join("");
   var h='<nav class="bars'+(firstHome?" intro":"")+'" aria-label="Parts">'+bars+'</nav>'+
-   '<header class="band"><div class="wrap"><h1>MovieNote<span class="sub">Video theory for makers</span></h1><p>A theory book for people who make video, to read while making. The basics common to all video are divided into parts, ending with how they apply in each genre. You don’t have to read in order: open it wherever you are stuck, and close it after one chapter.</p>'+
+   '<header class="band"><div class="wrap"><h1>MovieNote<span class="sub">Video theory for makers</span></h1><p>A theory book for people who make video, to read while making. The basics common to all video are divided into parts, ending with how they apply in each genre.</p>'+
    '<div class="tools"><input type="search" id="q" placeholder="Search: composition, lighting, 3DCG" aria-label="Search chapters"><a href="'+U("troubles")+'">Find by problem</a><a href="'+U("glossary")+'">Glossary</a>'+langLink()+'</div></div></header>'+
    '<main class="wrap" id="homeMain">'+homeMain("")+'</main>'+FOOT;
   app.innerHTML=h; firstHome=false;
